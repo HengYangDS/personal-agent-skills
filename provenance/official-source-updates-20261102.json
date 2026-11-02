@@ -1098,5 +1098,96 @@
       "UTF8SHA256": "6ec347e7b3b513adb7f847932130b9d36e5430622b1f74ad229898d70d0d9cef"
     },
     "whole_goal_complete": false
+  },
+  "original_Codex01660_same_connection_reader_withdraw_refuse_restore_20261102": {
+    "observed_at_utc": "2026-11-02T11:52:33.125967+00:00",
+    "consumer": "Original Codex0.166.0 app-server same owned no-model stdio connection",
+    "package": "improve-animations",
+    "manager_ID": "1373fef8-317e-4130-835b-b317a06b5f23",
+    "complete_reads": {
+      "LICENSE": {
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "complete_native_reader_equal": true
+      },
+      "AUDIT.md": {
+        "bytes": 7632,
+        "sha256": "63fa8fcf7e7b3a3e252938e55c60e1f399f607e73553163e8dacf9df40f3ebed",
+        "complete_native_reader_equal": true
+      },
+      "SKILL.md": {
+        "bytes": 8208,
+        "sha256": "73962447464433476343e2c12cd08ab39cc99a9e5f3c118c5fb54ed897574ef6",
+        "complete_native_reader_equal": true
+      },
+      "PLAN-TEMPLATE.md": {
+        "bytes": 3100,
+        "sha256": "0a08ac8e23fd2082d7ffb86aeed7b789de77328c3cf874b16f1a755f2ef0a6ad",
+        "complete_native_reader_equal": true
+      }
+    },
+    "withdrawal": {
+      "catalog_entry_absent": true,
+      "literal_target_absent": true,
+      "original_alias_read_error": {
+        "code": -32603,
+        "message": "No such file or directory (os error 2)"
+      }
+    },
+    "restoration": {
+      "same_native_connection": true,
+      "full_catalog_identity_restored": true,
+      "complete_package_files_modes_notices_unchanged": 15,
+      "literal_selected_links_unchanged": 21,
+      "all272_native_package_rows_preserved": true,
+      "model_turn_requests": 0
+    },
+    "retained_central_source": {
+      "still_readable": true,
+      "complete_native_bytes": 8208,
+      "qualification": "Central publisher content remains deliberately available. Alias/catalog withdrawal is not filesystem-security revocation or deletion of historical instructions."
+    },
+    "deployment_map": {
+      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/deployment-targets.json",
+      "sha256": "6f7c70a64fbb165292fa1863641cf3c6723dec8efce9dab97058cc288dc960ec",
+      "all272_rows_preserved": true,
+      "same_after_transaction": true
+    },
+    "native_boundary": "Original installed Codex no-model catalog/read/withdraw-alias-refusal/restore; not running Desktop/model/trigger or other consumers.",
+    "owned_native_exit_code": 0,
+    "recorded_RPC_requests": 14,
+    "model_turn_requests": 0,
+    "custody": {
+      "archive": "/Users/yheng/projects/personal-agent-skills/build/evidence/official-four-packages-Codex-reader-20261102/originals.zip",
+      "bytes": 194643,
+      "sha256": "e1f71f30960574b6fb8b791431202d45f7d3152c609adfd827372a3cdbb52837",
+      "complete_members": 4,
+      "consumer": "Root same-connection Codex installed reader/withdraw/refusal/restore and the still-open original Desktop/other-consumer acceptance",
+      "release_condition": "Retain complete native inputs/responses/operations and derived acceptance until the existing named consumer releases them after changed-source/recovery qualification.",
+      "review_date": "2026-11-03",
+      "original_metadata": "Complete per-member hashes/modes/owners in originals.zip#custody-manifest.json",
+      "plain_redundant_copies_retired": 3,
+      "plain_bytes_retired": 841906,
+      "root_contains_only_originals_zip": true
+    },
+    "caller_path_correction": {
+      "failed_assumption": "Guessed the parent of physical skills root as Git/deployment-map owner; both lookups refused missing paths.",
+      "actual": "Resolved the exact deployment_map path through the current complete original update receipt; native physical skills directory is the authoritative input. No data or config write occurred at the failed guessed paths.",
+      "required_old_body": "The historical 20261003 records path is also absent; its separate original visualization receipt remains readable. No missing-history or current acceptance is inferred."
+    },
+    "unproved": [
+      "Running protected Desktop logical conversation refresh and actual Skill invocation.",
+      "Natural triggering, model benefit, other consumers and general cached-source/security revocation.",
+      "Native temporary-state paths were not independently inventoried; no private-store or whole-host cleanup claim."
+    ],
+    "predecessor": {
+      "commit": "055cb504e63a22f4930b3de5224ea47ef0541841",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "UTF8SHA256": "f7a1f3dffb116e81e61f1056a70b6ef479ad94085118c56b386f798dcf2c5bce"
+    },
+    "other_seven_actions_preserved": true,
+    "all_prior_receipt_fields_preserved": true,
+    "whole_goal_complete": false
   }
 }

@@ -34,9 +34,14 @@ loaded-code adoption and recovery remain separate.
   control journeys: theme/mode, text-scale restoration, reply keyboard/focus, faithful quoted
   comment/raw preview and annotation mode reversal. Actual controls have no running animation;
   generic diagram/outline styles are unused here, so no vendor edit or invented motion is justified.
-  Complete accepted and caller-failed originals stay in named evidence custody. This task-selected
-  use is not natural triggering, other-consumer, clipboard, screen-reader or withdrawal/recovery
-  acceptance. No new mirror or controller.
+  Complete accepted and caller-failed originals stay in named evidence custody. The original
+  installed Codex 0.166.0 now qualifies all four `improve-animations` files through one owned
+  no-model connection: forced catalog refresh removes its withdrawn entry, deployment-path reading
+  is refused, then native restoration returns the full sources and catalog. All 272 native rows,
+  591 deployment-map pairs, 15 four-package files/modes and 21 selected literal links are preserved.
+  Central originals remain intentionally readable. This is not protected Desktop hot reload,
+  natural triggering, other-consumer or general security revocation. Three redundant loose captures
+  are retired after complete four-member custody. No new mirror or controller.
 - [Nine primary-source currency checks](agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction)
   find no candidate content update in these nine frequent packages. All 716 stored publisher
   Git blobs/modes match; Agent-Reach's two original generated entries separately match the
@@ -231,6 +236,10 @@ remain separate. Original MCP/Manager/MEMORY and all eight outcome gates remain 
 Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
+
+The following are retained dated source records. Their version, path and execution-state claims
+do not replace the current checkpoint or the JSON `/next_actions/0` through `/next_actions/7`.
+Preserve their qualifications; do not execute historical pending actions as the current plan.
 
 [Graphify original useful-task acceptance](agents-installed-2026-09-30.json#native_20261023_Graphify0994_original_owner_useful_task_acceptance)
 accepts the existing UV Graphify 0.9.94 installation: all 239 comparable full
@@ -518,9 +527,10 @@ directory/name specification mismatch remains separate from content availability
 
 ## Next actions
 
-These are the same eight outcomes, not a new checklist. Each section names
-accepted scope, unfinished effects, the existing owner and the next permitted
-operation. Review at the next safe boundary after about sixty active minutes,
+These are historical execution notes for the same eight outcomes, not the current plan. The
+current checkpoint and JSON `/next_actions/0` through `/next_actions/7` own present actions,
+dependencies and acceptance. Preserve the dated results below without treating old versions,
+paths or pending operations as current state. Review at the next safe boundary after about sixty active minutes,
 before closeout or on materially changed delivery; idle time needs no scheduler.
 A missing required interface holds its dependent effect, not independent work.
 The scoped latest-stable boundary is the existing frozen batch, not endless
