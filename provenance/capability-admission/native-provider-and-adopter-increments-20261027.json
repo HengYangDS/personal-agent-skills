@@ -947,5 +947,146 @@
       "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
       "checkpoint_complete_UTF8_SHA256": "990df124dd902e3f1f0c305fdf62e2536b84a98784629794b0713e9ade6c5e58"
     }
+  },
+  "native_20261102_DDWG_current_six_job_and_public_custody_independent_acceptance": {
+    "observed_at_utc": "2026-11-02T11:04:05.577355+00:00",
+    "scope": "Root fresh original GitLab metadata and complete public custody acceptance; no CI rerun, source/proof publication, service/Runner/VM writes, model or credential changes",
+    "native_owner": {
+      "executable": "/opt/homebrew/bin/glab",
+      "resolved_owner": "Homebrew glab1.126.0",
+      "cwd": "/Users/yheng/projects/di-effect",
+      "operation": "Original native repo-selected API endpoint; GLAB_NO_PROMPT=1, closed stdin,20-second caller-owned deadlines; no host override or authentication retry"
+    },
+    "current_protected_main": {
+      "project_id": 458,
+      "name": "main",
+      "source_sha": "0f8454193b4ce39ac57bd091c3a95de71662c380",
+      "protected": true,
+      "all_six_job_commits_equal_current_main": true
+    },
+    "native_jobs": [
+      {
+        "id": 63278,
+        "name": "verify:windows:protected",
+        "status": "success",
+        "allow_failure": false,
+        "pipeline": 13610,
+        "runner_id": 109,
+        "manager_id": 175,
+        "reported_platform": "windows",
+        "reported_architecture": "arm64",
+        "reported_runner_version": "19.4.1"
+      },
+      {
+        "id": 63277,
+        "name": "verify:macos:protected",
+        "status": "success",
+        "allow_failure": false,
+        "pipeline": 13610,
+        "runner_id": 108,
+        "manager_id": 174,
+        "reported_platform": "darwin",
+        "reported_architecture": "arm64",
+        "reported_runner_version": "19.4.1"
+      },
+      {
+        "id": 63276,
+        "name": "verify:linux:protected",
+        "status": "success",
+        "allow_failure": false,
+        "pipeline": 13610,
+        "runner_id": 110,
+        "manager_id": 176,
+        "reported_platform": "linux",
+        "reported_architecture": "arm64",
+        "reported_runner_version": "19.4.1"
+      },
+      {
+        "id": 63271,
+        "name": "verify:windows:review",
+        "status": "success",
+        "allow_failure": false,
+        "pipeline": 13607,
+        "runner_id": 106,
+        "manager_id": 172,
+        "reported_platform": "windows",
+        "reported_architecture": "arm64",
+        "reported_runner_version": "19.4.1"
+      },
+      {
+        "id": 63270,
+        "name": "verify:macos:review",
+        "status": "success",
+        "allow_failure": false,
+        "pipeline": 13607,
+        "runner_id": 107,
+        "manager_id": 173,
+        "reported_platform": "darwin",
+        "reported_architecture": "arm64",
+        "reported_runner_version": "19.4.1"
+      },
+      {
+        "id": 63269,
+        "name": "verify:linux:review",
+        "status": "success",
+        "allow_failure": false,
+        "pipeline": 13607,
+        "runner_id": 52,
+        "manager_id": 149,
+        "reported_platform": "linux",
+        "reported_architecture": "arm64",
+        "reported_runner_version": "19.4.1"
+      }
+    ],
+    "native_pipelines": [
+      {
+        "id": 13607,
+        "ref": "proposal/20261101-rebind-ethos-alpha-26",
+        "source": "push",
+        "status": "success"
+      },
+      {
+        "id": 13610,
+        "ref": "main",
+        "source": "push",
+        "status": "success"
+      }
+    ],
+    "complete_public_custody": {
+      "producer": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/CI-current-source-DDWG-di-effect-20261102-acceptance.json",
+      "producer_bytes": 17046,
+      "producer_SHA256": "a4e871af902dee041f872df4c09672646ae999cd3809fa8f3c0c867be64a1720",
+      "producer_mode": "0644",
+      "producer_uid_gid": [
+        501,
+        20
+      ],
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/CI-current-source-DDWG-di-effect-20261102-originals.tar.gz",
+      "archive_bytes": 2200729,
+      "archive_SHA256": "4421caec6cfddbaf2e4b1285fc00af61d522db9a68dde1d4778777ae52b1352b",
+      "archive_mode": "0644",
+      "archive_uid_gid": [
+        501,
+        20
+      ],
+      "all18_native_members_completely_read": true,
+      "all8_declared_original_bytes_modes_uid_gid_equal": true,
+      "all9_native_metadata_members_completely_read": true,
+      "released_stage": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/CI-current-source-DDWG-di-effect-20261102-stage",
+      "released_stage_lstat_absent": true,
+      "binding": "Original archive members and producer fields retain full execution, failed/corrected trace framing and both native progress preimages; no raw trace/configuration or duplicate archive copied into Git",
+      "owner": "Existing Hermes/Fleet source-current CI consumer",
+      "release_condition": "Existing consumer releases original/failed/recovery custody; no age-based deletion",
+      "review_date": "2026-11-03"
+    },
+    "acceptance_boundary": "Current six job/pipeline terminal states, exact source binding and reported runner managers accepted. This metadata read is not full native test/coverage/toolchain execution, x64/full-platform matrix, MR-event/tag/GitHub peer, per-job containment/disposal or di-effect host127 successor acceptance.",
+    "next_action": "Existing source/CI writers complete peer/event/trust and source-controlled di-effect successor/full proof; Root accepts materially changed evidence instead of rerunning these successful jobs or retired download blockers.",
+    "complete_predecessor": {
+      "commit": "834b010ad4c2894694e3de1f0827071ffb3134d1",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/4",
+      "action_UTF8SHA256": "402f5ac50ac43878249d7684f7198ff958553e3f04a6912ed485e908f31de002"
+    },
+    "whole_goal_complete": false
   }
 }

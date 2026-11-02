@@ -66,12 +66,23 @@ loaded-code adoption and recovery remain separate.
   intermediate character/pixel coverage and warm-Agent use remain unproved. Temporary
   search, detail and navigation expansion are restored; the original Dashboard is not.
   Action 2 retains that exact view-restoration dependency and all native lifecycle duties.
+  Current AX and fresh exact-bundle reads now time out; app inventory proves running only,
+  not a current window/view. The unavailable reads are stopped without input or foreground.
+  The [current binding observation](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_background_current_binding_observation)
+  preserves the exact limitation and inherited acceptance.
 - [OpenEvolve original stable delivery](native-stable-supply-20261006.json#/native_20261102_OpenEvolve041_independent_source_and_exact_closeout)
   qualifies complete 0.4.1 publisher payloads at the existing UV installation, canonical
   PyPI bindings, full original custody and exact released scratch-path absence. The
   original local evaluation and checkpoint/version rollback are independently read,
   without repeated inference or tests. RSI advantage, normal Skill triggering and
   general recovery remain unproved.
+- [DDWG current-source CI and public custody](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DDWG_current_six_job_and_public_custody_independent_acceptance)
+  now has independent original GitLab confirmation: protected main `0f845419`, all six
+  Linux/macOS/Windows review-push/protected-push jobs and both pipelines succeed, with
+  reported 19.4.1 ARM64 managers. All 18 archive members are read, eight complete originals
+  match bytes/modes/owners and the released stage is absent. No CI rerun, source or Runner
+  write occurs. This is not full coverage/toolchain, GitHub peer/MR/tag/trust containment,
+  di-effect successor or whole-goal acceptance; the existing native owners retain those gates.
 - [MCPorter original full qualification](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
   passes the repository-pinned original `pnpm check` and 257-file test suite on macOS
   arm64/Node 26.13.0: 2,323 tests pass, zero fail, 27 skip, and all 26 changed regressions
