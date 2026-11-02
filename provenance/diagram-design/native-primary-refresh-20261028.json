@@ -80,10 +80,32 @@
     }
   ],
   "evidence": {
-    "archive": "provenance/diagram-design/native-primary-refresh-20261028.zip",
+    "archive": "build/artifacts/diagram-design-primary-refresh-20261028-custody/native-primary-refresh-20261028.zip",
     "sha256": "6bd477a96ea1660159f955712aded2e1ff1bdb88f26a68bf37bbbc60f4cacccd",
     "bytes": 21484306,
-    "original_codeload_archive_sha256": "e70b0ea37928040cddfcd30ef9f1d63b90c4dbf042cfeb7be66b94ab62cb6873"
+    "original_codeload_archive_sha256": "e70b0ea37928040cddfcd30ef9f1d63b90c4dbf042cfeb7be66b94ab62cb6873",
+    "custody_transition_20261102": {
+      "predecessor": "2886aa1b639d9a29efdb0b61772a52581082b750:provenance/diagram-design/native-primary-refresh-20261028.json",
+      "immutable_archive": {
+        "commit": "2886aa1b639d9a29efdb0b61772a52581082b750",
+        "path": "provenance/diagram-design/native-primary-refresh-20261028.zip",
+        "blob": "50fe191c817aa8315bfc507459b7978d27ba568f",
+        "mode": "100644"
+      },
+      "complete_reconstruction_and_remote_blob_reads": true,
+      "complete_archive_and_five_member_bytes_metadata_equal": true,
+      "custody_manifest": "build/artifacts/diagram-design-primary-refresh-20261028-custody/custody-and-reconstruction.json",
+      "directory_mode": "0700",
+      "archive_mode": "0600",
+      "consumer": "Existing diagram-design complete official source qualification and same-ID recovery owner",
+      "release_condition": "Retain this complete archive until the existing source/recovery owner accepts release; preserve immutable Git history permanently.",
+      "review_date": "2026-11-03",
+      "tracked_tree_bytes_retired": 21484306,
+      "history_rewritten": false,
+      "git_objects_size_reduction_claimed": false,
+      "native_archive_ignore": ".gitignore; three new archive formats refused by native ignore matching, outside-provenance package example retained; existing tracked originals unaffected.",
+      "enforcement_limit": "Git ignore is default-add protection, not a ban on explicit force-add, changes to already-tracked archives, direct writes or verbose JSON receipts."
+    }
   },
   "production_acceptance": "Original same-ID update returned refreshed=true after signed source publication; all292 files pass complete byte/mode reads through the physical central library and the three unchanged Claude Code/Codex/Hermes links. Warm-session discovery, invocation and lifecycle are not inferred.",
   "native_cutover_20261028": {

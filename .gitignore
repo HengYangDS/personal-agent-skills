@@ -2,3 +2,7 @@
 __pycache__/
 /build/
 /.repowise/
+# New bulk evidence archives belong in ignored build custody, not the source tree.
+/provenance/**/*.zip
+/provenance/**/*.tar.gz
+/provenance/**/*.tgz
