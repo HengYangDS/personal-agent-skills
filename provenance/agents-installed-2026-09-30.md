@@ -23,14 +23,15 @@ sessions/models, credentials, foreign work and required recovery.
   is `action_required`; successful dispatch is not matrix, merge, release or installed
   recovery acceptance. Complete original custody retains the caller's pre-cleanup guard
   failure and its exact admitted metadata correction. The 28,938-object fixture is absent.
-- [Manager input failure and quiet recovery](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_original_Cua_AXValue_failure_and_quiet_view_recovery)
-  preserves one original background AXValue failure instead of treating tool success as
-  search success. No detail is opened. The current Claude Code 62 view, empty search,
-  tags, preset, grid/sidebar and unchanged frontmost identity are restored and inspected;
-  the native run is closed. All 13 loose captures are retired after complete custody.
-  The separately advertised pixel-input alternative is unqualified, not disproved.
-  Prior complete Hindsight reads and rendered headings/final paragraph remain accepted;
-  no new full-character GUI, useful-task or warm consumer transaction follows.
+- [Manager pixel-input failure and current-view closeout](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json#/native_20261102_original_Cua_pixel_input_failure_and_current_view_closeout)
+  records the separately advertised background pixel-search form's explicit focus failure;
+  the observed search remains empty and no detail is opened. The current Claude Code 62
+  view, empty search, tags, preset and grid/sidebar are independently restored and inspected.
+  Foreground remains Claude, PID 74976; current Space 580, Manager Space 702 and main-window
+  bounds are preserved. The named Cua run is closed without stopping the shared daemon.
+  All 42 complete captures are preserved in restrictive custody; exact loose files are absent.
+  Neither this failed input nor successful navigation proves new full-character GUI,
+  useful-task or warm consumer acceptance. Do not repeat unchanged failed input routes.
 - Original Homebrew freshly reports Feishu `8.4.7,3721df38`, installed and not outdated.
   The accepted [native supply receipt](native-stable-supply-20261006.json) retains source,
   recovery and the human-accepted scanner limitations. No reinstall, launch, account
@@ -61,18 +62,19 @@ sessions/models, credentials, foreign work and required recovery.
 ### Complete predecessor and retrospective
 
 The complete preceding checkpoint and all eight contracts remain at signed
-2c9dee8d9e506917891e6bc1f3380eb590f2c087: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(UTF-8 SHA256 `1141111dddd2dbf26e705662ac46e996da267a16602fb3ebff27d50bc00a952f`) and
-`provenance/agents-installed-2026-09-30.json#/next_actions`. Only actions 2 and 3 change;
+388cd09e643a141e26282a791b9443c2b4b8056c: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+(UTF-8 SHA256 `ff220b012d979d3e4f29038fbeafcfca8983452a1508b7ec947596bf27c528a7`) and
+`provenance/agents-installed-2026-09-30.json#/next_actions`. Only action 2 changes;
 all other actions and Markdown outside this checkpoint retain exact bytes. No requirement,
 accepted result, caller failure or unique recovery is deleted by this forward compaction.
 
-The effective strategy changed from an unsuccessful text-input route to exact changed-head
-native qualification. Tool success is not UI acceptance; old-head tests are not current-head
-proof; local passing tests are not hosted release or original-consumer recovery. Reuse the
-new accepted checks, wait only at their external dependency, and advance independently
-executable obligations through existing owners. No new manager, controller, scheduler,
-model work, vendor installation patch or foreground takeover is introduced.
+The separately advertised background pixel input has now produced a definite failed-focus
+result. Its dependent body work needs a changed original route or prerequisite, not another
+identical attempt. Current-view restoration and exact capture cleanup are closed. Reuse the
+accepted current-head checks, wait only at external dependencies, and advance independently
+executable obligations through existing owners. Tool success is not UI acceptance; local
+proof is not hosted release or original-consumer recovery. No new manager, controller,
+scheduler, model work, vendor patch or foreground takeover is introduced.
 Next review: after about 60 minutes of further active work or before closeout.
 
 ## Facts
