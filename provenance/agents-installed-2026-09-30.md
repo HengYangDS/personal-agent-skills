@@ -15,6 +15,13 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Nine primary-source currency checks](agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction)
+  find no candidate content update in these nine frequent packages. All 716 stored publisher
+  Git blobs/modes match; Agent-Reach's two original generated entries separately match the
+  complete 1.6.1 generation manifest. Required extra notices remain intact. Correct stale
+  manage-skills provenance to the already-selected official 1.43.2 and three existing
+  consumers; no package, binding or deployment changes. Other 263 primary-source currency
+  and running-consumer lifecycle/use/trigger/recovery remain unproved; action 0 retains them.
 - [Original Node caller recovery](native-stable-supply-20261006.json#/native_20261102_Node_original_caller_and_formatter_recovery)
   qualifies the canonical Node/Prettier entrances and original formatter on the changed
   official installation. [Independent Node custody and bottle repair](native-stable-supply-20261006.json#/native_20261102_Node_independent_payload_custody_and_bottle_repair)

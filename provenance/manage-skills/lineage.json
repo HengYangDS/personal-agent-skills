@@ -1,12 +1,13 @@
 {
-  "source_type": "official upstream package, native GUI-selected",
+  "source_type": "Complete official upstream package; current source verified through the original Manager",
   "repository": "https://github.com/xingkongliang/skills-manager",
-  "fixed_commit": "d523742bd2c39daf52cc1741977bb2ca2f498807",
+  "fixed_commit": "f9479c30081b4ef0dfa99a383d148681b65b026f",
   "upstream_path": "skills/manage-skills",
   "license": "MIT; original repository root notice retained",
   "installed_package_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
   "installed_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills",
   "selected_agents": [
+    "claude_code",
     "codex",
     "hermes"
   ],
@@ -39,8 +40,8 @@
   "current_source_recovery": "Original same-ID no-force set-source using the stable ref/subpath/branch; require exact selected commit and complete unchanged bytes/modes. Former main selection is historical, not claimed restored.",
   "original_installation_actor": "Concurrent native UI operation; this batch preserves/classifies, does not claim it installed the package",
   "historical_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
-  "selected_stable_version": "v1.43.1",
-  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.43.1/skills/manage-skills",
+  "selected_stable_version": "v1.43.2",
+  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.43.2/skills/manage-skills",
   "maintenance_source_transition": {
     "observed_at_utc": "2026-10-01T19:44:42.771087+00:00",
     "previous_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
@@ -278,5 +279,14 @@
     },
     "original_native_confirmation": "same-ID set-source --force after exact one-file dry-run and existing human all-stable upgrade approval",
     "actual_warm_App_revocation_model_triggering_or_new_live_rollback": false
+  },
+  "current_native_selection_20261102": {
+    "observed_at_utc": "2026-11-02T08:57:04Z",
+    "kind": "Correction of stale source/selection provenance only; no installation or deployment",
+    "complete_predecessor": "cdfd9015394a6ba4f44c49ac6d711538839701ae:provenance/manage-skills/lineage.json",
+    "current_source_receipt": "../agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction",
+    "full_entry_and_modes_unchanged": true,
+    "original_Manager_full_body_and_three_resolving_alias_bytes_equal": true,
+    "unproved": "Installation actor, original transition authorization/rollback, running-Claude/Hermes invocation and warm withdrawal/refusal/restoration are not established by current source/alias equality."
   }
 }
