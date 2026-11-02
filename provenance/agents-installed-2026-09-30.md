@@ -16,12 +16,17 @@ loaded-code adoption and recovery remain separate.
 ### Facts and evidence
 
 - [Original Node caller recovery](native-stable-supply-20261006.json#/native_20261102_Node_original_caller_and_formatter_recovery)
-  passes the original canonical Node, Prettier and `deno task check` entrances after
-  the existing native writer's changed installation. Original fix/check accepts this
-  checkpoint; a second fix preserves all declared bytes and the other inputs remain
-  unchanged. Root did not reinstall, re-sign or use an alternate runtime. Full native
-  custody, rollback, cause/prevention and the two writers' exact
-  cleanup remain open. Complete failed evidence stays with its original recovery owner.
+  qualifies the canonical Node/Prettier entrances and original formatter on the changed
+  official installation. [Independent Node custody and bottle repair](native-stable-supply-20261006.json#/native_20261102_Node_independent_payload_custody_and_bottle_repair)
+  now verifies all 2,557 current keg objects, 2,424 preserved legacy npm12 objects,
+  2,414 actual selected native npm12 objects, 24 dependency records and three Brew links.
+  Complete original offline results are source-bound; tests and inference are not repeated.
+  All 41 loose originals and the stage are absent; the complete archive retains its accepted
+  digest. Native Homebrew fetch restores the still-required, accidentally removed official
+  bottle and manifest; all 363 prior cache entries preserve metadata. Node bytes, inode and
+  mode stay unchanged. One human-authorized Hermes facts sync is delivered to avoid another
+  competing reinstall. Enforced coordination, causal prevention, full cold rollback and all
+  prior recovery-consumer release remain open; this is not whole native supply acceptance.
 - [Hindsight original Manager read](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json)
   qualifies the complete official 0.8.3 source and native CLI body across 15 selected
   files. The actual GUI shows all 27 headings and the complete AX final paragraph;
@@ -120,29 +125,31 @@ loaded-code adoption and recovery remain separate.
    Preserve all 25 scenario/business/evidence, security, recovery and deferred-family duties.
 6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and individual official replacement/recovery gates.
-7. **Stable supply; action 6 — original owners:** complete native Node recovery custody,
-   rollback and exact two-writer cleanup after the accepted original Root caller recovery.
-   Reuse accepted OpenEvolve, Vim and Playwright work; qualify remaining native global/
-   warm/guest/callback/runtime/service/entitlement/recovery duties and the context-mode exception.
+7. **Stable supply; action 6 — original owners:** reuse accepted Node/npm payload,
+   original offline results and exact custody correction. Preserve the official bottle until
+   its existing consumer releases it; qualify remaining original cold/warm/global recovery
+   and genuinely changed OMX/Agent consumers without another matching reinstall or test replay.
+   Reuse accepted OpenEvolve, Vim and Playwright work; retain the context-mode exception.
 8. **Housekeeping; action 7 — each changed owner:** preserve complete custody, verify signed
    remote bytes/modes and retire exact released residue. No catch-all sweep.
 
 ### Complete predecessor and retrospective
 
 The complete predecessor checkpoint and all eight action contracts remain at signed
-`d390142f1ce17bf4c544a793fac3d178e7fef317`: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-(complete UTF-8 SHA256 `3aa8a6b5cc7a38df706679a35e6c108aa531f8cddb2c09595c6f4d37ec750dea`) and
+`62d29f4d86286a04ec5d93a5ea836818a198d952`: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+(complete UTF-8 SHA256 `bde78ed5777e85572ae49b998d81a5c850b02790729bd2e7223899a6b94be051`) and
 `provenance/agents-installed-2026-09-30.json#/next_actions`. Action 6's complete scalar
-UTF-8 SHA256 is `6584b89a4c471571c46ae5633ec2c899b7b892da16549d8710bfe010d7ff6529`. Complete previous acceptance, failures,
-all outcome commitments and recovery remain reconstructible there. Markdown outside
-this checkpoint and seven other actions retain their exact source.
+UTF-8 SHA256 is `4a7332f3549c3cba941cbc48990e60320238edf07273bd1fd88994016d6e798e`. Complete previous acceptance, failures,
+all outcome commitments and recovery remain reconstructible through those original references.
+Markdown outside this checkpoint and seven other actions retain their exact source.
 
-The safe-boundary retrospective at approximately 07:38 UTC qualifies changed original
-Node callers and the previously accepted Hindsight/OpenEvolve results. The next work is
-native recovery/cleanup at the original writers and effective permitted Manager view
-restoration. Avoid a competing installer; source equality and a local gate do not prove
-causal prevention, warm-user recovery or the full goal. Use original fix/check on changed
-owned inputs, preserve failed originals, and do not replay unchanged heavy tests.
+The safe-boundary retrospective at approximately 08:00 UTC qualifies changed current
+Node/npm custody, original offline results and exact required-bottle restoration. The
+previous caller/formatter acceptance remains separate. The next work is genuinely changed
+OMX/Agent native delivery and unresolved original recovery at their existing writers;
+Manager view restoration remains dependent on an effective permitted route. One authorized
+facts sync is delivered, not an enforced lock or proof of future Agent behavior. Preserve
+failed originals, use original fix/check on changed owned inputs, and avoid unchanged tests.
 The next review is after about 60 minutes of further active work or before closeout.
 
 ## Facts
