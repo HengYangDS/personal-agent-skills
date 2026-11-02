@@ -15,6 +15,25 @@ loaded-code adoption and recovery remain separate.
 
 ### Facts and evidence
 
+- [Original Node caller recovery](native-stable-supply-20261006.json#/native_20261102_Node_original_caller_and_formatter_recovery)
+  passes the original canonical Node, Prettier and `deno task check` entrances after
+  the existing native writer's changed installation. Original fix/check accepts this
+  checkpoint; a second fix preserves all declared bytes and the other inputs remain
+  unchanged. Root did not reinstall, re-sign or use an alternate runtime. Full native
+  custody, rollback, cause/prevention and the two writers' exact
+  cleanup remain open. Complete failed evidence stays with its original recovery owner.
+- [Hindsight original Manager read](skill-stack-doctor/manager-hindsight-native-rendered-20261102.json)
+  qualifies the complete official 0.8.3 source and native CLI body across 15 selected
+  files. The actual GUI shows all 27 headings and the complete AX final paragraph;
+  intermediate character/pixel coverage and warm-Agent use remain unproved. Temporary
+  search, detail and navigation expansion are restored; the original Dashboard is not.
+  Action 2 retains that exact view-restoration dependency and all native lifecycle duties.
+- [OpenEvolve original stable delivery](native-stable-supply-20261006.json#/native_20261102_OpenEvolve041_independent_source_and_exact_closeout)
+  qualifies complete 0.4.1 publisher payloads at the existing UV installation, canonical
+  PyPI bindings, full original custody and exact released scratch-path absence. The
+  original local evaluation and checkpoint/version rollback are independently read,
+  without repeated inference or tests. RSI advantage, normal Skill triggering and
+  general recovery remain unproved.
 - [MCPorter original full qualification](mcporter-native-help-recurrence-20261102.json#/full_original_native_qualification_20261102)
   passes the repository-pinned original `pnpm check` and 257-file test suite on macOS
   arm64/Node 26.13.0: 2,323 tests pass, zero fail, 27 skip, and all 26 changed regressions
@@ -84,8 +103,9 @@ loaded-code adoption and recovery remain separate.
    through their original same-ID source/binding/recovery owner; preserve notices and choices.
 2. **Useful work; action 1 — original consumers:** finish useful source-faithful tasks and
    effective permitted selection in original conversations; closed budgets stay closed.
-3. **Consumer lifecycle; action 2 — original owners:** finish remaining complete reads,
-   references/exports/policies, warm withdrawal/refusal/restoration and crash/window recovery.
+3. **Consumer lifecycle; action 2 — original owners:** restore the original Manager Dashboard
+   through an effective permitted route; finish remaining complete reads, references/exports/
+   policies, warm withdrawal/refusal/restoration and crash/window recovery.
 4. **MCP; action 3 — original source/client/index owners:** qualify official issue #5216 full-history
    blame persistence and update/init parity at the existing RepoWise owner; wait for the
    stable Page-preserving release before the retained-state/fresh-preimage cutover.
@@ -100,33 +120,30 @@ loaded-code adoption and recovery remain separate.
    Preserve all 25 scenario/business/evidence, security, recovery and deferred-family duties.
 6. **MEMORY; action 5 — original owner:** complete all six Repair2, original browser/citations,
    whole-chain identity/budget and individual official replacement/recovery gates.
-7. **Stable supply; action 6 — original owners:** reuse accepted Vim 1276 source/test/cleanup
-   and default 1247 cold recovery; qualify required native global rollback and remaining
-   warm/guest/callback/runtime/service/entitlement/recovery duties. Do not replay accepted
-   tests or relabel post-cutover proof. Preserve the context-mode exception.
+7. **Stable supply; action 6 — original owners:** complete native Node recovery custody,
+   rollback and exact two-writer cleanup after the accepted original Root caller recovery.
+   Reuse accepted OpenEvolve, Vim and Playwright work; qualify remaining native global/
+   warm/guest/callback/runtime/service/entitlement/recovery duties and the context-mode exception.
 8. **Housekeeping; action 7 — each changed owner:** preserve complete custody, verify signed
    remote bytes/modes and retire exact released residue. No catch-all sweep.
 
 ### Complete predecessor and retrospective
 
-The complete predecessor checkpoint and action 6 remain at signed `c445faabad216b69076ec22808555310d852c0b0`:
-`provenance/agents-installed-2026-09-30.md#current-checkpoint` (complete checkpoint UTF-8
-SHA256 `2f6730f514049f9b385096316bc463bb8b9721408ef478a9627c0e3525b69193`) and
-`provenance/agents-installed-2026-09-30.json#/next_actions/6` (complete scalar UTF-8
-SHA256 `8f4e19c7f24a6248e4b3134a7e3f6fc2972377128212f17306b90f8961443ba8`). All prior acceptance,
-failures, full outcome commitments and recovery remain reconstructible there.
-Seven other JSON actions, prior receipt bytes/values and Markdown outside this
-checkpoint remain unchanged.
+The complete predecessor checkpoint and all eight action contracts remain at signed
+`d390142f1ce17bf4c544a793fac3d178e7fef317`: `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+(complete UTF-8 SHA256 `3aa8a6b5cc7a38df706679a35e6c108aa531f8cddb2c09595c6f4d37ec750dea`) and
+`provenance/agents-installed-2026-09-30.json#/next_actions`. Action 6's complete scalar
+UTF-8 SHA256 is `6584b89a4c471571c46ae5633ec2c899b7b892da16549d8710bfe010d7ff6529`. Complete previous acceptance, failures,
+all outcome commitments and recovery remain reconstructible there. Markdown outside
+this checkpoint and seven other actions retain their exact source.
 
-This batch closes Vim's genuinely stale native source entrance and exact local cleanup,
-not the eight-outcome goal. The premature cutover and cleanup-caller failures remain in
-complete custody. Subsequent effects use separately checked native operations; a failed
-assertion must not fall through to a mutation. Native stat fields and derived extraction
-parents need exact mappings; a directory's timestamp/size changes after its own child
-removal, so gate remaining membership and use original inode/mode/owner plus `rmdir`.
-Do not invent a controller, weaken source integrity or replay unchanged accepted tests.
-The safe-boundary execution retrospective was performed at approximately 06:36 UTC;
-next review is after about 60 minutes of further active work or before closeout.
+The safe-boundary retrospective at approximately 07:38 UTC qualifies changed original
+Node callers and the previously accepted Hindsight/OpenEvolve results. The next work is
+native recovery/cleanup at the original writers and effective permitted Manager view
+restoration. Avoid a competing installer; source equality and a local gate do not prove
+causal prevention, warm-user recovery or the full goal. Use original fix/check on changed
+owned inputs, preserve failed originals, and do not replay unchanged heavy tests.
+The next review is after about 60 minutes of further active work or before closeout.
 
 ## Facts
 

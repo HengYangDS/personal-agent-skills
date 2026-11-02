@@ -1,4 +1,73 @@
 {
+  "native_20261102_Node_original_caller_and_formatter_recovery": {
+    "observed_at_utc": "2026-11-02T07:36:20Z",
+    "scope": "Original Root caller recovered on changed native installation; not full Node supply/rollback/housekeeping, causal prevention or all consumer acceptance.",
+    "original_outputs": "This conversation original exec a998d0: native Node --version, native Prettier --version and original deno task check; all exits0 and complete stdout/stderr retained.",
+    "native_node": {
+      "path": "/opt/homebrew/Cellar/node/26.13.0_2/bin/node",
+      "inode": 4312527297,
+      "mode": "0555",
+      "uid": 501,
+      "gid": 80,
+      "SHA256": "64e4f47aef084a288c443ebe9a0091a34acba03ad176fb612b6e7d90784ff93d",
+      "version_output": "v26.13.0",
+      "official_same_version_bytes_equal": true
+    },
+    "native_prettier": {
+      "path": "/opt/homebrew/bin/prettier",
+      "original_literal_interpreter": "/opt/homebrew/opt/node/bin/node",
+      "version_output": "3.9.10",
+      "alternate_interpreter_or_formatter": false
+    },
+    "native_formatter_check": {
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "command": "gtimeout -k 5s 30s /opt/homebrew/bin/deno task check",
+      "exit": 0,
+      "result": "All matched files use Prettier code style!",
+      "all_five_declared_inputs_equal_signed_preimage": "d390142f1ce17bf4c544a793fac3d178e7fef317",
+      "caller_files_mutated": false,
+      "phase": "First post-repair check, before this checkpoint update; full five-file preimage preservation is historical scope, not equality of the subsequently edited checkpoint."
+    },
+    "original_native_writer_evidence": {
+      "Hermes_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "turn": "01a19b23-3b02-74c3-9622-b8eaed647588",
+      "public_record": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Native-Node26130-revision2-execution-repair-20261102/native-after-reinstall-execution.json",
+      "reported_exact_version_native_reinstall": true,
+      "Root_did_not_reinstall": true,
+      "other_existing_writer": "01a17a74-8fa5-7ec0-84eb-01a0b5b79ac6",
+      "write_coordination": "A new evidence-only handoff request awaits direct human authorization; no message or concurrent installation is performed by Root."
+    },
+    "failed_predecessor": {
+      "commit": "d390142f1ce17bf4c544a793fac3d178e7fef317",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/6",
+      "complete_scalar_UTF8_SHA256": "6584b89a4c471571c46ae5633ec2c899b7b892da16549d8710bfe010d7ff6529",
+      "full_failed_original_custody": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Brew-native-official-delta-20261102/node-native-exec-20261102/custody-and-exact-cleanup.json",
+      "retained_until_native_recovery_owner_releases": true
+    },
+    "preservation": {
+      "no_vendor_patch_signature_security_model_credential_or_session_change_by_Root": true,
+      "no_caller_temp_artifacts_or_process_handles": true,
+      "unchanged_heavy_tests_not_replayed": true
+    },
+    "unproved": [
+      "Exact cause and recurrence prevention",
+      "Original Node full rollback and both writers exact durable custody/cleanup",
+      "All warm user consumers",
+      "Loaded official context-mode repair and unknown-outcome recovery",
+      "All eight original goal outcomes"
+    ],
+    "next": "Existing native installation writers finish their exact full custody/rollback/cleanup; Root accepts materially changed original consumers, not another unchanged reinstall or version replay.",
+    "review_date": "2026-11-03",
+    "whole_goal_complete": false,
+    "current_checkpoint_acceptance": {
+      "original_fix_and_check_exit": 0,
+      "original_second_fix_preserves_all_five_inputs": true,
+      "other_four_declared_inputs_equal_preimage": true,
+      "new_or_changed_regression_tests": false,
+      "scope": "Current checkpoint only; complete Markdown outside it and all original publisher Skills remain unchanged."
+    }
+  },
   "native_20261102_OpenEvolve041_independent_source_and_exact_closeout": {
     "observed_at_utc": "2026-11-02T07:30:08.243139+00:00",
     "scope": "Independent complete source, public native functional/rollback evidence and exact closeout; no repeated runtime or tests, not held-out RSI or whole-goal acceptance.",
