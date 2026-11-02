@@ -24,10 +24,13 @@ loaded-code adoption and recovery remain separate.
   local/import checks pass for their existing directories, not primary-publisher currency.
   Native snapshot file/mode/ID recovery is library-only; original running-consumer
   reload/use/trigger/withdrawal/refusal/restoration remains open. The current original Codex
-  consumer now reads the complete HTML entry and uses its installed helper for the factual
-  four-panel delivery report: strict style, zero warnings and no browser launch. This explicit
-  report task is not natural triggering, other-consumer or browser-pixel acceptance.
-  No new mirror or controller.
+  consumer completely reads the HTML entry and uses its installed helper for the factual
+  four-panel report. Original offline Python Playwright and Homebrew Chrome now qualify
+  inspected 1440x1000 desktop and 390x844 mobile main-content rendering, complete body equality
+  and the source-native delayed resize through a CSP-preserving Locator ready condition.
+  The earlier premature captures and refused eval remain preserved; no vendor patch is needed.
+  This explicit report use/render is not natural triggering, toolbar interaction, other-consumer
+  or withdrawal/refusal/restoration acceptance. No new mirror or controller.
 - [Nine primary-source currency checks](agents-installed-2026-09-30.json#/native_20261102_nine_primary_source_currency_and_current_lineage_correction)
   find no candidate content update in these nine frequent packages. All 716 stored publisher
   Git blobs/modes match; Agent-Reach's two original generated entries separately match the

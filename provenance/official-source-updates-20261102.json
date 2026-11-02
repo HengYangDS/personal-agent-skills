@@ -839,5 +839,158 @@
     "improve-animations": "up_to_date",
     "answer-me-with-html": "up_to_date",
     "qualification": "Original source checks after complete notice restoration; not running-consumer refresh."
+  },
+  "original_Codex_report_render_20261102": {
+    "observed_at_utc": "2026-11-02T10:47:08.470903+00:00",
+    "consumer": "Original Codex Desktop conversation 019f746f-26be-7f11-965a-4f75e4a8e257; task-selected report use, no new model session",
+    "native_runtime": {
+      "python_tool_owner": "Original UV playwright1.64.1 environment; Python3.12.16",
+      "browser_owner": "Homebrew google-chrome156.0.8078.80 through documented original Playwright channel=chrome",
+      "scope": "Headless temporary browser contexts, offline local file, Chromium sandbox enabled; no server, install, foreground, existing profile, credential or CSP-policy change"
+    },
+    "accepted": {
+      "desktop": "1440x1000; all four panels and four table rows inspected without main-content clipping or overlap",
+      "mobile": "390x844 initial native load, top/bottom viewport images and complete final1307px-height image inspected; main report fits390px and table fits332px",
+      "complete_visible_body_bytes": 1246,
+      "complete_visible_body_sha256": "07c91487a4952dee2346aebeca1fa189eb0c8101bb34e1cf626fb5a988684f81",
+      "desktop_mobile_body_equal": true,
+      "original_draft": {
+        "bytes": 1469,
+        "sha256": "51649dd4ec130ee70ceb1ce4ea9da38ca3105d77eb00cab7b37daecc9bbadd20"
+      },
+      "source_HTML_sha256": "a20c74cde0310b1647396b15d4edf4c2f099bb25681c6528cdadca39c74ab267",
+      "zero_first_native_page_errors": true,
+      "first_native_requests": "Only the exact local file; no remote request observed"
+    },
+    "capture_recovery": {
+      "source": "https://github.com/QingYunA/answer-me-with-html/blob/f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f/src/runtime/layout-dom.js",
+      "complete_original_runtime_in_page": true,
+      "native_resize_delay_ms": 150,
+      "accepted_ready": "Original Locator.wait_for(detached) on .am-panel[style*=width:] after1440-to390 resize",
+      "ready_elapsed_ms": 193.5,
+      "result": "390px document,332px table and complete body equality; no vendor bug or patch inferred",
+      "failures": "Earlier immediate/two-frame captures retain1056px intermediate widths. waitForFunction then refused under original CSP; complete native output remains original thread tool result b97617/session54292. Native locator recovery neither disables CSP nor repeats the rejected eval."
+    },
+    "evidence": {
+      "root": "build/evidence/official-source-updates-20261102-html-render",
+      "manifest": {
+        "desktop.png": {
+          "bytes": 140780,
+          "sha256": "e686e88502764a2f14a499e4ba42d2ad90557b04b2a1b3325dfcca204ea7ff14",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "desktop.txt": {
+          "bytes": 1246,
+          "sha256": "07c91487a4952dee2346aebeca1fa189eb0c8101bb34e1cf626fb5a988684f81",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "mobile-native-load-bottom.png": {
+          "bytes": 87788,
+          "sha256": "32d9e85c9ec3a52a86c6fb45b876e34fb4a29f66ad746f85665b369f01eb8f89",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "mobile-native-load-viewport.png": {
+          "bytes": 75724,
+          "sha256": "9f94adc874203dd4db9e66d084e0db03b8269d45d64ac7ff7b48d1d5ccee0012",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "mobile-native-load.json": {
+          "bytes": 2621,
+          "sha256": "371e8db89faf977ba05809b69809415a421dd4e67edc7f750a4d232b03e5b21e",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "mobile-native-ready-full.png": {
+          "bytes": 126746,
+          "sha256": "a7f741fd95372fe8cc9c22519063fc59d2def22ddabc66ee0d544f97b230a229",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "mobile.png": {
+          "bytes": 121964,
+          "sha256": "ae951f4f2569237c1990761977990c3f29d4775f09db461a24366a5e806533b0",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "mobile.txt": {
+          "bytes": 1246,
+          "sha256": "07c91487a4952dee2346aebeca1fa189eb0c8101bb34e1cf626fb5a988684f81",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "native-locator-ready-resize.json": {
+          "bytes": 2143,
+          "sha256": "6c87a1b87df56d90b7b942d771f5f18061e9ee40c332f06137edc84547b4bee2",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "render.json": {
+          "bytes": 13658,
+          "sha256": "3e36769187927f229c9b0427e56660be41bdd7f20c27067d9b760e95d6b7d1d7",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "settled-resize-viewport.png": {
+          "bytes": 70356,
+          "sha256": "7df8cd0d695585b1b3b85c42069c3e3c44fc637fdba93c5bf8846128d3bb0c78",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "settled-resize.json": {
+          "bytes": 3263,
+          "sha256": "542875bc44d30aedf9a61ad05ef360e373f8274bb18b53ca308adca2bcd1b42b",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "upstream-layout-dom.js": {
+          "bytes": 12087,
+          "sha256": "9fc9a14eb2e089260324f331463075689d7173a67bc84332e228e605fc33242a",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        }
+      },
+      "consumer": "Root exact original report-render acceptance and acquisition-failure review",
+      "release_condition": "Keep accepted images, original fixed-version runtime and failed captures until Root releases this exact render/acquisition evidence after the next changed-source acceptance; no workspace retirement is performed",
+      "review_date": "2026-11-03"
+    },
+    "preservation": {
+      "complete_package_files_modes": 15,
+      "literal_selected_links": 21,
+      "complete_prior_receipt_fields_unchanged": true,
+      "HTML_bytes_modes_owner_unchanged": true,
+      "native_context_browser_finally_closed": true,
+      "both_recorded_process_cohorts_absent": true,
+      "failed_npm_probe_log": "Previously observed2026-11-02T10_33_48_347Z-debug-0.log is already absent; Root did not recreate or delete it",
+      "limits": "Native temporary-profile directory paths were not independently inventoried; no broad temp/cache cleanup or whole-host liveness claim"
+    },
+    "unproved": [
+      "Natural triggering, other original Agent sessions and animation-engineering task use",
+      "All-consumer reload/withdraw/refusal/restoration and ChatGPT/Claude Desktop coverage",
+      "Mobile toolbar control reachability/interaction, accessibility, other sizes and pixel-baseline regression"
+    ],
+    "predecessor": {
+      "commit": "be7f07fc1956d61c1215bd2394c4f2fdb3f3fab0",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "UTF8SHA256": "3314d5d45f27efb1d9064e420bfd2a379e01fbf9a5d4c97082f34cb078ce9b0f"
+    },
+    "whole_goal_complete": false
   }
 }
