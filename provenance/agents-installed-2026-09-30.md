@@ -8,83 +8,54 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`/next_actions/0` through `/next_actions/7` owns complete current actions and acceptance.
+`/next_actions/0` through `/next_actions/7` keeps the complete owner/action/acceptance boundaries.
 Preserve complete sources, IDs, explicit/manual/disabled choices, models, credentials,
 protected sessions, foreign work and required recovery. Do not replay accepted unchanged work.
 
 ### Facts and evidence
 
-- [Hermes runtime stable gap and original service plan](native-stable-supply-20261006.json#native_20261103_Hermes_runtime_stable_gap_and_original_service_plan)
-  separates the accepted official v0.22.6 Skill from the actual runtime. The official tag
-  dereferences to `f0d9488`; native runtime and live default Gateway PID 5141 remain at
-  `01f2a05`. The original updater's read-only plan identifies this one manual service.
-  A channel-only `update --check` output does not prove latest-version installation.
-- The original runtime has detached source and an untracked foreign `semantica.log`.
-  No update, stash, restart, private read, new model session or service was performed.
-  One exact authorization request is pending for the existing Hermes writer to own the
-  native cutover and recovery, with Root independent acceptance and no competing writes.
-- [Current Manager metadata and complete native catalog reconciliation](agents-installed-2026-09-30.json#native_20261103_Manager1432_current_catalog_and_recovery_metadata_reconciliation)
-  corrects stale version, library and observation fields. Homebrew, the actual App bundle
-  and published resolver stamp report 1.43.2. The complete native catalog retains 272 IDs,
-  591 explicit selections, 111 undeployed packages, 58 detection entries and one empty preset.
-  Sources remain 262 Git, six imports and four separately maintained local bindings.
-- Every native ID/name/path/source-type/ref/tag/preset/selection agrees with the recovery map.
-  Signed library `d61166451faf4d0eefec727ca86ba59bc8a867ae` is published and fetched back:
-  all 699,771 map bytes and its `100644` mode match. All 3,231 other tracked blobs/modes
-  remain unchanged. The native automatic backup commit and device-local identity are preserved.
-- Only four recovery-map metadata fields change; complete predecessor objects remain in
-  signed `989fa980` with checked canonical digests. Prior UI, cutover and rollback evidence
-  retains its own exact version instead of being promoted to current 1.43.2 acceptance.
-- The current original Cua target is window 20260/PID 34116 on noncurrent Space 702.
-  Both 1,000 ms and the suggested 5,000 ms AX reads stop before Hindsight. No body or absence
-  is proved; no input/navigation was sent. Both named runs ended. Do not repeat this route.
-- Five complete public metadata originals are retained in one 41,728-byte restrictive archive,
-  with full byte/mode/owner readback and no loose captures. No private store, publisher Skill,
-  Agent choice, model, credential, protected session, installation or foreground was changed.
-- [RepoWise 0.60.1 original retained-reader independent qualification](native-stable-supply-20261006.json#native_20261103_RepoWise0601_original_retained_reader_complete_source_and_public_result_independent_qualification)
-  accepts the full 131,928-byte original result and two matching isolated outputs, with native
-  `available` and no unavailable fields. All 46 originals/modes/owners and eight complete
-  installed source files (119,913 bytes) agree with existing custody. This is not a new live read.
-- Both archived 14-line native hash pairs match; actual private-database preservation and
-  child termination remain writer-qualified. The exact 126-object temporary root is absent;
-  five test-database copies are documented as retired. Logical bytes are not measured disk savings.
-  Original timeout/recovery remains. No Root extraction, duplicate archive or live-index read occurred.
-- [MLX Audio 0.6.4 source and original offline ASR](native-stable-supply-20261006.json#native_20261103_MLXAudio064_original_offline_ASR_and_complete_installed_source_independent_qualification),
-  the complete Hermes Skill upgrade, five dated import ancestries, natural Hermes task,
-  Feishu 8.4.7 and all other accepted scopes remain intact. Do not replay them.
+- [Changed original supplier evidence](native-stable-supply-20261006.json#native_20261103_Grype1211_AwsCAuth103_original_supplier_independent_qualification)
+  now independently qualifies Grype 0.121.1 and aws-c-auth 1.0.3: current native identities,
+  the exact Grype binary digest, all 31 full originals and one native archive root directory.
+  The original explicit-current-formula tests each exited zero; Root did not rerun them.
+- The complete current Grype test intentionally accepts absent/update-required test databases;
+  its printed error does not establish production DB readiness. Archived advisory findings fall
+  from 51 to 48, unique IDs from nine to eight, with no new ID; remaining risk is not cleared.
+  Empty exact-AWS-commit OSV and native anonymous-credential tests are not full dependency security.
+- Current WeChat Brew/App metadata agrees at build 270352/stable 4.2.0.16; the dated 270348
+  observation no longer calls for reinstall. Full package/GUI/account/recovery acceptance remains
+  with the original writer. Feishu 8.4.7 and the complete prior App/recovery materials remain;
+  its framework plist value is not the product version. No App was upgraded or controlled by Root.
+- Exact old Grype/aws-c-auth kegs and the original stage are absent. Full original custody is
+  preserved without extraction or another archive. Root's first extra-member assumption refused
+  after all 31 regular files passed; only the native root-directory suffix was corrected.
+- Earlier Manager metadata, RepoWise retained-reader, MLX Audio, complete Hermes Skill and
+  other scoped results remain at their original receipts; none was replayed or widened.
 
 ### Unproved scope and next actions
 
-- **Action 6; existing Hermes runtime owner:** after exact handoff authorization, preserve
-  foreign/in-flight state and qualify the original stable source/dependency update, one-service
-  cutover, complete recovery and native-client use. Keep model, credentials, policies and
-  all existing supplier duties. Do not confuse this runtime update with the completed Skill update.
-- **Action 2; original consumer owners:** full body/use/trigger/withdrawal/refusal/restoration
-  and warm/crash recovery remain required. Native detection is not Agent executable,
-  authentication or actual-session proof. Body work resumes only after a materially changed
-  supported original route/prerequisite or exact foreground authority; Humanizer upload stays deferred.
-- **Actions 0–1 and 3–7; existing owners:** finish complete-source successors, useful natural
-  tasks, full consumer lifecycle, MCP/RepoWise completion, ETHOS/OpenSpec/adopter proof/publication,
-  six MEMORY Repair2 duties, stable native use/recovery and qualified local/remote closeout.
-  Root live-index reads remain held until the sole RepoWise writer releases that boundary.
-  All immediate/inherited duties remain in the eight native JSON actions and pinned predecessors.
+- **Action 6; existing Hermes runtime owner:** after pending exact handoff authorization,
+  qualify the old runtime/live Gateway's original stable update, in-flight preservation,
+  source/dependency recovery, permitted one-service cutover and actual-client use.
+  Preserve foreign semantica.log, models, credentials, policies and all inherited duties.
+- **Actions 0–7; existing owners:** full useful sources/triggering, actual consumer body/use/
+  withdrawal/refusal/restoration, MCP/RepoWise warm/CJK completion, ETHOS/OpenSpec/adopter
+  proof/publication, six MEMORY Repair2 duties, stable native use/recovery and exact closeout
+  remain required. Root live-index reads and deferred foreground operations remain held.
 
 ### Complete predecessor and retrospective
 
-Complete predecessor: signed `597ccab6c0b7352d306cb98739e74d580d75bd1a`,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, UTF-8 SHA256 `044f03a96cb80afac13a16a9e81aecb4d666559b77f09073b694f0aa9c5ac29f`.
-Complete preceding action 6 and inherited duties stay at that signed JSON `/next_actions/6`;
-the new alignment receipt retains its exact digest. This batch changes only action 6;
-seven other actions, current facts, recovery rows and other historical values are unchanged.
+Complete preceding checkpoint: signed `753fc2abbe44f1492fea3d1e2a9f157f2229b8a2`,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`,
+UTF-8 SHA256 `2d977e1458dd76dc6a1bf6848c7df04d4227a4b63b370edb0973b7fd61fe5af9`. Complete preceding action 6 and all inherited
+duties remain at that signed JSON `/next_actions/6`, UTF-8 SHA256 `09c0830697133e8966493840f9e97bf1cbf1fc7b23e7a45129accfb160d74869`.
+Only action 6 and this checkpoint change; the seven other actions, facts, library and historical
+receipts remain unchanged. One new supplier receipt qualifies changed evidence.
 
-The current review changed the strategy at a real ownership boundary: native `/plan` needs
-an active model turn; there is no Dashboard/Serve process, but there is a separately live Gateway.
-Native update preview and exact official tag/source comparisons found the runtime-version gap
-without treating a Skill, banner or channel string as whole-client currency. Already-current
-Manager/Archify/Humanizer/HTML packages were not upgraded again. The single handoff request
-avoids concurrent runtime writes; no source surgery, service/controller, foreign-log cleanup,
-protected-session restart or foreground takeover follows. Continue changed original-owner
-evidence; review after about 60 active minutes or before closeout. Every outcome remains open.
+The bounded review advanced independent acceptance, not another install or inventory loop:
+it distinguishes current native identities, archived exact test exits, production readiness,
+remaining risk and original-writer recovery. Continue changed original-owner evidence; review
+after about 60 active minutes or before closeout. All eight outcomes remain open.
 
 ## Facts
 
