@@ -39,6 +39,15 @@ loaded-code adoption and recovery remain separate.
   temporary Git/bin bindings are absent: 28,555 objects/665,709,995 logical regular bytes.
   This is not measured physical disk recovery. Earlier sandbox, umask, ignored-root and
   archive-verifier failures remain complete custody, not upstream defects or approvals.
+- [DI Effect unused lifecycle retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_unused_lifecycle_retirement_independent_acceptance)
+  independently qualifies signed `508ada41cc77f240da3d4d8d79a6fec5b4790765`: four production
+  and four exclusive-test files removed, 307/335 physical lines, no replacement production
+  code. Original JUnit and log agree on 173 passes with zero failures/errors/skips;
+  all 34 manifest members match and three exact fixture roots remain absent. Retained-test
+  AST changes are only retired path contracts and the directory-absence regression.
+  One preformat capture differs in bytes but has complete AST equality; it is not a
+  final byte-equal postimage. Last full coverage is 78.30%, below unchanged 95%; the
+  Python matrix, hosted delivery, accepted landing and durable custody remain open.
 - [LJSpeech isolated research qualification](capability-admission/openmontage-piper-primary-licence-20261102.json#/messaging/isolated_research_pilot_authorization)
   already records the separately human-authorized Hermes trial. Current full receipt
   and retained WAV match their accepted hashes/modes/owners (6,870 and 432,602 bytes).
@@ -76,21 +85,23 @@ loaded-code adoption and recovery remain separate.
 
 ### Complete predecessor and retrospective
 
-The complete predecessor checkpoint and action3 remain at signed `c0fbae06827dae845b8f34c2bd8884228877e775`:
+The complete predecessor checkpoint and action4 remain at signed `59ece29ccf3e9bc59a44a851df7476177df957e8`:
 `provenance/agents-installed-2026-09-30.md#current-checkpoint` and
-`provenance/agents-installed-2026-09-30.json#/next_actions/3`. Their complete digests
-and locators are in both linked current qualifications. All earlier facts, failures,
+`provenance/agents-installed-2026-09-30.json#/next_actions/4` (complete scalar
+UTF-8 SHA256 `c35f74566764fa66a0ca1daa4ffa937b637ae4c31c9efc42590f46e492e799a4`).
+The earlier MCP action3/checkpoint and complete custody remain in that signed predecessor.
+All earlier facts, failures,
 full outcome commitments and recovery remain reconstructible there. Seven other
 JSON actions, their identities and Markdown outside this checkpoint are unchanged.
 
-This batch closes original local full qualification, official review readiness and
-exact temporary retirement; it advances RepoWise from an unanswered question to a
-specific maintainer-reproduced persistence defect and official repair contract.
-It does not close the eight-outcome goal. Remove accidental caller prerequisites
-rather than provision around them: native test isolation, the original unrestricted
-context, correct umask and a real fixture Git boundary restore the unchanged checks.
-Keep the first failures, verify native archive metadata as well as source bytes, and
-advance only changed original-owner results rather than replay accepted tests.
+This batch independently accepts one complete consumerless responsibility-family
+retirement and original focused results without replaying the writer's tests or
+changing its lane. Earlier MCP qualification and custody remain accepted at their
+exact scope; the existing RepoWise writer is repairing the official persistence gap.
+The eight-outcome goal stays open. Compare complete committed bytes and retained
+ASTs rather than treating formatting as behavior change or a capture as final truth.
+Preserve first failures and original custody; advance materially changed native-owner
+results instead of another inventory, controller or unchanged acceptance replay.
 
 ## Facts
 

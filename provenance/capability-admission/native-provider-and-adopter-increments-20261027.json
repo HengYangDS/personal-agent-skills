@@ -1,4 +1,121 @@
 {
+  "native_20261102_DI_Effect_unused_lifecycle_retirement_independent_acceptance": {
+    "observed_at_utc": "2026-11-02T05:33:44Z",
+    "scope": "Independent DI Effect signed-source and original-result inspection only; no DI Effect source edits, new tests, full gate, hosted publication, landing or lane retirement.",
+    "predecessor": "59ece29ccf3e9bc59a44a851df7476177df957e8:provenance/agents-installed-2026-09-30.json#/next_actions/4",
+    "original_writer": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "source_root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+    "source_head": "508ada41cc77f240da3d4d8d79a6fec5b4790765",
+    "source_parent": "9dd3b0f18bf32ae0b18d7ce930b642192fa3589a",
+    "source_signature": "G",
+    "git_common_dir": "/Users/yheng/projects/di-effect/.git",
+    "source_clean_at_read": true,
+    "retirement": {
+      "production_files": 4,
+      "exclusive_test_files": 4,
+      "production_physical_lines": 307,
+      "exclusive_test_physical_lines": 335,
+      "replacement_production_code": false,
+      "both_lifecycle_directories_currently_absent": true,
+      "git_changed_files": 12,
+      "git_insertions": 147,
+      "git_deletions": 799
+    },
+    "semantic_inspection": {
+      "production_consumers": "Complete signed-tree literal audit finds no lifecycle module/import or retired promotion/validation callable in Python. Remaining path text is the retired historical OpenSpec proposal and the new directory-absence regression, not production callers.",
+      "contracts": "One lifecycle owned_path and its matching test assertion removed. Complete AST-normalized comparison of surviving tests has only that removal, four obsolete path-list elements and one lifecycle-directory absence assertion; all other test behavior unchanged.",
+      "postimages": "Three surviving captures equal complete signed/live bytes; all eight deletions equal signed/live absence. test_contracts.py capture is before native quote formatting, not a final byte-equal postimage.",
+      "format_capture_difference": {
+        "path": "tests/unit/di_effect_tooling/repo/module/test_contracts.py",
+        "capture_bytes": 16463,
+        "signed_bytes": 16463,
+        "capture_sha256": "502a6e8a30ca5fc0f9cf47568bebadca5342847bd8f561a2e7c1e6ac06e783a4",
+        "signed_live_sha256": "8e489294d83d1505ef054cc7343ea05b56a9fedb5425949988a600d87e1862ea",
+        "complete_AST_equal": true
+      },
+      "complete_surviving_postimages": [
+        {
+          "path": ".config/tooling/repo/module_dependency_contracts.toml",
+          "bytes": 64194,
+          "sha256": "7a52d725e6a9098e1af95e0d27efe37655d78096e54f427c64c9f3a3df7a4057",
+          "git_mode": "100644"
+        },
+        {
+          "path": "tests/unit/di_effect_tooling/repo/module/test_contracts.py",
+          "bytes": 16463,
+          "sha256": "8e489294d83d1505ef054cc7343ea05b56a9fedb5425949988a600d87e1862ea",
+          "git_mode": "100644"
+        },
+        {
+          "path": "tests/unit/di_effect_tooling/repo/task_branch/test_surfaces.py",
+          "bytes": 3155,
+          "sha256": "2d4cb09f4afa18b0ea8ed6320ca1fe297305df2533590ea914f61ce6a99ba298",
+          "git_mode": "100644"
+        },
+        {
+          "path": "openspec/changes/tooling-core-runtime-convergence/design.md",
+          "bytes": 14025,
+          "sha256": "380679dd5a58d65c8ec27e9e2251da3daad7c2321c7b17029cde2972a1962dcb",
+          "git_mode": "100644"
+        }
+      ]
+    },
+    "original_results": {
+      "focused_tests": 173,
+      "JUnit_cases": 173,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0,
+      "JUnit_timestamp": "2026-11-02T13:23:30.692968+08:00",
+      "test_log_seconds": 9.14,
+      "runtime": "Original writer reports locked Python3.12; Root does not rerun or infer interpreter identity from JUnit. Full native Python matrix remains required.",
+      "format_prewrite": "Original admission and native format apply/check report pass, no required gaps.",
+      "official_OpenSpec": "Original validate --all --strict --json exits0; all35 items valid, including tooling-core-runtime-convergence; original required_gaps empty.",
+      "MANIFEST_members": 34,
+      "MANIFEST_matches": 34
+    },
+    "preservation": {
+      "accepted_refs": {
+        "dev": "5c5771334d5bc6639bc28a2507e9150e289fd959",
+        "candidate/dev": "5c5771334d5bc6639bc28a2507e9150e289fd959",
+        "integration/dev": "5c5771334d5bc6639bc28a2507e9150e289fd959"
+      },
+      "tasks_open": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "coverage_requirement_percent": 95,
+      "last_original_full_coverage_percent": 78.3,
+      "coverage_after_this_retirement": "unproved",
+      "publication_role_decision": "submit/MR versus native proposal/MR unresolved; Root makes no role or publication change"
+    },
+    "complete_originals": {
+      "directory": "build/evidence/quality/structure/semantic-owner/native-task-lifecycle-retirement-20261102",
+      "manifest": "MANIFEST.sha256",
+      "signed_JUnit": "signed-head-junit.xml",
+      "signed_log": "signed-head-focused-green.log",
+      "checkpoint": "closeout-checkpoint.json",
+      "postimages": "postimages.json",
+      "prewrite": "retirement-admission.json",
+      "red_result": "focused-preimage-red.log",
+      "current_receipt_modes": "All35 directory files0644/501/20; no old receipt rewritten.",
+      "custody": "Original writer retains unique successful/failed receipts for current Change tasks2.1/2.2; native durable custody must qualify before any lane retirement."
+    },
+    "housekeeping": {
+      "three_exact_fixture_roots_absent": true,
+      "root_deleted_no_DI_Effect_resources": true,
+      "root_created_no_DI_Effect_test_or_runtime_fixture": true,
+      "foreign_work_preserved": true
+    },
+    "limits": [
+      "173 original focused passes do not establish full coverage, full Python matrix, hosted CI, accepted landing or whole closeout.",
+      "Byte difference in the preserved preformat capture is explicit; AST parity does not claim byte equality.",
+      "Local build evidence is not permanent custody or permission to retire its source lane."
+    ],
+    "next_action": "Existing source owner removes genuinely redundant complete responsibility families; full unchanged qualification and publication/custody remain required. Review2026-11-03 or changed original source/consumer evidence.",
+    "whole_goal_complete": false
+  },
   "native_20261102_Semantica_typed_source_public_custody_and_Root_cached_reader_independent_acceptance": {
     "observed_utc": "2026-11-01T23:55:45.590925+00:00",
     "scope": "Independent public custody, exact cleanup and original cached reader; not private-store equality, a permanent publication hook or all eight outcomes.",
