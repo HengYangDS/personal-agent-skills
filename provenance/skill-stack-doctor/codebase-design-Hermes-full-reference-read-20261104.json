@@ -1,0 +1,226 @@
+{
+  "verified_at_utc": "2026-11-03T20:39:12.518976+00:00",
+  "owner": "Root current original running-backend supporting-file reader qualification; original Hermes Agent owns live lifecycle/configuration",
+  "scope": "Complete current codebase-design package read through the original running Gateway managed-file route, including the changed v1.3.2 reference; not Desktop Skill invocation or a config/recovery transaction",
+  "complete_predecessor": {
+    "signed_commit": "4d03f296390bd61c4bb3d345cdce80659ccf6e80",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "inventory_sha256": "b76e592bf3e05ae2662f5ec12787f838a1cfd04af141f67fbd607c856079cbc7",
+    "action_pointer": "/next_actions/2",
+    "action_raw_UTF8_sha256": "b113f80510fe8dccc9e5a39b869deb5d1aeb1ffdc994a4b3cdf11eef091d88c7",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_byte_start": 301,
+    "checkpoint_byte_end_exclusive": 3622,
+    "checkpoint_sha256": "d6390d09f175937f2d65844402b82499cf9227c8b473da6344c639f5327ca4b6"
+  },
+  "source_and_native_identity": {
+    "id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
+    "name": "codebase-design",
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design",
+    "deployed_to": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "jetbrains_codex",
+      "junie",
+      "muse_code",
+      "omp_agent",
+      "opencode",
+      "qoder",
+      "qwen_code",
+      "trae_cn",
+      "workbuddy"
+    ],
+    "publisher": {
+      "repository": "https://github.com/mattpocock/skills",
+      "commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+      "stable_tag": "v1.3.2"
+    },
+    "signed_distribution": "4d03f296390bd61c4bb3d345cdce80659ccf6e80:skills/codebase-design/"
+  },
+  "original_native_reader": {
+    "launcher": "hermes_cli._launchers.runtime_command(code=...)",
+    "authentication_helper": "hermes_cli.gateway_client._session_ticket(purpose=native-http)",
+    "route": "GET /api/files/read",
+    "endpoint": {
+      "profile_id": "/Users/yheng/.hermes",
+      "instance_id": "b3bcfa28d88d4df3a1b8e225e81cf8bb",
+      "authority_epoch": 24,
+      "api_origin": "http://127.0.0.1:50767",
+      "code_sha": "913589be2916d1d2b5a2c87900a1dedf38828d37",
+      "supervisor": "none",
+      "control_home": null
+    },
+    "exact_listener_pid": 43995,
+    "listener_before_after_equal": true,
+    "ticket_lifecycle": "Original same-user private control issuer; 30-second in-memory one-use ticket per HTTP request; no host scope and no ticket reuse/persistence",
+    "no_credentials_ticket_values_or_secret_hashes_persisted": true,
+    "client_deadline_seconds": 60,
+    "outer_owned_subprocess_deadline_seconds": 80,
+    "elapsed_seconds": 0.8456888749497011,
+    "terminal_exit_code": 0,
+    "stderr_present": false
+  },
+  "complete_reads": {
+    "files": [
+      {
+        "file": "DEEPENING.md",
+        "http_status": 200,
+        "bytes": 2553,
+        "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1",
+        "complete_equal": true,
+        "resolved_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design/DEEPENING.md"
+      },
+      {
+        "file": "DESIGN-IT-TWICE.md",
+        "http_status": 200,
+        "bytes": 2699,
+        "sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+        "complete_equal": true,
+        "resolved_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design/DESIGN-IT-TWICE.md"
+      },
+      {
+        "file": "LICENSE",
+        "http_status": 200,
+        "bytes": 1068,
+        "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+        "complete_equal": true,
+        "resolved_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design/LICENSE"
+      },
+      {
+        "file": "SKILL.md",
+        "http_status": 200,
+        "bytes": 6446,
+        "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+        "complete_equal": true,
+        "resolved_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design/SKILL.md"
+      },
+      {
+        "file": "agents/openai.yaml",
+        "http_status": 200,
+        "bytes": 102,
+        "sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
+        "complete_equal": true,
+        "resolved_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codebase-design/agents/openai.yaml"
+      },
+      {
+        "file": "__missing_public_reference__.md",
+        "http_status": 404,
+        "detail": "Path not found"
+      }
+    ],
+    "all5_body_bytes_equal_current_central_sources_and_signed_Git_blobs": true,
+    "source_bytes": 12868,
+    "changed_reference_gate_closed": "DESIGN-IT-TWICE.md 2699 bytes / c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a"
+  },
+  "preservation": {
+    "full_package_names_bytes_modes_uid_gid_inode_mtime_equal": true,
+    "literal_Hermes_link_and_metadata_equal": true,
+    "full_original_Manager_status_equal": true,
+    "all15_existing_selections_equal": true,
+    "current_config_metadata_equal": true,
+    "private_config_body_not_read_or_hashed": true,
+    "no_configuration_writer_model_or_user_session_operation": true,
+    "config_metadata_does_not_prove_exact_private_byte_rollback": true,
+    "accepted_old_entry200_404_200_transaction_not_replayed": true
+  },
+  "complete_original_custody": {
+    "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/codebase-design-hermes-native-references-20261104-root",
+    "directory_mode": "0700",
+    "files": [
+      {
+        "path": "after.json",
+        "bytes": 15245,
+        "sha256": "fb526bfb84e193b5ec5b92aa499c20fbd62e7b67fcf1701a35999d5ca5ac7a8e",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "before.json",
+        "bytes": 15245,
+        "sha256": "fb526bfb84e193b5ec5b92aa499c20fbd62e7b67fcf1701a35999d5ca5ac7a8e",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "http-DEEPENING.md.json",
+        "bytes": 3663,
+        "sha256": "d4f09193998f29b2a318b12f9f3d6cb81f8e42b4e16a707c3e0b611bf3017520",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "http-DESIGN-IT-TWICE.md.json",
+        "bytes": 3871,
+        "sha256": "b19a6150574027fc3fcaf9d312d9ba4d9db8f5b83e99d1a70466fcefe7c86699",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "http-LICENSE.json",
+        "bytes": 1695,
+        "sha256": "a65996becd8cada478d942a61a942952314062a06d43f8f4a2416e9e215e54a4",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "http-SKILL.md.json",
+        "bytes": 8847,
+        "sha256": "5e79ee542f4d7425e8d61527fe445921c901a322b7f2c4a0c2403224ff6aba47",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "http-agents_openai.yaml.json",
+        "bytes": 405,
+        "sha256": "ea2959468c7502ba804e7f098a5be428c5d6f4bd7058dd5791f139cd31e71b0c",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "http-missing-public-reference.json",
+        "bytes": 27,
+        "sha256": "780d2b800d8ae8eb826b7b0307248e8f98063b8edb63b2e626c615dda8373bf3",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "result.json",
+        "bytes": 5418,
+        "sha256": "e88d15fcbb4f5270d766fe584bba7c56e3fcd867d26ca50a1d7d92942f885a0f",
+        "mode": "600",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "consumer": "Root current supporting-file reader qualification; preserved until original Hermes writer closes dependent warm-session/catalog/invocation/recovery obligations",
+    "review_date": "2026-11-05",
+    "exit_condition": "Release only after dependent original consumer/recovery acceptance and durable original custody"
+  },
+  "housekeeping": {
+    "exact9_required_originals_only": true,
+    "bulk_originals_in_existing_ignored_build_evidence_owner": true,
+    "no_installer_controller_service_archive_or_vendor_patch": true,
+    "owned_native_subprocess_completed": true,
+    "caller_correction": "Two guessed virtualenv Python paths did not exist and executed nothing. The original published launcher and runtime_command resolver supplied the actual installation-bound interpreter; no environment was repaired or installed."
+  },
+  "unproved": [
+    "Original Desktop/session rendered reference, catalog, Skill invocation and natural triggering",
+    "Complete prior live configuration byte/format rollback; original assertion failed and no durable full preimage exists",
+    "Warm package withdrawal/refusal/restoration and crash/private-history/general recovery",
+    "Other seven outcomes and all inherited global obligations"
+  ],
+  "next_action": "Original Hermes writer qualifies supported native durable backup and exact recovery before another structural live-config write, then completes supported same-session catalog/invocation/recovery duties. Do not replay these accepted complete managed-file reads or the prior accepted entry transaction.",
+  "whole_goal_complete": false
+}
