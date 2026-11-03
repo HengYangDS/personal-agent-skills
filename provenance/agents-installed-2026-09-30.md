@@ -12,44 +12,51 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Root's post-cutover Semantica native read](agents-installed-2026-09-30.json#/native_20261104_Root_post_dependency_cutover_Semantica_complete_MCP_read)
-returns the entire 3,278-byte reviewed public note and all 14 canonical metadata fields through
-the existing MCP consumer. Both complete content fields match the current source and preserved
-original edition after the original owner changed the installed dependency graph.
+[Office's original Claude name and complete-reader journey](agents-installed-2026-09-30.json#/native_20261104_Office_Claude_same_query_name_full_reader_and_reload)
+passes on the installed Claude 2.1.317 through its existing SDK. The native name is
+`microsoft-office`, with `docx` as its alias; the physical copied storage key stays `docx`.
+The same no-model query reads all 30 files and 250,049 bytes, including the complete license,
+before and after original reload-based withdrawal/restoration.
 
-The broker PID and generation remain unchanged; the selected connection remains at generation 20.
-Its usage timestamp advances, and current MCP process 94927 is parented by broker 37083.
-The unrelated unknown-outcome connection is unchanged. The old two selected processes and
-the declared cutover-stage are absent. Full dependency, reversal and GUI tests remain the
-bound original owner's evidence; Root did not replay them or read private stores.
+Native catalogs change 49 to 48 to 49, preserving every other command. The withdrawn entry
+and missing public reference return null through the original sidebar reader. The restored
+catalog and every complete body equal their originals. The live central source's bytes,
+modes, owners, inodes and mtimes are unchanged; its same ID remains library-only.
 
-The earlier complete RepoWise annotation read and Hindsight 0.8.5 installation remain accepted
-at their complete predecessor. Office still uses the original docx ID, is library-only,
-and its two authorized old packages remain retired; the complete recovery archive hash matches.
-The earlier searchable HTML and 59-page PDF are dated references, not new acceptance.
+Three closed bare-mode variants and the successful normal-mode journey are retained.
+Bare mode omits this user Skill even after explicit reload; this is not proof that normal
+discovery or the publisher package is broken. Normal native discovery passes with the
+documented directory filter, invocation-only hook disable and stronger offline OS guards.
+
+The preceding post-cutover Root Semantica read, complete RepoWise annotation read, Office
+Codex/Hermes reads and Hindsight 0.8.5 supply remain accepted at their original scopes.
+No unchanged source, model, dependency, GUI or owner-test assay was replayed.
 
 ### Unproved scope and next actions
 
-The original Semantica owner continues canonical source-version withdrawal/refusal/restoration,
-Library.base and reviewed-note lifecycle, independent unknown-outcome correlation and crash
-recovery. A current read and process observation do not prove those boundaries. Inherited
-Explorer backport necessity, current upstream state and removal remain unqualified.
+The Claude journey uses an owned complete copy, not a selected production Manager symlink,
+SkillTool invocation or existing user conversation. Original native consumer writers still
+qualify selected references/permissions, actual task and natural use, original-session
+withdrawal/refusal/restoration and complete recovery. Remaining Office consumer routes and
+all 79 inherited source commitments stay open; library-only selection is not changed.
 
-All five-consumer useful-task, natural-trigger, warm-session and complete recovery duties,
-RepoWise generated-prose/current-index/85-page duties, adopter delivery and six MEMORY Repair2
-obligations remain. Running Hindsight-client refresh remains unproved; Humanizer account upload
-stays deferred. Do not repeat accepted node, source, dependency or GUI assays.
+Semantica source-version and unknown-outcome/crash recovery, RepoWise generated-prose,
+current-index and 85-page duties, adopter delivery and six MEMORY Repair2 obligations remain.
+Inherited Explorer backport necessity and retirement remain unqualified. Humanizer account
+upload stays deferred. All eight full outcomes are unchanged.
 
 ### Retrospective and custody
 
-This batch verifies a materially changed installation on the existing Root consumer rather than
-running another inventory or waiting for the owner's GUI tests. One compact committed gzip keeps
-the complete public native result and selected lifecycle evidence; exact predecessor references
-preserve all removed checkpoint content and action commitments. All seven other actions and
-historical JSON values are unchanged. No Root scratch namespace, service restart, model call,
-vendor modification, private-store read, controller or foreground operation was introduced.
-Finish signed affected-source publication/readback before the next batch. Review2026-11-05;
-no scheduler.
+This batch corrects a test-mode assumption and proves a new native consumer name/body boundary
+rather than replaying old tests or replacing official sources. Complete originals were signed
+into Git before exact retirement of 57 files and 13 directories. Six native generated-state
+files were removed by metadata only; no account-store values were read, hashed or exported.
+The exact fixture is absent and its native processes/holders are gone. No helper, profile,
+second installer/controller, vendor patch, model request or foreground operation remains.
+
+All seven other actions and historical JSON values are preserved through exact signed predecessor
+references. Finish signed affected-source publication and complete remote readback before the
+next batch. Review2026-11-05; no scheduler.
 
 ## Facts
 
