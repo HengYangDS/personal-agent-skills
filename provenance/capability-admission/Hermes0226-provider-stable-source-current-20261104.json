@@ -1,0 +1,193 @@
+{
+  "verified_at_utc": "2026-11-03T20:59:54.909410+00:00",
+  "owner": "Root independent current-source/native-reader qualification; original Hermes Agent owns runtime, configuration and retained local delta",
+  "scope": "Current stable native replacement source inclusion and running-backend full public-file read only; not execution of provider identity branches or full retirement of local vendor delta",
+  "complete_predecessor": {
+    "signed_commit": "769917ea480ad6013e3c2e8466d3a37048c01eca",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "inventory_sha256": "d92e4fe484d4aeae98f8979122c92a8a5b18d4279a2d606bfaf1383ab007d200",
+    "action_pointer": "/next_actions/6",
+    "action_raw_UTF8_sha256": "502451fda388b0cc23850d15de8df4931bfb3ee407799a36da5fb48064cd14a0",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_byte_start": 301,
+    "checkpoint_byte_end_exclusive": 3546,
+    "checkpoint_sha256": "e77057687ddda182759f245085ce571ac48deba2df4d80882180fd5dd98129a0"
+  },
+  "source_identity": {
+    "reviewed_official_stable_tag": "v0.22.6",
+    "annotated_tag_object": "49138a605822a48a0cc4824a7723f09276786861",
+    "official_stable_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "tag_unsigned": true,
+    "native_replacement_commit": "0bc8789d9a28d1d8ebe06ff5ed39c999a737788d",
+    "replacement_ancestor_of_stable_and_current": true,
+    "current_source_HEAD": "913589be2916d1d2b5a2c87900a1dedf38828d37",
+    "current_HEAD_not_exact_unmodified_stable": true,
+    "remaining_local_delta": [
+      "M\thermes_cli/web_routers/sessions.py",
+      "M\ttests/hermes_cli/test_history_commentary_display.py",
+      "A\ttests/hermes_cli/test_local_reset_transcript.py"
+    ],
+    "remaining_local_delta_owner": "Original Hermes Agent; unchanged and not reviewed or retired in this batch"
+  },
+  "original_native_read": {
+    "observed_at_utc": "2026-11-03T20:55:35.690212+00:00",
+    "launcher": "hermes_cli._launchers.runtime_command(code=...)",
+    "authentication_helper": "hermes_cli.gateway_client._session_ticket(purpose=native-http)",
+    "route": "GET /api/files/read",
+    "endpoint": {
+      "profile_id": "/Users/yheng/.hermes",
+      "instance_id": "b3bcfa28d88d4df3a1b8e225e81cf8bb",
+      "authority_epoch": 24,
+      "api_origin": "http://127.0.0.1:50767",
+      "code_sha": "913589be2916d1d2b5a2c87900a1dedf38828d37"
+    },
+    "listener_pid": 43995,
+    "ticket_lifecycle": "Original same-user one-use native-http tickets; values stay in memory; no reused or persisted ticket/secret hashes",
+    "elapsed_seconds": 0.12000712496228516,
+    "files": [
+      {
+        "path": "gateway/run_turn_prepare.py",
+        "bytes": 44608,
+        "sha256": "a25a4ea24ff44ea77cd7331421b046b252c157ca4c67df9293bb075b41edea9f",
+        "native_status": 200,
+        "full_body_equal_official_stable_blob": true
+      },
+      {
+        "path": "gateway/session_local_inventory.py",
+        "bytes": 14518,
+        "sha256": "15a567dc1637efb36254edbe4b92c70e442dbf4a412dae1960f2026f7bacfb04",
+        "native_status": 200,
+        "full_body_equal_official_stable_blob": true
+      },
+      {
+        "path": "hermes_cli/runtime_provider_custom.py",
+        "bytes": 42200,
+        "sha256": "d7fcf984a9170f02bd826e40d83ff65be0ea5ed1b18170bedd91ed0957e4b9b6",
+        "native_status": 200,
+        "full_body_equal_official_stable_blob": true
+      },
+      {
+        "path": "tests/gateway/test_named_custom_provider_session_identity.py",
+        "bytes": 10816,
+        "sha256": "f96ac247c250f698ef3311dd30e892c06ba229242259cb41c48fdea1df6ca5cf",
+        "native_status": 200,
+        "full_body_equal_official_stable_blob": true
+      },
+      {
+        "path": "tui_gateway/agent_factory.py",
+        "bytes": 38347,
+        "sha256": "f73462dcc0e0674de09f45a90cc46312b0fcf404f1d2b55aa897d3f537919977",
+        "native_status": 200,
+        "full_body_equal_official_stable_blob": true
+      },
+      {
+        "path": "tui_gateway/server.py",
+        "bytes": 109423,
+        "sha256": "dc7e3ac65fc1cee8f4dcf692196b3e73b2762f41fc2f820a4c9a3d800ba093f6",
+        "native_status": 200,
+        "full_body_equal_official_stable_blob": true
+      }
+    ],
+    "complete_body_bytes": 259912,
+    "all6_decoded_original_payloads_equal_current_public_files_and_official_stable_Git_blobs": true
+  },
+  "independent_preservation": {
+    "all9_complete_originals_hash_size_mode_and_ownership_verified": true,
+    "before_after_original_bytes_equal": true,
+    "selected_current_source_bytes_modes_ownership_inodes_and_mtime_equal_saved_preimage": true,
+    "source_HEAD_status_and_three_file_delta_equal_saved_preimage": true,
+    "native_endpoint_before_after_equal": true,
+    "reported_no_tests_model_credentials_configuration_session_upgrade_or_restart_operation": true,
+    "private_config_body_not_read_or_hashed": true,
+    "accepted109_tests_and_prior_red_journeys_not_replayed": true
+  },
+  "complete_original_custody": {
+    "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes0226-provider-source-current-20261104-root",
+    "directory_mode": "0700",
+    "files": [
+      {
+        "path": "after.json",
+        "bytes": 2299,
+        "sha256": "15283b65ae36315efb5e7a1fc6385899e15ee0c4183ff1e974b0ae3f74fc9a13",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "before.json",
+        "bytes": 2299,
+        "sha256": "15283b65ae36315efb5e7a1fc6385899e15ee0c4183ff1e974b0ae3f74fc9a13",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "original-http-0.json",
+        "bytes": 59716,
+        "sha256": "d37b06f77b45438ebdfec09fdb1879fa84737a52ce5232d77c593e7dad852b0f",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "original-http-1.json",
+        "bytes": 19610,
+        "sha256": "b6b0ddc1a5baae82a0798c4185fbbe6d335429cd80e378332707fa933d46a356",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "original-http-2.json",
+        "bytes": 56521,
+        "sha256": "6fa0de16f4741b7fd1ca5254254dca5685e9b95bb8b1b0d39f6a2d4f9ca16987",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "original-http-3.json",
+        "bytes": 14720,
+        "sha256": "0fe24637491fea943bed631967d629da0dca21eff378feecdf8b948c4110e2f2",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "original-http-4.json",
+        "bytes": 51366,
+        "sha256": "1ae146efb7a6a05e7ceec4847d6efa6f4ed3b3125dc286fc0be032478135463a",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "original-http-5.json",
+        "bytes": 146121,
+        "sha256": "15fac5ff0e4cb241447adc8c0ce865c390db1e733aec07db8206c6405fa33885",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "result.json",
+        "bytes": 4896,
+        "sha256": "04fd53dffacc504e79f67862efb589954c6a4adb02e91a77a6012b3b87911c01",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "consumer": "Original Hermes provider/session-identity adoption and carry-retirement owner; Root independent source-reader qualification",
+    "release_condition": "After original provider consumer/adoption/recovery owner completes related duties and releases these exact originals through durable custody",
+    "review_date": "2026-11-05"
+  },
+  "unproved": [
+    "Execution of provider-identity branches in the affected original session and actual provider/model/session recovery",
+    "Full retirement of local vendor modifications; the three-file current Hermes-owner delta is preserved, not reviewed or removed",
+    "Private configuration exact-byte rollback and supported durable preimage recovery; original failure and Issue147594 remain",
+    "Whole MEMORY six Repair2, other runtime/predecessor/crash recovery and all eight outcome groups"
+  ],
+  "next_action": "Original Hermes/provider writer qualifies supported durable backup and exact recovery before structural live-config writes, then accepts actual original provider/session behavior and carries retirement only through qualified consumer cutover. Reuse these unchanged stable/source full reads; do not replay accepted109-test or prior red journeys.",
+  "whole_goal_complete": false
+}

@@ -12,46 +12,46 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [current original Hermes managed-file reader](skill-stack-doctor/codebase-design-Hermes-full-reference-read-20261104.json)
-completely reads the current codebase-design package through its existing running Gateway.
-All five bodies, totaling 12,868 bytes, equal the complete central source and signed Git blobs.
-This includes the changed official v1.3.2 reference that the earlier transaction did not read.
-The missing public reference returns 404. Exact before/after checks preserve the full Manager
-status, all 15 selections, package bytes/modes/ownership, literal link and native endpoint.
-Configuration metadata is unchanged; private configuration bytes were neither read nor hashed.
+The [current provider-source qualification](capability-admission/Hermes0226-provider-stable-source-current-20261104.json)
+accepts inclusion of the native provider-identity replacement in reviewed official stable v0.22.6
+and current Hermes source. Six complete bodies from the running original Gateway, totaling
+259,912 bytes, equal current public files and official stable Git blobs. All nine saved originals,
+full before/after equality and selected current-file bytes/modes/ownership/inodes were independently
+verified. The annotated upstream tag is unsigned; no cryptographic tag assurance is claimed.
 
-The [original Manager Office detail](skill-stack-doctor/Office2-Manager-native-GUI-20261104.json)
-remains accepted for its graphical name/full rendered body and exact Dashboard restoration.
-Office remains library-only. Neither accepted journey was replayed.
+Current source 913589be is **not exact unmodified stable**: it retains three transcript-related
+files owned by the original Hermes writer. They are preserved, not reviewed, changed or retired.
+The accepted [codebase-design complete reference read](skill-stack-doctor/codebase-design-Hermes-full-reference-read-20261104.json)
+and [Manager Office GUI journey](skill-stack-doctor/Office2-Manager-native-GUI-20261104.json)
+remain available. Office stays library-only. Those journeys and the accepted 109 tests were not replayed.
 
 ### Unproved scope and next actions
 
-- **Action 2; original Hermes writer:** qualify supported native durable backup and exact
-  recovery before another structural config write, then finish supported original-session
-  catalog, invocation, withdrawal/refusal/restoration and recovery. The earlier full-config
-  rollback failed and has no complete durable preimage; a file read does not close that gap.
+- **Actions 2 and 6; original Hermes/provider writer:** qualify supported native durable backup
+  and exact recovery before another structural config write, then complete actual original
+  provider/session behavior, catalog/invocation/lifecycle and qualified carry retirement.
+  The earlier full-config rollback failed and has no complete durable preimage; source inclusion
+  and file reads do not close that failure or prove affected-session recovery.
 - **Action 0; original consumer owners:** finish remaining Office and inherited five-consumer
   complete reads, useful tasks, natural selection and lifecycle/crash recovery.
 - **Action 5; original Semantica lifecycle owner:** finish Library.base and reviewed-note
-  source-version withdrawal/refusal/restoration and unknown-outcome recovery. Accepted complete
-  reads are not repeated.
+  source-version withdrawal/refusal/restoration and unknown-outcome recovery.
 - All other source, useful-task, MCP/85-page/consent/graph/history/vector, ETHOS/OpenSpec/adopter,
-  latest-stable supply, exact closeout and six MEMORY Repair2 obligations remain unchanged.
+  latest-stable supply, exact closeout and six MEMORY Repair2 commitments remain unchanged.
   Humanizer upload remains deferred.
 
 ### Retrospective and custody
 
-The obsolete backend URL and unauthenticated route did not provide the required read.
-The original current runtime resolver, same-user one-use authentication helper and managed-file
-route supplied it without a credential read, config write, restart, model call or foreground use.
-Two guessed virtualenv paths failed before execution; no environment was installed or repaired.
-Use the installation owner's resolver, not an assumed virtualenv layout.
+Move qualification from already-accepted source inclusion to actual original-consumer behavior
+and supported exact recovery; another source check cannot close those boundaries. No new model,
+credential, config, session, test, upgrade, restart or foreground operation was run in this read batch.
+Nine complete originals remain at 0600 in the existing 0700 evidence owner, with their full manifest,
+named consumer and release condition in the receipt. Do not retire them before consumer release.
 
-Nine required complete native originals remain at 0600 in the existing 0700 evidence directory,
-with an exact manifest, named consumer and release condition. The complete predecessor checkpoint
-and action 2 remain at signed 4d03f296390bd61c4bb3d345cdce80659ccf6e80, bound by byte range/pointer
-and digest in the receipt. Every other historical value and seven action strings are preserved.
-Finish native format/check, signed publication and complete affected remote byte/mode readback.
+The complete predecessor checkpoint and action 6 remain at signed
+769917ea480ad6013e3c2e8466d3a37048c01eca, bound by byte range/pointer and digest in the new receipt.
+All prior inventory values and the other seven action strings are preserved. Complete native
+format/check, signed publication and full affected remote byte/mode readback before another batch.
 Review on 2026-11-05 or materially changed original evidence; this is not a scheduler.
 
 ## Facts
