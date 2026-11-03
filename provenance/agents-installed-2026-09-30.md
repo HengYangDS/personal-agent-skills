@@ -8,57 +8,48 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-next_actions/0 through next_actions/7 retains the original owner/action/acceptance boundaries.
+`next_actions/0` through `next_actions/7` owns the current executable boundaries.
 
 ### Facts and evidence
 
-- [Original Root complete Hindsight read](native-stable-supply-20261006.json#native_20261103_Root_complete_Hindsight_read_and_Multica_stopped_boundary)
-  covers all 742 lines and 83,037 bytes through six complete native ranges in this original
-  Codex conversation. The selected link, signed library body and installed publisher agree.
-  The earlier truncated large output is a failed read, not part of the accepted full read.
-- This is complete entry reading only. It does not qualify full GUI rendering, natural
-  triggering, every consumer, current runtime version or withdrawal/refusal/restoration.
-  Prior Manager local-detail display and exact view restoration remain accepted.
-- The original Multica profile now reports daemon **stopped**, all nine runtimes offline
-  since October 29 and all 23 issues terminal. Earlier online acceptance is historical.
-  Cause and stop intent are unproved. No daemon, task, Agent, model or scheduler is started;
-  the original two-task model batch remains closed.
-- Native Manager check-all reports no changed selected ref among 272 rows. Official npm
-  metadata matches installed Hindsight coding-agents 0.8.4 and REA 6.8.0.
-  These are diagnostics, not additional upgrades or full publisher/runtime currency.
-- Prior Root probe retirement remains accepted. RepoWise permits existing official 0.60.1
-  readonly clients at fixed HEAD; original warm MCP refresh, exact 85 Pages and CJK/current
-  source/history/graph/vector/recovery remain open. Native generated pages are 0 and stale
-  markers are 17,718; no new indexing, probe or private-store read occurs.
+[Independent MarkItDown acceptance](native-stable-supply-20261006.json#native_20261103_Root_MarkItDown_complete_native_graph_and_preserved_task_independent_acceptance)
+qualifies the original UV owner's changed 38-package graph: eight dependencies upgraded,
+one added and one removed. The current graph, constraints, native options and 5,132 hashed
+RECORD entries agree. All 251 preserved archive members match complete bytes, types, modes
+and ownership; the original released stage is absent.
+
+The four complete original/candidate/rollback/live conversion bodies are byte-identical,
+and both retained recovery graphs match their exact inputs. The current workbook is
+unchanged. This is preserved behavior and original execution evidence, not another task
+or recovery replay. The prior Root Hindsight entry read, Manager detail/view acceptance
+and other verified results remain at the complete predecessor below.
 
 ### Unproved scope and next actions
 
-- **Actions 1/2; original consumer writers, then Root:** finish remaining source-faithful
-  tasks and actual full reads/use/trigger/withdraw/refuse/restore/crash recovery.
-  Resolve original Multica ownership/startup and documented Codex code-mode/MCP merge
-  before any separately admitted task; do not revive the closed test batch.
-- **Action 3; original client/index owners, then Root:** qualify supported warm-client
-  refresh and full original MCP/85-Page/CJK/current-source/history/vector/recovery.
-- **Actions 0–7; original owners:** retain official successors, all other consumer/MCP duties,
-  ETHOS/OpenSpec/adopter proof, six MEMORY Repair 2.x actions, stable recovery and exact
-  local/remote closeout. No passed unchanged task or diagnostic becomes new next work.
+- **Action 6; original supply and consumer owners:** finish remaining warm-client refresh,
+  historical recovery and official vendor-exception replacement. Future offline installation
+  media was not retained for MarkItDown; exact requirements, official wheel references and
+  successful original recovery evidence remain, but publisher availability is not guaranteed.
+- **Actions 0–7; original owners:** preserve all consumer source/read/task/trigger/withdrawal,
+  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x,
+  stable supply and exact local/remote closeout commitments. No whole outcome is closed.
+  Original Multica stop intent and supported warm-client routes remain unresolved;
+  no closed batch, rejected GUI route, retired probe or unchanged passed task is reopened.
 
 ### Complete predecessor and retrospective
 
-The complete preceding checkpoint remains at signed 47523f301623fa6c14e5c813d9ff694a0fa6455b,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 6eb6bc45ebd423803deef67d807cb8115677a89a9c5b41eb6dc3580f6c113a3f.
-At that same commit, inventory /next_actions/1 has raw UTF-8 SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 1386bf97c12612f84558f8e35bff4e996081186114ca26256d8583e02369d44d;
-inventory /next_actions/2 has raw UTF-8 SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 c23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af;
-consumer_inventory/26 has canonical JSON SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 726220d849937aec99c7ea3db437ac5dfacf0d7ddb102bbce1a60bf697b7b80e.
-Only these current boundaries, one compact existing receipt and this checkpoint change.
-All six other actions, old results and immediate/inherited commitments remain unchanged.
+The complete preceding checkpoint remains at signed 4e93cfbff127c7fb0e971e45da84f7c6dd1fac0b,
+`provenance/agents-installed-2026-09-30.md#current-checkpoint`, raw UTF-8 SHA-256
+`5d12b1e7842d3d204a2e32e6bce59a0ee0693ef282350c4f67461ffe0734d8e9`.
+At that commit, the complete inventory `/next_actions/6` has raw UTF-8 SHA-256
+`6754043ce68045d65ee5eef98df310a01a8ef14091e7d4f8a1c6fc2e9a5d1028`.
+Only action 6 changes; the seven other actions and all eight outcome commitments remain.
 
-The preceding goal turn completed real Manager detail/view acceptance and publication.
-This batch completes a previously truncated original entry read and corrects the current
-Multica availability premise. It does not manufacture progress from unchanged version checks,
-restart a stopped daemon or open another model task. No new file stage, archive, service,
-controller, credential/configuration/vendor/Skill change or foreground operation is created.
-Publish signed source, verify complete remote blobs/modes and finish exact clean closeout.
+This batch independently qualifies changed original-owner delivery instead of repeating
+unchanged inventories. Four malformed digest labels in the old operational checkpoint
+are corrected without changing their immutable originals. No package, Skill, vendor,
+consumer selection, credential, model, protected session or foreground operation changes.
+Publish the compact source update, verify complete remote bytes/modes and clean closeout.
 
 ## Facts
 
