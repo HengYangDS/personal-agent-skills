@@ -12,6 +12,14 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Original Multica runtime and task-state preservation](native-stable-supply-20261006.json#native_20261104_Root_original_Multica_running_and23_issue_preservation)
+accepts the running original 0.8.0 daemon at its Homebrew executable, all nine original
+online runtime ID/provider pairs and all 23 unchanged selected issue rows with complete pagination.
+This supersedes the dated stopped-runtime dependency; Root made no start, restart or task request.
+Registration does not qualify inference, authentication, permission/budget preservation, individual
+runtime versions or Desktop/GUI recovery. Qwen/Cursor remain intentionally unused and the original
+two-task model batch stays closed. Full native outputs have compact published custody.
+
 [Official W&B vendor source and no-model qualification](weights-and-biases/lineage.json#native_20261103_official_vendor_primary_source_and_no_model_qualification)
 finds the complete 49-file `wandb/skills/wandb-primary` at fixed `4efbb9fd`, including
 a 74,038-byte entry. All 99 repository blobs and canonical fixture modes match. The publisher
@@ -93,23 +101,26 @@ and the original writer's dirty carrier state remain intact. Whole-source 95%, a
 admission, candidate, hosted CI and retirement remain open. Ten complete public originals retain
 failed and successful reports; unchanged accepted source/module gates are not replayed.
 
-[Original RepoWise changed-source complete reader](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_source_refresh_and_complete_consumer_read_acceptance)
-accepts two completed original exposed calls: the 7,650-character module document and
-11,762-character repository essay match their complete structured values. The actual mounted
-source is the clean `/Users/yheng/.hermes/hermes-agent` at `913589be`; the unrelated projects
-checkout is not this index's authority. Both repository HEADs and fingerprint `50142d450246`
-now correspond, and all 15 emitted declaration names/lines match current source. No repository
-stale warning remains, but the module explicitly stays stale: confidence 1, provenance coverage
-0.027 below the 0.3 floor and provenance withheld. Native partial/mixed/omission limits remain.
+[Original RepoWise CJK source and current MCP boundary](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261104_Root_CJK_source_locator_and_original_MCP_fold_boundary)
+accepts all four complete public archive members, hashes, modes and owners. The first native
+source locator failed because the caller used the wrong installed subpath; the actual 4,426-byte
+selector matches its complete original. Mounted Hermes `913589be` contains the exact 9,634-byte,
+252-line C file, including all 49 core segmentation/bigram lines 117–165.
 
-The 0.60.0 and 0.60.1 labelled containers coexist; a matching label or source HEAD does not
-correlate the original Root call to the new runtime. The authorized Hermes writer owns supported
-original-client refresh and reported 109 tombstone/vector historical restoration. Root has not
-accepted private state, all 85 pages, current prose/CJK/history/vector or withdrawal/recovery.
-Both complete original tool envelopes retain durable custody; unchanged calls and accepted
-source gates are not replayed. All inherited duties remain in the complete
-[predecessor action](https://github.com/HengYangDS/personal-agent-skills/blob/855fb99584db2bdba9f7648a234cb81cc823733f/provenance/agents-installed-2026-09-30.json)
-and [predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/855fb99584db2bdba9f7648a234cb81cc823733f/provenance/agents-installed-2026-09-30.md#current-checkpoint).
+The focused default `public_api=[]` selects three public candidates and excludes eight private
+functions without parsed docstrings. Original public-API-first selection can take supplied
+matching symbols; the actual pipeline prompt, configuration and exhausted alternatives remain
+unproved. The current original Root MCP `skeleton+` returns a body-elided triage view, not full
+source: `cjk_emit` remains folded despite `verified`/`mostly_full` flags. Its `get_symbol` fold
+hint is outside this Root projection. An already-permitted complete file read remains available;
+no tool policy, source, index, service or model was changed to conceal that boundary.
+
+The original writer reports preserved Page/history/cost/vector state and a coherent 65-table
+backup/restore. Root read public records only; private state, all 85 pages, generated prose,
+full App/crash/production recovery and selected-client 0.60.1 cutover remain unqualified.
+The complete preceding reader results, checkpoint and actions 1/3 remain at signed
+`043240ebb92fc7b32aa8d8eb58c44ff611faf208`, bound by pointer/blob/digest in the new receipt.
+No unchanged read, model generation or indexing is replayed. All eight outcomes remain open.
 
 [Diagram Design official parser update](diagram-design/native-primary-refresh-20261103.json)
 accepts the complete official default-branch package at `3eb03b8d` (plugin 2.6.139, not a
@@ -235,10 +246,14 @@ ID, choice, source version, actual consumer or A3/B acceptance changes.
 
 ### Unproved scope and next actions
 
-- **Action 3; original client/Hermes writer:** qualify supported refresh of the selected native
-  definition snapshot, then Root qualifies current 0.60.1 through its original App tool and inherited
-  complete 85-page/source/prose/CJK/history/vector/recovery. Disk image is already correct; do not
-  repeat installation, indexing or unchanged idle waits, or substitute a new CLI/consumer.
+- **Action 1; original task writers:** finish inherited original source-faithful tasks and
+  natural selection under their existing permissions/budgets. The stopped-daemon prerequisite is
+  resolved, not the original Codex audit or provider/authentication/permission/recovery duties.
+- **Action 3; original client/Hermes writer:** qualify actual CJK generation inputs and supported
+  complete-source reading before separately admitted prose repair; finish selected native-definition
+  refresh/process correlation and all 85-page/source/prose/CJK/history/vector/recovery duties.
+  Disk/source bytes are already correct; do not repeat installation/indexing or treat a folded
+  triage result as full source. Preserve complete public and private evidence with its original owner.
 - **Action 4; original source/proof/CI writer:** qualify remaining native paradigm and required
   malformed-byte/config consumers through tasks 2.1/2.2, then run the unchanged whole-source 95%
   gate on changed qualified inputs. Do not repeat the accepted 18-path/250-case selection without
