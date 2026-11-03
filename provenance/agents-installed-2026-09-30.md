@@ -12,106 +12,45 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The existing [codebase-design original reader transaction](agents-installed-2026-09-30.json#native_20261104_Root_Hermes_reference_transaction_independent_acceptance)
-now has independent partial acceptance: complete 6,446-byte entry, HTTP 200/404/200, restored
-original Manager ID and 15 choices, and equal saved six stored/one live summary projections.
-The original writer reports one running backend; these saved results and session summaries
-are not independent process/connection correlation across the calls.
-All 49 original files, their directory and 50 native metadata envelopes verify in full.
-This is not complete configuration recovery: the original byte assertion failed and its
-full live preimage is missing. Official issue 147594 remains open. The public quotation
-fixture cannot reconstruct that historical file. A later official v1.3.2 reference update
-also remains unread by that archived backend. Original transaction and source are not replayed.
-
-An existing Hermes management task now has [independent full-original acceptance](agents-installed-2026-09-30.json#native_20261104_Root_Hermes_management_task_complete_independent_acceptance).
-Without a named Skill in its query, the original oneshot task selected analysis-memo-writer,
-read its complete 13,814-byte entry/reference pair and returned a source-faithful 190-word
-decision brief. Native export and stream agree; archived and current delivered Markdown
-differ from the native final only by one added final newline. All 47 custody members,
-complete file bytes, modes and ownership agree. The original exact-session deletion and
-subsequent export refusal, unchanged baseline native table, and current stage/predelete-copy
-absence qualify. No model task, private-store read or deployment change was repeated.
-
-[Manager 1.43.3 and approved Office closeout](capability-admission/manager1433-native-20261104-closeout.json)
-now have current, separate checks. Homebrew, the installed App plist, the original published CLI
-and its stamp agree on stable 1.43.3. Both current CLI copies match the complete signed DMG
-payload. The existing original 1.43.2/1.43.3 isolated return-and-restore journey is accepted for
-one ID and two fixture filesystem readers, not a running Agent session.
-
-All 270 current native IDs, names, sources, tags, preset memberships, physical keys and 591
-explicit choices agree with the complete recovery map. Its signed library publication remains
-593591b73882e267c678dfe9f69af894a67b268d. The complete official manage-skills entry
-remains intact; its three selected links resolve to the same central original package. The
-repository-root notice remains with its original provenance owner, not inside the one-file subtree.
-
-Office 2.0 remains microsoft-office under the original docx ID and physical storage key. All
-30 current files match the fixed complete publisher blobs and executable modes. The approved
-undeployed powerpoint and xlsx predecessors are absent; complete history and native recovery
-are retained. The central Office package remains library-only. Its earlier render, formula,
-Codex-name and Hermes native-read acceptance was not replayed.
-
-The official Manager release incorporates the failed-subtree-comparison repair in PR 583.
-The exact failing case was not exercised by this local journey. Both full dependency locks
-change only root-package version labels; that is not a fresh vulnerability or binary-safety
-assurance. Original official macOS/Windows tests and Linux checks remain separately scoped.
+The [reviewed Skill-note original MCP read](agents-installed-2026-09-30.json#native_20261104_Root_reviewed_Skill_note_complete_original_MCP_acceptance)
+now qualifies in full: 3,278 source bytes, 44 lines and all 14 metadata fields match the
+archived original SDK node and current public source. The external public receipt hash also
+matches. One original node call followed an observed native idle disconnection; the same
+selected connection ID, daemon PID and daemon generation were observed connected afterward.
+There was no manual close, restart, reindex, model call or private-store read. The previously
+accepted Library.base read was not repeated.
 
 ### Unproved scope and next actions
 
+- **Action 5; original Semantica lifecycle owner:** finish Library.base and this exact
+  reviewed-note source-version withdrawal/refusal/restoration and unknown-outcome recovery
+  through the configured original consumer. Per-request identity and independent server-process
+  correlation remain unproved; broker metadata does not prove them. Do not replay accepted reads.
 - **Action 2; original Hermes writer:** qualify supported native durable backup and exact
-  recovery before another structural config write. Preserve the restored selection; do not
-  repeat the accepted entry transaction or guess the lost configuration. Complete current
-  references and original-session catalog/invocation/recovery at a supported boundary.
-- **Action 0 and inherited action 2; original consumer writers:** finish five-consumer
-  read/use/trigger/withdraw/refuse/restore and crash recovery. Keep Office deployment separate
-  from its accepted source transition. Humanizer upload stays deferred.
-- **Action 1; original task owners:** provide existing warm-session transaction originals
-  for independent acceptance; finish Multica Code Mode/MCP-merge only on materially changed
-  supported inputs. The accepted management task proves one useful natural selection,
-  not all-Skill reliability, warm-session recovery or model advantage. The no-model helper
-  remains a prerequisite. Do not replay either accepted work or the two closed tasks/LOCA-26.
-- **Action 6; original supply and consumer owners:** finish actual consumer/private-state and
-  predecessor/crash recovery; do not reinstall the qualified Manager or repeat its fixture.
-- **Actions 3 through 5 and 7:** retain complete MCP/85-page/source/prose/graph/history/vector/
-  consent/lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x and local/remote closeout duties.
-  Their full native actions and fixed predecessors remain authoritative and unchanged.
+  recovery before another structural config write. The prior complete-config rollback failed;
+  no complete historical preimage exists. Preserve that gap rather than manufacture recovery.
+- **The other seven native actions remain unchanged:** five-consumer complete sources and
+  read/use/trigger/withdraw/refuse/restore/crash recovery; useful tasks; MCP/85-page/consent/
+  source/prose/graph/history/vector lifecycle; ETHOS/OpenSpec/adopters; latest-stable native
+  supply and exact local/remote closeout. All six MEMORY Repair2 remain open. Office is still
+  library-only and Humanizer upload remains deferred.
 
 ### Retrospective and custody
 
-This independent check separated the original reader success from failed complete-config
-recovery instead of replaying withdrawal. It also found an admitted newer reference and
-corrected a caller-only JSON assumption about the native CLI table. Original failures
-and complete public custody remain with the original owner; no user config, credential,
-model, session, source package or foreground was changed. The missing historical preimage
-remains a real acceptance gap, not an instruction to manufacture a replacement.
+This changed-input batch closed the exact stale-reader gate rather than redoing publication
+or waiting by age. Only the selected public note, its original native readback and public
+reference receipt were read from existing custody; full graph/provenance/database members
+were not read. Two unique native evidence files remain at 0600 in one 0700 directory with a
+named lifecycle/recovery consumer and release condition. No temporary controller, script,
+second archive, vendor formatting, configuration, model, credential, session or foreground
+change was introduced.
 
-This batch reused the complete existing task export rather than another model trial. The
-first byte assertion was a caller error: the saved Markdown already had its final newline.
-Exact comparison corrected it without changing content or rerunning the task. The original
-rubric was frozen after 12,139 stream bytes existed, so acceptance is task-specific, not a
-blind benchmark. Actual cost remains unknown; neither a zero estimate nor source parity
-proves savings. Original fixtures, failed receipts and full recovery remain preserved.
-
-The handoff's 1.43.2 observation and proposed Office retirement were superseded by real native
-operations. Current-state checks found them complete; neither was repeated. The first DMG
-comparison failure was a caller's false requirement that two independently signed official
-artifacts have identical bytes. The accepted journey uses the exact DMG payload instead.
-
-All 55 complete public originals, eight directories, nine official blob captures, original
-failure and full predecessor DMG are retained in one verified 0600 custody archive. The exact
-stage, its duplicate test binaries, two fixture links, generated secret/database/locks and
-23 directories are removed after no-holder and metadata/content-CAS checks. Generated secret
-and database values/hashes were neither read nor archived. Production state, Office recovery,
-user artifacts and all sibling resources remain intact.
-
-The complete predecessor checkpoint and action 6 are retained at signed
-ba855c3b4e4a9baf0903454ac9db99f108eb9de1 by exact range/pointer and digest in the new receipt.
-The independent-task receipt retains its full preceding checkpoint and action 1 at signed
-d2acd8f996440b4e550653b18a19b06c3ff64b6c. The new partial-transaction receipt binds this
-complete preceding checkpoint and action 2 to signed 0300fe0c10cf9019499120ec6727784e18038b5d
-with exact pointers and digests. Every other historical JSON value and seven other action
-strings remain unchanged. Finish native formatting/checks and signed publication/readback
-before closing this batch; the whole goal remains open. Review on 2026-11-05 or materially
-changed original inputs, not a scheduler.
+The complete prior checkpoint and action 5 remain at signed bfd43b1d6c2cce723867f4a2718b0a7378dd0adf,
+bound by exact range/pointer and digest in the new receipt. Earlier accepted management-task,
+Manager/Office and partial Hermes-transaction results remain there in full, not repeated.
+All other historical JSON values and seven action strings remain unchanged. Complete native
+format/check, signed publication and full remote byte/mode readback before closing this batch.
+Review on 2026-11-05 or materially changed original evidence; this is not a scheduler.
 
 ## Facts
 
