@@ -16718,5 +16718,73 @@
       "path": "provenance/native-stable-supply-20261006.json",
       "sha256": "d8535c41a7dbc0b181ecd88e5836f5cc3ca937acf28f783bcf87920d4429673d"
     }
+  },
+  "native_20261103_Manager_original_background_Hindsight_body_and_view_restoration": {
+    "observed_at_utc": "2026-11-03T01:09:38Z",
+    "scope": "Original running Skills Manager Claude Code workspace, Hindsight local detail rendering and exact view restoration; not whole-document GUI parity or fleet warm-session acceptance.",
+    "source_base": "49fd1bee9bc1fd939656e3963e860f8c5ebd0d83",
+    "original_route": {
+      "app_id": "com.agentskills.desktop",
+      "window": "Skills Manager",
+      "native_tool": "mcp__cua_repl",
+      "page": "tauri://localhost/global-workspace/claude_code",
+      "cli": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "version": "1.43.2",
+      "installation_owner": "Official Homebrew skills-manager cask",
+      "initial_search": "",
+      "initial_detail": "closed",
+      "workspace": "Claude Code"
+    },
+    "observed_journey": [
+      "Fresh original AX observation found the empty Agent Skills search in the current Claude Code workspace.",
+      "Original background setValue searched hindsight; the only returned card was hindsight-coding-agent.",
+      "Original AX click on the freshly observed Hindsight card opened its detail; an exact App screenshot displayed the active Local tab and actual Markdown body.",
+      "Visible body included Hindsight Coding-Agent Memory, What happens automatically (no action needed), Storing things deliberately, Retrieving and the Correcting wrong or stale memory heading; not merely the catalog description.",
+      "Original background scroll on the observed scroll area returned Computer Use server error -10005: noWindowsAvailable. The next AX read found the detail unchanged. No unchanged retry or foreground escalation followed.",
+      "Original AX close action dismissed the detail; original setValue restored the empty search. Fresh AX returned the original Claude Code card list."
+    ],
+    "acceptance": {
+      "local_body_displays_now": true,
+      "reported_content_unavailable_placeholder_on_observed_view": false,
+      "full_GUI_body_parity": false,
+      "central_tab": false,
+      "withdrawal_refusal_restore_rehearsal": false,
+      "original_view_and_search_restored": true,
+      "no_deploy_remove_setting_or_foreground_action": true,
+      "evidence": "Complete original native tool journal and two exact App screenshots in this thread; no separately archived screenshot or whole-body AX extraction is claimed."
+    },
+    "source_comparison": {
+      "package_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "selected_link": "/Users/yheng/.claude/skills/hindsight-coding-agent",
+      "literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent",
+      "library_skill": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent/SKILL.md",
+      "publisher_skill": "/opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents/skill/SKILL.md",
+      "complete_file_bytes_equal": true,
+      "bytes": 83037,
+      "sha256": "fbd36ff0d1445b804a7b57107ed26ec5c890ace32d51b38c6687aacdff32c3f3",
+      "library_mode": "0644",
+      "library_uid_gid": "501/20",
+      "publisher_mode": "0644",
+      "publisher_uid_gid": "501/80",
+      "boundary": "Full file comparison is independent of the partial GUI screenshot; an earlier large native text read was truncated and is not a full procedure-read claim."
+    },
+    "preservation": {
+      "library_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "library_head": "d61166451faf4d0eefec727ca86ba59bc8a867ae",
+      "map_sha256": "74a36b152309e522f682a7a59fd0e0009071293797b34dc238a4d300fe9b5bf0",
+      "package_source_ID_selections_unchanged": "Verified unchanged complete package body and literal link, deployment map digest, and clean library HEAD; no Manager deployment/remove/source/settings command was called.",
+      "no_new_session_stage_service_controller_or_vendor_change": true
+    },
+    "next_action": "Use only a materially changed supported original background full-body route for remaining Manager parity; retain the scroll refusal rather than repeating it. Original consumer writers continue full reads/use/trigger/withdraw/refuse/restore and crash recovery. All eight goal outcomes remain open.",
+    "review_date": "2026-11-04 or materially changed original route/consumer evidence",
+    "whole_goal_complete": false,
+    "immediate_predecessor": {
+      "commit": "49fd1bee9bc1fd939656e3963e860f8c5ebd0d83",
+      "action_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "/next_actions/2",
+      "action_raw_utf8_sha256": "bdac355af68dc6275bf292b8237a8463dd673a0a10396b88de77143447e8d838",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
+      "checkpoint_utf8_sha256": "2d83440b11dfb928ff2bf436489cd5a862292104f35162de8151f262df615565"
+    }
   }
 }

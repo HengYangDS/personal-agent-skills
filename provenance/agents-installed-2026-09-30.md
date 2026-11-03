@@ -12,51 +12,51 @@ next_actions/0 through next_actions/7 preserves the existing owner/action/accept
 
 ### Facts and evidence
 
-- [Original native probe retirement](native-stable-supply-20261006.json#native_20261103_Root_two_probe_native_idle_retirement_and_original_view_boundary)
-  closes two Root CLI-probe transports through their original idle lifecycle. Both were live
-  before the bounded wait and are now disconnected with zero active calls, unchanged last-use
-  and generation. All four exact earlier container IDs are absent. The same daemon PID 37083
-  and generation remain; Root did not stop, restart, kill or reconfigure it or the other container.
-- The original RepoWise owner released the write/persistence barrier for existing official
-  0.60.1 readonly clients at fixed HEAD only. Its protected Page/PageVersion/cost/vector
-  preservation remains writer-qualified, not a Root private-store comparison.
-- Original Root warm MCP remains unaccepted until a supported selected-client refresh.
-  The original consumer reports an unavailable Codex control interface and GUI refusal.
-  A new SDK/CLI view, image label or probe version does not prove that original transition.
-- Documentation remains deferred: generated pages are 0, stale page markers are 17,718 and
-  CJK prose remains incomplete. Native exit 0 is not the requested 85-page freshness.
-- Current native checks find no changed selected Archify, Diagram Design or Humanizer source.
-  Official Archify stable is 3.2.0 and Humanizer stable is 3.1.0. These diagnostics and the
-  already completed Feishu upgrade are not additional delivery.
+- [Original Manager background detail](native-stable-supply-20261006.json#native_20261103_Manager_original_background_Hindsight_body_and_view_restoration)
+  now displays the Hindsight local Markdown body in the running Claude Code workspace.
+  This is the actual App screenshot, not a list description or replacement reader.
+  Original AX search/card/close actions restore the prior workspace and empty search.
+- The complete 83,037-byte library and installed publisher files are equal; the literal
+  selected link, deployment map and clean library HEAD remain unchanged.
+  This file comparison does not prove full GUI-body parity.
+- Original background scrolling returns -10005/noWindowsAvailable; subsequent AX is unchanged.
+  Full GUI-body reading, the central tab and warm-consumer transactions remain unproved.
+  No repeated failed input, foreground escalation, vendor change or restart follows.
+- Prior native retirement of the two Root probe connections and four exact containers remains
+  accepted; the other container and same daemon are preserved. No probe is recreated.
+- RepoWise's original owner permits existing official 0.60.1 readonly clients at fixed HEAD.
+  Original Root warm MCP still needs supported refresh. Generated pages remain 0,
+  documentation is deferred, stale markers are 17,718 and CJK prose is incomplete.
+  Writer-qualified preservation and native exit 0 are not the original 85-page acceptance.
+- Feishu and unchanged selected-source checks are preceding completed work, not this batch's
+  additional delivery.
 
 ### Unproved scope and next actions
 
-- **Action 3; original consumer owner, then Root:** perform the supported selected-client
-  refresh when its actual control surface becomes available; qualify complete original MCP
-  bodies and the exact 85 Pages/CJK/current source/graph/document/history/vector and recovery.
-  Do not recreate probes, repeat indexing, substitute a new client or weaken acceptance.
-- **Actions 0–7; original owners:** finish the official successors, consumer transactions,
-  MCP GUI/consent/lifecycle, ETHOS/OpenSpec/adopter proof, six MEMORY Repair 2.x actions,
-  native stable recovery and exact local/remote closeout. Original sessions, foreground
-  deferrals, models, stricter/manual choices and unique failure/recovery evidence remain.
+- **Action 2; original consumer writers, then Root:** finish remaining full reads/use/trigger/
+  withdraw/refuse/restore and crash recovery. Resume dependent Manager full-body work only
+  for a materially changed supported original route; do not repeat the refused scroll.
+- **Action 3; original consumer owner, then Root:** perform supported selected-client refresh;
+  qualify complete original MCP bodies and exact 85 Pages/CJK/current source/graph/document/
+  history/vector/recovery. Do not recreate probes, repeat indexing or substitute a new client.
+- **Actions 0–7; original owners:** retain official successors, all other consumer/MCP duties,
+  ETHOS/OpenSpec/adopter proof, six MEMORY Repair 2.x actions, stable recovery and exact
+  local/remote closeout. Models, protected sessions, stricter choices and unique evidence remain.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint and actions 1/3 remain at signed
-7c1269cbb6b4ed9da5b3a8f406a45f6094b0e1ca,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 f08731158cd004e9844c3a1ebf5702830555ed8404df3b54e288db5127d6ed38;
-provenance/agents-installed-2026-09-30.json /next_actions/1, raw UTF-8 SHA256 1901436f1a1a7812ce93e86e5cf55352c6ba07b64aee15618abe7a565e9ee624;
-and /next_actions/3, raw UTF-8 SHA256 06b86c183395799f002a81314fec394dadb1f678d3558677118900bac9f1d188.
-Only those action boundaries, this checkpoint and the existing supply receipt change.
-Every other action, complete prior result and immediate/inherited outcome duty is preserved.
+Complete preceding checkpoint remains at signed 49fd1bee9bc1fd939656e3963e860f8c5ebd0d83,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 2d83440b11dfb928ff2bf436489cd5a862292104f35162de8151f262df615565.
+Complete immediate/inherited action 2 remains at that commit,
+provenance/agents-installed-2026-09-30.json /next_actions/2, raw UTF-8 SHA256 bdac355af68dc6275bf292b8237a8463dd673a0a10396b88de77143447e8d838.
+Only that action boundary, this checkpoint and one compact existing supply receipt change.
+Every other action and complete prior result remains unchanged.
 
-The preceding goal turn was no progress: it restated the completed Feishu upgrade.
-This batch closes actual probe-resource residue through a verified live idle wait and
-replaces the stale blanket read hold with the original owner's precise release boundary.
-No Root warm MCP call, live index/private-store read, package change, service restart or
-foreground operation follows. Preserve complete native postflight and existing recovery.
-Publish signed source and read back complete affected remote bytes/modes; all eight outcomes
-remain open.
+The changed native background AX route produces actual detail-rendering evidence and restores
+the original view. The rejected scroll stops at its owning boundary rather than becoming
+another unchanged retry. Full-document parity, all eight outcomes and cross-owner work stay open.
+No new stage, service, controller, source patch, foreground operation or deployment is created.
+Publish signed source and read back complete affected remote blobs and modes.
 
 ## Facts
 
