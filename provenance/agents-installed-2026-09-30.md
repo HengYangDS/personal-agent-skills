@@ -22,6 +22,16 @@ original Semantica current-source read is now accepted below; stop the resolved 
 No Root private-store read, reinstall, model call, indexing or restart occurred; full original
 recovery remains held.
 
+[Code Review Graph complete native graph and current installation](native-stable-supply-20261006.json#native_20261103_Root_CodeReviewGraph74_complete_graph_and_original_consumer_independent_acceptance)
+qualifies the original UV 74-package environment and its 18 compatible dependency updates.
+Root's current Python 3.12.16 read confirms all 4,548 nonempty RECORD hashes, both launcher links,
+the complete accepted package vector and unchanged 92 root-source files. The complete saved
+candidate/live/offline-predecessor exact-symbol results agree; native build parsed 83 files.
+Both saved 74-query OSV requests match their full vectors and return no matching records, not
+exhaustive security. The 11,654-member code/recovery archive is intact and the exact stage is absent.
+Warm MCP use, arbitrary-path executability, private-state/crash recovery and extended attributes
+remain unqualified; no installation, graph build, model call or service restart was replayed by Root.
+
 [Two original Homebrew App deliveries](native-stable-supply-20261006.json#native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout)
 accepts Grok Bot 0.78.4 and Stably Orca 1.4.247 code installation. All 693 and 8,900 candidate
 objects match full bytes, types, modes and links, with native UID 501/GID 80; signatures pass.
@@ -66,8 +76,9 @@ remain writer-qualified; the complete selected public originals are retained wit
 - **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
   Library.base source-version withdrawal/refusal/restoration using the retained complete results.
   Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
-- **Actions 0/6; original supply owners:** finish five changed UV tools and companion-pin
-  provenance/use/recovery; sole Hermes writer completes the authorized runtime/Gateway
+- **Actions 0/6; original supply owners:** finish remaining companion-pin provenance and
+  warm-consumer/private-state/crash recovery; Code Review Graph's accepted installation and
+  exact query are not repeated. Sole Hermes writer completes the authorized runtime/Gateway
   update and its pending eight-advisory decision. Handoff is not risk acceptance.
 - **Actions 0–7; original owners:** remaining five-consumer full source/read/use/trigger/
   withdrawal, MCP/85-page/CJK/history/graph/vector, adopter, six MEMORY Repair 2.x and
@@ -78,10 +89,14 @@ remain writer-qualified; the complete selected public originals are retained wit
 The complete previous checkpoint and actions 4/6 remain at signed `c3172403b0f1838ceb17f211eceecc620c65e0f2`.
 Both linked records bind exact pointers, checkpoint range, digests and all changed-file preimages.
 Other six actions, historical bodies, publisher packages, IDs, selections and recovery are preserved.
-This current-source increment binds the complete predecessor checkpoint and action 5 at signed
+The prior current-source increment binds the complete predecessor checkpoint and action 5 at signed
 `b4473c25ed2ef40d4844be750a107c32f3492d07`, with exact paths, byte range/pointer and digests in
-the linked MCP receipt. The other seven actions are unchanged. Original-consumer acceptance
+the linked MCP receipt. That increment preserved its other seven actions. Original-consumer acceptance
 replaces the resolved waiting step; it does not discharge any source-version or whole-goal obligation.
+The Code Review Graph receipt separately binds the complete checkpoint and action 6 at signed
+`a555dfe497df2cbbb3885fbe9b814ef379767092`. Its other seven actions and all historical receipts
+stay unchanged. Root's incorrect `lib/uv-receipt.toml` read was corrected to the exact native root;
+the original read-only caller failure is retained, not recast as a package defect or reinstall trigger.
 The strategy qualifies actual native errors rather than transport success. Root's literal-quote
 AST comparison and archive-suffix reader mistakes were corrected without changing sources or gates.
 No tests/calls are replayed, no foreign staging is changed, and no controller or ledger is added.
