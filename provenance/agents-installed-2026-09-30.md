@@ -12,60 +12,58 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Office native rendering and name-route qualification](skill-stack-doctor/Office2-native-render-and-name-20261104.json.gz)
-closes two specific unknowns without changing the library's selections. Original Codex CLI
-accepts the complete 8,073-byte `microsoft-office` entry through its retained `docx` storage key.
-Its process-only catalog addition/removal restores the exact complete baseline; this is not
-production deployment, actual running-session use or permission revocation.
+[Original Hermes Office reading](skill-stack-doctor/Office2-Hermes-native-read-20261104.json)
+qualifies a new, narrow consumer boundary: the current Hermes builtin catalog exposes one
+`microsoft-office` entry with its full description. Its native reader returns all 30 complete
+files, totaling 250,049 UTF-8 bytes, including the 8,073-byte entry, references, helpers, tests
+and license. Every returned body matches the central official source. Full package bytes,
+modes, ownership and the native catalog remain unchanged. A parent-path traversal is refused.
 
-The original Office create/read helpers and existing LibreOffice/Poppler now produce one Word
-page, three slides and two Excel pages with visible Chinese and English. All six actual PNGs were
-reviewed. Native Word package validation passes. Five originally empty formula caches now contain
-270, 260/270, `MATCH`, 10 and 591/270; the formulas and two sheets remain intact. Independent
-expected values match. Two slides unchanged by the final title correction are pixel-identical.
-All 30 publisher files remain byte/mode-equal; 270 central IDs and 591 explicit choices remain.
+This uses existing native roots and the original installed no-model API's linked-file reader.
+It does **not** qualify central `docx` storage-key exposure on Hermes, original running-App/session
+reads, natural triggering, useful model work or withdrawal/refusal/restoration and crash recovery.
+Office stays library-only. The previously approved `powerpoint` and `xlsx` retirements are not
+repeated, and the same Office ID and empty deployment/preset choices remain.
 
-The first native PDF export **failed visual fidelity**: Chinese was extractable but missing in
-rendered images. Invocation-only `FONTCONFIG_FILE` selecting the existing Homebrew configuration
-supplies embedded CJK fonts. No font installation, global setting, vendor patch, replacement
-renderer or publisher formatting was needed. The README now carries the original configuration,
-owned-profile and actual-image verification route. Generated footer/callout/title corrections
-change only the qualification inputs, not the Skill.
+The exact existing Hermes window is off the current desktop. Original Cua observation returns
+`ax_window_unresolved` and refuses background input; no click, foreground takeover, second App
+instance or protected restart was issued. The named Cua lifecycle is ended; its shared daemon
+and the user's existing App remain. This is a route limit, not a proved vendor defect.
 
-The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/c773992fc3eb765e45db8a88d775a4faed565caf/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-preserves the preceding Multica LOCA-26 delivery/source-only-policy limit, DI Effect reporting
-parity/current saved gate, Office same-ID maintenance and approved retirements, RepoWise/CJK,
-Hermes generation, source, supply and recovery scopes. Their accepted operations were not replayed.
-The new receipt binds the complete predecessor's Git blobs, exact checkpoint range and action 0;
-actions 1 through 7 and every inherited obligation remain unchanged.
+The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/8e7d6e410013d062b44a62a4f507d3e8bed6b524/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+preserves Codex's full Office name route, six bilingual rendered pages, real formula caches,
+all earlier acceptances and unresolved duties. Those accepted operations were not replayed.
+The new receipt binds the full checkpoint range and actions 0 and 2 to immutable source and
+digests. Actions 1 and 3 through 7 are byte-unchanged; all eight outcomes stay required.
 
 ### Unproved scope and next actions
 
-- **Action 0; original native consumer writers:** qualify the remaining original consumers'
-  Office name/complete-read route before separately selected deployment, then finish inherited
-  five-consumer use, natural triggering, withdrawal/refusal/restoration and crash recovery.
-  Preserve the experimental W&B candidate unexposed until relevant task, recovery and stable
-  support acceptance. The complete immediate/inherited source obligations remain in action 0.
-- **Actions 1 through 7:** complete their unchanged native task, actual consumer/GUI/MCP/85-page/
-  source/prose/graph/history/vector/consent/lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x,
-  latest-stable recovery and exact local/remote closeout duties. The full native action strings
-  remain authoritative, not this summary. Deferred Humanizer upload and stricter choices remain.
+- **Action 0; original consumer writers:** qualify remaining Office native-name/full-read routes
+  before any separately selected deployment; finish inherited five-consumer use, natural
+  triggering, withdrawal/refusal/restoration and crash recovery. Keep the experimental W&B
+  candidate unexposed until relevant task, native recovery and stable support qualify it.
+- **Action 2; original consumer writers:** finish actual original-session and GUI transactions
+  only through an effective supported route. Do not repeat unchanged no-op/refused input or
+  substitute another consumer for the affected App/session. Humanizer upload remains deferred.
+- **Actions 1 and 3 through 7:** retain their full native task, MCP/85-page/source/prose/graph/
+  history/vector/consent/lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, latest-stable
+  recovery and exact local/remote closeout duties. The native strings, not this summary, own them.
 
 ### Retrospective and custody
 
-The preceding goal turn only rechecked accepted maintenance and made no new progress. This turn
-selected a missing actual-render/recalculation gate, found a real fidelity failure, corrected the
-native invocation and verified the resulting artifacts. Source-only fixtures, catalog compatibility
-and sample rendering do not establish model advantage, natural triggering or whole-goal completion.
+The blocked GUI route did not trigger another failed click or foreground request. A distinct
+native-reader boundary delivered 30 complete reads in 2.699 seconds without changing sources
+or deployment choices. The initial caller failure passed a script path to the module-only
+`runpy` CLI; its complete error is preserved. The corrected standard-library `run_path` call
+retains the native bootstrap and changes no vendor or launcher.
 
-Complete public originals, initial failures and final deliverables are retained in the exact
-0600 custody archive named by the receipt; the generated LibreOffice profile is excluded. Keep
-user-review artifacts and required recovery. Exact no-follow metadata-CAS cleanup removed 406 files,
-93 directories and one literal fixture link; all three admitted targets are absent. Final artifacts,
-complete custody and publisher files remain equal. Native formatting/checks and 20 regressions pass.
-Publish signed receipt/source bytes and verify remote readback. Review materially changed evidence
-on 2026-11-05. No services, models, credentials, production selections, user sessions or foreground
-were changed.
+Complete public native results, caller and initial failure are verified in the receipt's
+0600 custody archive. No-follow metadata/content checks removed the 40 exact owned stage
+files and their directory after custody verification; the exact stage is absent. All user
+artifacts and required recovery remain. Native formatting/checks pass; the 20 unchanged
+regressions retain their accepted evidence. Publish signed records and verify full remote
+bytes/modes before closing this batch. No model, credential, user session or foreground change
+was requested. Review materially changed native evidence on 2026-11-05.
 
 ## Facts
 

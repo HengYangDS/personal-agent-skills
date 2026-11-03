@@ -1,0 +1,154 @@
+{
+  "observed_at_utc": "2026-11-03T18:15:41Z",
+  "owner": "Root original Office native-reader qualification; existing central and Hermes source owners remain unchanged",
+  "predecessor": {
+    "signed_commit": "8e7d6e410013d062b44a62a4f507d3e8bed6b524",
+    "full_office_render_and_Codex_name_route": {
+      "path": "provenance/skill-stack-doctor/Office2-native-render-and-name-20261104.json.gz",
+      "qualification_reused_not_replayed": true
+    },
+    "progress_json": "provenance/agents-installed-2026-09-30.json",
+    "complete_actions": {
+      "0": {
+        "pointer": "/next_actions/0",
+        "raw_UTF8_sha256": "37f93d419f914fe6cb74f2a2f879aa83b9383e37045aa91774460482b589c397"
+      },
+      "2": {
+        "pointer": "/next_actions/2",
+        "raw_UTF8_sha256": "933047b1df64e1f5db3296e090a929cae31849422c90f1a615984a160bbad744"
+      }
+    },
+    "progress_markdown": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_line_range": [
+      8,
+      69
+    ],
+    "checkpoint_raw_UTF8_sha256": "7a1611abc3e129d6c3f8702a7780268d1734113e69c7139739b0a1250ee19cc4",
+    "complete_history_and_all_eight_outcomes_preserved": true
+  },
+  "native_reader": {
+    "launcher": "/Users/yheng/.local/bin/hermes",
+    "bootstrap": "Exact original --print-runtime-command bootstrap, followed by standard-library runpy.run_path for the temporary qualification caller",
+    "module": "/Users/yheng/.hermes/hermes-agent/tools/skills_tool.py",
+    "module_sha256": "0b6fbd304a6fff74c3e1afee3e959985b2205dc1926c7474ca5cc7a8bd8ea107",
+    "module_matches_current_source_commit": "913589be2916d1d2b5a2c87900a1dedf38828d37",
+    "API": "tools.skills_tool.skill_search_dirs/locate_skill/find_all_skills/skill_view(name,file_path)",
+    "call_scope": "Original installed Hermes no-model API, existing native roots only. Linked-file branch includes SKILL.md and avoids main-entry readiness/dependency installation. No registered usage bump, external-root addition, config mutation, model call, session or GUI operation.",
+    "existing_native_package": "/Users/yheng/.hermes/skills/productivity/microsoft-office",
+    "native_catalog_row": {
+      "name": "microsoft-office",
+      "description": "Create, read, and edit Word, PowerPoint, and Excel files.",
+      "category": "productivity"
+    },
+    "complete_files": 30,
+    "complete_UTF8_bytes": 250049,
+    "entry_bytes": 8073,
+    "entry_sha256": "3b626570f7583a6a95ef4f97cebc572d419d2d037fc73f8eca98d0a126fadb32",
+    "complete_manifest_and_native_results": "custody archive: summary.json, package-manifest-before.json, read-00.json through read-29.json",
+    "all_complete_bodies_equal_central_official_source": true,
+    "full_source_bytes_modes_UID_GID_equal_and_preserved": true,
+    "one_native_catalog_name_and_complete_catalog_unchanged": true,
+    "negative_control": {
+      "success": false,
+      "error": "Path traversal ('..') is not allowed.",
+      "hint": "Use a relative path within the skill directory"
+    },
+    "success": true,
+    "seconds": 2.699
+  },
+  "caller_failure_preserved": {
+    "first_invocation": "hermes --run-module runpy <absolute qualification .py>",
+    "exit_code": 1,
+    "cause": "The standard-library runpy CLI expects a module name, not a script filename; no native API call executed.",
+    "complete_original_error": "custody archive: stderr.txt",
+    "correction": "Retained the native launcher-returned bootstrap and used runpy.run_path; no vendor or launcher change.",
+    "native_API_terminal_exit_code": 0
+  },
+  "current_original_GUI_boundary": {
+    "native_Cua_binary": "/opt/homebrew/bin/cua-driver",
+    "version": "0.38.0",
+    "pid": 89076,
+    "process_start_local": "2026-11-03T21:01:16+08:00",
+    "window_id": 26239,
+    "window_on_current_space": false,
+    "window_is_on_screen": false,
+    "original_read": "get_window_state(pid=89076,window_id=26239,query=Skills,include_screenshot=false)",
+    "returned_degraded_reason": "ax_window_unresolved: exact CGWindowID not reachable through this PID AXWindows",
+    "native_background_routes_refused": [
+      "accessibility",
+      "window_pointer",
+      "pid_keyboard"
+    ],
+    "original_outputs_custody": "This original Codex conversation native tool outputs, not a synthesized image or a repeated action",
+    "no_input_or_foreground_or_App_launch_issued": true,
+    "named_Cua_session_ended": true,
+    "shared_daemon_preserved": true,
+    "unproved": "Original running Hermes App/session Skill catalog, body reading and transaction remain unaccepted; this refusal is not evidence of a vendor defect."
+  },
+  "central_Office_choice": {
+    "same_ID": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+    "name": "microsoft-office",
+    "physical_storage_key": "docx",
+    "deployments": [],
+    "preset_memberships": [],
+    "two_old_package_retirements_reused_not_repeated": [
+      "powerpoint",
+      "xlsx"
+    ],
+    "original_retirement_and_recovery": "Hermes-official-source-maintenance-20261103.json#/native_20261103_Office2_same_ID_and_two_authorized_retirements",
+    "no_Manager_mutation_issued": true
+  },
+  "custody": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/Office2-Hermes-native-read-20261104.tar.gz",
+    "sha256": "16f640c2db53fcfd6b1fd677c77e342def743be417acc1e3d33c38e1bbb06e7d",
+    "bytes": 81723,
+    "mode": "0600",
+    "complete_public_files": 40,
+    "directories": 1,
+    "full_member_bytes_modes_UID_GID_verified": true,
+    "private_configuration_account_session_credential_and_generated_native_stores_included": false,
+    "consumer": "Remaining original Office/native consumer and recovery acceptance",
+    "release_condition": "Preserve full public native outputs and initial failure until those acceptance consumers release them; do not delete based on age.",
+    "review_date": "2026-11-05"
+  },
+  "housekeeping": {
+    "plan": "/Users/yheng/projects/personal-agent-skills/build/evidence/Office2-Hermes-native-read-20261104-cleanup-plan.json",
+    "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/Office2-Hermes-native-read-20261104",
+    "public_files": 40,
+    "directories": 1,
+    "method": "No-follow exact metadata-and-content CAS unlink, then exact directory removal after preserved archive verification",
+    "acceptance_required": "Exact stage absent; custody archive, Office source packages and user deliverables preserved",
+    "observed_at_utc": "2026-11-03T18:20:16Z",
+    "exact_files_removed": 40,
+    "exact_directories_removed": 1,
+    "exact_stage_absent": true,
+    "archive_preserved": true,
+    "plan_sha256": "a9a5c7f425792cd3484e68ea18bdce6da17215a034be3e2caf4b0d47be49590b",
+    "consumer": "This published receipt exact cleanup acceptance",
+    "release_condition": "Keep complete metadata/content-CAS plan and result until the remaining original Office/native-consumer recovery duty releases it."
+  },
+  "unproved": [
+    "Original running Hermes App/session complete reads/use/trigger/withdrawal/refusal/restoration/recovery",
+    "Central Office deployment or discovery through its docx storage key on Hermes",
+    "Natural selection and task advantage",
+    "Original selected five-consumer complete transactions and crash recovery",
+    "All eight inherited Skills/MCP/MEMORY/adopter/supply/local-and-remote closeout outcomes"
+  ],
+  "whole_goal_complete": false,
+  "operational_Markdown": {
+    "native_fmt_exit_code": 0,
+    "native_check_exit_code": 0,
+    "publisher_sources_not_formatted": true,
+    "20_regressions_reused_from_unchanged_inputs_at_commit": "8e7d6e410013d062b44a62a4f507d3e8bed6b524"
+  },
+  "independent_complete_readback": {
+    "official_source_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "official_source_subpath": "skills/productivity/microsoft-office",
+    "all30_original_Git_blobs_equal_complete_saved_native_bodies": true,
+    "complete_bytes": 250049,
+    "two_actual_source_package_bytes_modes_UID_GID_preserved": true,
+    "six_other_actions_and_all_other_JSON_fields_unchanged": true,
+    "original_custody_and_exact_stage_absence_verified": true,
+    "new_model_or_Git_history_changes": false
+  }
+}
