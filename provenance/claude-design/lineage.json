@@ -78,5 +78,35 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_20261103_complete_official0226_ten_package_maintenance": {
+    "observed_at_utc": "2026-11-03T11:42:16.269884+00:00",
+    "publisher_repository": "NousResearch/hermes-agent",
+    "publisher_stable": "v0.22.6",
+    "publisher_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "publisher_subpath": "skills/creative/claude-design",
+    "manager_id": "1d67dc76-7d26-4c7a-b366-ef283eaf507c",
+    "selected_consumers": [],
+    "complete_publisher_file_count": 1,
+    "full_distribution_file_count": 2,
+    "unchanged_complete_notices": [
+      "LICENSE"
+    ],
+    "native_source_before": {
+      "type": "git",
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/creative/claude-design",
+      "branch": "v0.22.2"
+    },
+    "source_before_commit": "77e0143147b754094eaff97019aabb3f2f5b8190",
+    "necessity": "Native content-different source replacement is destructive and the direct official subtree does not ship these required ancestor/attributed notices. Reuse this existing complete distribution owner; retain unmodified publisher bytes, exact notices and source lineage, not a wrapper or vendor patch. Retire the maintained distribution when a full native official-source upgrade preserves the complete notices without force or user-file removal.",
+    "state": "Complete official candidate signed publication and same-ID live update/no-force Git binding pending; identical original local baseline retained ID and full old bytes/modes.",
+    "fixture": "Complete57 original/new files, notices, original Git fields after snapshot restore and native reindex, removal/refusal/new restoration passed in one unserved representative. Native original-Git force-check gave no complete output and is not acceptance.",
+    "unproved": [
+      "actual Skill invocation or triggering",
+      "running consumer transactions",
+      "live old Git-source rollback and private-state/crash recovery"
+    ],
+    "receipt": "../skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_remaining_complete_updates"
   }
 }
