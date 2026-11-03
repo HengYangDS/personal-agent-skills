@@ -50,6 +50,15 @@ passing siblings; GREEN shows 32 passing cases. Actual original managed stdio ma
 state files plus Git state remain equal. Signed `14b3f5b` declares the existing AnyIO dependency
 and removes ineffective deptry metadata; no runtime installation or lock migration ran.
 
+[DI Effect complete native whole-source failure](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_complete_failed_whole_source_coverage_and_bounded_next_action)
+confirms all 9,443 cases passed without failures, errors or skips, while the original command exited 1
+at 78.61% combined coverage against the unchanged 95% gate. The saved source covers 146,797 of
+186,732 statement/branch units; an unchanged denominator needs 30,599 more covered units.
+Tooling accounts for 29,873 missing units and CLI for 7,047. These are diagnostics, not proof of
+redundancy or deletion authority. The existing writer must close declared duplicate responsibilities
+and test retained behavior before another full run; no source/test input was changed or rerun by Root.
+Complete originals and the dirty-source binding stay with the existing native evidence owner.
+
 [TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
 and its complete archived original agree. The accepted two-dependency cutover is explicitly
 invocation-enforced; the 14-day policy is Hermes-project-effective, not workstation-global.
@@ -76,9 +85,11 @@ evidence footprint, not Git history or capability debt.
 
 ### Unproved scope and next actions
 
-- **Action 4; original source/proof/CI writer:** continue tasks 2.1/2.2/2.3: full seven-lane
-  paradigm/custody closure, unchanged 95% whole-source coverage, hosted candidate/landing,
-  protected-ref readback, archive and recovery. Current whole-source coverage and hosted acceptance remain unqualified.
+- **Action 4; original source/proof/CI writer:** finish declared duplicate-responsibility
+  migration/retirement and tests of retained behavior before another full run. The original
+  9,443-pass run still fails the unchanged whole-source 95% gate at 78.61%; small fixes or
+  unchanged reruns cannot close the measured gap. Preserve full seven-lane paradigm/custody,
+  hosted candidate/landing, protected-ref readback, archive and recovery through tasks 2.1/2.2/2.3.
   The SDK ignores unknown extra arguments; strict argument refusal is not certified.
 - **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
   Library.base source-version withdrawal/refusal/restoration using the retained complete results.
@@ -107,6 +118,11 @@ the original read-only caller failure is retained, not recast as a package defec
 The strategy qualifies actual native errors rather than transport success. Root's literal-quote
 AST comparison and archive-suffix reader mistakes were corrected without changing sources or gates.
 No tests/calls are replayed, no foreign staging is changed, and no controller or ledger is added.
+
+The complete predecessor checkpoint and action 4 remain at signed 2be054c8fce0488ac1a29b11b689159e00b6ce75;
+the linked native whole-source receipt binds their full range/pointer and digests. The other
+seven actions and all earlier accepted/failed evidence remain unchanged. No completed gate is
+inferred from passing cases, source formatting, a handoff or the original process finishing.
 
 ## Facts
 
