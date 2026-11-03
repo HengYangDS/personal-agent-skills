@@ -115,6 +115,14 @@ reconstructible; 16 are JSON and nine are native text outputs. Current supplier/
 failed evidence, recovery and all eight goal obligations are unchanged. This reduces the working
 evidence footprint, not Git history or capability debt.
 
+[Data-cleaner frozen-original custody](data-cleaner/native-source-correction-20261009.json#forward_compaction_20261103)
+replaces 97 embedded historical public bodies and the old complete cleanup plan with the same
+fixed Git/blob/JSON-pointer contract. All 2,857,283 decoded original bytes and 157 declared
+manifest rows match; the complete predecessor blob was independently read from GitHub before
+replacement. Official main is unchanged and PR 6 remains open/unmerged, so its qualified
+generic correction and carrier are preserved. This changes evidence footprint only: no Skill,
+ID, choice, source version, actual consumer or A3/B acceptance changes.
+
 ### Unproved scope and next actions
 
 - **Action 4; original source/proof/CI writer:** qualify remaining native paradigm and required
@@ -138,6 +146,12 @@ evidence footprint, not Git history or capability debt.
   exact local/remote closeout duties remain. Laya/Inspect acceptance is not model/ANE/RSI proof.
 
 ### Complete predecessor and retrospective
+
+The complete pre-compaction checkpoint and action 7 remain at signed
+`a559cb74d0557814959d184c5989b2b24edd5689`; the package receipt binds exact pointers, bytes
+and digests. Other seven actions, historical facts, all original failures and recovery remain.
+Frozen original payloads are read through the immutable references when their consumer needs
+them; current progress must not repeatedly load those bulk captures into the conversation.
 
 The complete previous checkpoint and actions 4/6 remain at signed `c3172403b0f1838ceb17f211eceecc620c65e0f2`.
 Both linked records bind exact pointers, checkpoint range, digests and all changed-file preimages.
