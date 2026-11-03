@@ -1,4 +1,188 @@
 {
+  "native_20261103_Root_original_selected_definition_snapshot_mismatch_and_native_writer_handoff": {
+    "observed_at_utc": "2026-11-03T08:25:35.947238+00:00",
+    "scope": "Exact original Root selected-client definition versus current disk/image and complete public native results; no warm061, graph freshness, lifecycle recovery or runtime cutover acceptance.",
+    "actual_consumer": "Codex Desktop Root thread 019f746f-26be-7f11-965a-4f75e4a8e257",
+    "predecessor": {
+      "commit": "ebb033113112c36ec3be4c74fe343abe368c618e",
+      "path": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+      "sha256": "4fd590767d5843a1f32612ec9a30431506dd6de81e8bca60c07d767021b8c5cd"
+    },
+    "complete_predecessor_action": {
+      "commit": "ebb033113112c36ec3be4c74fe343abe368c618e",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/3",
+      "rawUTF8_sha256": "8db6b4fed2c3a77269d55b89371414e1d2fb32e34c057ea9ad49582af497f2a0"
+    },
+    "complete_predecessor_checkpoint": {
+      "commit": "ebb033113112c36ec3be4c74fe343abe368c618e",
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "section": "Current checkpoint",
+      "file_sha256": "6333e71d7591d21d5e075660de5b570fe9e9f9454e535a040d018850f8ce71ed"
+    },
+    "original_MCP": {
+      "complete_text_and_structured_values_equal": [
+        true,
+        true
+      ],
+      "context": {
+        "target": "hermes_cli/main.py",
+        "state": "stale",
+        "provenance_coverage": 0.0271,
+        "native_provenance_floor": 0.3,
+        "provenance_withheld": true
+      },
+      "overview": {
+        "contract_version": 4,
+        "indexed_commit": "01f2a05a4edd",
+        "live_head": "01f2a05a4edd",
+        "index_behind": false,
+        "index_scope_status": "partial",
+        "fingerprint": "92dfdd9241b8",
+        "file_pages": {
+          "eligible": 5763,
+          "generated": 5708,
+          "omitted": 55
+        },
+        "omission_ref": "repowise#be13ac1e36c3",
+        "state_truncated": true
+      },
+      "limits": "Contract version4 is not a package version. Matching commit and page counts do not establish complete current documentation, all85 refresh, source/prose/CJK fidelity, vector/history or recovery."
+    },
+    "native_selected_configuration": {
+      "native_name": "repowise-hermes-readonly",
+      "tool_namespace": "repowise_hermes_readonly",
+      "Codex_command": "/usr/bin/env",
+      "Codex_args": [
+        "-i",
+        "HOME=/Users/yheng",
+        "PATH=/opt/homebrew/bin:/usr/bin:/bin",
+        "/opt/homebrew/bin/mcporter",
+        "--config",
+        "/Users/yheng/.mcporter/mcporter.json",
+        "serve",
+        "--servers",
+        "repowise-hermes-readonly",
+        "--stdio"
+      ],
+      "MCPorter_source": {
+        "kind": "local",
+        "path": "/Users/yheng/.mcporter/mcporter.json"
+      },
+      "configured_image": "sha256:840cb3429d20a8be3ecb62bb9ae45d83a16ae75a58c920150a56b96da1008f1e",
+      "disk_definition_already_points_to_qualified061": true,
+      "allowed_tools": [
+        "get_context",
+        "get_health",
+        "get_dependency_path",
+        "get_overview"
+      ]
+    },
+    "actual_original_runtime": {
+      "daemon_pid": 37083,
+      "daemon_generation": "116ee95f-c17f-48d5-bd53-651164532f1b",
+      "protocol": 3,
+      "Docker_child_PID": 38113,
+      "Docker_child_PPID": 37083,
+      "server_label": "mcporter.server=repowise-hermes-readonly",
+      "container_ID": "b6bef22966e069c9debd5fae6f77a3bf16260f4e74dde221b12f1e2437c67d59",
+      "started_at": "2026-11-03T08:11:26.929042585Z",
+      "running": true,
+      "argv_and_container_image": "sha256:33b2d74ea7506616bb92ae6a25975acfe916c10f27147c963d60475f71c0014f",
+      "distribution_version": "0.60.0",
+      "Python": "3.12.15",
+      "version_read_imported_product": false,
+      "network": "none",
+      "CapDrop": [
+        "ALL"
+      ],
+      "no_new_privileges": true,
+      "source_and_wiki_mounts_readonly": true,
+      "native_omissions_writable": true,
+      "individual_daemon_UUID_to_alias_independently_mapped": false
+    },
+    "native_installed_source_contract": {
+      "cli/serve-command.js": {
+        "path": "/opt/homebrew/Cellar/mcporter/0.16.1/libexec/lib/node_modules/mcporter/dist/cli/serve-command.js",
+        "bytes": 6417,
+        "sha256": "b859e9aa2d157073dc14b4fceb1f2c1afcc3b4269d195c8133138c1e5e444486",
+        "read_lines": [
+          7,
+          75
+        ],
+        "unchanged_by_Root": true
+      },
+      "daemon/runtime-wrapper.js": {
+        "path": "/opt/homebrew/Cellar/mcporter/0.16.1/libexec/lib/node_modules/mcporter/dist/daemon/runtime-wrapper.js",
+        "bytes": 5572,
+        "sha256": "b101d2db154666ee4f23a01600692d0a0e7dd9aac1570b8a48a337eaea394f24",
+        "read_lines": [
+          13,
+          44
+        ],
+        "unchanged_by_Root": true
+      },
+      "daemon/client.js": {
+        "path": "/opt/homebrew/Cellar/mcporter/0.16.1/libexec/lib/node_modules/mcporter/dist/daemon/client.js",
+        "bytes": 11466,
+        "sha256": "f031a5642d8181b3160efedc8a05e8661af0ad0b5eacd4fc45bf9628ab8315d4",
+        "read_lines": [
+          69,
+          81,
+          117,
+          180
+        ],
+        "unchanged_by_Root": true
+      }
+    },
+    "cause_boundary": "The executing daemon child and newly started labelled container retain060 argv despite the same named disk definition selecting061. Installed serve creates its runtime/definitions once; KeepAliveRuntime supplies those definitions to DaemonClient; epoch registration and renew_view retain that snapshot. Container age/idle expiry is not the required configuration refresh. Exact original App/client selective refresh remains unqualified; this is not a demonstrated upstream defect or permission to patch vendor code.",
+    "authorized_handoff": {
+      "owner_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "delivered": true,
+      "human_authorized_Hermes0226_native_runtime_update": true,
+      "Root_did_not_take_over_runtime_Gateway_or_RepoWise_writer": true,
+      "material_requests": [
+        "Qualify Hermes effective PM/plugins and original native stable runtime/Gateway/recovery transition.",
+        "Qualify supported original selected-client definition refresh/reconnect; disk image is already061. Return exact current instance and preserved policies/recovery for original Root reader acceptance."
+      ],
+      "handoff_delivery_is_not_runtime_acceptance": true
+    },
+    "complete_public_original": {
+      "path": "provenance/skill-stack-doctor/root-repowise-selected-definition-20261103.json.gz",
+      "bytes": 11360,
+      "sha256": "f6b6fdd00d50697e78c47bf97257d06f6270e2b0f7c82b03a7a277d8d988a3ef",
+      "decoded_bytes": 55274,
+      "decoded_sha256": "4c6a865e0fc4db1beae7bf960b5ef8e09e6ddf8e8bae76fc8530d21e39fd241b",
+      "mode": "0644",
+      "includes": "Both complete original Root MCP responses including native text/structured values; complete selected native Codex/MCPorter configuration, daemon metadata, Docker-child argv, container non-secret metadata, exact native metadata version output and caller failures.",
+      "gitleaks": {
+        "original_native_scanner": "gitleaks dir --redact --no-banner",
+        "exit": 0,
+        "scanned_bytes": 55274,
+        "matches": 0
+      }
+    },
+    "preserved": "No Skill/package/ID/selection, source/index/private DB/omission store, vendor source, model/credential/history/user session, daemon or container lifecycle mutation by Root. Original read can start the existing on-demand container; active state is not disposable.",
+    "housekeeping": {
+      "exact_stage": "build/evidence/root-repowise-selected-definition-20261103",
+      "controlled_files": [
+        "public-original.json"
+      ],
+      "cleanup_after_signed_complete_remote_custody": true,
+      "active_and_foreign_state_not_cleanup_targets": true,
+      "consumer": "Original Root selected-client refresh/current85/source/prose/history/vector and lifecycle recovery acceptance",
+      "release_condition": "Retain this full original mismatch/failure evidence until that existing consumer releases it; central061 or a signed receipt alone is not release.",
+      "review_date": "2026-11-04"
+    },
+    "not_accepted": [
+      "Warm0.60.1 through the original Root App tool.",
+      "Original connected withdrawal/refusal/restoration and crash/source/history/vector recovery.",
+      "Complete exact85 current pages and CJK/source/document/graph fidelity.",
+      "Inherited MCP/MEMORY/GUI/consent/provider/default-query/context-mode and all eight goal outcomes."
+    ],
+    "next_action": "Original client/Hermes writer qualifies supported original selected-client definition refresh, not repeated install/index/idle waiting. Root then qualifies same original tool/current061 and inherited complete85/source/prose/CJK/history/vector/withdraw-refuse-restore; do not substitute a fresh CLI or restart protected/shared state.",
+    "whole_goal_complete": false
+  },
   "native_20261102_Root_empty_Git_input_refusal_original_custody_and_official_question": {
     "scope": "Independent complete public original/output/custody and official comment qualification; canonical private-state preservation remains original-writer-qualified, not a Root private-store read or health repair.",
     "predecessor": "49e181afce5d4aa23599ecb3041b12eefba51fe8:provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#/native_20261102_Root_full_Git_boundary_and_exact_archive_mode_recovery",

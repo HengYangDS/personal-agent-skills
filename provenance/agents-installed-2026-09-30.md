@@ -12,6 +12,17 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Original RepoWise selected-definition mismatch](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_selected_definition_snapshot_mismatch_and_native_writer_handoff)
+identifies the real next operation. Current native disk configuration already selects the qualified
+0.60.1 image, but the original daemon child and newly started labelled container still execute
+0.60.0 / Python 3.12.15. Installed native serve/epoch code retains its startup definition; container
+idle expiry is not configuration refresh. Both complete original MCP responses agree with their
+structured values, but context is stale/partial and provenance is withheld. The authorized Hermes
+writer owns supported original-client definition refresh and native runtime qualification; Root
+will accept through the same original tool. No install, index, vendor, model, credential, session
+or lifecycle change ran here. Warm 0.60.1, complete 85-page/CJK/source/history/vector and recovery
+remain open; the complete new originals and predecessor action stay preserved.
+
 [Diagram Design official parser update](diagram-design/native-primary-refresh-20261103.json)
 accepts the complete official default-branch package at `3eb03b8d` (plugin 2.6.139, not a
 standalone release tag). Three original parsers fix table rows, typed Excalidraw labels and long
@@ -125,6 +136,10 @@ ID, choice, source version, actual consumer or A3/B acceptance changes.
 
 ### Unproved scope and next actions
 
+- **Action 3; original client/Hermes writer:** qualify supported refresh of the selected native
+  definition snapshot, then Root qualifies current 0.60.1 through its original App tool and inherited
+  complete 85-page/source/prose/CJK/history/vector/recovery. Disk image is already correct; do not
+  repeat installation, indexing or unchanged idle waits, or substitute a new CLI/consumer.
 - **Action 4; original source/proof/CI writer:** qualify remaining native paradigm and required
   malformed-byte/config consumers through tasks 2.1/2.2, then run the unchanged whole-source 95%
   gate on changed qualified inputs. Do not repeat the accepted 18-path/250-case selection without
