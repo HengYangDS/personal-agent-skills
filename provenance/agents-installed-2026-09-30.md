@@ -78,16 +78,23 @@ and the original writer's dirty carrier state remain intact. Whole-source 95%, a
 admission, candidate, hosted CI and retirement remain open. Ten complete public originals retain
 failed and successful reports; unchanged accepted source/module gates are not replayed.
 
-[Original RepoWise selected-definition mismatch](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_selected_definition_snapshot_mismatch_and_native_writer_handoff)
-identifies the real next operation. Current native disk configuration already selects the qualified
-0.60.1 image, but the original daemon child and newly started labelled container still execute
-0.60.0 / Python 3.12.15. Installed native serve/epoch code retains its startup definition; container
-idle expiry is not configuration refresh. Both complete original MCP responses agree with their
-structured values, but context is stale/partial and provenance is withheld. The authorized Hermes
-writer owns supported original-client definition refresh and native runtime qualification; Root
-will accept through the same original tool. No install, index, vendor, model, credential, session
-or lifecycle change ran here. Warm 0.60.1, complete 85-page/CJK/source/history/vector and recovery
-remain open; the complete new originals and predecessor action stay preserved.
+[Original RepoWise changed-source complete reader](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_source_refresh_and_complete_consumer_read_acceptance)
+accepts two completed original exposed calls: the 7,650-character module document and
+11,762-character repository essay match their complete structured values. The actual mounted
+source is the clean `/Users/yheng/.hermes/hermes-agent` at `913589be`; the unrelated projects
+checkout is not this index's authority. Both repository HEADs and fingerprint `50142d450246`
+now correspond, and all 15 emitted declaration names/lines match current source. No repository
+stale warning remains, but the module explicitly stays stale: confidence 1, provenance coverage
+0.027 below the 0.3 floor and provenance withheld. Native partial/mixed/omission limits remain.
+
+The 0.60.0 and 0.60.1 labelled containers coexist; a matching label or source HEAD does not
+correlate the original Root call to the new runtime. The authorized Hermes writer owns supported
+original-client refresh and reported 109 tombstone/vector historical restoration. Root has not
+accepted private state, all 85 pages, current prose/CJK/history/vector or withdrawal/recovery.
+Both complete original tool envelopes retain durable custody; unchanged calls and accepted
+source gates are not replayed. All inherited duties remain in the complete
+[predecessor action](https://github.com/HengYangDS/personal-agent-skills/blob/855fb99584db2bdba9f7648a234cb81cc823733f/provenance/agents-installed-2026-09-30.json)
+and [predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/855fb99584db2bdba9f7648a234cb81cc823733f/provenance/agents-installed-2026-09-30.md#current-checkpoint).
 
 [Diagram Design official parser update](diagram-design/native-primary-refresh-20261103.json)
 accepts the complete official default-branch package at `3eb03b8d` (plugin 2.6.139, not a
