@@ -12,40 +12,43 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Official Hindsight coding-agents 0.8.5](hindsight-coding-agent/native-085-runtime-supply-20261104.json)
-is installed through its existing npm owner and copied through the original native runtime updater.
-All 67 installed files, native modes, 65 staged files and 39 unchanged command links are verified.
-The isolated original npm/runtime update, predecessor return and restoration are qualified.
+[Root's original RepoWise complete-document call](agents-installed-2026-09-30.json#/native_20261104_Root_CJK_full_doc_complete_source_annotation_use)
+returns the entire 687-byte CJK generated body, a separate 2,146-byte source annotation and
+12 symbols. Six algorithm claims were checked against the complete 9,634-byte original C file;
+its stated note revision and current installed source have identical bytes.
 
-The native staging rehearsal exposed a concrete false-success result: the derived Skill-directory
-symlink rejected the original directory copy after dist replacement. Restoring that one derived
-path to the original full-directory shape makes the native update succeed. No vendor code,
-controller, config, credential, model, service or protected user session changed.
+The existing allowed MCP `full_doc` path now qualifies useful algorithm reading without adding
+an unexposed get_symbol tool, another service or a vendor patch. The annotation is agent-authored,
+not publisher content or generated-prose repair. Root sent only the exact incremental acceptance
+to the already authorized original RepoWise writer; source/config/index/models were not changed.
 
-The complete 83,037-byte Skill did not change. The same Manager ID/source, all 270 rows and
-591 choices remain byte-equal in the native catalog. Unchanged consumer assays were not repeated.
-Office 2.0 still uses the original docx ID; powerpoint/xlsx rows and central paths are absent,
-and their complete native recovery archive is verified. Their accepted transition was not replayed.
-The previously delivered searchable HTML/59-page PDF remains the unchanged local reference.
+The previous native Hindsight 0.8.5 installation and staging-layout correction remain accepted;
+the unchanged full Skill, all 270 Manager rows and 591 choices were not replayed. Office still
+uses the original docx ID and its two authorized predecessors remain retired. The existing
+searchable HTML and 59-page PDF remain local, unchanged reference deliverables.
 
 ### Unproved scope and next actions
 
-Already-running clients loading 0.8.5 and actual changed toast/survey behavior are not accepted.
-The empty Syft component lists do not clear bundled vulnerabilities; the 539-entry upstream lock
-changed only its root version. All natural-trigger, five-consumer, warm-session lifecycle,
-complete recovery, MCP/85-page/consent/history, adopter and six MEMORY Repair2 obligations remain.
-Humanizer account upload stays deferred. Finish the next legitimate native consumer action,
-not another unchanged source/read/status replay.
+The automatic CJK body still repeats two struct names and does not explain the algorithm.
+Native freshness is stale and index scope partial. The original writer continues actual generation
+inputs, public API selection, weights/configuration and supported alternatives; the focused default
+selector result is not proof of a whole-pipeline or vendor defect.
+
+All useful/natural-trigger, five-consumer, warm-session withdrawal/refusal/restoration, actual
+source-version and complete recovery, MCP/85-page/consent/history, adopter and six MEMORY Repair2
+obligations remain. Running clients loading Hindsight 0.8.5 are still unproved. Humanizer account
+upload stays deferred. Do not repeat the now accepted full source-annotation read.
 
 ### Retrospective and custody
 
-This batch advances a newly published stable patch and removes an observed local staging obstacle.
-Complete originals and native rollback/failure evidence remain in the named restrictive archive;
-only exact archive-qualified disposable stage/cache/rehearsal objects are cleanup inputs.
-All seven other actions and historical values are preserved. The complete predecessor checkpoint
-and action6 remain at signed aae4b7aba74a16d4a7b8cd04d92a619d60ce40ef with exact digests in the receipt.
-Finish signed affected-source readback and exact cleanup before another batch. Review2026-11-05;
-no scheduler or foreground operation.
+This batch moves from update metadata to actual existing-consumer use and removes an unnecessary
+missing-tool dependency for that specific reading task. Complete native public output is retained
+once in the compact source receipt; immutable Git retains the original C bytes. No scratch
+namespace, private store, foreground operation, model request, vendor modification or controller
+was introduced. All seven other actions and historical values are preserved at signed
+cfa14ecce8ec7be4e81579414c36520570d01e30 with exact predecessor pointers and digests in the inventory.
+Finish signed affected-source publication/readback before the next batch. Review2026-11-05;
+no scheduler.
 
 ## Facts
 
