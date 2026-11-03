@@ -1,0 +1,183 @@
+{
+  "observed_at_utc": "2026-11-03T18:41:20.924270+00:00",
+  "owner": "Root independent original Codex native-helper qualification; existing Multica task/runtime and consumer writers retain their scope",
+  "predecessor": {
+    "signed_commit": "79fdb52d96a3c4cc41a9c6b0afb8e84eb9cefa1d",
+    "progress_json": "provenance/agents-installed-2026-09-30.json",
+    "complete_action": {
+      "pointer": "/next_actions/1",
+      "raw_UTF8_sha256": "c7a293f32e3a9c8acdb9567fe75ee8d564bc6c17485375c0a368705cf40f5989"
+    },
+    "progress_markdown": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_line_range": [
+      8,
+      67
+    ],
+    "checkpoint_raw_UTF8_sha256": "928e18c5c91d287f66594d6c67f75198d4bc52b2a83e1c8f10141d73f7cf8253",
+    "complete_history_and_all_eight_outcomes_preserved": true
+  },
+  "native_helper": {
+    "launcher": "/opt/homebrew/bin/codex",
+    "version": "0.166.0",
+    "installation_owner": "Original Homebrew codex cask",
+    "helper": "/opt/homebrew/Caskroom/codex/0.166.0/bin/codex-code-mode-host",
+    "sha256": "fd37051bfdce0b65cf22a7077e265720a7bd6709d5e400dcbc26197f3041400a",
+    "native_strict_signature_verified": true,
+    "signer": "OpenAI OpCo, LLC",
+    "TeamIdentifier": "2DC432GLL2",
+    "feature_scope": {
+      "code_mode_host": "stable true",
+      "code_mode": "under development false"
+    },
+    "execution": "Original helper --listen stdio; native length-prefixed JSON protocol; no-model in-memory session with enabled_tools=[]",
+    "complete_protocol_sources": [
+      {
+        "capture": "official-codex-code-mode-source-api.json",
+        "path": "codex-rs/app-server/src/code_mode_host.rs",
+        "blob": "97b250a59a8037aa808599011ee24eb27fb22d9f",
+        "bytes": 2604,
+        "ref": "rust-v0.166.0"
+      },
+      {
+        "capture": "official-codex-host-tests-api.json",
+        "path": "codex-rs/code-mode-host/src/host_tests.rs",
+        "blob": "368a7ee6cb2702f33fbfc745d6609ac194bbb739",
+        "bytes": 21680,
+        "ref": "rust-v0.166.0"
+      },
+      {
+        "capture": "official-codex-host-codec-api.json",
+        "path": "codex-rs/code-mode-protocol/src/host/codec.rs",
+        "blob": "10d13debe87c1e56de5946e2e7ea2eb3f58ea50d",
+        "bytes": 5307,
+        "ref": "rust-v0.166.0"
+      },
+      {
+        "capture": "official-codex-host-message-api.json",
+        "path": "codex-rs/code-mode-protocol/src/host/message.rs",
+        "blob": "e6a4d8d28e32677b9013c564555858cfe8daf71a",
+        "bytes": 8548,
+        "ref": "rust-v0.166.0"
+      },
+      {
+        "capture": "official-codex-host-wire-tests-api.json",
+        "path": "codex-rs/code-mode-protocol/src/host/host_tests.rs",
+        "blob": "47ae5907d1180dbb61439555e2e99b62f5bf7507",
+        "bytes": 27511,
+        "ref": "rust-v0.166.0"
+      },
+      {
+        "capture": "official-Multica080-runtime-mcp-api.json",
+        "path": "server/internal/daemon/runtime_mcp.go",
+        "blob": "04d3ca05e45ebbadbeea712bc5b96f70a334a28b",
+        "bytes": 21021,
+        "ref": "9b1ab4f9e"
+      }
+    ],
+    "full_native_transcript": "custody: native-host-result.json#/native_transcript",
+    "exact_result": {
+      "path": "execute/initialResponse.result.value.Result",
+      "content_items": [
+        {
+          "type": "input_text",
+          "text": "{\"marker\":\"native-code-mode-20261104\",\"sum\":1121,\"tools\":0}"
+        }
+      ],
+      "error_text": null,
+      "code_mode_host_duration_ns": 6818584
+    },
+    "hello_open_execute_cell_close_shutdown_and_refusals_accepted": true,
+    "post_shutdown_execute_refused": "unknown code-mode session skills-native-code-mode-20261104",
+    "same_session_ID_reopen_refused": "code-mode session ID `skills-native-code-mode-20261104` was reused",
+    "owned_pid": 88697,
+    "exit_code": 0,
+    "terminal": true,
+    "seconds": 0.072,
+    "both_owned_helper_PIDs_absent_at_independent_closeout": true,
+    "unchanged_native_binary": true
+  },
+  "caller_failure": {
+    "complete_originals": "custody: native_host_qualification.first-caller.py, first-caller-native-host-result.json, first-caller-native-host-stderr.txt",
+    "owned_pid": 87775,
+    "terminal_exit_code": 1,
+    "cause": "Caller used camelCase inside the strict snake_case Execute payload; native hello/open succeeded before decoding failed. This is not an upstream defect.",
+    "correction": "Only toolCallId/enabledTools/yieldTimeMs/maxOutputTokens changed to the four exact native snake_case field names after the pinned official wire example was read. No vendor change.",
+    "independently_equal_except_four_names": true,
+    "passing_caller_complete": "custody: native_host_qualification.py"
+  },
+  "Multica_MCP_merge_source_boundary": {
+    "original_version": "Homebrew multica-ai/tap/multica 0.8.0",
+    "source_ref": "9b1ab4f9e",
+    "official_repo": "https://github.com/multica-ai/multica",
+    "official_path": "server/internal/daemon/runtime_mcp.go",
+    "full_Git_blob": "04d3ca05e45ebbadbeea712bc5b96f70a334a28b",
+    "source_semantics": "Runtime defaults are the base; same-name agent entries override. nil/null and a present empty mcpServers map retain/merge defaults, not withdrawal.",
+    "acceptance": "Complete current official static source only; actual original Multica task/MCP-merge effects remain unproved.",
+    "historical_two_task_budget_and_closed_LOCA26_not_replayed": true
+  },
+  "official_remote_host_documentation": {
+    "url": "https://learn.chatgpt.com/docs/app-server#connect-a-remote-code-mode-host",
+    "observed_contract": "Current HTTP/2 gRPC HTTP/HTTPS endpoint documentation agrees with the immutable parser; old ws/wss mismatch is historical.",
+    "scope": "Documentation/parser evidence, not an executed remote connection"
+  },
+  "custody": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/Codex166-native-helper-and-MCP-merge-20261104.tar.gz",
+    "sha256": "d972034a5560e768cbc1be0ccae85fe07084be619e56db40b034713a6c968ba9",
+    "bytes": 51200,
+    "mode": "0600",
+    "complete_public_files": 15,
+    "directories": 1,
+    "complete_file_bytes_modes_UID_GID_and_second_mtime_verified": true,
+    "initial_failure_and_full_native_transcript_preserved": true,
+    "consumer": "Remaining action1 original Multica Code Mode and MCP-merge task acceptance",
+    "release_condition": "Keep complete initial failure, native output, caller and source originals until this exact acceptance consumer releases them; no age-based deletion.",
+    "review_date": "2026-11-05",
+    "private_stores_or_credentials_included": false
+  },
+  "housekeeping": {
+    "plan": "/Users/yheng/projects/personal-agent-skills/build/evidence/Codex166-native-helper-and-MCP-merge-20261104-cleanup-plan.json",
+    "plan_sha256": "1356b83647aae3bde92f02d0a55cd68702b16f9a906dba541781a3a3c3ae3d30",
+    "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/Codex166-native-helper-and-MCP-merge-20261104",
+    "observed_at_utc": "2026-11-03T18:40:02.848959+00:00",
+    "exact_files_removed": 15,
+    "exact_directories_removed": 1,
+    "exact_stage_absent": true,
+    "archive_preserved": true,
+    "method": "Exact no-follow metadata-and-content CAS unlink followed by empty exact directory removal; complete native tar archive verified before removal",
+    "current_consumer": "Remaining action1 original Multica Code Mode and MCP-merge task acceptance",
+    "release_condition": "Keep complete initial failure, native output, caller and source originals until this exact acceptance consumer releases them; no age-based deletion."
+  },
+  "preserved": {
+    "seven_other_next_actions_and_all_other_JSON_fields": true,
+    "Office_read_render_ID_and_two_retirement_acceptance": "Reused at signed predecessor; not replayed or changed",
+    "sources_software_models_credentials_permissions_Agents_and_user_sessions": "No installation/configuration/selection/restart/input operation issued",
+    "no_new_controller_manager_task_model_or_stable_feature_override": true
+  },
+  "unproved": [
+    "Original Multica Codex Code Mode model/task/token/MCP-merge effects and source-only invocation policy",
+    "Natural selection and useful Skill advantage",
+    "Original running-App/session tool loop, full read/withdraw/refusal/restore and crash recovery",
+    "All eight inherited source/task/consumer/MCP85Page/ETHOSOpenSpec/MEMORYRepair2/stable-supply/local-and-remote closeout outcomes"
+  ],
+  "whole_goal_complete": false,
+  "operational_Markdown": {
+    "20_unchanged_regressions_reused_from_signed_commit": "8e7d6e410013d062b44a62a4f507d3e8bed6b524",
+    "publisher_sources_not_formatted": true,
+    "native_fmt_exit_code": 0,
+    "native_check_exit_code": 0,
+    "five_explicit_operational_inputs_unchanged_by_formatter": true
+  },
+  "independent_complete_readback": {
+    "exact_native_output_and_null_error": true,
+    "all_six_complete_official_blobs_equal": true,
+    "all15_archive_member_bytes_modes_UID_GID_equal": true,
+    "seven_other_actions_and_other_fields_raw_byte_unchanged": true,
+    "full_predecessor_action_and_checkpoint_digest_match": true,
+    "outside_checkpoint_full_Markdown_unchanged": true,
+    "exact_owned_stage_absent_and_prior_Office_recovery_preserved": true
+  },
+  "publication_owner": {
+    "native_Git_forge_signature_and_full_blob_tree_mode_readback": "Must qualify the exact signed commit after native push; do not infer it from local files",
+    "exact_local_acceptance_proof": "/Users/yheng/projects/personal-agent-skills/build/evidence/Codex166-native-helper-and-MCP-merge-20261104-publication.json"
+  }
+}

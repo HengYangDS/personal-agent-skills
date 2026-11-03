@@ -12,58 +12,55 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Original Hermes Office reading](skill-stack-doctor/Office2-Hermes-native-read-20261104.json)
-qualifies a new, narrow consumer boundary: the current Hermes builtin catalog exposes one
-`microsoft-office` entry with its full description. Its native reader returns all 30 complete
-files, totaling 250,049 UTF-8 bytes, including the 8,073-byte entry, references, helpers, tests
-and license. Every returned body matches the central official source. Full package bytes,
-modes, ownership and the native catalog remain unchanged. A parent-path traversal is refused.
+[Original Codex Code Mode helper](skill-stack-doctor/Codex166-native-helper-and-MCP-merge-20261104.json)
+now passes its narrow native execution boundary. Homebrew Codex 0.166.0 starts the original
+signed helper, negotiates the protocol and runs JavaScript without a model or tool delegate.
+The complete output is `{"marker":"native-code-mode-20261104","sum":1121,"tools":0}`;
+`error_text` is null. The cell and session close, further execution and session-ID reuse are
+refused, and the owned process exits 0 in 0.072 seconds. Both owned helper PIDs are absent.
+All six complete official source captures match their immutable Git blobs.
 
-This uses existing native roots and the original installed no-model API's linked-file reader.
-It does **not** qualify central `docx` storage-key exposure on Hermes, original running-App/session
-reads, natural triggering, useful model work or withdrawal/refusal/restoration and crash recovery.
-Office stays library-only. The previously approved `powerpoint` and `xlsx` retirements are not
-repeated, and the same Office ID and empty deployment/preset choices remain.
+This accepts the local helper prerequisite, **not** the original Multica model/task/token or
+MCP-merge effects, source-only invocation policy, natural triggering or running-App tool loop.
+Current Multica 0.8.0 source merges an empty MCP map with runtime defaults; emptiness is not
+withdrawal. The current endpoint documentation agrees with the HTTP/HTTPS parser. No unstable
+feature, model, permission, configuration, installation or protected session was changed.
 
-The exact existing Hermes window is off the current desktop. Original Cua observation returns
-`ax_window_unresolved` and refuses background input; no click, foreground takeover, second App
-instance or protected restart was issued. The named Cua lifecycle is ended; its shared daemon
-and the user's existing App remain. This is a route limit, not a proved vendor defect.
-
-The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/8e7d6e410013d062b44a62a4f507d3e8bed6b524/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-preserves Codex's full Office name route, six bilingual rendered pages, real formula caches,
-all earlier acceptances and unresolved duties. Those accepted operations were not replayed.
-The new receipt binds the full checkpoint range and actions 0 and 2 to immutable source and
-digests. Actions 1 and 3 through 7 are byte-unchanged; all eight outcomes stay required.
+The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/79fdb52d96a3c4cc41a9c6b0afb8e84eb9cefa1d/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+retains the 30-file complete Hermes Office read, central same-ID/library-only choice, approved
+`powerpoint`/`xlsx` retirements, six bilingual rendered pages, actual formula caches and all
+remaining consumer/recovery duties. Those accepted operations were not replayed. Its exact
+checkpoint and complete action 1 are bound by immutable path/range/pointer and digest in the
+new receipt. Actions 0 and 2 through 7 and every other JSON field are unchanged.
 
 ### Unproved scope and next actions
 
-- **Action 0; original consumer writers:** qualify remaining Office native-name/full-read routes
-  before any separately selected deployment; finish inherited five-consumer use, natural
-  triggering, withdrawal/refusal/restoration and crash recovery. Keep the experimental W&B
-  candidate unexposed until relevant task, native recovery and stable support qualify it.
-- **Action 2; original consumer writers:** finish actual original-session and GUI transactions
-  only through an effective supported route. Do not repeat unchanged no-op/refused input or
-  substitute another consumer for the affected App/session. Humanizer upload remains deferred.
-- **Actions 1 and 3 through 7:** retain their full native task, MCP/85-page/source/prose/graph/
-  history/vector/consent/lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, latest-stable
-  recovery and exact local/remote closeout duties. The native strings, not this summary, own them.
+- **Action 1; original task owners:** finish permitted natural selection and the original
+  Multica Code Mode/MCP-merge task only on materially changed supported inputs within its
+  retained trial and recovery boundaries. Do not replay the two closed historical tasks or
+  LOCA-26, infer source-only compliance, or substitute this no-model primitive for useful work.
+- **Actions 0 and 2; original consumer writers:** retain the complete Office/native-name,
+  five-consumer use, original-session and GUI, triggering, withdrawal/refusal/restoration and
+  crash-recovery duties. Humanizer upload remains deferred; unchanged GUI refusals are not retried.
+- **Actions 3 through 7:** retain complete MCP/85-page/source/prose/graph/history/vector/consent/
+  lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, latest-stable recovery and exact
+  local/remote closeout duties. The native action strings and complete predecessors own them.
 
 ### Retrospective and custody
 
-The blocked GUI route did not trigger another failed click or foreground request. A distinct
-native-reader boundary delivered 30 complete reads in 2.699 seconds without changing sources
-or deployment choices. The initial caller failure passed a script path to the module-only
-`runpy` CLI; its complete error is preserved. The corrected standard-library `run_path` call
-retains the native bootstrap and changes no vendor or launcher.
+The first helper attempt failed because its caller used camelCase inside a strict snake_case
+payload, not because the native helper was broken. Reading the pinned official wire example
+and correcting only four field names delivered execution without a vendor patch or restart.
+The independent audit also checks the complete output body and null error, beyond the caller's
+transport-success assertions. Closed tasks and unchanged regressions were not replayed.
 
-Complete public native results, caller and initial failure are verified in the receipt's
-0600 custody archive. No-follow metadata/content checks removed the 40 exact owned stage
-files and their directory after custody verification; the exact stage is absent. All user
-artifacts and required recovery remain. Native formatting/checks pass; the 20 unchanged
-regressions retain their accepted evidence. Publish signed records and verify full remote
-bytes/modes before closing this batch. No model, credential, user session or foreground change
-was requested. Review materially changed native evidence on 2026-11-05.
+All 15 complete public stage files, including the initial failure, callers, passing transcript
+and original source captures, match their 0600 custody archive by full bytes, modes and owners.
+After no-holder and metadata/content-CAS checks, those exact files and their empty directory
+are removed; the exact stage is absent. User artifacts, required Office recovery, sources and
+foreign state are preserved. Native formatting/checks and signed publication/readback must
+finish this batch. This closure does not complete the whole goal. Review changed native
+inputs on 2026-11-05 rather than repeat an unchanged failed route.
 
 ## Facts
 
