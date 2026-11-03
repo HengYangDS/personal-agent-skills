@@ -12,34 +12,37 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Two complete selected Hermes source routes](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_selected_two_complete_notice_source_routes)
-are accepted through original same-ID, no-force Manager operations. Both packages match every
-complete official v0.22.6 file and their shared root MIT notice: 31 files, with no publisher-body
-edit or formatting. Both original Hermes literal targets and link identities remain unchanged,
-including the categorized creative-ideation path. The library retains all 272 IDs, 591 choices,
-270 unaffected rows, presets, tags and disabled selections. Original native entry reads return
-all 7,629 and 10,434 bytes. Isolated source-only old-metadata recovery, removal, refusal and full
-restoration pass; these are not running Hermes transaction or natural-trigger acceptance.
+[Complete official Office same-ID maintenance and two authorized retirements](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_Office2_same_ID_and_two_authorized_retirements)
+accepts the original Manager transition from docx to microsoft-office 2.0.0 under the same UUID
+and physical storage key. All 30 unmodified official v0.22.6 files, package-local MIT license
+and the complete 8,073-byte native entry match. No old supporting path is lost, no fourth
+package is added, and no Agent deployment is introduced. The two undeployed powerpoint/xlsx
+predecessors are retired as the human explicitly chose; full history and original native
+ID/source/mode recovery, withdrawal refusal and restoration remain verified in custody.
 
-Signed source `0b7d243c` has 33 complete remote blob/mode matches. Signed library `9919242b` has 34,
-with the unchanged native `sm-v-20261103-153435-7a0253e` snapshot and exact remote tag preserved.
-Complete public originals, failure evidence and native fixture history retain verified 0600 custody.
+The current native library has **270 IDs and 591 choices**: 260 Git, six import and four
+independently owned local bindings. All 269 unaffected complete packages and native rows
+are unchanged. The Office source binds directly to the official complete subtree, so there
+is no new maintained distribution or active local source copy. Original Python 3.12 results
+remain 66 passed/one skipped; unchanged tests were not replayed.
 
-The original 79-source group now has 76 accepted bindings: 14 changed payload updates and 62
-unchanged notice/historical-continuity routes. Three source-identity cases remain: the undeployed
-Office IDs and their original successor identity/selection/recovery transition. Preserve them
-until that native transition qualifies; the full 2.0.0 successor retains its 66-test/one-skip
-Python 3.12 qualification. W&B historical1.0.1 retains complete source continuity but its old
-sweep/Keras references, useful modern task and triggering remain unqualified.
+Signed library `f1e92bb0` and 32 complete remote bodies/blobs/modes match; both retired
+package trees and metadata are absent remotely. The original native snapshot
+`sm-v-20261103-160751-5ab16a4` remains unchanged. Complete public originals, failures and
+native fixture history retain verified 0600 custody; the exact owned stage and generated
+namespace are removed through holder checks and no-follow identity verification.
 
-All original five-consumer read/use/trigger/refusal/restore, MCP, MEMORY, adopter, stable-runtime
-recovery and closeout duties remain open. The existing Hermes writer still owns runtime/Gateway,
-provider use, native references, warm consumers, RepoWise and recovery; this batch changed none
-of those surfaces. Source bindings do not prove automatic primary-publisher tracking.
+The original 79-source identities are accounted for as 77 accepted retained bindings
+(15 changed payload updates and 62 unchanged notice/historical-continuity routes) plus
+two explicitly approved retirements. This closes the Office source-identity cases, not
+the whole goal. W&B modern references/tasks/triggering, original five-consumer complete
+read/use/trigger/refusal/restore, MCP, MEMORY, adopter, stable-runtime recovery and closeout
+remain open. Office rendering, formula recalculation and actual deployed-consumer routing
+are unproved; the existing Hermes writer still owns runtime/Gateway/RepoWise and recovery.
 
-The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/0b7d243cb8d03ceb441619abaceea2555a37236d/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-and the linked receipt preserve every earlier result and inherited commitment. All eight outcomes
-remain open. Reuse accepted unchanged gates; advance only changed original evidence.
+The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/f726216af1f5fabf07f1a8061a34bbb82f4c27fa/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+preserves every previous result and inherited commitment. All eight outcomes remain open.
+Reuse unchanged accepted gates; advance only changed original evidence.
 
 [Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
 accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,
