@@ -8,55 +8,57 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-next_actions/0 through next_actions/7 preserves the existing owner/action/acceptance boundaries.
+next_actions/0 through next_actions/7 retains the original owner/action/acceptance boundaries.
 
 ### Facts and evidence
 
-- [Original Manager background detail](native-stable-supply-20261006.json#native_20261103_Manager_original_background_Hindsight_body_and_view_restoration)
-  now displays the Hindsight local Markdown body in the running Claude Code workspace.
-  This is the actual App screenshot, not a list description or replacement reader.
-  Original AX search/card/close actions restore the prior workspace and empty search.
-- The complete 83,037-byte library and installed publisher files are equal; the literal
-  selected link, deployment map and clean library HEAD remain unchanged.
-  This file comparison does not prove full GUI-body parity.
-- Original background scrolling returns -10005/noWindowsAvailable; subsequent AX is unchanged.
-  Full GUI-body reading, the central tab and warm-consumer transactions remain unproved.
-  No repeated failed input, foreground escalation, vendor change or restart follows.
-- Prior native retirement of the two Root probe connections and four exact containers remains
-  accepted; the other container and same daemon are preserved. No probe is recreated.
-- RepoWise's original owner permits existing official 0.60.1 readonly clients at fixed HEAD.
-  Original Root warm MCP still needs supported refresh. Generated pages remain 0,
-  documentation is deferred, stale markers are 17,718 and CJK prose is incomplete.
-  Writer-qualified preservation and native exit 0 are not the original 85-page acceptance.
-- Feishu and unchanged selected-source checks are preceding completed work, not this batch's
-  additional delivery.
+- [Original Root complete Hindsight read](native-stable-supply-20261006.json#native_20261103_Root_complete_Hindsight_read_and_Multica_stopped_boundary)
+  covers all 742 lines and 83,037 bytes through six complete native ranges in this original
+  Codex conversation. The selected link, signed library body and installed publisher agree.
+  The earlier truncated large output is a failed read, not part of the accepted full read.
+- This is complete entry reading only. It does not qualify full GUI rendering, natural
+  triggering, every consumer, current runtime version or withdrawal/refusal/restoration.
+  Prior Manager local-detail display and exact view restoration remain accepted.
+- The original Multica profile now reports daemon **stopped**, all nine runtimes offline
+  since October 29 and all 23 issues terminal. Earlier online acceptance is historical.
+  Cause and stop intent are unproved. No daemon, task, Agent, model or scheduler is started;
+  the original two-task model batch remains closed.
+- Native Manager check-all reports no changed selected ref among 272 rows. Official npm
+  metadata matches installed Hindsight coding-agents 0.8.4 and REA 6.8.0.
+  These are diagnostics, not additional upgrades or full publisher/runtime currency.
+- Prior Root probe retirement remains accepted. RepoWise permits existing official 0.60.1
+  readonly clients at fixed HEAD; original warm MCP refresh, exact 85 Pages and CJK/current
+  source/history/graph/vector/recovery remain open. Native generated pages are 0 and stale
+  markers are 17,718; no new indexing, probe or private-store read occurs.
 
 ### Unproved scope and next actions
 
-- **Action 2; original consumer writers, then Root:** finish remaining full reads/use/trigger/
-  withdraw/refuse/restore and crash recovery. Resume dependent Manager full-body work only
-  for a materially changed supported original route; do not repeat the refused scroll.
-- **Action 3; original consumer owner, then Root:** perform supported selected-client refresh;
-  qualify complete original MCP bodies and exact 85 Pages/CJK/current source/graph/document/
-  history/vector/recovery. Do not recreate probes, repeat indexing or substitute a new client.
+- **Actions 1/2; original consumer writers, then Root:** finish remaining source-faithful
+  tasks and actual full reads/use/trigger/withdraw/refuse/restore/crash recovery.
+  Resolve original Multica ownership/startup and documented Codex code-mode/MCP merge
+  before any separately admitted task; do not revive the closed test batch.
+- **Action 3; original client/index owners, then Root:** qualify supported warm-client
+  refresh and full original MCP/85-Page/CJK/current-source/history/vector/recovery.
 - **Actions 0–7; original owners:** retain official successors, all other consumer/MCP duties,
   ETHOS/OpenSpec/adopter proof, six MEMORY Repair 2.x actions, stable recovery and exact
-  local/remote closeout. Models, protected sessions, stricter choices and unique evidence remain.
+  local/remote closeout. No passed unchanged task or diagnostic becomes new next work.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint remains at signed 49fd1bee9bc1fd939656e3963e860f8c5ebd0d83,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 2d83440b11dfb928ff2bf436489cd5a862292104f35162de8151f262df615565.
-Complete immediate/inherited action 2 remains at that commit,
-provenance/agents-installed-2026-09-30.json /next_actions/2, raw UTF-8 SHA256 bdac355af68dc6275bf292b8237a8463dd673a0a10396b88de77143447e8d838.
-Only that action boundary, this checkpoint and one compact existing supply receipt change.
-Every other action and complete prior result remains unchanged.
+The complete preceding checkpoint remains at signed 47523f301623fa6c14e5c813d9ff694a0fa6455b,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 6eb6bc45ebd423803deef67d807cb8115677a89a9c5b41eb6dc3580f6c113a3f.
+At that same commit, inventory /next_actions/1 has raw UTF-8 SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 1386bf97c12612f84558f8e35bff4e996081186114ca26256d8583e02369d44d;
+inventory /next_actions/2 has raw UTF-8 SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 c23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af;
+consumer_inventory/26 has canonical JSON SHc23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af56 726220d849937aec99c7ea3db437ac5dfacf0d7ddb102bbce1a60bf697b7b80e.
+Only these current boundaries, one compact existing receipt and this checkpoint change.
+All six other actions, old results and immediate/inherited commitments remain unchanged.
 
-The changed native background AX route produces actual detail-rendering evidence and restores
-the original view. The rejected scroll stops at its owning boundary rather than becoming
-another unchanged retry. Full-document parity, all eight outcomes and cross-owner work stay open.
-No new stage, service, controller, source patch, foreground operation or deployment is created.
-Publish signed source and read back complete affected remote blobs and modes.
+The preceding goal turn completed real Manager detail/view acceptance and publication.
+This batch completes a previously truncated original entry read and corrects the current
+Multica availability premise. It does not manufacture progress from unchanged version checks,
+restart a stopped daemon or open another model task. No new file stage, archive, service,
+controller, credential/configuration/vendor/Skill change or foreground operation is created.
+Publish signed source, verify complete remote blobs/modes and finish exact clean closeout.
 
 ## Facts
 

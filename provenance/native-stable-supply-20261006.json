@@ -16786,5 +16786,137 @@
       "checkpoint_path": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
       "checkpoint_utf8_sha256": "2d83440b11dfb928ff2bf436489cd5a862292104f35162de8151f262df615565"
     }
+  },
+  "native_20261103_Root_complete_Hindsight_read_and_Multica_stopped_boundary": {
+    "observed_at_utc": "2026-11-03T01:24:51Z",
+    "scope": "Complete original Root Hindsight entry read and current Multica native liveness qualification; no model, daemon, source, deployment or GUI mutation.",
+    "source_base": "47523f301623fa6c14e5c813d9ff694a0fa6455b",
+    "original_Root_read": {
+      "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "entry": "/Users/yheng/.codex/skills/hindsight-coding-agent/SKILL.md",
+      "physical_entry": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hindsight-coding-agent/SKILL.md",
+      "package_id": "0484b15d-7b3f-4837-9606-0dfa358cc806",
+      "lines": 742,
+      "bytes": 83037,
+      "sha256": "fbd36ff0d1445b804a7b57107ed26ec5c890ace32d51b38c6687aacdff32c3f3",
+      "native_reader": "Original rtk bypass sed -n '<start>,<end>p' on the exact selected Codex link, cwd /Users/yheng; every returned range is complete and entered the original Root conversation.",
+      "complete_ranges": [
+        {
+          "start": 1,
+          "end": 192,
+          "bytes": 11894,
+          "sha256": "be04c65d30cc42ae6c5b6a2aa074ae637cedf51b0dbfea69247bccf4f0d6a795"
+        },
+        {
+          "start": 193,
+          "end": 214,
+          "bytes": 19029,
+          "sha256": "da738d8b7fb700ce200ebc795a618f3f6bc9dff24c7cd7fc00cafb435b49b6d6"
+        },
+        {
+          "start": 215,
+          "end": 236,
+          "bytes": 20914,
+          "sha256": "e111ebcdad5dfe5c64c0cc392cda2d26edb5c9a556b5e19eb5e035b311a341a6"
+        },
+        {
+          "start": 237,
+          "end": 260,
+          "bytes": 5094,
+          "sha256": "1ff9ef1998775d1069f59578b6afe9e106e1ba963cbffa547b1d9e04a6e57d21"
+        },
+        {
+          "start": 261,
+          "end": 405,
+          "bytes": 7978,
+          "sha256": "1aa6bc298a857d542701e192e3eef18cb5603e0d7506f3773c53c9e192e614ca"
+        },
+        {
+          "start": 406,
+          "end": 742,
+          "bytes": 18128,
+          "sha256": "39825c89409b85e812d2676bf9aed5a055bc6da79678b41b7e68de1b8b60f956"
+        }
+      ],
+      "preserved_complete_source": "Signed library d61166451faf4d0eefec727ca86ba59bc8a867ae:hindsight-coding-agent/SKILL.md agrees byte-for-byte with the selected link and installed official publisher source.",
+      "initial_failed_output": "A single large native cat returned truncated output at both command and orchestration display layers. It is not accepted as a full read. Six bounded native ranges recover all 742 original lines without changing/formatting source or increasing the same raw dump again.",
+      "accepted": true,
+      "GUI_full_read": false,
+      "natural_trigger_benefit_or_all_consumers": false,
+      "withdrawal_refusal_restoration": false
+    },
+    "changed_Multica_liveness": {
+      "CLI": "/opt/homebrew/bin/multica",
+      "profile": "desktop-127.0.0.1-8080",
+      "workspace_id": "6dc426c5-6560-4264-9304-8aebfe9b40df",
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "commands": [
+        "issue list --limit 100 --fields id,identifier,title,status,revision,assignee_id,assignee_type --output json",
+        "runtime list --output json",
+        "daemon status --output json"
+      ],
+      "closed_stdin": true,
+      "caller_owned_deadline_seconds": 15,
+      "native_exits": [
+        0,
+        0,
+        0
+      ],
+      "issue_count": 23,
+      "issue_has_more": false,
+      "nonterminal_issues": 0,
+      "native_daemon_status": "stopped",
+      "runtime_count": 9,
+      "online_runtimes": 0,
+      "all_runtime_last_seen_at": "2026-10-29T08:47:23Z",
+      "original_Codex_runtime_id": "94ac4180-6558-44a3-993b-51cfd1fbce20",
+      "historical_online_acceptance": "Prior October29 backend preservation is historical, not current runtime availability.",
+      "intent_or_root_cause": "Not proved; stopped native state is not permission to invent a crash or restart.",
+      "effect": "No start/restart, new task/agent, token read, model override, account or scheduler change.",
+      "task_budget": "The original two-model-task batch remains terminal and closed; no third task or substitution for original Codex audit/injected-token acceptance."
+    },
+    "currency_diagnostics": {
+      "native_Manager_check_all": {
+        "exit": 0,
+        "elapsed_seconds": 6.038,
+        "rows": 272,
+        "update_available": 0,
+        "source_missing_or_error": 0,
+        "boundary": "Selected source refs only; not every publisher's latest stable release or running-consumer acceptance."
+      },
+      "official_registry": {
+        "@vectorize-io/hindsight-coding-agents": {
+          "installed": "0.8.4",
+          "latest_stable": "0.8.4"
+        },
+        "rea-agents": {
+          "installed": "6.8.0",
+          "latest_stable": "6.8.0"
+        }
+      },
+      "not_additional_delivery": true
+    },
+    "preservation": {
+      "source_and_library_clean_before_record": true,
+      "library_head": "d61166451faf4d0eefec727ca86ba59bc8a867ae",
+      "same_package_body_and_literal_Codex_link": true,
+      "no_created_scratch_service_session_archive": true,
+      "no_model_credential_vendor_foreground_or_deployment_change": true
+    },
+    "next_action": "Original consumer writers complete remaining reads/use/trigger/withdraw/refuse/restore and crash recovery. Resolve original Multica ownership/startup and documented Codex local code-mode/MCP merge prerequisite before any separately admitted task; do not automatically start the stopped daemon or reopen the frozen batch. Manager full GUI reading and RepoWise original refresh/85 Pages remain open.",
+    "review_date": "2026-11-04 or materially changed exact original consumer/source evidence",
+    "whole_goal_complete": false,
+    "complete_immediate_predecessor": {
+      "commit": "47523f301623fa6c14e5c813d9ff694a0fa6455b",
+      "inventory_path": "provenance/agents-installed-2026-09-30.json",
+      "actions_raw_utf8_sha256": {
+        "1": "1386bf97c12612f84558f8e35bff4e996081186114ca26256d8583e02369d44d",
+        "2": "c23d7cd6870d6f7a82b5ad04e8354076cd1a567ee52a985d1da23b70d0b413af"
+      },
+      "consumer_pointer": "/consumer_inventory/26",
+      "consumer_canonical_json_sha256": "726220d849937aec99c7ea3db437ac5dfacf0d7ddb102bbce1a60bf697b7b80e",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
+      "checkpoint_utf8_sha256": "6eb6bc45ebd423803deef67d807cb8115677a89a9c5b41eb6dc3580f6c113a3f"
+    }
   }
 }
