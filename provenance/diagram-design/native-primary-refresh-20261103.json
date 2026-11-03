@@ -1,0 +1,101 @@
+{
+  "observed_at_utc": "2026-11-03T07:06:22.439181+00:00",
+  "scope": "Complete unmodified Diagram Design primary refresh; original same-ID fixture/parser acceptance, not warm-model use or whole goal completion.",
+  "publisher_repository": "cathrynlavery/diagram-design",
+  "publisher_commit": "3eb03b8d2984e47ddd9b083db9abdcdaa3c69635",
+  "publisher_subpath": "skills/diagram-design",
+  "publisher_plugin_version": "2.6.139",
+  "skill_metadata_version": "2.6",
+  "version_boundary": "Official default-branch package at the observed immutable commit; no invented standalone stable tag.",
+  "manager_id": "46a15f99-fcfc-4c3a-85d2-0aaa9c676a42",
+  "source_preimage": "f8dba18866e66fa252dd2ba3dc402cdfa1037725:skills/diagram-design",
+  "library_preimage_commit": "d61166451faf4d0eefec727ca86ba59bc8a867ae",
+  "changes": {
+    "modified": {
+      "scripts/drawio_extract.py": {
+        "before": {
+          "sha256": "f0183a6fcad372d8087afaf02f3f59902bdb47c9ac58ad6cd81a041dde949abd",
+          "bytes": 35409,
+          "mode": "0o644"
+        },
+        "after": {
+          "sha256": "328e683a2d536a15a45ea8dfc1887bd62f9f1195910f21384dfed6206ae1f7c7",
+          "bytes": 35563,
+          "mode": "0o644"
+        }
+      },
+      "scripts/excalidraw_extract.py": {
+        "before": {
+          "sha256": "44fec058c98d8055f634cb868931c46f8d71f45de4006351838cb313403af98b",
+          "bytes": 26676,
+          "mode": "0o644"
+        },
+        "after": {
+          "sha256": "58f7284b6ee4c1d98d3ec5d7b59221ed273ef2efe76b34ac386de2d194fc087b",
+          "bytes": 27197,
+          "mode": "0o644"
+        }
+      },
+      "scripts/mermaid_extract.py": {
+        "before": {
+          "sha256": "fd176d5c616e49bc923fc271e0a14b022674e204d39b46673824db44f647b042",
+          "bytes": 60813,
+          "mode": "0o644"
+        },
+        "after": {
+          "sha256": "ce2a275952ed918826a638844e187741e9175890bf92e17272c1a014cf0a5c53",
+          "bytes": 60895,
+          "mode": "0o644"
+        }
+      }
+    },
+    "added": [],
+    "removed": [],
+    "primary_files": 290,
+    "distribution_files": 292,
+    "complete_primary_blob_and_mode_parity": true,
+    "notice_blobs": {
+      "LICENSE": "5270ecfc40942fc2da652a7a2f3e687fc6851ba3",
+      "THIRD_PARTY_LICENSES.md": "5311158e2621738d0f9f6efa09dc7c7ef05b160a"
+    },
+    "parent_notice_complete_byte_mode_parity": true,
+    "vendor_modifications": []
+  },
+  "qualification": {
+    "python": "Original Homebrew Python 3.12.16",
+    "drawio": "Original CLI changes tableRow from table to table-row on the exact input.",
+    "excalidraw": "Original CLI preserves originalText for bound and free labels; legacy text fallback unchanged.",
+    "mermaid": "Original CLI accepts five mixed dotted links and six nodes; baseline exits 2 at long-dotted line 3.",
+    "malformed_or_unsupported_sources": "All three original candidate CLIs exit 2 with their native diagnostics.",
+    "fixture": {
+      "id": "af19c1d7-8aad-4ff2-a901-64be83402e8b",
+      "whole_packages_equal": true,
+      "profile_full_read_refusal_restoration": true,
+      "same_id_update_rollback_restore": true,
+      "native_catalog_empty": true,
+      "scope": "Original Manager local-source transition and unserved native profile filesystem reader only; not live Codex/Claude/Hermes invocation.",
+      "complete_invocations": "Evidence ZIP member fixture-records.json; complete stdout/stderr under outputs/."
+    },
+    "complete_native_show_markdown_equal": true,
+    "live_scope": "No live selection or consumer configuration changed during fixture acceptance."
+  },
+  "evidence": {
+    "path": "build/artifacts/diagram-design-primary-refresh-20261103-custody/native-primary-refresh-20261103.zip",
+    "sha256": "4f8aa18d1d358ee07d30d08a839f7b01f752e74c6f3b0ee4762f91cb46fc204f",
+    "bytes": 138324,
+    "members": 74,
+    "complete_members_readback_equal": true,
+    "consumer": "Existing Diagram Design source/update and original consumer recovery owner",
+    "release_condition": "Retain complete parser inputs/results and native same-ID recovery receipts until the source/recovery owner accepts release; retain fixed source/preimage in Git history.",
+    "review_date": "2026-11-04",
+    "mode": "0600"
+  },
+  "production_acceptance": {
+    "state": "pending signed-source publication/readback and original same-ID update"
+  },
+  "unproved": [
+    "Warm Claude/Codex/Hermes discovery, actual invocation, natural triggering and withdrawal/refusal/restoration remain with the existing original consumer owners.",
+    "These focused parser inputs do not qualify every visual type, renderer, layout or export."
+  ],
+  "whole_goal_complete": false
+}
