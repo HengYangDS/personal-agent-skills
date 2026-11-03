@@ -12,6 +12,15 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+An existing Hermes management task now has [independent full-original acceptance](agents-installed-2026-09-30.json#native_20261104_Root_Hermes_management_task_complete_independent_acceptance).
+Without a named Skill in its query, the original oneshot task selected analysis-memo-writer,
+read its complete 13,814-byte entry/reference pair and returned a source-faithful 190-word
+decision brief. Native export and stream agree; archived and current delivered Markdown
+differ from the native final only by one added final newline. All 47 custody members,
+complete file bytes, modes and ownership agree. The original exact-session deletion and
+subsequent export refusal, unchanged baseline native table, and current stage/predelete-copy
+absence qualify. No model task, private-store read or deployment change was repeated.
+
 [Manager 1.43.3 and approved Office closeout](capability-admission/manager1433-native-20261104-closeout.json)
 now have current, separate checks. Homebrew, the installed App plist, the original published CLI
 and its stamp agree on stable 1.43.3. Both current CLI copies match the complete signed DMG
@@ -40,9 +49,11 @@ assurance. Original official macOS/Windows tests and Linux checks remain separat
 - **Actions 0 and 2; original consumer writers:** finish the inherited five-consumer complete
   read/use/trigger/withdraw/refuse/restore and crash-recovery duties through supported routes.
   Keep Office deployment separate from its accepted source transition. Humanizer upload stays deferred.
-- **Action 1; original task owners:** finish the permitted Multica Code Mode/MCP-merge task
-  only on materially changed supported inputs. The accepted no-model helper is a prerequisite,
-  not useful model work. Do not replay the two closed tasks or LOCA-26.
+- **Action 1; original task owners:** provide existing warm-session transaction originals
+  for independent acceptance; finish Multica Code Mode/MCP-merge only on materially changed
+  supported inputs. The accepted management task proves one useful natural selection,
+  not all-Skill reliability, warm-session recovery or model advantage. The no-model helper
+  remains a prerequisite. Do not replay either accepted work or the two closed tasks/LOCA-26.
 - **Action 6; original supply and consumer owners:** finish actual consumer/private-state and
   predecessor/crash recovery; do not reinstall the qualified Manager or repeat its fixture.
 - **Actions 3 through 5 and 7:** retain complete MCP/85-page/source/prose/graph/history/vector/
@@ -50,6 +61,13 @@ assurance. Original official macOS/Windows tests and Linux checks remain separat
   Their full native actions and fixed predecessors remain authoritative and unchanged.
 
 ### Retrospective and custody
+
+This batch reused the complete existing task export rather than another model trial. The
+first byte assertion was a caller error: the saved Markdown already had its final newline.
+Exact comparison corrected it without changing content or rerunning the task. The original
+rubric was frozen after 12,139 stream bytes existed, so acceptance is task-specific, not a
+blind benchmark. Actual cost remains unknown; neither a zero estimate nor source parity
+proves savings. Original fixtures, failed receipts and full recovery remain preserved.
 
 The handoff's 1.43.2 observation and proposed Office retirement were superseded by real native
 operations. Current-state checks found them complete; neither was repeated. The first DMG
@@ -65,9 +83,11 @@ user artifacts and all sibling resources remain intact.
 
 The complete predecessor checkpoint and action 6 are retained at signed
 ba855c3b4e4a9baf0903454ac9db99f108eb9de1 by exact range/pointer and digest in the new receipt.
-Every other historical JSON value and seven other action strings remain unchanged. Finish
-native formatting/checks and signed publication/readback before closing this batch; the whole
-goal remains open. Review on 2026-11-05 or materially changed original inputs, not a scheduler.
+The new independent-task receipt binds this complete preceding checkpoint and action 1 to
+signed d2acd8f996440b4e550653b18a19b06c3ff64b6c with exact pointers and digests. Every
+other historical JSON value and seven other action strings remain unchanged. Finish native
+formatting/checks and signed publication/readback before closing this batch; the whole goal
+remains open. Review on 2026-11-05 or materially changed original inputs, not a scheduler.
 
 ## Facts
 
