@@ -12,14 +12,18 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Two complete Hermes stable source updates](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json)
-accepts `computer-use` and `grounded-citations` at official v0.22.6 / `f0d94882`, with unchanged
-root MIT notices and all eight full files/modes. Original same-ID update, isolated old-version
-rollback, library removal/refusal/restoration and source rebind pass; all 272 IDs and 591 choices
-remain. Both packages stay undeployed. Signed source `befe601b` and ten full remote blobs agree.
-After the original bulk check reached its bounded deadline, one immutable upstream tree comparison
-identified ten remaining changed subtrees, twelve moved-name candidates and four consolidation
-questions. Exact old Git-binding rollback, warm use and the whole goal remain unproved.
+[Twelve complete Hermes stable source updates](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_remaining_complete_updates)
+accepts the preceding two packages and ten new same-ID updates at official v0.22.6 / `f0d94882`.
+The new ten retain all 116 full files/modes/notices and zero deployments; all 272 IDs and 591
+choices remain. Signed source `41c2050` has 126 complete remote blob/mode matches; signed library
+`602c1ba` has 127 matches and its original native snapshot. One unserved representative restores
+all 57 old/new files and exact original Git fields after native reindex, then proves removal,
+refusal and new restoration. Its original-Git force-check returned no complete result and is
+not retried or counted as acceptance. Twelve relocated sources are now fully compared: ten
+are unchanged, while `airtable` and `hermes-agent-skill-authoring` need updates. Those twelve,
+four consolidation questions and 51 unchanged old-subpath bindings remain. Exact live old-Git
+rollback, actual model/warm-consumer use, five-consumer coverage and all eight outcomes stay open.
+The complete preceding checkpoint remains at signed `41c2050` and the same document path.
 
 [Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
 accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,
