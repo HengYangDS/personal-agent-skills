@@ -12,6 +12,15 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Two original Homebrew App deliveries](native-stable-supply-20261006.json#native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout)
+accepts Grok Bot 0.78.4 and Stably Orca 1.4.247 code installation. All 693 and 8,900 candidate
+objects match full bytes, types, modes and links, with native UID 501/GID 80; signatures pass.
+The 693/8,809-object isolated predecessor code recovery now preserves the original group through
+native tar `--same-owner`. Both DMGs and the exact 9,507-object scratch are gone. The earlier
+Grok App-executable diagnostic initialized runtime; its private effects remain unknown. Complete
+failures/recovery are retained with a named consumer. No App task, private-state/crash recovery
+or exhaustive binary-security claim is made; Hermes remains with its sole runtime writer.
+
 [DI Effect native MCP error-result correction](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_native_MCP_error_result_correction_independent_acceptance)
 resolves the actual false-green at its owning reader. Signed `61beec7d` changes only
 `result.is_error` semantically; all three parent/current/committed postimages and modes agree.

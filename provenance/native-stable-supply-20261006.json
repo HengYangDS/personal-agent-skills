@@ -1,4 +1,214 @@
 {
+  "native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout": {
+    "observed_at_utc": "2026-11-03T04:50:36.533742+00:00",
+    "scope": "Only two existing stopped App Casks: Grok Bot0.78.3->0.78.4 and stablyai/orca/orca1.4.246->1.4.247. Native code installation/source/recovery and exact local closeout; no App/model useful-task or private-state acceptance.",
+    "sole_change_owner": "Root; existing Hermes source/runtime owner was notified to avoid concurrent changes. Hermes runtime/Gateway and its pending eight-advisory decision remain with that writer.",
+    "native_owner": "Original Homebrew casks grok-bot and stablyai/orca/orca. Plain orca is the unrelated Plotly product and is not used.",
+    "candidate_identity": {
+      "grok": {
+        "url": "https://downloads.cursor.com/sand/stable/darwin-arm64/0.78.4/Grok_Bot_0.78.4.dmg",
+        "sha256": "481817526714f4134dabb47230271febbfeba9c59abbea2e7beb12f426d64f96",
+        "publisher": "Anysphere Incorporated/DCNK4UB866",
+        "identifier": "com.anysphere.sand",
+        "actual_compiled_Electron_CFBundleVersion": "42.11.16"
+      },
+      "orca": {
+        "url": "https://github.com/stablyai/orca/releases/download/v1.4.247/orca-macos-arm64.dmg",
+        "sha256": "3a4ac1dfdd5aa4d83e21dd74d291abe00b9001516dc6bfcde40a8885c0956cdf",
+        "publisher": "Lovecast LLC/6CX3WHS9HZ",
+        "identifier": "com.stablyai.orca",
+        "actual_compiled_Electron_CFBundleVersion": "43.8.4"
+      },
+      "native_candidate_codesign_deep_strict_and_Gatekeeper": "Both pass; complete outputs retained. Same publishers as installed predecessors."
+    },
+    "complete_native_code_installation": {
+      "grok": {
+        "native_full_token": "grok-bot",
+        "version": "0.78.4",
+        "bundle_identifier": "com.anysphere.sand",
+        "complete_candidate_objects": 693,
+        "regular_files": 318,
+        "regular_bytes": 359770613,
+        "complete_candidate_bytes_types_modes_links_equal": true,
+        "native_installed_owners": [
+          {
+            "uid": 501,
+            "gid": 80,
+            "count": 693
+          }
+        ],
+        "codesign_verify_exit": 0,
+        "source_holder_check": {
+          "exit": 1,
+          "stdout_bytes": 0,
+          "stderr_bytes": 0
+        },
+        "explicit_Root_app_launch": false
+      },
+      "orca": {
+        "native_full_token": "stablyai/orca/orca",
+        "version": "1.4.247",
+        "bundle_identifier": "com.stablyai.orca",
+        "complete_candidate_objects": 8900,
+        "regular_files": 7952,
+        "regular_bytes": 736881174,
+        "complete_candidate_bytes_types_modes_links_equal": true,
+        "native_installed_owners": [
+          {
+            "uid": 501,
+            "gid": 80,
+            "count": 8900
+          }
+        ],
+        "codesign_verify_exit": 0,
+        "source_holder_check": {
+          "exit": 1,
+          "stdout_bytes": 0,
+          "stderr_bytes": 0
+        },
+        "explicit_Root_app_launch": false
+      }
+    },
+    "original_native_cutover": {
+      "command": "HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 gtimeout --kill-after=10s 240s brew upgrade --cask grok-bot stablyai/orca/orca < /dev/null",
+      "exit": 0,
+      "only_two_requested_casks": true
+    },
+    "complete_code_recovery": {
+      "native_operation": "/usr/bin/tar --same-owner --numeric-owner -xpf <archive> -C <exact-owned-recovery>",
+      "results": {
+        "grok": {
+          "complete_objects": 693,
+          "bytes_types_modes_uid_gid_links_equal": true,
+          "archive": "Grok-Bot-0.78.3-code-recovery.tar.gz",
+          "archive_sha256": "b2227652a17be5520588c9b6887034ef6ba51da8a8c5a40ddb1a2f0288652b4b",
+          "archive_header_count": 1386,
+          "archive_uid_gid_counts": [
+            {
+              "uid": 501,
+              "gid": 80,
+              "count": 1386
+            }
+          ],
+          "grype_current_matches": 0,
+          "grype_candidate_matches": 0
+        },
+        "orca": {
+          "complete_objects": 8809,
+          "bytes_types_modes_uid_gid_links_equal": true,
+          "archive": "Orca-1.4.246-code-recovery.tar.gz",
+          "archive_sha256": "d547a7500c1193433d57c96817fada0a61badcb0ad6452c83eae83a083d11617",
+          "archive_header_count": 17618,
+          "archive_uid_gid_counts": [
+            {
+              "uid": 501,
+              "gid": 80,
+              "count": 17618
+            }
+          ],
+          "grype_current_matches": 0,
+          "grype_candidate_matches": 0
+        }
+      },
+      "first_default_tar_restore_failed": "Default non-root original tar restored every object with gid20 instead of original gid80. A later codesign exit0 did not qualify the failed comparison.",
+      "boundary": "Complete isolated original code extraction only; no production App/data/config/crash rollback."
+    },
+    "advisory_scope": {
+      "original_Syft": "1.56.0",
+      "original_Grype": "0.121.1",
+      "four_Grype_results": "All zero matches; no introduced or resolved advisory IDs.",
+      "Syft_gap": "No npm/ASAR inventory. The existing official electron/asar4.2.0 API on ordinary Homebrew Node supplies complete manifests without executing an App.",
+      "complete_exact_npm_tuples": 115,
+      "npm_public_advisory_bulk_response": {},
+      "package_declaration_boundary": "Root declared ranges are separated from physical exact versions; duplicates and full declarations are retained.",
+      "unproved": "Exhaustive embedded/binary dependency security is not established."
+    },
+    "preservation": {
+      "explicit_App_launch_model_or_account_operation_during_Brew_cutover": false,
+      "private_store_contents_read_hashed_exported": false,
+      "protected_recorded_root_metadata": "Unchanged across the admitted Brew cutover except expected native Orca link inode/mtime replacement. Target/mode/UID/GID preserved.",
+      "native_Orca_link": "/opt/homebrew/bin/orca -> /Applications/Orca.app/Contents/Resources/bin/orca",
+      "Grok_failed_diagnostic": "An earlier ELECTRON_RUN_AS_NODE App-executable source-inspection attempt initialized runtime, emitted privacy-fallback/transcript-tail messages, and hit exit124. Grok Application Support root mtime changed; private effects remain unknown. Complete outputs and metadata retained, not erased. No such attempt repeated; actual ASAR reads used ordinary Node plus original API.",
+      "post_cutover_first_guard": "The first comparison verified Grok, then refused at the Orca source-holder guard. That invocation did not save the return code/stdout/stderr and is not acceptance. A bounded direct diagnostic showed no source lines; this final native read captures exact exit1/empty stdout/stderr for both Apps.",
+      "source_ID_selection_and_foreign_work": "No central package/ID/source/deployment/configuration, model, credential, user session or foreign Git state written."
+    },
+    "exact_housekeeping": {
+      "native_mounted_DMGs": "Both natively detached before Brew acquisition; current owned mounts absent.",
+      "deleted_scratch_root": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/stopped-casks-20261103-root",
+      "complete_deleted_objects_including_root": 9507,
+      "complete_recovery_bytes_types_modes_uid_gid_links_guarded": true,
+      "original_native_lsof_before_cleanup": "exit1, zero stdout/stderr",
+      "exact_scratch_absent": true,
+      "evidence_mode_gap": "Ten Root-created JSON files were0644 under0700. Initial manifest guard refused; exact byte-bound paths were tightened to0600 with unchanged bytes. All49 retained originals now0600 under0700; manifest adds one0600 file.",
+      "retained_original_count": 49,
+      "retained_original_bytes": 428158712
+    },
+    "full_local_custody": {
+      "retained-complete-evidence-manifest.json": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/stopped-casks-20261103-root/retained-complete-evidence-manifest.json",
+        "bytes": 11350,
+        "sha256": "d79d89eae45e8653e6c463d3ab3fbaefd6f6f4bc6df419a066b18ede85b9c60c",
+        "mode": "0600"
+      },
+      "original-code-recovery-and-advisory-acceptance.json": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/stopped-casks-20261103-root/original-code-recovery-and-advisory-acceptance.json",
+        "bytes": 1809,
+        "sha256": "2c6b4b9f45e932110a095ddf914fe793430fad35a894b777f634a9850d94cd5a",
+        "mode": "0600"
+      },
+      "installed-candidate-native-complete-acceptance.json": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/stopped-casks-20261103-root/installed-candidate-native-complete-acceptance.json",
+        "bytes": 3098,
+        "sha256": "16a33b5bceff34ac83a1f74fb1f9d997b9ca0f2b2dd7c1f543903d25fbd0c878",
+        "mode": "0600"
+      },
+      "exact-scratch-closeout.json": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/stopped-casks-20261103-root/exact-scratch-closeout.json",
+        "bytes": 1019,
+        "sha256": "334d5d731839543ae04815ee491960600eba3c23ea912f1ccf19585d92ad0607",
+        "mode": "0600"
+      }
+    },
+    "current_retained_consumer": "Root existing actions6/7: complete public source/advisory/error custody and code recovery; original installed App useful-task/private-state/crash recovery remain unqualified.",
+    "release_condition": "After the exact native App consumer acceptance/recovery duties are released, retain required failed receipts and release only redundant source/recovery material through this owner.",
+    "complete_predecessor": {
+      "commit": "a7bc4a220e9fee0c1acb88189d0faafbe7ea7abe",
+      "changed_file_preimages": {
+        "provenance/native-stable-supply-20261006.json": {
+          "bytes": 1714960,
+          "sha256": "c4107253631c892c7ae5d67ecb531c611fe0245b3df56adb443f6f7215553fe7",
+          "git_mode": "100644",
+          "local_mode": "0644"
+        },
+        "provenance/agents-installed-2026-09-30.json": {
+          "bytes": 3378114,
+          "sha256": "33a5a2c8cf2f57f00db21a5d5fa8c079cba3e4ad2551fb1a97d4c86f79b3d758",
+          "git_mode": "100644",
+          "local_mode": "0644"
+        },
+        "provenance/agents-installed-2026-09-30.md": {
+          "bytes": 307491,
+          "sha256": "c9619ea48d022f37f59b0e7f0aa11af03100ddd54f07198f8e7feb0431bf73d0",
+          "git_mode": "100644",
+          "local_mode": "0644"
+        }
+      },
+      "next_action6": {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/next_actions/6",
+        "raw_utf8_sha256": "0ee4d9c83164c1b0b6e41cf508038770fdde614e7dcc46d0b24e76c436a9863f"
+      },
+      "checkpoint": {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "from": "## Current checkpoint",
+        "through": "## Facts",
+        "complete_original_retained": true
+      }
+    },
+    "next_action": "Keep this code delivery accepted without replay. Original App owner qualifies useful-task/private-state/crash recovery only through an admitted actual consumer. Root qualifies changed original supply/consumer evidence; sole Hermes writer finishes authorized runtime/Gateway and pending exact advisory choice. No competing install or App-executable source inspection.",
+    "review_date": "2026-11-04",
+    "whole_eight_outcome_goal_complete": false
+  },
   "native_20261103_Root_MarkItDown_complete_native_graph_and_preserved_task_independent_acceptance": {
     "observed_at_utc": "2026-11-03T01:36:10.452906+00:00",
     "scope": "Independent current MarkItDown native installation and full preserved original task/recovery evidence; not all document formats, future offline recovery or whole-workstation completion.",
