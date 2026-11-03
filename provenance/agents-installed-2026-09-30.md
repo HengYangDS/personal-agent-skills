@@ -12,6 +12,15 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Two complete Hermes stable source updates](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json)
+accepts `computer-use` and `grounded-citations` at official v0.22.6 / `f0d94882`, with unchanged
+root MIT notices and all eight full files/modes. Original same-ID update, isolated old-version
+rollback, library removal/refusal/restoration and source rebind pass; all 272 IDs and 591 choices
+remain. Both packages stay undeployed. Signed source `befe601b` and ten full remote blobs agree.
+After the original bulk check reached its bounded deadline, one immutable upstream tree comparison
+identified ten remaining changed subtrees, twelve moved-name candidates and four consolidation
+questions. Exact old Git-binding rollback, warm use and the whole goal remain unproved.
+
 [Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
 accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,
 six corrected helpers, no removal or entry/license change. All 21 original tests and isolated
