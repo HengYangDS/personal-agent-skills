@@ -1,4 +1,216 @@
 {
+  "native_20261103_Root_RepoWise135_graph_26_dependency_changes_complete_custody_and_original_consumer_boundary": {
+    "observed_at_utc": "2026-11-03T05:01:29.216338+00:00",
+    "scope": "Independent original135-package installation and retained public source/advisory/native-read/package-recovery custody. No live wiki/vector/session store reads, package install, indexing, model inference, service or MCP connection action by Root.",
+    "sole_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "original_installation": {
+      "root": "/Users/yheng/Library/Application Support/uv/tools/repowise",
+      "native_entrypoint": "/Users/yheng/.local/bin/repowise",
+      "literal_target": "/Users/yheng/Library/Application Support/uv/tools/repowise/bin/repowise",
+      "root_version": "0.60.1",
+      "original_native_Python_actual": "3.12.16",
+      "all_nonconstraint_UV_receipt_fields_preserved": true,
+      "current_UV_receipt_complete_bytes_equal_archived_live_after": true,
+      "all135_current_package_versions_equal_saved_after": true,
+      "changed_package_count": 26,
+      "complete_version_vector_reference": {
+        "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-native-20261103-originals.tar.gz",
+        "member": "offline-candidate-forward-complete135-versions.json",
+        "sha256": "f81600e736704670455acd04dab595819814acdb2db6a8d35ca736f34a841c27",
+        "digest_scope": "Canonical sorted JSON interpretation; raw original member digest remains in preservation.json."
+      },
+      "all19849_current_file_bytes_equal_saved_native_cutover": true,
+      "all19714_declared_RECORD_hashes_and_sizes_valid": true,
+      "135_unhashed_RECORD_self_records": "Present; complete bytes independently match saved native cutover RECORD manifests.",
+      "fresh_original_uv_pip_check": "135 packages; all compatible; exit0.",
+      "actual_native_cutover": {
+        "owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+        "argv": [
+          "/opt/homebrew/bin/uv",
+          "tool",
+          "install",
+          "--force",
+          "--offline",
+          "--no-config",
+          "--no-build",
+          "--no-python-downloads",
+          "--python",
+          "/opt/homebrew/opt/python@3.12/bin/python3.12",
+          "--prerelease",
+          "disallow",
+          "--keyring-provider",
+          "disabled",
+          "--default-index",
+          "https://pypi.org/simple",
+          "--link-mode",
+          "copy",
+          "--no-progress",
+          "--constraints",
+          "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-20261103-stage/accepted-candidate-exact-constraints.txt",
+          "repowise==0.60.1"
+        ],
+        "pid": 89628,
+        "pgid": 89628,
+        "deadline_seconds": 180,
+        "effect": "Replace sole existing UV tool package graph only; root0.60.1/Python3.12/native choices retained; no service/App/store/config/model action",
+        "exit_code": 0,
+        "elapsed_seconds": 15.765209913253784
+      }
+    },
+    "complete_original_custody": {
+      "public_native_archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-native-20261103-originals.tar.gz",
+      "archive_bytes": 8252882,
+      "archive_sha256": "0bb4ab0c299b9f0c08957ea1982884e721607b40d114a62e21c44b089ed58bbb",
+      "all_complete_native_public_objects_equal": 146,
+      "all_native_AppleDouble_members_fully_read": 146,
+      "no_Root_copy_extraction_or_test_replay": true,
+      "manifest": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-native-20261103-preservation.json",
+        "bytes": 31502,
+        "sha256": "5c7477fce59f64d1e88a336a149c57766feac29bf2de8223b489e9a98a4f31fd"
+      }
+    },
+    "native_recovery_custody": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-native-20261103-wheel-recovery.tar.gz",
+      "bytes": 369384448,
+      "sha256": "be8022ee84ae7f08c4b6215eadd2cf1ade4bb14242f9bb9099cb93bdb7db2f57",
+      "all_complete_objects_bytes_types_modes_uid_gid_links_equal": 32760,
+      "kind_counts": {
+        "directory": 5601,
+        "file": 26998,
+        "link": 161
+      },
+      "regular_bytes": 1072152194,
+      "all32760_AppleDouble_objects_fully_read": true,
+      "saved_original_offline_rollback_and_forward": "Both native cutovers exit0; complete135 original/candidate vectors and all selected Page/version/retirement values agree. Root did not reinstall or extract the cache.",
+      "consumer": "Existing original RepoWise UV135-package native offline rollback and original affected-runtime successor acceptance",
+      "release_condition": "Release after original affected-runtime owner accepts this exact package graph and releases its package rollback; not whole-goal or private-store recovery",
+      "portable_archive_reinstall_live_private_state_and_crash_recovery": "Unproved; do not generalize saved isolated transitions."
+    },
+    "advisory": {
+      "complete_exact_OSV_pairs": 162,
+      "all135_accepted_exact_pairs_present_in_original_query": true,
+      "accepted_new_matches": [],
+      "accepted_removed_matches": [],
+      "retained_matches": [
+        [
+          "filelock",
+          "GHSA-69hj-f68j-2879"
+        ],
+        [
+          "filelock",
+          "GHSA-8mx5-7m5m-r77g"
+        ]
+      ],
+      "native_LiteLLM_required_range": "filelock>=3.16.1,<4.0",
+      "rejected_Filelock3327": "Eleven additional exact matches remain in full original archive. Retain current3.20.3; do not override native bound to4.2.1 or mislabel retained advisories as fixed.",
+      "no_advisory_requery_on_unchanged_exact_input": true,
+      "zero_new_matches_not_exhaustive_security": true
+    },
+    "original_native_use": {
+      "selected_complete_Page_body_bytes": 14262,
+      "complete_versions": 16,
+      "complete_retirements": 19,
+      "all_six_saved_complete_selected_interpretations_equal": true,
+      "native_Lance_table": "wiki_pages",
+      "native_Lance_count": 17721,
+      "complete_schema_and_first_row_original_candidate_live_equal": true,
+      "first_complete_row_sha256": "f02e320dff912afd735d6ae1eb0ceda88e8a0bc7dc4db4aee320f2a69293a198",
+      "scope": "Original writer performed these actual native read/rollback/forward journeys. Root verifies complete saved originals without reopening live private stores; this is not all85Page refresh, whole semantic coverage or warm Root MCP."
+    },
+    "mutable_session_boundary": {
+      "current_staging_source_sha256": "249bd10eec578288d034c357b2c565ec51c8f514b0e767575ae297b711438487",
+      "source_contract": "Original .repowise/sessions/sessions.db is a mutable transcript-candidate/cursor/injection bookkeeping sidecar, separate from wiki.db; source explains possible mutation, not this historical writer or retained original contents.",
+      "source_current_equals_complete_archived_owner_digest": true,
+      "exact_historical_writer_and_prior_logical_content_preservation": "Unproved; preserve with original session/augment owner. No Root private-store read, hash, restore, removal or restart.",
+      "main_DB_and1884_other_values": "Original-writer-qualified only, not a new Root live-data preservation claim."
+    },
+    "native_reader_lifecycle_strategy": {
+      "changed_original_receipt": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Semantica-Library-base-native-idle-continuation-20261103-acceptance-and-housekeeping.json",
+        "bytes": 1848,
+        "sha256": "b173f87f5408c09dad3c937f44449c2189040b4b26d70c48ea9722ee93f092a2"
+      },
+      "current_native_snapshot": {
+        "at_unix": 1793681440.756595,
+        "current_daemon_pid": 37083,
+        "native_connection": {
+          "name": "ea81ff99-c183-44a4-b21d-1e7ef84b9bdd",
+          "connectionId": "ea81ff99-c183-44a4-b21d-1e7ef84b9bdd",
+          "connectionGeneration": 10,
+          "connected": true,
+          "activeCalls": 0,
+          "lastUsedAt": 1793681190902,
+          "idleTimeoutMs": 1800000
+        },
+        "native_status_exit": 0,
+        "owned_status_PID_PGID": 80649,
+        "caller_deadline_seconds": 20,
+        "elapsed_seconds": 0.34979987144470215,
+        "native_status_only_no_close_restart_register_call": true,
+        "next_possible_idle_disconnect_utc": "2026-11-03T05:16:30.902000+00:00",
+        "original_MCP_query_attempted": false,
+        "root_cause_of_wait_nonconvergence": "Another original-connection use advances its idle deadline; waiting for a TTL while active consumers keep reading does not provide a convergent refresh contract.",
+        "next_action": "Stop repeated idle waits. Original reader/lifecycle owner must provide a bounded quiet-reader window or a materially changed supported scoped reload. Preserve current graph/source and all consumers; no global restart or vendor patch."
+      },
+      "bounded_observation_not_current_connected_assertion": true,
+      "decision": "Stop repeated idle waits and unchanged node/closeServer calls. Shared original use can advance the native idle deadline; require original reader owner to provide a bounded quiet-reader window or materially changed supported scoped reload.",
+      "original_source_edition_MCP_visibility": "Still unaccepted; canonical357-byte Library.base publication/source-reference acceptance retained, not replayed.",
+      "no_global_daemon_or_protected_session_restart_or_vendor_patch": true
+    },
+    "exact_housekeeping": {
+      "original_stage": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-20261103-stage",
+      "stage_lstat_absent_independently_checked": true,
+      "original_cutover_PID89628_current_ps_exit1_empty": true,
+      "Root_new_stage_cache_archive_or_process": false,
+      "native_cache_cleanup_report": "Original27158 files/1.1GiB report only; physical disk reclamation not independently measured.",
+      "necessary_originals_and_package_recovery_preserved": true
+    },
+    "Root_reader_failures": "A first aggregate tool-turn output and combined manifest/source read were truncated and not full-source acceptance. Later scoped original derivation corrected a list-as-dict schema assumption without altering inputs, replaying native tests or reading live private stores. Complete failures remain in this conversation.",
+    "complete_predecessor": {
+      "signed_commit": "1a9c70d6faeb45d8618e504b314ce4c2a9cd4054",
+      "changed_file_preimages": {
+        "provenance/native-stable-supply-20261006.json": {
+          "bytes": 1726365,
+          "sha256": "fe64fc2f15bc02d2431ca5938dc605c7b9c50cf3ea03f602c5f2d886eaf60f1f"
+        },
+        "provenance/agents-installed-2026-09-30.json": {
+          "bytes": 3378231,
+          "sha256": "f3d2879ec13b6094624c0a5eac9be0fc8a245a8b6a1b85f85aa0dc9ef1050283"
+        },
+        "provenance/agents-installed-2026-09-30.md": {
+          "bytes": 308327,
+          "sha256": "51234f9abc9ab07eb0e0720f84130f2bc693dbc978ea3f82e214ae15e09b31f4"
+        }
+      },
+      "actions": {
+        "3": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/3",
+          "raw_utf8_sha256": "e35e6f74b16770185e45597c12f9aea55876d4747c078793d5982df54f8c2e51"
+        },
+        "5": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/5",
+          "raw_utf8_sha256": "78e3bf006a279b1a5374a2af89663729668550df50fc0aebb465f3bca7650bba"
+        },
+        "6": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/6",
+          "raw_utf8_sha256": "98ca0d0b9a86aa947e2079e162b03cd885a0338955f969cd8b63a93d6ea8c247"
+        }
+      },
+      "complete_checkpoint_original_retained": true
+    },
+    "native_owner_acceptance": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-RepoWise-full-graph-native-20261103-acceptance-and-housekeeping.json",
+      "bytes": 14962,
+      "sha256": "2ec7641fc604648ce1ea70fe95268f7ccf977f1183bd03e4f97c6f9350ca5c32"
+    },
+    "next_action": "Original session/augment owner resolves exact mutable sidecar preservation; original MCP/Hermes owner qualifies loaded135-package graph through supported lifecycle without replacing the original connection or resetting stores. Continue full85Pages/CJK/source/history/vector/MEMORY and other seven groups; no accepted-task replay.",
+    "review_date": "2026-11-04 or material original lifecycle/source/consumer evidence",
+    "whole_eight_outcome_goal_complete": false
+  },
   "native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout": {
     "observed_at_utc": "2026-11-03T04:50:36.533742+00:00",
     "scope": "Only two existing stopped App Casks: Grok Bot0.78.3->0.78.4 and stablyai/orca/orca1.4.246->1.4.247. Native code installation/source/recovery and exact local closeout; no App/model useful-task or private-state acceptance.",

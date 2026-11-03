@@ -12,6 +12,16 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[RepoWise native dependency graph and original-consumer boundary](native-stable-supply-20261006.json#native_20261103_Root_RepoWise135_graph_26_dependency_changes_complete_custody_and_original_consumer_boundary)
+qualifies 26 dependency updates in the original 135-package UV environment. All 19,849 installed
+file bytes, 146 public originals and 32,760 native recovery objects agree; Python 3.12.16 and
+root 0.60.1 remain. Saved complete Page/version/retirement and vector read results agree, not
+all 85 pages or the original warm MCP. Two Filelock risks remain; the rejected candidate adds 11.
+Mutable session-sidecar writer/content and loaded long-lived consumers remain unproved. Active
+reader use keeps extending Semantica idle time: stop the wait loop and require its native owner
+to provide a bounded quiet window or changed supported scoped reload. No Root private-store
+read, reinstall, model call, indexing or restart occurred; full original recovery remains held.
+
 [Two original Homebrew App deliveries](native-stable-supply-20261006.json#native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout)
 accepts Grok Bot 0.78.4 and Stably Orca 1.4.247 code installation. All 693 and 8,900 candidate
 objects match full bytes, types, modes and links, with native UID 501/GID 80; signatures pass.
