@@ -12,18 +12,28 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Twelve complete Hermes stable source updates](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_remaining_complete_updates)
-accepts the preceding two packages and ten new same-ID updates at official v0.22.6 / `f0d94882`.
-The new ten retain all 116 full files/modes/notices and zero deployments; all 272 IDs and 591
-choices remain. Signed source `41c2050` has 126 complete remote blob/mode matches; signed library
-`602c1ba` has 127 matches and its original native snapshot. One unserved representative restores
-all 57 old/new files and exact original Git fields after native reindex, then proves removal,
-refusal and new restoration. Its original-Git force-check returned no complete result and is
-not retried or counted as acceptance. Twelve relocated sources are now fully compared: ten
-are unchanged, while `airtable` and `hermes-agent-skill-authoring` need updates. Those twelve,
-four consolidation questions and 51 unchanged old-subpath bindings remain. Exact live old-Git
-rollback, actual model/warm-consumer use, five-consumer coverage and all eight outcomes stay open.
-The complete preceding checkpoint remains at signed `41c2050` and the same document path.
+[Fourteen complete Hermes stable source updates](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_two_relocated_complete_updates)
+adds same-ID `airtable` and `hermes-agent-skill-authoring` maintenance at official v0.22.6 /
+`f0d94882`. All four complete files/modes/notices, 272 IDs, 591 choices and 270 unrelated
+rows are preserved. Both stay undeployed. Original full `skills show` bodies match; no-force
+bindings now track the existing complete notice-preserving distribution. Signed source
+`46f67f3` has six full remote blob/mode matches; signed library `7e0a345` has seven complete
+package/metadata/map matches and its original native snapshot tag. These are not direct
+primary-upstream tracking or model-use claims.
+
+The preceding 79-source group now has 14 updates and 65 current-binding gaps: 51 unchanged
+old subpaths, ten unchanged relocated subtrees and four consolidated/renamed role questions.
+A changed SSH transport completes the original Box official-source preview, but it returns
+`content_changed=true`; no force, package write or notice removal followed. Do not repeat the
+unchanged timed-out HTTPS preview or native force-check. Complete originals and failures are
+preserved in the verified 0600 archive with a current recovery owner and release condition.
+Exact live old-Git rollback, real model/natural triggering/warm-session/private/crash recovery,
+five-consumer coverage and all eight outcomes remain open. The complete predecessor action
+and checkpoint are retained at signed `46f67f3` with their exact source paths.
+
+The human-authorized runtime/Gateway update was handed once to the existing **Hermes Agent**
+as sole writer. Native message delivery is accepted; actual runtime, Gateway, use and recovery
+still require independent evidence. Root did not write Hermes runtime/configuration/RepoWise.
 
 [Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
 accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,

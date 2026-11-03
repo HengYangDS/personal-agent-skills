@@ -2356,5 +2356,191 @@
       "remaining67 latest source bindings and all five consumers/eight outcomes"
     ],
     "whole_goal_complete": false
+  },
+  "native_20261103_two_relocated_complete_updates": {
+    "observed_at_utc": "2026-11-03T12:30:23.707032+00:00",
+    "predecessor_receipt": {
+      "commit": "46f67f33189280e33ab6bf1445a73cbaa1ad5f9a",
+      "path": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json",
+      "pointer": "/native_20261103_ten_remaining_complete_updates"
+    },
+    "publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "tag": "v0.22.6",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"
+    },
+    "packages": [
+      {
+        "name": "airtable",
+        "id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+        "complete_publisher_files": [
+          {
+            "path": "SKILL.md",
+            "git_oid": "a7e0d3aae3303216bed50fca4a56713f6aa2fff3",
+            "sha256": "fd4dd94b2474126e2f57e72ee943b9bfed07e88cc04388522debdfc0f04c3c6b",
+            "bytes": 11310,
+            "mode": "0644"
+          }
+        ],
+        "retained_notices": [
+          "LICENSE"
+        ],
+        "native_update": [
+          {
+            "skill_id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+            "name": "airtable",
+            "source_type": "local",
+            "refreshed": true,
+            "error": null
+          }
+        ],
+        "complete_native_entry_read_bytes": 11310,
+        "source_binding": {
+          "skill_id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+          "name": "airtable",
+          "previous_source_type": "local",
+          "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/airtable",
+          "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+          "subpath": "skills/airtable",
+          "branch": "main",
+          "revision": "46f67f33189280e33ab6bf1445a73cbaa1ad5f9a",
+          "content_changed": false,
+          "dry_run": false
+        },
+        "selected_consumers": []
+      },
+      {
+        "name": "hermes-agent-skill-authoring",
+        "id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+        "complete_publisher_files": [
+          {
+            "path": "SKILL.md",
+            "git_oid": "b58f11809279e2ba4251ad9b35c3015dda7c2f40",
+            "sha256": "9cfb1341d276908fbced52e1e8ff81b4dc95aa92361684dec98e9a5cb5fc3db5",
+            "bytes": 14650,
+            "mode": "0644"
+          }
+        ],
+        "retained_notices": [
+          "LICENSE.Hermes"
+        ],
+        "native_update": [
+          {
+            "skill_id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+            "name": "hermes-agent-skill-authoring",
+            "source_type": "local",
+            "refreshed": true,
+            "error": null
+          }
+        ],
+        "complete_native_entry_read_bytes": 14650,
+        "source_binding": {
+          "skill_id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+          "name": "hermes-agent-skill-authoring",
+          "previous_source_type": "local",
+          "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/hermes-agent-skill-authoring",
+          "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+          "subpath": "skills/hermes-agent-skill-authoring",
+          "branch": "main",
+          "revision": "46f67f33189280e33ab6bf1445a73cbaa1ad5f9a",
+          "content_changed": false,
+          "dry_run": false
+        },
+        "selected_consumers": []
+      }
+    ],
+    "all4_complete_files_modes_notices272_IDs591_choices270_siblings_preserved": true,
+    "source_publication": {
+      "commit": "46f67f33189280e33ab6bf1445a73cbaa1ad5f9a",
+      "all6_full_remote_blobs_modes_equal": true,
+      "signature_valid": true,
+      "complete_record": "source-publication.json in custody archive"
+    },
+    "library_publication": {
+      "commit": "7e0a34591303b98beaafa7800433785fa137f99b",
+      "native_snapshot_tag": "sm-v-20261103-122616-9193ee1",
+      "native_snapshot_commit": "9193ee19f50dd54dc2921c97be2752133c638381",
+      "all7_complete_package_metadata_map_remote_bytes_modes_equal": true,
+      "signature_valid": true,
+      "native_snapshot_tag_read_back_equal": true,
+      "device_identity_and_native_unsigned_snapshot_preserved": true,
+      "complete_record": "library-publication.json in custody archive"
+    },
+    "box_direct_official_preview": {
+      "first_HTTPS_result": "Owned session2420 original65s deadline,exit124,no output; not retried unchanged.",
+      "changed_SSH_BatchMode_preview": {
+        "skill_id": "0919aa76-6966-4754-862e-4b146f5221ac",
+        "name": "box",
+        "previous_source_type": "git",
+        "previous_source_ref": "https://github.com/NousResearch/hermes-agent.git",
+        "clone_url": "git@github.com:NousResearch/hermes-agent.git",
+        "subpath": "optional-skills/productivity/box",
+        "branch": "v0.22.6",
+        "revision": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+        "content_changed": true,
+        "dry_run": true
+      },
+      "effect": "Read-only; box and all other source/consumer rows preserved. No force or license removal. Complete direct-source/notice route unqualified; no new mirrors for ten unchanged relocated packages.",
+      "complete_record": "box-direct-source-preview.json in custody archive"
+    },
+    "remaining_source_group": {
+      "total_preceding_group": 79,
+      "complete_stable_updates": 14,
+      "unqualified_current_source_bindings": 65,
+      "unchanged_old_subpaths": 51,
+      "unchanged_relocated_subpaths": 10,
+      "consolidated_or_renamed_role_questions": [
+        "docx",
+        "powerpoint",
+        "xlsx",
+        "weights-and-biases"
+      ],
+      "no_absence_or_removal_claim": true
+    },
+    "authorized_Hermes_runtime_handoff": {
+      "thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "native_delivery_returned_thread_id": true,
+      "sole_writer": "existing Hermes Agent task",
+      "requested_acceptance": "Current original stable runtime/install owner and exact running Gateway, actual consumer use, preserved choices/config/models/credentials/sessions, recovery and exact cleanup.",
+      "acceptance": "Not established by message delivery; Root made no Hermes runtime/config/RepoWise writes."
+    },
+    "representative_recovery": "Reuse complete predecessor unserved original fixture acceptance; no unchanged rerun or claim of live old-Git rollback.",
+    "custody": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes0226-relocated-two-20261103.tar.gz",
+      "bytes": 918072,
+      "sha256": "a8da200b471e68f437653e2dc9ec9d62847277d91d336e456152d2a3000849c3",
+      "mode": "0600",
+      "ordinary_members": 48,
+      "all_full_ordinary_bytes_modes_UID_GID_equal": true,
+      "native_AppleDouble_metadata_members": 67,
+      "attributes_recovery": "Preserved uninterpreted native metadata; separate attribute recovery unproved.",
+      "owner": "Root exact live old-Git source recovery and successor complete-source custody",
+      "release_condition": "Release only after exact original Git binding recovery and successor complete-source custody qualify. Earlier archives remain separate.",
+      "review_date": "2026-11-04"
+    },
+    "housekeeping": {
+      "scratch": "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes0226-relocated-two-20261103T1220",
+      "planned_exact_no_follow_removal": true,
+      "custody_result": "The48 complete ordinary archive members preserve all public raw bodies; derived custody-result.json remains identically preserved in this receipt before exact cleanup.",
+      "preserved": "This archive, both prior recovery archives, current public sources/library/cache, required failed evidence and all foreign/native/private/session state.",
+      "removed": true,
+      "all_exact_paths_absent": true,
+      "exact_paths_removed": [
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes0226-relocated-two-20261103T1220"
+      ],
+      "observed_at_utc": "2026-11-03T12:31:40.235007+00:00",
+      "holder_count": 0,
+      "no_follow_files_removed": 49,
+      "no_follow_directories_removed": 19,
+      "canonical_custody_result_byte_reconstruction_verified": true,
+      "archive_hash_mode_still_equal": true
+    },
+    "unproved": [
+      "Exact live original-Git source rollback",
+      "Actual model use/natural triggering/warm-user-session transactions",
+      "Private-state and crash recovery",
+      "Remaining65 current source bindings and full five-consumer/eight-outcome acceptance"
+    ],
+    "whole_goal_complete": false
   }
 }
