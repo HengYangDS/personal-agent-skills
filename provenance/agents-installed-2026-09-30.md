@@ -58,7 +58,7 @@ all-vault preservation remain writer-qualified; Root reads selected public origi
 
 - **Action 4; original source/proof/CI writer:** continue tasks 2.1/2.2/2.3: full seven-lane
   paradigm/custody closure, unchanged 95% whole-source coverage, hosted candidate/landing,
-  protected-ref readback, archive and recovery. The last 78.30% coverage is not passing.
+  protected-ref readback, archive and recovery. Current whole-source coverage and hosted acceptance remain unqualified.
   The SDK ignores unknown extra arguments; strict argument refusal is not certified.
 - **Action 5; original lifecycle owner:** after observed native idle disconnect or a materially
   changed supported operation, read this exact source and references once; qualify original
