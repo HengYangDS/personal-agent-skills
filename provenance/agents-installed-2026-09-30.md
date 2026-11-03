@@ -67,6 +67,13 @@ weights and full edge metadata. Real source withdrawal/refusal/restoration, unkn
 correlation and full recovery remain unqualified. Private graph/provenance and all-vault preservation
 remain writer-qualified; the complete selected public originals are retained with their recovery owner.
 
+[Frozen supplier evidence compaction](native-stable-supply-20261006.json#native_20261103_Root_frozen_supply_capture_reference_compaction)
+replaces two duplicate October 9/10 capture collections with fixed Git/blob/JSON-pointer references.
+All 25 complete originals (1,442,823 decoded bytes), their declared modes and hashes remain
+reconstructible; 16 are JSON and nine are native text outputs. Current supplier/consumer acceptance,
+failed evidence, recovery and all eight goal obligations are unchanged. This reduces the working
+evidence footprint, not Git history or capability debt.
+
 ### Unproved scope and next actions
 
 - **Action 4; original source/proof/CI writer:** continue tasks 2.1/2.2/2.3: full seven-lane
