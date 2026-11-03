@@ -17,10 +17,10 @@ qualifies 26 dependency updates in the original 135-package UV environment. All 
 file bytes, 146 public originals and 32,760 native recovery objects agree; Python 3.12.16 and
 root 0.60.1 remain. Saved complete Page/version/retirement and vector read results agree, not
 all 85 pages or the original warm MCP. Two Filelock risks remain; the rejected candidate adds 11.
-Mutable session-sidecar writer/content and loaded long-lived consumers remain unproved. Active
-reader use keeps extending Semantica idle time: stop the wait loop and require its native owner
-to provide a bounded quiet window or changed supported scoped reload. No Root private-store
-read, reinstall, model call, indexing or restart occurred; full original recovery remains held.
+Mutable session-sidecar writer/content and loaded long-lived consumers remain unproved. The
+original Semantica current-source read is now accepted below; stop the resolved idle-wait loop.
+No Root private-store read, reinstall, model call, indexing or restart occurred; full original
+recovery remains held.
 
 [Two original Homebrew App deliveries](native-stable-supply-20261006.json#native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout)
 accepts Grok Bot 0.78.4 and Stably Orca 1.4.247 code installation. All 693 and 8,900 candidate
@@ -47,12 +47,15 @@ The original archive and native tar/CLI remain verified. Historical intermediate
 equality remains owner-recorded; the later updated clone does not prove that earlier vector.
 The failed inferred-lock `npm ci` recovery is still unrepaired. No accepted cutover is replayed.
 
-[Library.base public source and original MCP boundary](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Library_base_complete_public_source_and_original_MCP_stale_boundary)
-qualifies the complete 357-byte source, 11 canonical metadata fields, three current source/reference
-bindings and two-level public lineage. Root's original MCP still returns `node: null` for this exact
-new edition. The latest official MCPorter remains installed stable 0.16.1; no newer lifecycle fix
-was found. A fresh SDK read does not repair this warm connection. Private graph/provenance and
-all-vault preservation remain writer-qualified; Root reads selected public originals only.
+[Library.base original Root MCP current-source and reference acceptance](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Library_base_original_MCP_current_source_and_reference_acceptance)
+qualifies five complete original MCP results: the exact 357-byte edition, all 11 canonical metadata
+fields and three incoming reference IDs, directions, types, hops and full current bodies agree.
+The configured bridge was observed disconnected at 05:18:46 UTC after its native idle window;
+original Root MCP calls reconnected it with the same connection ID and daemon PID. No manual close,
+restart, registration, indexing, graph write or model call ran. The native neighbors result omits
+weights and full edge metadata. Real source withdrawal/refusal/restoration, unknown-outcome
+correlation and full recovery remain unqualified. Private graph/provenance and all-vault preservation
+remain writer-qualified; the complete selected public originals are retained with their recovery owner.
 
 ### Unproved scope and next actions
 
@@ -60,9 +63,9 @@ all-vault preservation remain writer-qualified; Root reads selected public origi
   paradigm/custody closure, unchanged 95% whole-source coverage, hosted candidate/landing,
   protected-ref readback, archive and recovery. Current whole-source coverage and hosted acceptance remain unqualified.
   The SDK ignores unknown extra arguments; strict argument refusal is not certified.
-- **Action 5; original lifecycle owner:** after observed native idle disconnect or a materially
-  changed supported operation, read this exact source and references once; qualify original
-  unknown-outcome correlation and real withdrawal/refusal/restoration. No unchanged close retry.
+- **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
+  Library.base source-version withdrawal/refusal/restoration using the retained complete results.
+  Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
 - **Actions 0/6; original supply owners:** finish five changed UV tools and companion-pin
   provenance/use/recovery; sole Hermes writer completes the authorized runtime/Gateway
   update and its pending eight-advisory decision. Handoff is not risk acceptance.
@@ -75,6 +78,10 @@ all-vault preservation remain writer-qualified; Root reads selected public origi
 The complete previous checkpoint and actions 4/6 remain at signed `c3172403b0f1838ceb17f211eceecc620c65e0f2`.
 Both linked records bind exact pointers, checkpoint range, digests and all changed-file preimages.
 Other six actions, historical bodies, publisher packages, IDs, selections and recovery are preserved.
+This current-source increment binds the complete predecessor checkpoint and action 5 at signed
+`b4473c25ed2ef40d4844be750a107c32f3492d07`, with exact paths, byte range/pointer and digests in
+the linked MCP receipt. The other seven actions are unchanged. Original-consumer acceptance
+replaces the resolved waiting step; it does not discharge any source-version or whole-goal obligation.
 The strategy qualifies actual native errors rather than transport success. Root's literal-quote
 AST comparison and archive-suffix reader mistakes were corrected without changing sources or gates.
 No tests/calls are replayed, no foreign staging is changed, and no controller or ledger is added.
