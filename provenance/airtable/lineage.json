@@ -78,5 +78,33 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_20261103_complete_optional_source_update": {
+    "observed_at_utc": "2026-11-03T12:20:18.571618+00:00",
+    "publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_tag": "v0.22.6",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "subpath": "optional-skills/productivity/airtable"
+    },
+    "complete_publisher_manifest": [
+      {
+        "path": "SKILL.md",
+        "git_oid": "a7e0d3aae3303216bed50fca4a56713f6aa2fff3",
+        "sha256": "fd4dd94b2474126e2f57e72ee943b9bfed07e88cc04388522debdfc0f04c3c6b",
+        "bytes": 11310,
+        "mode": "0644"
+      }
+    ],
+    "notice_names": [
+      "LICENSE"
+    ],
+    "procedure_edits": false,
+    "same_ID": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+    "selected_consumers": [],
+    "distribution_need": "Current official subtree lacks its root MIT notice. Keep a complete notice-preserving distribution through the existing source repository/native Manager; direct upstream source/notice route remains to qualify. No authorship claim or new controller.",
+    "retire_when": "A qualified original direct-publisher update and recovery route preserves complete applicable notices and explicit selections.",
+    "receipt": "../skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_two_relocated_complete_updates",
+    "runtime_acceptance": "No model invocation, natural triggering, warm-session or private/crash recovery claim."
   }
 }
