@@ -12,6 +12,16 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Tool-stack read-error source and saved regression qualification](provenance/capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance)
+accepts signed `5db266959`: complete source/test bytes match current HEAD, index and worktree.
+The sole non-import runtime AST change removes swallowed `OSError`; the existing native CLI
+returns error code 2. Foreign-path handling and all remaining AST stay equal. Complete saved
+RED/GREEN and 57 cases across six classes agree, with no failure/error/skip and 95.60% module
+coverage. Root ran no tests, proof, source/runtime or lifecycle change. Later task-only `75b87646`
+and the original writer's dirty carrier state remain intact. Whole-source 95%, alpha.29/staged-format
+admission, candidate, hosted CI and retirement remain open. Ten complete public originals retain
+failed and successful reports; unchanged accepted source/module gates are not replayed.
+
 [Original RepoWise selected-definition mismatch](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_selected_definition_snapshot_mismatch_and_native_writer_handoff)
 identifies the real next operation. Current native disk configuration already selects the qualified
 0.60.1 image, but the original daemon child and newly started labelled container still execute

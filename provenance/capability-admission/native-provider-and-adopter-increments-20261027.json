@@ -1,4 +1,184 @@
 {
+  "native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance": {
+    "at_utc": "2026-11-03T08:39:33.273951+00:00",
+    "scope": "Independent exact signed source/current-input and complete saved native regression qualification; no Root test/proof/foreign source/runtime/lifecycle action.",
+    "original_writer": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "source_root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+    "source_HEAD": "5db2669593df159ca7c41f6cf92a2c747ab2c448",
+    "parent": "7b1db3c4eccecdf15ef5e6d08289e91949410ab0",
+    "signature": "G",
+    "current_source_HEAD": "75b87646ea481cdf6454858f46ca120c38ab9f46",
+    "source_and_test_full_current_HEAD_index_worktree_and_qualified_commit_bytes_equal": true,
+    "source_sha256": {
+      "packages/di-effect-tooling/src/di_effect_tooling/repo/runtime/checks/cli/tool_stack_drift.py": "ed708278c03ba8fb2b4ca4a646ce0231ea5d9e15c2249bbb4a9d319941643ea4",
+      "tests/unit/di_effect_tooling/tool_stack/test_drift.py": "3c0413562d29a14ade41da7ae640b01b6da203362039f00488e071f73a360fc3"
+    },
+    "source_AST_review": {
+      "sole_non_import_runtime_change": "Remove _collect_path_issues OSError -> [] swallowing; the complete existing changed_scope native CLI boundary reports stderr and returns2.",
+      "all_other_non_import_AST_equal": true,
+      "same_import_declarations_native_order_only": true,
+      "foreign_path_ValueError_handler_preserved": true,
+      "complete_new_regression_entry_lines": 339,
+      "OSError_UnicodeError_real_invalid_UTF8_exit2_and_source_nonmutation_asserted": true,
+      "blocking_findings": []
+    },
+    "complete_saved_native_results": {
+      "postformat_JUnit": {
+        "cases": 57,
+        "classes": 6,
+        "failures": 0,
+        "errors": 0,
+        "skips": 0,
+        "sha256": "d04971706c2318e783539e08b349a3e8b9dd2beea5199dc9cda49025c65300c0"
+      },
+      "RED": "Original OSError case fails expected2 against old successful0; UnicodeError already passes.",
+      "GREEN": "Both error cases pass.",
+      "module_coverage": {
+        "covered_lines": 258,
+        "num_statements": 270,
+        "percent_covered": 95.5958549222798,
+        "percent_covered_display": "95.60",
+        "missing_lines": 12,
+        "excluded_lines": 0,
+        "percent_statements_covered": 95.55555555555556,
+        "percent_statements_covered_display": "95.56",
+        "num_branches": 116,
+        "num_partial_branches": 5,
+        "covered_branches": 111,
+        "missing_branches": 5,
+        "percent_branches_covered": 95.6896551724138,
+        "percent_branches_covered_display": "95.69"
+      },
+      "scope": "Saved exact module results, not a new test execution, whole-source95%, installed runtime or current hosted proof."
+    },
+    "original_qualification_SHA256": "70f867bf172fab59a3d3741ef8a7481dc3f7d32989f15ddc96e6dd85058e684c",
+    "current_task_and_ownership": "Original writer subsequently committed task-only75b87646; current source/test inputs remain fully equal. That task changes neither the signed saved test inputs nor full-goal obligations. Current dirty legacy-carrier deletion and all foreign state remain with its original writer. Qualified5db task bytes are not asserted equal to later task progress.",
+    "native_test_scratch_currently_absent": "build/runtime/work/tool-stack-drift-tests",
+    "authorized_independent_acceptance_delivered_to_original_writer": true,
+    "public_originals": {
+      "path": "provenance/capability-admission/di-effect-tool-stack-saved-qualification-root-20261103.json.gz",
+      "bytes": 8171,
+      "sha256": "6ea551945bb2db5f9bcea992fc70e8c1ea99268e9bebaa4b49653dac0c785a8f",
+      "decoded_bytes": 46260,
+      "decoded_sha256": "601b62653a4ffc6e4d37cfa093e1eda4100e583f14bef6357b1416363348f0c6",
+      "complete_original_count": 10,
+      "complete_body_bytes": 41036,
+      "manifest": [
+        {
+          "name": "qualification.json",
+          "bytes": 2735,
+          "sha256": "70f867bf172fab59a3d3741ef8a7481dc3f7d32989f15ddc96e6dd85058e684c",
+          "mode": "0o644"
+        },
+        {
+          "name": "commit-acceptance.json",
+          "bytes": 1199,
+          "sha256": "f6ba9340f2ab27480315479bf749ed1a281927e7e58a60df643f5cb75ae002bf",
+          "mode": "0o644"
+        },
+        {
+          "name": "postformat.xml",
+          "bytes": 9760,
+          "sha256": "d04971706c2318e783539e08b349a3e8b9dd2beea5199dc9cda49025c65300c0",
+          "mode": "0o644"
+        },
+        {
+          "name": "postformat-coverage.json",
+          "bytes": 20874,
+          "sha256": "fb1e1a7775670a7bf1652987ca3576df46dff2799b9daa12c7acfa338009a964",
+          "mode": "0o644"
+        },
+        {
+          "name": "postformat.log",
+          "bytes": 1223,
+          "sha256": "8903599324bbc6cd0f97d139cb0ec3007d7162c49b5a5a05f5454e6a97cceab9",
+          "mode": "0o644"
+        },
+        {
+          "name": "read-errors-contract-red.xml",
+          "bytes": 2306,
+          "sha256": "d955fe20e68508f0ecbd6bfddce8ccf62cf1d2c4f9ad56f198ba5b60df5782fb",
+          "mode": "0o644"
+        },
+        {
+          "name": "read-errors-contract-red.log",
+          "bytes": 2003,
+          "sha256": "872651e2ae76d9262a224a1eb58efce0d72d31b4b91bbc47c95f4acd6c64cce4",
+          "mode": "0o644"
+        },
+        {
+          "name": "read-errors-green.xml",
+          "bytes": 582,
+          "sha256": "0f1e026983011bb89075592a06fab1b2baae83076b5f8d6014b3cda4b6a11c24",
+          "mode": "0o644"
+        },
+        {
+          "name": "read-errors-green.log",
+          "bytes": 113,
+          "sha256": "c6862c429cf4c2e8e1b702b68ff24623c27d60e6ecf88c228445421d3550b437",
+          "mode": "0o644"
+        },
+        {
+          "name": "commit.log",
+          "bytes": 241,
+          "sha256": "1eee8b44450f5e94efe68f569bff75b17243d37be68ddd758f2e7ad7db1400ca",
+          "mode": "0o644"
+        }
+      ],
+      "all_complete_bodies_sizes_hashes_and_declared_modes_match": true,
+      "mode": "0644",
+      "native_gitleaks": {
+        "scanned_bytes": 46260,
+        "matches": 0,
+        "exit": 0
+      },
+      "source_bodies": "Native signed original Git source/test/task, not copied source clones. Remaining original admission/failure evidence stays with its current writer."
+    },
+    "complete_predecessor": {
+      "commit": "fc82719f185b9a7e0e2747150d4a1394da4c81f3",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/4",
+      "rawUTF8_sha256": "fe572e69497dbe9a748c8384458f5f06e34fa5e6b86cb6ae7bd1ac79b087181f"
+    },
+    "complete_predecessor_checkpoint": {
+      "commit": "fc82719f185b9a7e0e2747150d4a1394da4c81f3",
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "section": "Current checkpoint",
+      "file_sha256": "8ed6f3207fcb343666e4b45a84449394fb440d4f1aa132a03233593b31872631"
+    },
+    "caller_corrections": [
+      {
+        "original_tool": "mcp__context_mode__ctx_execute",
+        "error": "AssertionError: len(tries)==1",
+        "cause": "The source has both a preserved foreign-path ValueError Try and the removed OSError Try; caller incorrectly counted every Try.",
+        "correction": "Select only the exact OSError handler before comparing normalized source AST; source and gates unchanged."
+      },
+      {
+        "failure": "Strict source-HEAD guard refused before any receipt/asset write when foreign writer committed task-only75b87646.",
+        "correction": "Bind the exact saved signed commit plus independently equal current/index/HEAD source/test bytes; preserve later task state. No foreign rollback or test rerun."
+      }
+    ],
+    "remaining": [
+      "tasks2.1/2.2 full native paradigm and required malformed-byte/config acceptance",
+      "unchanged whole-source95% and normal hooks",
+      "alpha.29 supply/staged-format/legacy-carrier admission",
+      "task2.3 candidate/protected publication/hosted CI/archive/retirement",
+      "All inherited eight-outcome Skills/MCP/MEMORY/supply/consumer-recovery obligations"
+    ],
+    "next_action": "Original source/proof writer closes remaining native paradigm, staged-format/carrier admission and required input semantics; then unchanged whole-source95% and task2.3 candidate/hosted/protected-ref/archive/recovery. Reuse this accepted source/module selection, not unchanged reruns.",
+    "housekeeping": {
+      "exact_stage": "build/evidence/root-di-effect-tool-stack-20261103",
+      "controlled_files": [
+        "public-original.json"
+      ],
+      "cleanup_after_signed_remote_complete_custody": true,
+      "foreign_evidence_not_cleanup_targets": true,
+      "consumer": "Existing source/proof/candidate/hosted/retirement and original error-regression/failure comparison",
+      "release_condition": "Retain complete failed and successful originals until that delivery consumer releases them; source/module acceptance alone is not release.",
+      "review_date": "2026-11-04"
+    },
+    "whole_goal_complete": false
+  },
   "native_20261102_DI_Effect_unused_lifecycle_retirement_independent_acceptance": {
     "observed_at_utc": "2026-11-02T05:33:44Z",
     "scope": "Independent DI Effect signed-source and original-result inspection only; no DI Effect source edits, new tests, full gate, hosted publication, landing or lane retirement.",
