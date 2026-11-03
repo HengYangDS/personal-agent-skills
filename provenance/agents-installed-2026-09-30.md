@@ -12,52 +12,40 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [existing RepoWise task qualification](skill-stack-doctor/Hermes-RepoWise-existing-task-20261104.json)
-now accepts the original Hermes writer's one explicit tool task. Root verifies its complete
-71,890-byte/four-message native export, the full 11,575-byte wrapped tool result and the
-source-attributed 1,584-byte final answer. The complete fixed 9,634-byte source blob matches
-the annotation's digest. The final answer agrees with the returned note and retains its limits.
+The [current local Skills reference](agents-installed-2026-09-30.json#/native_20261104_current_local_Skills_reference_and_exact_closeout)
+now presents the original Manager 1.43.3 catalog: 270 packages, 591 explicit choices and
+16 consumer classes. Compared with its predecessor, 78 rows changed and the two authorized
+Office predecessors retired. This is a dated reference, not a new installation or deployment.
 
-The original writer retired the exact test session. Root's current original detail and export
-GETs both return 404 with complete refusal bodies. The original archive, 26 public member
-bodies and all 30 regular-file headers qualify; four private baseline bodies were not read or
-hashed. Their preservation remains the original writer's qualified report.
+The existing renderer produces searchable HTML and a 59-page PDF. All package names, complete
+native descriptions, IDs, sources and selections match the catalog. The browser reads the full
+8,073-byte Microsoft Office entry and confirms it is library-only, absent from Codex selection.
+Its original docx ID and physical key are preserved. No Agent choice is changed.
 
-The task explicitly requested the tool and used a new oneshot on an existing backend.
-It is **not natural triggering or a warm user-session journey**. The saved stream tool display
-is clipped, while text deltas omit three internal newlines and add two leading newlines.
-The complete export/terminal answer is accepted; stream Markdown parity and actual Desktop
-rendering are not. No vendor defect or repair is established by these saved representations.
-
-Prior natural management-task, OMH actual status invocation, Office, current supporting-file
-reads and source preservation remain accepted. Root made no model request, deployment,
-configuration write, session creation/deletion, service restart or foreground operation.
+Root checked every complete entry against current physical bytes/modes and immutable library
+Git blobs. Native catalog and recovery-map bytes remain unchanged. Four rendered PDF pages
+and desktop/mobile HTML views were inspected; this is not every-page visual or accessibility
+acceptance. The full local original archive and native download agree byte-for-byte.
 
 ### Unproved scope and next actions
 
-- **Action 1; original consumer writers:** finish natural triggering and supported current
-  connected/warm-session lifecycle. Use the saved stream/export difference when the affected
-  renderer is next legitimately exercised; do not repeat this explicit tool probe.
-- **Actions 2 and 6; original Hermes/provider writer:** qualify supported durable backup and
-  exact recovery before another structural config write, then finish provider/session and
-  current OMH coding/review/CI use. Earlier complete config rollback remains unaccepted.
-- All Office/five-consumer, MCP/85-page/consent/graph/history/vector, ETHOS/OpenSpec/adopter,
-  six MEMORY Repair2, supply and exact-closeout commitments remain. Humanizer upload is deferred.
+All eight action strings remain unchanged. Their existing owners still owe natural triggering,
+current connected/warm-session lifecycle, five-consumer coverage, supported complete recovery,
+MCP/85-page/consent/history, ETHOS/OpenSpec/adopter, six MEMORY Repair2 and native supply closure.
+Humanizer account upload remains deferred. The reference does not qualify those outcomes.
 
 ### Retrospective and custody
 
-This batch closes an existing task's full-body and exact retirement review without another
-model run. Four read-only caller checks failed because they imposed representation equality
-before inspecting the original carriers. The corrected review separates trust-wrapped export,
-clipped tool display, raw deltas and final text. Existing convergence guidance already owns
-this requirement; no extra rule, controller or vendor patch is justified.
+This changed deliverable reuses the existing renderer and removes repeated hand-maintained
+counts. Original publisher Skills, sources and explicit choices are untouched. Unchanged tests,
+keyboard/filter/font gates and accepted Office retirement were not replayed. No new manager,
+controller, ledger, service, model request or foreground operation was introduced.
 
-The complete prior checkpoint, action 1 and receipt remain at signed
-9c193c85bfb64e8999447a29b731863086842144 with exact pointers, byte range and digests.
-Seven other action strings and all prior inventory/receipt values are preserved. Three exact
-0700/0600 public evidence files remain with a named consumer and release condition; no helper,
-redundant archive or private baseline copy was created. Finish native checks, signed publication
-and full affected remote byte/mode readback before another batch. Review2026-11-05; no scheduler.
+Complete predecessor checkpoint and all eight actions remain at signed
+516974aade394bf97123a421009bef852c8d94d6 with exact pointers and digests in the receipt.
+Required local originals have a named consumer and release condition; remote HTML/PDF/archive
+publication remains unproved. Finish signed affected-source readback and exact archive-qualified
+cleanup before another batch. Review2026-11-05; no scheduler.
 
 ## Facts
 
