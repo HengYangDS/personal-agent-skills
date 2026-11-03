@@ -12,37 +12,45 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Changed native graphs and authorized Hermes handoff](native-stable-supply-20261006.json#native_20261103_Root_five_Claude_UV_graph_integrity_and_authorized_Hermes_handoff)
-resolves the five later tool changes to the original Claude/Hermes baseline. Root verifies
-667 installed distributions and all 98,624 SHA256/size-bearing native RECORD entries: no missing,
-mismatched or out-of-root paths. Original requirements, Python, entrypoints and options are preserved.
-All five native compatibility checks pass. The 667 own RECORD files have no declared content hash.
+[Complete original Laya dependency and recovery acceptance](native-stable-supply-20261006.json#native_20261103_Root_Laya_complete_native_dependency_recovery_and_original_use_independent_acceptance)
+qualifies the original 30-package installation with 12 dependency upgrades. Root independently verifies
+12 official wheels, 1,768 current publisher files, 2,467 native RECORD hashes and sizes, 63 unchanged
+root-source files, complete original/candidate/live/recovery vectors and 5,210 custody objects with 42 literal links.
+The full original offline CLI, dependency, GPU and rollback/forward logs are read, not replayed.
+Exact stage and scratch are absent; original recovery and failures remain with their owner.
 
-The human-authorized runtime handoff was sent to the existing Hermes Agent as sole writer.
-Fresh native state still shows runtime `01f2a05` and live Gateway `5141`; the primary stable release
-is `v0.22.6/f0d9488`. The separately updated Skill does not update that service. Root did not
-install, restart, change configuration or read the foreign `semantica.log`.
+[Signed DI Effect retirement and remaining automatic-acquisition gap](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_signed_autopilot_retirement_and_remaining_automatic_acquisition_gap)
+verifies the exact signed `5ccb7d57c` 26-path batch, all 146 original evidence hashes and 25 current
+committed postimages. Original results contain 30 green cases and one retained red failure.
+The actual Root `spec-aligner` task finds that `watch --focus-lease` and MCP `focus(lease=True)` still
+select tasks and acquire legacy leases. The new specification requires native ETHOS ownership;
+removing only `autopilot` is not full retirement. The exact finding was handed to the existing writer.
+Its original managed MCP 2.3.0 stdio smoke now has 13 independently verified originals: initialization,
+tool listing and doctor invocation pass. The earlier Pixi-bootstrap stub was the wrong interpreter,
+not proof of missing SDK. This does not qualify full tool bodies or corrected focus-route behavior.
 
 ### Unproved scope and next actions
 
-- **Action 0; Hermes sole runtime writer:** use the original pending eight-advisory decision, then
-  qualify the stock native update, in-flight safety, actual consumer tasks and full recovery.
-  This handoff is not risk acceptance; do not repeat the question or bypass approval.
-- **Action 6; original Claude/source owners:** qualify complete primary changed-wheel provenance,
-  exact security findings, actual useful tasks and cold/warm recovery. Native RECORD equality
-  and compatible versions do not prove those boundaries. Existing companion-pin duties remain.
-- **Actions 0–7; original owners:** every five-consumer source/read/use/trigger/withdrawal,
-  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, native
-  supplier and local/remote recovery/closeout commitment remains open. Do not replay accepted
-  Inspect work or unchanged unavailable GUI paths.
+- **Action 4; original source/proof/CI writer:** remove the remaining automatic-acquisition routes
+  in the same Change and lane, then qualify changed original consumers. Keep full seven-lane proof,
+  unchanged 95% coverage, hosted delivery, candidate, landing, archive and recovery open.
+- **Actions 0/6; Hermes sole runtime writer:** use its existing pending eight-advisory decision,
+  then qualify the original runtime update and Gateway recovery. Handoff is not risk acceptance.
+- **Action 6; original Claude/source owners:** finish the five changed tools' primary-wheel,
+  security, useful-task and cold/warm recovery boundaries, plus retained companion-pin duties.
+- **Actions 0–7; original owners:** all remaining five-consumer source/read/use/trigger/withdrawal,
+  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x and local/remote
+  closeout commitments remain. Laya GPU arithmetic is not model, checkpoint, ANE or RSI acceptance.
 
 ### Complete predecessor and retrospective
 
-The complete preceding checkpoint and actions 0/6 remain at signed `6db372d45d3c2143b6d458ea5de9c3a9536974fb`.
-Their exact paths, pointers and raw UTF-8 hashes are retained in the linked receipt.
-Only the authorized handoff and changed-installation verification update current actions;
-the other six actions, historical bodies, full sources, IDs, selections and recovery stay intact.
-No new ledger, source copy, controller, service or bulk evidence was created.
+The preceding checkpoint and full actions 4/6 remain at signed `8afb5806d306a77feacb01c36f44e790c384ece0`.
+Their exact pointers and raw UTF-8 hashes are retained in both linked records. The other six actions,
+historical bodies, complete publisher sources, IDs, selections and recovery remain unchanged.
+The strategy is to check the actual remaining effect, not just the retired command name. Two Root
+reader errors used the wrong link field and guessed wheel parent; complete native schema/member
+reads corrected them without source or runtime changes, and the original failed results are retained.
+No installation, test replay, service change, new stage, archive, helper or progress ledger follows.
 
 ## Facts
 
