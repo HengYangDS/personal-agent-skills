@@ -12,6 +12,14 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
+accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,
+six corrected helpers, no removal or entry/license change. All 21 original tests and isolated
+same-ID update/withdrawal/refusal/restoration/rollback pass. Native update preserves all 272 IDs
+and seven selections; all 187 files/modes and 1,309 alias reads agree. Signed library `efd94a50`
+and eleven complete remote blobs match. Warm Agent use/triggering and real-session transactions
+remain unproved; complete originals and rollback retain their named custody.
+
 [Alphasim portable MCP source and index-only retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Alphasim_portable_MCP_source_and_index_only_retirement_independent_qualification)
 accepts the nine complete public source files and native saved focused results. The only index-tree
 delta is removal of `.ai/mcp/mcp.json`; the local file remains ignored and was inspected only

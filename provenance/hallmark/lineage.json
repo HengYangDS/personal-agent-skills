@@ -2081,5 +2081,144 @@
       "receipt_sha256": "cb081543d51136c622581547cf023c0736bf2f0b31ec525a5c0b8ff9e919633a",
       "physical_reclaimed_space_measured": false
     }
+  },
+  "native_20261103_official_200_maintenance_same_ID": {
+    "at_utc": "2026-11-03T10:29:07.128992+00:00",
+    "publisher": "https://github.com/Nutlope/hallmark",
+    "publisher_commit": "52328cb3129135499e4e178d4864ee90029dea2b",
+    "publisher_subpath": "skills/hallmark",
+    "version": "2.0.0",
+    "channel_boundary": "Official selected default-branch maintenance commit; unchanged 2.0.0 declaration, not a new tagged release.",
+    "preimage_publisher_commit": "4f6a46c6dc325d40ab268c93e25c7b96676ebccd",
+    "complete_preimage_files": 183,
+    "complete_official_files": 187,
+    "delta": {
+      "added": [
+        "scripts/capture.test.mjs",
+        "scripts/fixtures/imagegen/imagegen.test.mjs",
+        "scripts/reroll-exhaustion.test.mjs",
+        "scripts/sloplint-render.test.mjs"
+      ],
+      "removed": [],
+      "changed": [
+        "scripts/capture.mjs",
+        "scripts/imagegen.mjs",
+        "scripts/refcheck.mjs",
+        "scripts/sloplint-render.mjs",
+        "scripts/sloplint.mjs",
+        "scripts/theme.mjs"
+      ]
+    },
+    "original_entry_and_LICENSE_unchanged": true,
+    "native_regressions": {
+      "original_reroll_RED": {
+        "pass": 2,
+        "fail": 2,
+        "cause": "Original exhausted catalog timed out; both billion-reroll hand cases."
+      },
+      "original_core_GREEN": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 0
+      },
+      "original_headless_browser_GREEN": {
+        "pass": 11,
+        "fail": 0,
+        "skip": 0
+      },
+      "original_refcheck": {
+        "exit": 0,
+        "errors": [],
+        "warnings": []
+      },
+      "scope": "Original public regression files only, owned loopback/temporary Chrome profiles and native mock-Keychain defaults; no production browser profile, provider/model request, hook installation or foreground operation.",
+      "disposable_SDK": "Original locked puppeteer-core 25.16.0; 25 resolved packages with registry/integrity and no lifecycle script flags; native audit zero matched advisories, not exhaustive security."
+    },
+    "isolated_native_update_withdraw_refusal_restore_and_rollback": {
+      "same_ID_candidate_complete_files": 187,
+      "native_reader_withdrawal_refusal_exit": 1,
+      "rollback_native_guard_preserved_candidate": true,
+      "same_ID_baseline_recovery_complete_files": 183,
+      "final_native_library_empty": true,
+      "scope": "Owned no-model native Manager/HOME/Codex-path fixture only, not a warm Agent or production withdrawal."
+    },
+    "native_cutover": {
+      "same_ID": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+      "publisher_commit": "52328cb3129135499e4e178d4864ee90029dea2b",
+      "complete_official_files": 187,
+      "seven_alias_complete_file_reads": 1309,
+      "all_272_library_rows_and_seven_choices_unchanged": true,
+      "full_native_entry_read_equal": true,
+      "all_file_bytes_modes_owners_equal": true,
+      "source_binding_unchanged": true,
+      "entry_and_LICENSE_unchanged": true,
+      "native_update": [
+        {
+          "skill_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+          "name": "hallmark",
+          "source_type": "git",
+          "refreshed": true,
+          "error": null
+        }
+      ],
+      "native_check": [
+        {
+          "skill_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+          "name": "hallmark",
+          "source_type": "git",
+          "update_status": "up_to_date",
+          "last_check_error": null,
+          "skipped": false
+        }
+      ],
+      "warm_consumer_scope": "Not inferred; same entry and paths, changed helper scripts only."
+    },
+    "native_library_publication": {
+      "commit": "efd94a50d0e922402e1fc618668a2b238b787579",
+      "signature_verified": true,
+      "complete_remote_tree_entries": 4059,
+      "all_paths_modes_types_and_object_ids_equal": true,
+      "complete_changed_blobs": 11,
+      "complete_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/hallmark-primary-update-20261103/library-publication.json",
+      "receipt_sha256": "09970979a1944ef0fe9485e481743e72b5ad28e6f5538eda7c6c57b47e7cd009"
+    },
+    "complete_public_originals_custody": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/hallmark-primary-update-20261103/complete-public-originals.tar.gz",
+      "bytes": 71945680,
+      "sha256": "6d077e0ade9e6c504e9ddb8c30e919faeae1bb24a5c3de35cddb7ab6610eab48",
+      "complete_regular_originals": 456,
+      "all_bytes_modes_owners_equal": true,
+      "private_state_excluded": [
+        "fixture-home",
+        "fixture-library",
+        "browser-home",
+        "npm-cache",
+        "tmp"
+      ],
+      "temporary_runtime_excluded": [
+        "browser-runtime/node_modules"
+      ],
+      "consumer": "Hallmark same-ID source/rollback and complete regression custody",
+      "exit_condition": "Release only after a successor has qualified complete source/read/rollback and the existing source owner releases these originals.",
+      "review_date": "2026-11-04"
+    },
+    "source_policy": "Complete direct publisher source and native Manager remain the only source/update owner; no local publisher-body modification, fork, controller or duplicate library.",
+    "unproved": "Warm Agent discovery, natural triggering, model-task superiority and real-session withdrawal/refusal/restoration are not inferred from complete source/alias/native-Manager reads.",
+    "whole_goal_complete": false,
+    "exact_temporary_retirement": {
+      "at_utc": "2026-11-03T10:31:20.115107+00:00",
+      "stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hallmark-primary-update-20261103",
+      "exact_absence_verified": true,
+      "removed_objects": 5201,
+      "public_file_hashes_verified_before_disposal": 3951,
+      "generated_private_state_metadata_only": true,
+      "all_complete_failed_successful_originals_and_baseline_recovery_preserved": true,
+      "retained_custody": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/hallmark-primary-update-20261103",
+      "native_library_published_before_release": "efd94a50d0e922402e1fc618668a2b238b787579",
+      "no_user_profile_credential_service_or_foreign_state_target": true,
+      "full_plan": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/hallmark-primary-update-20261103/exact-housekeeping-plan.json",
+      "complete_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/hallmark-primary-update-20261103/exact-housekeeping-acceptance.json",
+      "receipt_sha256": "a51a9dafadb2492821af8831d86c54639dd7f7dbfc4ad190f51ce0040bd8258e"
+    }
   }
 }
