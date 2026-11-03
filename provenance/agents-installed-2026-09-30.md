@@ -12,44 +12,47 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [reviewed Skill-note original MCP read](agents-installed-2026-09-30.json#native_20261104_Root_reviewed_Skill_note_complete_original_MCP_acceptance)
-now qualifies in full: 3,278 source bytes, 44 lines and all 14 metadata fields match the
-archived original SDK node and current public source. The external public receipt hash also
-matches. One original node call followed an observed native idle disconnection; the same
-selected connection ID, daemon PID and daemon generation were observed connected afterward.
-There was no manual close, restart, reindex, model call or private-store read. The previously
-accepted Library.base read was not repeated.
+The [original Manager Office detail](skill-stack-doctor/Office2-Manager-native-GUI-20261104.json)
+closes the graphical name and complete rendered-body gate. The retained running App snapshot
+matches the complete publisher entry through the installed native Markdown parser: nine heading
+depths/texts, 27 paragraph/list blocks, two full tables and three complete code bodies. The
+same-window Dashboard tree after the original session ended equals its complete initial tree.
+The original ID, source, empty preset membership and undeployed selection remain unchanged.
 
 ### Unproved scope and next actions
 
-- **Action 5; original Semantica lifecycle owner:** finish Library.base and this exact
-  reviewed-note source-version withdrawal/refusal/restoration and unknown-outcome recovery
-  through the configured original consumer. Per-request identity and independent server-process
-  correlation remain unproved; broker metadata does not prove them. Do not replay accepted reads.
 - **Action 2; original Hermes writer:** qualify supported native durable backup and exact
-  recovery before another structural config write. The prior complete-config rollback failed;
-  no complete historical preimage exists. Preserve that gap rather than manufacture recovery.
-- **The other seven native actions remain unchanged:** five-consumer complete sources and
-  read/use/trigger/withdraw/refuse/restore/crash recovery; useful tasks; MCP/85-page/consent/
-  source/prose/graph/history/vector lifecycle; ETHOS/OpenSpec/adopters; latest-stable native
-  supply and exact local/remote closeout. All six MEMORY Repair2 remain open. Office is still
-  library-only and Humanizer upload remains deferred.
+  recovery before another structural config write, then finish the original-session reference,
+  catalog, invocation and recovery duties. The prior complete-config rollback failed; preserve
+  that gap. Do not replay the accepted Manager Office detail or accepted Hermes codebase-design
+  reference transaction.
+- **Action 0; original consumer owners:** finish the remaining Office and inherited
+  five-consumer complete reads, useful tasks, natural selection, withdrawal/refusal/restoration
+  and crash recovery. Office remains library-only; this GUI acceptance does not deploy it.
+- **Action 5; original Semantica lifecycle owner:** finish Library.base and the reviewed-note
+  source-version withdrawal/refusal/restoration and unknown-outcome recovery. Its complete
+  3,278-byte read and all 14 metadata fields remain accepted, not replayed.
+- All other source, useful-task, MCP/85-page/consent/graph/history/vector, ETHOS/OpenSpec/adopter,
+  latest-stable supply, exact closeout and six MEMORY Repair2 obligations remain unchanged.
+  Humanizer upload remains deferred.
 
 ### Retrospective and custody
 
-This changed-input batch closed the exact stale-reader gate rather than redoing publication
-or waiting by age. Only the selected public note, its original native readback and public
-reference receipt were read from existing custody; full graph/provenance/database members
-were not read. Two unique native evidence files remain at 0600 in one 0700 directory with a
-named lifecycle/recovery consumer and release condition. No temporary controller, script,
-second archive, vendor formatting, configuration, model, credential, session or foreground
-change was introduced.
+The preceding interval only revalidated already accepted Office retirement/publication.
+This batch instead closes an unrecorded original GUI gate from its complete saved output.
+The earlier receipt writer failed while decoding copied JSON and changed no progress; this
+batch recovered the complete initial native output from its exact command record and reused
+the retained detail, status and final-view captures. No GUI, model, upgrade or accepted test
+was repeated. The incomplete whole-App AX census is retained as a limit; complete selected
+source inclusion is verified separately.
 
-The complete prior checkpoint and action 5 remain at signed bfd43b1d6c2cce723867f4a2718b0a7378dd0adf,
-bound by exact range/pointer and digest in the new receipt. Earlier accepted management-task,
-Manager/Office and partial Hermes-transaction results remain there in full, not repeated.
-All other historical JSON values and seven action strings remain unchanged. Complete native
-format/check, signed publication and full remote byte/mode readback before closing this batch.
+Four required native originals remain at 0600 in the existing 0700 evidence directory with
+an exact manifest, named consumer and exit condition. No new archive, controller, service,
+vendor formatting, configuration, model, credential, user session or foreground change follows.
+The complete predecessor checkpoint and action 2 remain at signed
+0628dc758fef42d6b7680efb735f1bbc5f47d11e, bound by exact byte range/pointer and digest in the receipt.
+Every other historical value and seven action strings are preserved. Finish native format/check,
+signed publication and complete affected remote byte/mode readback before closeout.
 Review on 2026-11-05 or materially changed original evidence; this is not a scheduler.
 
 ## Facts
