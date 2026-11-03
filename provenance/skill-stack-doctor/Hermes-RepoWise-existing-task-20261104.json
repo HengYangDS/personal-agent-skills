@@ -1,0 +1,191 @@
+{
+  "observed_at_utc": "2026-11-03T22:05:05.230881+00:00",
+  "owner": "Root independent qualifier; original Hermes Agent remains the runtime/config/consumer writer",
+  "scope": "One already completed explicit RepoWise oneshot on an existing backend, complete native export/answer and exact current single-ID retirement refusal; no model replay or warm user-session claim",
+  "complete_predecessor": {
+    "signed_commit": "9c193c85bfb64e8999447a29b731863086842144",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "inventory_sha256": "965a38e278ba7a22b301ed507af0a94e3db65084d21ac5d4b745714e5415a222",
+    "action_pointer": "/next_actions/1",
+    "action_raw_UTF8_sha256": "f9a9eab5879efdac1f1f217e0fd725b2e318c2d7919fc73e7034996cead0a5b9",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_byte_start": 301,
+    "checkpoint_byte_end_exclusive": 3848,
+    "checkpoint_sha256": "6a4c51b90a2979d8473c82a1f1ba27ce717f32991e9e839336c2136491f3d754",
+    "receipt_path": "provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json",
+    "receipt_sha256": "e86530483a8c3fd7bfabd987228d61ea9e4b4285f36dbd7d328a763d13f610de"
+  },
+  "original_custody": {
+    "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes-RepoWise-native-warm-read-20261101-acceptance-and-housekeeping.json",
+    "receipt_sha256": "5fac835e8fced8dd6ca248a09d11f58e419131ae4ff506ac60ba53343c97d723",
+    "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes-RepoWise-native-warm-read-20261101-originals.tar.gz",
+    "archive_bytes": 2216049,
+    "archive_sha256": "3370eb0f3e80f16227e1e815941234aaea17b99d67151545fcaa329e91b26fdb",
+    "member_prefix": "Hermes-RepoWise-native-warm-read-20261101/",
+    "headers": 62,
+    "public_regular_member_bodies_verified": 26,
+    "private_baseline_bodies_not_read_or_hashed": [
+      "live-after.json",
+      "live-baseline.json",
+      "session-after.json",
+      "session-baseline.json"
+    ],
+    "all30_regular_member_header_sizes_modes_uid_gid_match": true,
+    "AppleDouble_envelopes_verified": 31,
+    "full_originals_retained_at_existing_owner": true
+  },
+  "actual_native_task": {
+    "session_id": "local-f913a53012c591c7d0946aee9f6a0f222ec23cdfdf6b9b862cc338ae489facbb",
+    "source": "oneshot",
+    "model": "claude-opus-5-5",
+    "provider": "aigw-ucloud-anthropic",
+    "export_bytes": 71890,
+    "export_sha256": "e495aebeba3391c5a2cc8db599653b498e81a865cd3c457d780b84c589605e01",
+    "messages": 4,
+    "exact_tool": "mcp__repowise_hermes_readonly__repowise_hermes_readonly_73c8bca0",
+    "arguments": {
+      "targets": [
+        "native/fts5_cjk/fts5_cjk.c"
+      ],
+      "include": [
+        "full_doc"
+      ]
+    },
+    "exact_call_id": "toolu_bdrk_012WMTksQs5yrneSkfqjuxgt",
+    "full_wrapped_tool_body_bytes": 11575,
+    "complete_decoded_export_equals_full6575byte_result": true,
+    "answer_bytes": 1584,
+    "answer_whitespace_words": 87,
+    "export_and_terminal_answers_equal": true,
+    "native_exit": 0,
+    "duration_ms": 40535,
+    "usage": {
+      "input": 34734,
+      "output": 2047,
+      "total": 36781,
+      "cache_read": 14538,
+      "cache_write": 20190
+    },
+    "native_export_input_tokens": 6,
+    "cost_status": "unknown",
+    "source_head": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+    "source_bytes": 9634,
+    "source_sha256": "814e7dd9ab1b4c4f69673715ed147a2f8203e3443661c0152d36ecfabcb4768f",
+    "annotation_bytes": 2146,
+    "forced_tool_not_natural_selection": true,
+    "new_oneshot_on_existing_backend_not_warm_user_session": true
+  },
+  "reviewed_answer": {
+    "source": "Complete agent-authored Page human_notes, explicitly attributed by the final answer",
+    "faithful_scope": "unicode61 wrapper, CJK/non-CJK segmentation, overlapping two-character bigrams/singletons, bounded listed scripts, offsets/callback errors and exported registration; supplied revision/freshness metadata and missing generated algorithm/source/range/benchmark information are preserved",
+    "not_source_body_execution_or_general_Unicode_benchmark": true,
+    "fixed_source_hash_independently_matches_full_Git_blob": true,
+    "wire_alias_verified_but_original_tool_describe_not_in_export": true
+  },
+  "display_boundary": {
+    "stream_tool_output_bytes": 5019,
+    "stream_tool_JSON_is_incomplete": true,
+    "stream_text_bytes": 1583,
+    "export_terminal_text_bytes": 1584,
+    "missing_internal_newlines": 3,
+    "missing_separator_locations": [
+      "between the CJK indexing and cjk_is_cjk list bullets",
+      "between source freshness and the limitations heading (two newlines)"
+    ],
+    "extra_stream_leading_newlines": 2,
+    "stream_and_export_byte_or_Markdown_structure_parity_not_accepted": true,
+    "complete_raw_diff": "original-task-independent-verification.json#/display_boundary/stream_export_full_diff",
+    "actual_Desktop_rendering_or_vendor_defect_not_proved": true
+  },
+  "current_exact_retirement": {
+    "original_launcher": "hermes_cli._launchers.runtime_command(code=...)",
+    "discovery": "discover_gateway_endpoint(home, timeout=3); no ensure/start",
+    "one_use_native_same_user_ticket_in_memory_only": true,
+    "endpoint": {
+      "profile_id": "/Users/yheng/.hermes",
+      "instance_id": "b3bcfa28d88d4df3a1b8e225e81cf8bb",
+      "authority_epoch": 24,
+      "api_origin": "http://127.0.0.1:50767",
+      "code_sha": "913589be2916d1d2b5a2c87900a1dedf38828d37"
+    },
+    "observed_at_utc": "2026-11-03T21:57:59.948956+00:00",
+    "exact_id": "local-f913a53012c591c7d0946aee9f6a0f222ec23cdfdf6b9b862cc338ae489facbb",
+    "detail_and_export_GET_statuses": [
+      404,
+      404
+    ],
+    "complete_each_body": "{\"detail\":\"Session not found\"}",
+    "complete_each_body_bytes": 30,
+    "child_exit": 0,
+    "stderr_bytes": 0,
+    "original_deletion_exit0_and_exact_stage_absence_verified": true,
+    "archived_epoch23_vs_current_epoch24_not_same_process_proof": true
+  },
+  "issuer_only_preservation": "Original writer reports six stored metadata tuples and one live summary unchanged. Root does not read or hash the private baseline snapshots or claim independent private-body/crash recovery.",
+  "root_effects": {
+    "model_requests": 0,
+    "sessions_created_or_deleted": 0,
+    "activation_or_deletion_replays": 0,
+    "configuration_or_source_or_deployment_changes": 0,
+    "service_or_App_restarts": 0,
+    "foreground_operations": 0,
+    "only_public_evidence_and_existing_progress_records_written": true
+  },
+  "caller_failures": {
+    "read_only_calls_exit1": 4,
+    "observed_errors": [
+      "JSONDecodeError: Expecting value, line1 column1",
+      "AssertionError caller line30 (assumed stream equality)",
+      "JSONDecodeError: Unterminated string caller line21 (truncated tool display)",
+      "AssertionError caller line23 (assumed only edge whitespace differences)"
+    ],
+    "root_cause": "Caller imposed unverified representation equality instead of inspecting the original export, trust wrapper, clipped tool display and raw text deltas separately. Existing convergence-engine already requires actual-output assertions; no extra policy/controller or vendor patch is justified.",
+    "full_failed_child_stderr_files_retained": false,
+    "custody_limit": "Complete tool outputs remain in this conversation; exact child stderr files were not retained locally. No authentication/model/native-source failure inferred."
+  },
+  "root_custody": {
+    "directory": "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes-RepoWise-warm-task-20261104-root",
+    "directory_mode": "0700",
+    "files": [
+      {
+        "name": "native-refusal.stderr.txt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600"
+      },
+      {
+        "name": "native-refusal.stdout.json",
+        "bytes": 826,
+        "sha256": "e8e3a1d767b5474de6070cc60e64a0faa5a13b9ff44b09adba4674e7a6525eb8",
+        "mode": "0600"
+      },
+      {
+        "name": "original-task-independent-verification.json",
+        "bytes": 8220,
+        "sha256": "46be3234540bc114da507e22d6090fe85c0650f41ac6835a6d5e174d1b1f62d3",
+        "mode": "0600"
+      }
+    ],
+    "consumer": "Root and original Hermes Agent: full-body/stream representation acceptance, exact session retirement review and corresponding recovery custody",
+    "exit_condition": "Keep original captures until this consumer accepts durable complete custody and releases the exact files; review date or successful successor alone is not deletion authority",
+    "review_date": "2026-11-05",
+    "native_lsof_exact_directory_exit": 1,
+    "native_lsof_stdout_and_stderr_empty": true,
+    "no_temporary_helper_or_second_archive_created": true
+  },
+  "unproved": [
+    "Natural Skill/MCP triggering or matched efficiency benefit",
+    "Current client0.60.1 connected refresh, canonical-alias describe and warm user-session lifecycle",
+    "Stream Markdown parity and actual Desktop rendering",
+    "Generated module/prose, exact85Page/source/history/vector/consent/GUI/crash recovery",
+    "Independent private-state preservation and all remaining eight-outcome commitments"
+  ],
+  "next_action": "Do not repeat this accepted explicit tool task. Original consumer writer qualifies current supported warm/connected boundaries and uses saved native stream/export differences when the affected renderer is next legitimately exercised; Root advances remaining independent source/consumer duties.",
+  "whole_goal_complete": false,
+  "publication_preflight_correction": {
+    "observed_read_only_assertion_exit": 1,
+    "cause": "Caller required identical All eight outcomes remain open text in all rows; existing action7 says remain required. Recursive native-value comparison confirms only action1 changed and all prior receipt values are unchanged. Do not use prose repetition as task-state authority.",
+    "formatting": "Native json-stringify is byte-exact for the predecessor inventory. The historical mixed-format receipt is left byte-exact; this compact new receipt uses original native json-stringify instead of reformatting historical captures.",
+    "full_child_stderr_file_not_retained": true
+  }
+}

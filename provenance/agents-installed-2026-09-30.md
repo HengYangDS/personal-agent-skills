@@ -12,53 +12,52 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [current OMH native task qualification](capability-admission/OMH405-native-activation-current-20261104.json)
-now accepts one actual status-tool journey from the original Hermes writer. Root reads the
-complete 6,913-byte/six-message native export: native discovery is followed by exactly one
-`omh_status` call with `limit=1`, and the 98-word final answer agrees with the returned evidence.
-The task is terminal. After the original writer deletes its exact owned test session, Root's
-original detail and export readers both return 404; the three declared native artifacts are absent.
+The [existing RepoWise task qualification](skill-stack-doctor/Hermes-RepoWise-existing-task-20261104.json)
+now accepts the original Hermes writer's one explicit tool task. Root verifies its complete
+71,890-byte/four-message native export, the full 11,575-byte wrapped tool result and the
+source-attributed 1,584-byte final answer. The complete fixed 9,634-byte source blob matches
+the annotation's digest. The final answer agrees with the returned note and retains its limits.
 
-The query explicitly names the tool; this is **not natural selection or a coding workflow**.
-The tool reports no runs and no coding/review/CI/merge outcome. Its old 3.0.0 update note is
-not a current release field. Original native export integrity/identity/parsed-count checks pass;
-current private DB bodies and preservation snapshots were not read by Root.
+The original writer retired the exact test session. Root's current original detail and export
+GETs both return 404 with complete refusal bodies. The original archive, 26 public member
+bodies and all 30 regular-file headers qualify; four private baseline bodies were not read or
+hashed. Their preservation remains the original writer's qualified report.
 
-The accepted same-runtime registry (28 tools/10 hooks), complete official file preservation,
-provider-source inclusion and prior Office/codebase-design journeys remain available.
-No model request, new session, activation/deletion replay, config write, service restart
-or foreground operation was performed by Root.
+The task explicitly requested the tool and used a new oneshot on an existing backend.
+It is **not natural triggering or a warm user-session journey**. The saved stream tool display
+is clipped, while text deltas omit three internal newlines and add two leading newlines.
+The complete export/terminal answer is accepted; stream Markdown parity and actual Desktop
+rendering are not. No vendor defect or repair is established by these saved representations.
+
+Prior natural management-task, OMH actual status invocation, Office, current supporting-file
+reads and source preservation remain accepted. Root made no model request, deployment,
+configuration write, session creation/deletion, service restart or foreground operation.
 
 ### Unproved scope and next actions
 
-- **Action 6; original Hermes writer:** qualify OMH on an existing actual coding/review/CI task;
-  do not repeat the now-accepted status probe or force changes to existing prompt snapshots.
-  Hook execution, other tool paths, natural triggering, warm user-session and crash recovery remain open.
-- **Actions 2 and 6; original Hermes/provider writer:** qualify supported native durable backup
-  and exact recovery before another structural config write, then finish provider/session
-  behavior, catalog/invocation/lifecycle and qualified carry retirement. Earlier full-config
-  rollback failed and has no complete durable preimage.
-- All remaining Office/five-consumer, useful-task, MCP/85-page/consent/graph/history/vector,
-  ETHOS/OpenSpec/adopter, six MEMORY Repair2, supply and exact-closeout commitments remain.
-  Humanizer upload remains deferred.
+- **Action 1; original consumer writers:** finish natural triggering and supported current
+  connected/warm-session lifecycle. Use the saved stream/export difference when the affected
+  renderer is next legitimately exercised; do not repeat this explicit tool probe.
+- **Actions 2 and 6; original Hermes/provider writer:** qualify supported durable backup and
+  exact recovery before another structural config write, then finish provider/session and
+  current OMH coding/review/CI use. Earlier complete config rollback remains unaccepted.
+- All Office/five-consumer, MCP/85-page/consent/graph/history/vector, ETHOS/OpenSpec/adopter,
+  six MEMORY Repair2, supply and exact-closeout commitments remain. Humanizer upload is deferred.
 
 ### Retrospective and custody
 
-This batch advances from registration to actual native tool dispatch and exact owned-session
-refusal after retirement. A current selected-source check and cached Brew inventory found
-no update candidates; neither proves automatic primary-publisher currency or model benefit.
-Stop status-only repetitions and use the original runtime on real work.
+This batch closes an existing task's full-body and exact retirement review without another
+model run. Four read-only caller checks failed because they imposed representation equality
+before inspecting the original carriers. The corrected review separates trust-wrapped export,
+clipped tool display, raw deltas and final text. Existing convergence guidance already owns
+this requirement; no extra rule, controller or vendor patch is justified.
 
-Complete original task/export/deletion/failure receipts and Root's refusal result remain at
-0700/0600 in the existing evidence owner with the receipt's consumer and release condition.
-Private metadata snapshots are not duplicated. The original export is preserved byte-exact,
-including its export-time header; later settled metadata is not substituted into it.
-
-The complete predecessor checkpoint, action 6 and prior receipt remain at signed
-7a09453181fd25113b035a145b262b8ad53d429d with fixed pointers/byte range and digests.
-All previous inventory values and seven unaffected action strings are preserved.
-Complete native format/check, signed publication and full affected remote byte/mode readback
-before another batch. Review on 2026-11-05 or materially changed evidence; no scheduler.
+The complete prior checkpoint, action 1 and receipt remain at signed
+9c193c85bfb64e8999447a29b731863086842144 with exact pointers, byte range and digests.
+Seven other action strings and all prior inventory/receipt values are preserved. Three exact
+0700/0600 public evidence files remain with a named consumer and release condition; no helper,
+redundant archive or private baseline copy was created. Finish native checks, signed publication
+and full affected remote byte/mode readback before another batch. Review2026-11-05; no scheduler.
 
 ## Facts
 
