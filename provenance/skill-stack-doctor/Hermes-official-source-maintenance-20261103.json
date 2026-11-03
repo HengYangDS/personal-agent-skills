@@ -3346,5 +3346,211 @@
       "Remaining five source cases and all eight outcomes"
     ],
     "whole_goal_complete": false
+  },
+  "native_20261103_selected_two_complete_notice_source_routes": {
+    "observed_at_utc": "2026-11-03T15:38:50.928960+00:00",
+    "owner": "Root existing complete-source/Manager owner; original Hermes writer retains runtime/config/warm-consumer ownership",
+    "complete_predecessor": {
+      "signed_commit": "0b7d243cb8d03ceb441619abaceea2555a37236d",
+      "complete_action0": {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/next_actions/0",
+        "raw_UTF8_sha256": "79282222eea95bfddac819f95cc9d0fa8db313353cda356b44a7f78d504f60a0"
+      },
+      "complete_checkpoint_span": {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "start": "[Complete W&B historical-source continuity]",
+        "end_before": "[Hallmark complete official maintenance]",
+        "UTF8_bytes": 2468,
+        "UTF8_sha256": "175bba2b4e7617d13670a90c9caef01ad25cc42225fbda5dd6329154821e32b1"
+      }
+    },
+    "publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.22.6",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "all31_complete_file_blobs_bytes_modes_and_root_notices_equal": true,
+      "source_body_modified": false
+    },
+    "source_decision": "The official subdirectories omit their shared root MIT notice. Original direct stable dry-runs report content_changed=true; content-identical complete distributions permit original same-ID no-force bindings without baseline install, force, notice removal or alias rename. This is maintained complete publisher packaging, not local authorship or automatic primary-publisher tracking.",
+    "native_acceptance": {
+      "observed_at_utc": "2026-11-03T15:33:08.971902+00:00",
+      "same_ID_no_force_apply": {
+        "merge-reconciler": {
+          "skill_id": "c9a7fd91-103a-45b2-a333-c1dd633ea837",
+          "name": "agent-merge-conflict-arbiter",
+          "previous_source_type": "git",
+          "previous_source_ref": "https://github.com/NousResearch/hermes-agent.git",
+          "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+          "subpath": "skills/merge-reconciler",
+          "branch": "main",
+          "revision": "0b7d243cb8d03ceb441619abaceea2555a37236d",
+          "content_changed": false,
+          "dry_run": false
+        },
+        "ideation": {
+          "skill_id": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
+          "name": "creative-ideation",
+          "previous_source_type": "git",
+          "previous_source_ref": "https://github.com/NousResearch/hermes-agent.git",
+          "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+          "subpath": "skills/ideation",
+          "branch": "main",
+          "revision": "0b7d243cb8d03ceb441619abaceea2555a37236d",
+          "content_changed": false,
+          "dry_run": false
+        }
+      },
+      "all272_IDs591_choices270_sibling_rows_presets_tags_preserved": true,
+      "all31_complete_files_notices_modes_UID_GID_equal": true,
+      "both_original_Hermes_literal_targets_preserved": {
+        "merge-reconciler": {
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/merge-reconciler",
+          "inode_preserved": true
+        },
+        "ideation": {
+          "literal": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/ideation",
+          "inode_preserved": true
+        }
+      },
+      "original_native_complete_entry_read_bytes": [
+        7629,
+        10434
+      ],
+      "warm_Hermes_read_use_trigger_withdrawal_refusal_restoration": "Open with existing original consumer writer; source equality and Manager central reads do not qualify this."
+    },
+    "source_only_recovery": {
+      "same_two_IDs": true,
+      "all31_full_bytes_modes_and_notices": true,
+      "complete_entry_reads": [
+        7629,
+        10434
+      ],
+      "old_Git_source_metadata_and_native_reindex_restored": true,
+      "old_native_initial_commit": "afd1be25999f4b0bdc1edcef7f702d195a227dbc",
+      "candidate_native_snapshot": "sm-v-20261103-152748-ba97337",
+      "original_remove_refusal_native_restore": {
+        "exit": 1,
+        "error": "{\"code\":\"COMMAND_FAILED\",\"error\":\"skill not found: c9a7fd91-103a-45b2-a333-c1dd633ea837\",\"message\":\"skill not found: c9a7fd91-103a-45b2-a333-c1dd633ea837\",\"ok\":false}\n"
+      },
+      "caller_umask_correction": {
+        "failed_scope": "Original candidate restore under caller umask077 returned two unchanged files0600 instead of original0644",
+        "exact_restoration": [
+          {
+            "path": "merge-reconciler/LICENSE",
+            "before": "0o600",
+            "restore": "0o644",
+            "body_unchanged": true
+          },
+          {
+            "path": "merge-reconciler/SKILL.md",
+            "before": "0o600",
+            "restore": "0o644",
+            "body_unchanged": true
+          }
+        ],
+        "later_original_restore_under_original0644_native_umask": true
+      },
+      "production_or_Hermes_warm_transaction": false,
+      "no_notice_removal_force_rename_model_or_private_state_change": true
+    },
+    "source_publication": {
+      "signed_commit": "0b7d243cb8d03ceb441619abaceea2555a37236d",
+      "full33_remote_files_blobs_modes_equal": true,
+      "forge_signature_verified": true,
+      "remote_main_confirmed": true,
+      "paths": [
+        "provenance/ideation/lineage.json",
+        "provenance/merge-reconciler/lineage.json",
+        "skills/ideation/LICENSE",
+        "skills/ideation/SKILL.md",
+        "skills/ideation/references/anti-slop.md",
+        "skills/ideation/references/exercises.md",
+        "skills/ideation/references/full-prompt-library.md",
+        "skills/ideation/references/heuristics.md",
+        "skills/ideation/references/method-catalog.md",
+        "skills/ideation/references/methods/affinity-diagrams.md",
+        "skills/ideation/references/methods/analogy-and-blending.md",
+        "skills/ideation/references/methods/biomimicry.md",
+        "skills/ideation/references/methods/chance-and-remix.md",
+        "skills/ideation/references/methods/compression-progress.md",
+        "skills/ideation/references/methods/creative-discipline.md",
+        "skills/ideation/references/methods/defamiliarization.md",
+        "skills/ideation/references/methods/derive-and-mapping.md",
+        "skills/ideation/references/methods/first-principles.md",
+        "skills/ideation/references/methods/jobs-to-be-done.md",
+        "skills/ideation/references/methods/lateral-provocations.md",
+        "skills/ideation/references/methods/leverage-points.md",
+        "skills/ideation/references/methods/oblique-strategies.md",
+        "skills/ideation/references/methods/oulipo.md",
+        "skills/ideation/references/methods/pataphysics.md",
+        "skills/ideation/references/methods/pattern-languages.md",
+        "skills/ideation/references/methods/polya.md",
+        "skills/ideation/references/methods/premortem-and-inversion.md",
+        "skills/ideation/references/methods/scamper.md",
+        "skills/ideation/references/methods/story-skeletons.md",
+        "skills/ideation/references/methods/triz-principles.md",
+        "skills/ideation/references/methods/volume-generation.md",
+        "skills/merge-reconciler/LICENSE",
+        "skills/merge-reconciler/SKILL.md"
+      ]
+    },
+    "library_publication": {
+      "observed_at_utc": "2026-11-03T15:36:32.528374+00:00",
+      "signed_commit": "9919242bcaff1149b39fa81bcc0dd60c0113ec59",
+      "native_snapshot_commit": "7a0253ef75018c081dc3e7d959d2f696449b59a1",
+      "native_snapshot_tag": "sm-v-20261103-153435-7a0253e",
+      "native_identity_and_tree_preserved": true,
+      "full34_remote_files_blobs_modes_equal": true,
+      "forge_signature_verified": true,
+      "remote_main_and_exact_native_tag_confirmed": true
+    },
+    "remaining_source_group": {
+      "original": 79,
+      "changed_payload_updates": 14,
+      "unchanged_notice_historical_continuity_routes": 62,
+      "accepted_source_bindings": 76,
+      "remaining_source_identity_cases": 3,
+      "remaining": "Three undeployed Office IDs and original native successor identity/selection/recovery transition; this count does not replace the eight outcomes or remaining task/consumer/MCP/recovery duties."
+    },
+    "caller_failures_and_corrections": [
+      "Unexposed install --local for physical-name/frontmatter alias created a new ID; full failure read retained and exact duplicate removed natively. Never used in production; direct content-identical set-source is the smaller successful operation.",
+      "Original file:// source rejected; no trust/protocol relaxation. Native public HTTPS under synthetic HOME had no native credential context and was stopped; the original installed SSH consumer with its existing HOME/agent qualified the source-only fixture, which had zero deployments. No credential copied or logged.",
+      "Parallel raw public downloads returned429; stopped unchanged downloads. Complete immutable API Git blob identities and full retained bytes/modes independently agree for all31 files.",
+      "Native init owns the initial snapshot; Nothing to commit caused no retry/fake tag. Exact initial paths/metadata plus original reindex qualified old-source recovery.",
+      "Caller umask077 returned two unchanged restored files0600; exact validated0644 mode recovery and original native restoration under corresponding umask passed. Shell quoting and pre-execution Python syntax errors made no production change."
+    ],
+    "custody": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes0226-selected-two-source-20261103.tar.gz",
+      "sha256": "be549ce6b3cb09433911e727a03082b4447429617a7a6b42f6b6c9ea038d3f13",
+      "bytes": 850561,
+      "mode": "0600",
+      "complete_public_regular_members": 190,
+      "all_full_bytes_modes_UID_GID_verified": true,
+      "native_fixture_history_bundle_included": true,
+      "all_git_configs_and_private_native_namespaces_excluded": true,
+      "owner": "Existing action0 complete alias-source and original Hermes consumer/recovery qualifier",
+      "review_date": "2026-11-04",
+      "release_condition": "Retain complete original failures and source/ID/recovery until the existing source and original consumer qualification releases them. Review date is not deletion authority."
+    },
+    "housekeeping": {
+      "exact_owned_stage_removed": "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes0226-selected-two-source-20261103T1522",
+      "exact_native_namespace_removed": "/Users/yheng/.skills-manager/external/skills-520001f69e",
+      "source_only_synthetic_HOME_removed_with_stage": true,
+      "public_custody_digest": "be549ce6b3cb09433911e727a03082b4447429617a7a6b42f6b6c9ea038d3f13",
+      "full_public_bytes_modes_and_native_history_preserved": true,
+      "no_follow_UID_inode_mode_regular_size_CAS_and_zero_holders": true,
+      "private_namespace_not_read_hashed_or_archived": true,
+      "exact_cleanup_verified": true,
+      "proof": "/Users/yheng/projects/personal-agent-skills/build/evidence/Hermes0226-selected-two-source-20261103-housekeeping.json",
+      "proof_sha256": "835f3e1dfdfa676968529877e7823451cc2a78f6d041c68caa7e56b9b557b70f",
+      "production_foreign_state_all_old_evidence_original_targets_models_credentials_sessions_preserved": true
+    },
+    "unproved": [
+      "Actual original Hermes warm read/use/natural triggering and full withdrawal/refusal/restoration",
+      "Automatic primary-publisher update tracking",
+      "All inherited five-consumer, Office, W&B-modern-task, MCP, MEMORY, adopter, stable-runtime recovery and exact-closeout obligations"
+    ],
+    "whole_goal_complete": false
   }
 }

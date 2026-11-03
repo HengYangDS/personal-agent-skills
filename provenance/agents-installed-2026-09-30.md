@@ -12,34 +12,34 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Complete W&B historical-source continuity](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_WandB_retired_publisher_continuity)
-is accepted through original same-ID, no-force Manager operations. Its six unchanged files retain
-four complete publisher files and both applicable original MIT notices. All bytes, modes and
-ownership agree. The original native reader returns all 12,676 entry bytes; isolated removal,
-refusal, exact old-source/revision restoration and current-source restoration passed. The library
-retains 272 IDs and 591 choices; 271 unaffected rows and every preset/selection remain unchanged.
-Signed source `0e470762` has seven full remote blob/mode matches; signed library `2f812c74` has eight.
-The original `sm-v-20261103-150117-7ea6df4` snapshot was read back from the remote without rewriting
-its native identity or tree.
+[Two complete selected Hermes source routes](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_selected_two_complete_notice_source_routes)
+are accepted through original same-ID, no-force Manager operations. Both packages match every
+complete official v0.22.6 file and their shared root MIT notice: 31 files, with no publisher-body
+edit or formatting. Both original Hermes literal targets and link identities remain unchanged,
+including the categorized creative-ideation path. The library retains all 272 IDs, 591 choices,
+270 unaffected rows, presets, tags and disabled selections. Original native entry reads return
+all 7,629 and 10,434 bytes. Isolated source-only old-metadata recovery, removal, refusal and full
+restoration pass; these are not running Hermes transaction or natural-trigger acceptance.
 
-This is complete **historical Hermes 1.0.1**, not current Hermes v0.22.6 publisher content. The
-current fixed stable tree has no original or similar-name W&B path. Author main 1.0.0 would
-revert already corroborated entry corrections. Complete official references still retain old
-sweep/Keras examples; no SDK, training, login, upload, model task or new deployment ran. Source
-continuity and an `up_to_date` distribution check do not prove modern-task or trigger readiness.
+Signed source `0b7d243c` has 33 complete remote blob/mode matches. Signed library `9919242b` has 34,
+with the unchanged native `sm-v-20261103-153435-7a0253e` snapshot and exact remote tag preserved.
+Complete public originals, failure evidence and native fixture history retain verified 0600 custody.
 
-The original 79-source group now has 74 accepted bindings: 14 changed payload updates and 60
-unchanged notice/historical-continuity routes. Five source cases remain: two selected Hermes
-entries and three Office identity transitions. Preserve the three undeployed Office IDs until
-native identity, selection, consumer and recovery transition qualifies; its complete official
-2.0.0 successor remains qualified by 66 original tests passed and one skipped under Python 3.12.
-W&B useful-task/reference readiness and all five-consumer read/use/trigger/refusal/restore duties
-remain open. Full source/recovery originals retain named 0600 custody.
+The original 79-source group now has 76 accepted bindings: 14 changed payload updates and 62
+unchanged notice/historical-continuity routes. Three source-identity cases remain: the undeployed
+Office IDs and their original successor identity/selection/recovery transition. Preserve them
+until that native transition qualifies; the full 2.0.0 successor retains its 66-test/one-skip
+Python 3.12 qualification. W&B historical1.0.1 retains complete source continuity but its old
+sweep/Keras references, useful modern task and triggering remain unqualified.
 
-The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/0e470762d86e52e0b18bddca7d826549e63f2e6c/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-retains all preceding route results and inherited commitments. The existing Hermes writer still
-owns runtime/Gateway, provider use, RepoWise and recovery; this source batch changed none of them.
-All eight outcomes remain open, and accepted unchanged gates are not repeated.
+All original five-consumer read/use/trigger/refusal/restore, MCP, MEMORY, adopter, stable-runtime
+recovery and closeout duties remain open. The existing Hermes writer still owns runtime/Gateway,
+provider use, native references, warm consumers, RepoWise and recovery; this batch changed none
+of those surfaces. Source bindings do not prove automatic primary-publisher tracking.
+
+The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/0b7d243cb8d03ceb441619abaceea2555a37236d/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+and the linked receipt preserve every earlier result and inherited commitment. All eight outcomes
+remain open. Reuse accepted unchanged gates; advance only changed original evidence.
 
 [Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
 accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,
