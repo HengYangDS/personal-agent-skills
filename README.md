@@ -44,6 +44,24 @@ Use that environment's `bin/python3`, not a guessed default interpreter. Keep pr
 
 An export that executes can still lose labels, style or layout. The [recorded cross-renderer export](provenance/capability-admission/diagram-design-20261013/results/export-20261018/acceptance.json) failed visual fidelity. Use the renderer's supported canonical export and review the actual output; do not add a converter to conceal that failure.
 
+## Headless Office rendering
+
+Use the complete original Office helpers for their declared create/read operations. For native
+LibreOffice export or recalculation, its supported `-env:UserInstallation` selects an owned
+temporary profile without changing the user's existing profile. Keep the interpreter and
+installation owners unchanged; do not patch a publisher helper to add that option.
+
+Before a bilingual export, resolve the destination's installed Fontconfig configuration with
+`fc-conflist` and verify the intended font with `fc-match`. Bind the confirmed `FONTCONFIG_FILE`
+to that invocation only. The [native Office qualification](provenance/skill-stack-doctor/Office2-native-render-and-name-20261104.json.gz)
+records a default export whose Chinese text was extractable but visually missing; selecting the
+existing Homebrew configuration restored embedded CJK fonts and the actual six rendered pages.
+No font installation, global setting, vendor patch or replacement renderer was needed.
+
+Inspect the actual PNGs, not only extracted text. Verify recalculated cells against independent
+expected values, retaining the formulas and original input. This journey qualifies those artifacts,
+not automatic Skill triggering, running-session availability or every template and locale.
+
 ## Use the installed native owner
 
 Read the complete installed `manage-skills/SKILL.md` before a package change. Run its resolver and use the printed executable. An incomplete App-published stamp/binary pair returns `BRIDGE_BROKEN`: stop rather than selecting a different binary.

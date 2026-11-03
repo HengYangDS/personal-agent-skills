@@ -12,71 +12,60 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Multica LOCA-26 actual delivery](native-stable-supply-20261006.json#native_20261104_Root_Multica_LOCA26_complete_native_delivery_and_source_policy_limit)
-qualifies one completed original run, 258 seconds, and its complete 5,102-byte native comment.
-The memo proposes one dataset/replay-to-admission evidence packet, mapping all eight admission
-conditions to DuckDB/SQLMesh/optional Quarto actions, existing responsibilities and missing
-acceptance. It preserves human decisions, entitlement, source edition and the distinction
-between a proposal, implementation, asset admission, adoption and trading.
+[Office native rendering and name-route qualification](skill-stack-doctor/Office2-native-render-and-name-20261104.json.gz)
+closes two specific unknowns without changing the library's selections. Original Codex CLI
+accepts the complete 8,073-byte `microsoft-office` entry through its retained `docx` storage key.
+Its process-only catalog addition/removal restores the exact complete baseline; this is not
+production deployment, actual running-session use or permission revocation.
 
-Root independently matches all five required complete task reads to their selected native
-original tool results, including lossless JSON-escaped bodies in the aggregate output.
-The current full comment equals the archived original. Complete pagination contains 24 issues;
-all 23 preceding rows match on the five fields present in both captures, and only LOCA-26 is new.
-The native run's delivery-ID array is empty; the actual full comment and correlated identities,
-not that array, prove delivery. Four temporary work files are absent; native context is preserved.
+The original Office create/read helpers and existing LibreOffice/Poppler now produce one Word
+page, three slides and two Excel pages with visible Chinese and English. All six actual PNGs were
+reviewed. Native Word package validation passes. Five originally empty formula caches now contain
+270, 260/270, `MATCH`, 10 and 591/270; the formulas and two sheets remain intact. Independent
+expected values match. Two slides unchanged by the final title correction are pixel-identical.
+All 30 publisher files remain byte/mode-equal; 270 central IDs and 591 explicit choices remain.
 
-**Source-only invocation policy is not accepted:** the worker disclosed an additional startup
-`using-agent-skills` read before learning the task restrictions. Preserve that disclosure and
-closed run. This is useful explicit task-selected writing, not natural triggering, model advantage,
-implemented workflow, enterprise data admission or full provider/permission/recovery acceptance.
+The first native PDF export **failed visual fidelity**: Chinese was extractable but missing in
+rendered images. Invocation-only `FONTCONFIG_FILE` selecting the existing Homebrew configuration
+supplies embedded CJK fonts. No font installation, global setting, vendor patch, replacement
+renderer or publisher formatting was needed. The README now carries the original configuration,
+owned-profile and actual-image verification route. Generated footer/callout/title corrections
+change only the qualification inputs, not the Skill.
 
-[DI Effect reporting-owner qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_DI_Effect_coordination_source_parity_and_saved134_case_qualification)
-finds no blocking parity issue on the declared public path. The existing no-context guard owns
-absence; the sole private closeout caller supplies a normalized nonempty task ID. The refactor
-removes duplicate validation, redundant branches and two unused module-private token helpers
-(+3/-30 lines), preserving actionability, plan precedence, ordering, aggregates, four-detail bounds
-and custody. Root changed no product source, test, index, task, actor or lease.
-
-The saved final native sibling binds the current source **and** current test hashes: 134 cases,
-no failures/errors/skips; 143/143 statements and 66/66 branches, with no exclusions or missing
-coverage. All nine final saved native checks bind those hashes and pass. The earlier qualified
-result binds an older test and is not current-test acceptance. Root reran no tests or full proof.
-The exact owner producer is absent; required original evidence remains with tasks 2.1/2.2.
-Initial binary-index byte drift has an unproved cause; no reset is attempted. Root's native status
-refused the foreign actorless invocation; that is caller authority, not a product failure.
-
-The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/2483b4ffc0cc068093c7d23d4cc422fa16dfa1c3/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-preserves every earlier accepted scope and limit, including Office same-ID maintenance and its
-two authorized retirements, complete retained official sources, W&B experimental qualification,
-original Multica runtime, RepoWise/CJK, Hermes loaded generation and all supply/recovery records.
-Those completed operations were not replayed. The new receipt binds its exact byte range,
-Git blobs, digests and both complete predecessor actions; no history is rewritten.
+The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/c773992fc3eb765e45db8a88d775a4faed565caf/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+preserves the preceding Multica LOCA-26 delivery/source-only-policy limit, DI Effect reporting
+parity/current saved gate, Office same-ID maintenance and approved retirements, RepoWise/CJK,
+Hermes generation, source, supply and recovery scopes. Their accepted operations were not replayed.
+The new receipt binds the complete predecessor's Git blobs, exact checkpoint range and action 0;
+actions 1 through 7 and every inherited obligation remain unchanged.
 
 ### Unproved scope and next actions
 
-- **Action 1; original native task writers:** finish inherited natural selection and the original
-  Codex local code-mode/MCP-merge task, with current provider/authentication/permission/budget
-  and recovery evidence. LOCA-26 delivery is accepted only within the limits above.
-- **Action 4; original source/proof/CI writers:** finish DI Effect tasks 2.1/2.2 native paradigm,
-  diagnostics, malformed-byte/config and alpha.29 duties, then unchanged whole-source 95% and
-  signed candidate. Task 2.3 retains hosted/protected-ref/archive/recovery. Alphasim retains its
-  coherent-source proof, native assistant/projection equivalence, GitLab closure and 36 client paths.
-- **Unchanged actions 0/2/3/5/6/7:** complete five-consumer read/use/trigger/withdrawal/refusal/
-  restoration and recovery, original Manager/Hermes GUI transactions, MCP/85-page/CJK/prose/
-  graph/history/vector/consent/lifecycle, six MEMORY Repair 2.x, latest-stable original runtime
-  recovery, and exact local/remote closeout. Deferred Humanizer upload and stricter manual/disabled
-  policies remain. The six complete native action strings are unchanged, not replaced by this list.
+- **Action 0; original native consumer writers:** qualify the remaining original consumers'
+  Office name/complete-read route before separately selected deployment, then finish inherited
+  five-consumer use, natural triggering, withdrawal/refusal/restoration and crash recovery.
+  Preserve the experimental W&B candidate unexposed until relevant task, recovery and stable
+  support acceptance. The complete immediate/inherited source obligations remain in action 0.
+- **Actions 1 through 7:** complete their unchanged native task, actual consumer/GUI/MCP/85-page/
+  source/prose/graph/history/vector/consent/lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x,
+  latest-stable recovery and exact local/remote closeout duties. The full native action strings
+  remain authoritative, not this summary. Deferred Humanizer upload and stricter choices remain.
 
 ### Retrospective and custody
 
-This increment converts already-delivered work into independently qualified evidence; it does
-not restart services, replay model tasks, change vendors or add a controller, ledger or scheduler.
-New selected public originals are completely reconstructible from the compact compressed receipt;
-private sessions, stores and unknown archive members were not read or copied. Original owner
-custody and required failed receipts remain. Publish signed bytes/modes, remove only the released
-Root stage after full readback and holder checks, and review changed original evidence on
-2026-11-05. Whole-goal completion and release of foreign recovery remain unproved.
+The preceding goal turn only rechecked accepted maintenance and made no new progress. This turn
+selected a missing actual-render/recalculation gate, found a real fidelity failure, corrected the
+native invocation and verified the resulting artifacts. Source-only fixtures, catalog compatibility
+and sample rendering do not establish model advantage, natural triggering or whole-goal completion.
+
+Complete public originals, initial failures and final deliverables are retained in the exact
+0600 custody archive named by the receipt; the generated LibreOffice profile is excluded. Keep
+user-review artifacts and required recovery. Exact no-follow metadata-CAS cleanup removed 406 files,
+93 directories and one literal fixture link; all three admitted targets are absent. Final artifacts,
+complete custody and publisher files remain equal. Native formatting/checks and 20 regressions pass.
+Publish signed receipt/source bytes and verify remote readback. Review materially changed evidence
+on 2026-11-05. No services, models, credentials, production selections, user sessions or foreground
+were changed.
 
 ## Facts
 
