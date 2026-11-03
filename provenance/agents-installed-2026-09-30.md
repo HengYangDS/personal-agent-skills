@@ -12,43 +12,34 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Fourteen complete Hermes stable source updates](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_two_relocated_complete_updates)
-adds same-ID `airtable` and `hermes-agent-skill-authoring` maintenance at official v0.22.6 /
-`f0d94882`. All four complete files/modes/notices, 272 IDs, 591 choices and 270 unrelated
-rows are preserved. Both stay undeployed. Original full `skills show` bodies match; no-force
-bindings now track the existing complete notice-preserving distribution. Signed source
-`46f67f3` has six full remote blob/mode matches; signed library `7e0a345` has seven complete
-package/metadata/map matches and its original native snapshot tag. These are not direct
-primary-upstream tracking or model-use claims.
+[Forty-nine unchanged complete Hermes source routes](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes)
+are accepted through original same-ID, no-force Manager operations. All 196 phase results succeeded;
+277 complete files preserve 212 official publisher files and 65 existing notices, including their
+bytes, executable modes and ownership. Full native reads agree. The library retains 272 IDs and
+591 choices; all 223 unaffected rows and every non-source recovery field are unchanged. No package
+was newly deployed. Signed library `b5254c0` has 50 complete remote file/blob/mode matches and retains
+the original recovery snapshot tag. Signed source `8a32fed` contains the independently verified
+complete packages and predecessor lineages.
 
-[Complete Office successor and W&B source decision](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_complete_Office_and_WandB_source_decision)
-qualifies the full official `microsoft-office` 2.0.0 successor: 30 files, no missing old supporting
-path, and 66 original tests passed / one skipped under Python 3.12. No dependency installation,
-LibreOffice, model or production effect occurred; visual rendering and actual recalculation
-remain unproved. Preserve the three undeployed old IDs until a native identity/consumer/recovery
-transition qualifies; do not create duplicate names or a fourth unused central package.
+The original 79-source group has 63 accepted bindings: 14 changed payload updates and these
+49 unchanged notice-preserving routes. Sixteen remain: two Hermes-selected entries, ten unselected
+relocated packages, three Office identity transitions and W&B source continuity. Original native
+recovery restored all 49 old IDs and full packages/sources/tags; the cached installed revision
+requires the separately qualified no-force native rebind, not snapshot reindex alone.
 
-Retain complete official Hermes-derived W&B 1.0.1 rather than downgrade to author main 1.0.0.
-The author entry would revert literal sweep bounds to exponent semantics and replace the dedicated
-Keras callbacks confirmed by stable SDK v0.31.0. The archived official documentation corroborates
-those exact semantics, not current published-site parity or full training compatibility. Native
-source continuity and task acceptance remain open. All four complete packages and their empty
-consumer/preset choices are unchanged. Complete originals, native results and the caller failure
-are preserved in verified 0600 custody; only the exact owned staging tree is a cleanup target.
+The complete official Office 2.0.0 successor remains qualified by 66 original tests passed and one
+skipped under Python 3.12. Preserve its three undeployed predecessor IDs until a native identity,
+consumer and recovery transition qualifies. Retain correct Hermes-derived W&B 1.0.1 rather than
+downgrade to author main 1.0.0. Source maintenance still needs its native continuity and task gate.
+Complete notice-bearing originals, results and failures retain named 0600 custody in the linked
+receipt. The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/6645846fde163d3fa537f49999e93278b2d93767/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+retains the previous full action and scope.
 
-The preceding 79-source group still has 14 updates and 65 current-binding gaps: 51 unchanged
-old subpaths, ten relocated subtrees, three qualified-but-unmigrated Office IDs and W&B continuity.
-A changed SSH transport completes the original Box official-source preview, but it returns
-`content_changed=true`; no force, package write or notice removal followed. Do not repeat the
-unchanged timed-out HTTPS preview or native force-check. Complete originals and failures are
-preserved in the verified 0600 archive with a current recovery owner and release condition.
-Exact live old-Git rollback, real model/natural triggering/warm-session/private/crash recovery,
-five-consumer coverage and all eight outcomes remain open. The complete predecessor action
-and checkpoint are retained at signed `46f67f3` with their exact source paths.
-
-The human-authorized runtime/Gateway update was handed once to the existing **Hermes Agent**
-as sole writer. Native message delivery is accepted; actual runtime, Gateway, use and recovery
-still require independent evidence. Root did not write Hermes runtime/configuration/RepoWise.
+The existing Hermes writer owns runtime/Gateway, provider use and recovery. Prior independent
+installation, RECORD and App-to-Gateway acceptance is recorded in `next_actions/6`; this source
+batch changed no Hermes runtime, configuration or RepoWise service. Running-session use,
+withdrawal/refusal/restoration, reliable triggering, five-consumer coverage and all eight outcomes
+remain open. The notice-preserving distribution does not automatically track the primary publisher.
 
 [Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
 accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,

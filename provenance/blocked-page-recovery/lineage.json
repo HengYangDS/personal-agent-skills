@@ -134,7 +134,8 @@
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
   },
   "native_complete_notice_route_20261103": {
-    "status": "Complete source and original same-ID recovery route qualified; production binding pending",
+    "status": "Original same-ID complete notice-preserving Git source binding accepted; package remains undeployed",
+    "native_manager_id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
     "primary_publisher": {
       "repository": "NousResearch/hermes-agent",
       "stable_release": "v0.22.6",
@@ -143,24 +144,26 @@
       "full_package_files": 2,
       "complete_stable_blob_mode_match": true
     },
-    "procedure_change": "None; complete official bytes and executable modes preserved",
-    "necessary_packaging": "Preserve all existing complete ancestor/third-party notices. Native v1.43.2 directory hashing includes these files, while direct publisher subtrees omit the root notice. This maintained distribution is necessary only for that demonstrated packaging and source-continuity boundary, not label normalization. No publisher body edit or automatic primary-publisher tracking claim.",
-    "source_path": "skills/blocked-page-recovery",
-    "native_manager_id": "2792e0fa-c1a8-45f4-bdd5-a79455e77d77",
+    "distribution_source": {
+      "type": "git",
+      "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "branch": "main",
+      "subpath": "skills/blocked-page-recovery",
+      "observed_installed_revision": "8a32fedac7ad14438b6a76554a122006b8d24f2c"
+    },
+    "complete_package_files": 3,
+    "publisher_body_or_mode_edits": false,
+    "all_existing_complete_notices_preserved": true,
     "explicit_deployments": [],
     "preset_ids": [],
-    "preserve_existing_choices": true,
-    "old_binding": {
-      "type": "git",
-      "ref": "https://github.com/NousResearch/hermes-agent.git",
-      "subpath": "skills/web/blocked-page-recovery",
-      "branch": "v0.22.2"
+    "complete_predecessor": {
+      "commit": "8a32fedac7ad14438b6a76554a122006b8d24f2c",
+      "path": "provenance/blocked-page-recovery/lineage.json",
+      "pointer": "/native_complete_notice_route_20261103",
+      "file_sha256": "e9b9ee38d55902a7fbd9194012d7f13d05d97b8a8d137b6da00433ab38e1d018"
     },
-    "native_source_recovery": "Original library snapshot and next reindex restore ID, full notice-bearing files, tags and exact old Git fields; qualified unexposed recovery then original no-force set-source restores installed revision. A cached check alone is not source recovery.",
-    "removal_condition": "Retire packaging-only distribution when original publisher ships applicable notices or original native acquisition preserves them, after exact complete-source and same-ID recovery acceptance.",
-    "evidence_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json",
+    "shared_acceptance_recovery_limits_and_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
     "review_date": "2026-11-04",
-    "runtime_task_acceptance": false,
-    "whole_goal_complete": false
+    "running_Agent_use_or_whole_goal_acceptance": false
   }
 }
