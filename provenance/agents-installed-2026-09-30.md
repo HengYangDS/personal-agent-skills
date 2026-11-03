@@ -8,326 +8,75 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`next_actions/0` through `next_actions/7` owns the executable boundaries.
+`next_actions/0` through `next_actions/7` owns executable actions and acceptance.
 
 ### Facts and evidence
 
-[Original Multica runtime and task-state preservation](native-stable-supply-20261006.json#native_20261104_Root_original_Multica_running_and23_issue_preservation)
-accepts the running original 0.8.0 daemon at its Homebrew executable, all nine original
-online runtime ID/provider pairs and all 23 unchanged selected issue rows with complete pagination.
-This supersedes the dated stopped-runtime dependency; Root made no start, restart or task request.
-Registration does not qualify inference, authentication, permission/budget preservation, individual
-runtime versions or Desktop/GUI recovery. Qwen/Cursor remain intentionally unused and the original
-two-task model batch stays closed. Full native outputs have compact published custody.
+[Multica LOCA-26 actual delivery](native-stable-supply-20261006.json#native_20261104_Root_Multica_LOCA26_complete_native_delivery_and_source_policy_limit)
+qualifies one completed original run, 258 seconds, and its complete 5,102-byte native comment.
+The memo proposes one dataset/replay-to-admission evidence packet, mapping all eight admission
+conditions to DuckDB/SQLMesh/optional Quarto actions, existing responsibilities and missing
+acceptance. It preserves human decisions, entitlement, source edition and the distinction
+between a proposal, implementation, asset admission, adoption and trading.
 
-[Official W&B vendor source and no-model qualification](weights-and-biases/lineage.json#native_20261103_official_vendor_primary_source_and_no_model_qualification)
-finds the complete 49-file `wandb/skills/wandb-primary` at fixed `4efbb9fd`, including
-a 74,038-byte entry. All 99 repository blobs and canonical fixture modes match. The publisher
-labels every package experimental; main publication is not a stable-release declaration.
-Original package validation, six benchmark-plumbing tests, CLI help and invalid-bound refusal
-pass. Native same-ID source preview resolves that exact commit without changing production.
+Root independently matches all five required complete task reads to their selected native
+original tool results, including lossless JSON-escaped bodies in the aggregate output.
+The current full comment equals the archived original. Complete pagination contains 24 issues;
+all 23 preceding rows match on the five fields present in both captures, and only LOCA-26 is new.
+The native run's delivery-ID array is empty; the actual full comment and correlated identities,
+not that array, prove delivery. Four temporary work files are absent; native context is preserved.
 
-The wheel-only W&B 0.31.0 resolution contains 33 packages, including four prerelease versions.
-All 33 exact-version OSV results have no match; that is not a security guarantee. No SDK,
-model call, login, upload, source replacement or deployment occurred. The current complete
-continuity package and zero consumer choices remain. Vendor reference coverage, root Apache
-notice packaging, useful task/triggering and original replacement/recovery remain open;
-a toy offline run would not settle those gates. Complete unique results are published in
-a compact compressed receipt; bulky reproducible originals retain named, bounded local custody.
+**Source-only invocation policy is not accepted:** the worker disclosed an additional startup
+`using-agent-skills` read before learning the task restrictions. Preserve that disclosure and
+closed run. This is useful explicit task-selected writing, not natural triggering, model advantage,
+implemented workflow, enterprise data admission or full provider/permission/recovery acceptance.
 
-[Complete official Office same-ID maintenance and two authorized retirements](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_Office2_same_ID_and_two_authorized_retirements)
-accepts the original Manager transition from docx to microsoft-office 2.0.0 under the same UUID
-and physical storage key. All 30 unmodified official v0.22.6 files, package-local MIT license
-and the complete 8,073-byte native entry match. No old supporting path is lost, no fourth
-package is added, and no Agent deployment is introduced. The two undeployed powerpoint/xlsx
-predecessors are retired as the human explicitly chose; full history and original native
-ID/source/mode recovery, withdrawal refusal and restoration remain verified in custody.
+[DI Effect reporting-owner qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_DI_Effect_coordination_source_parity_and_saved134_case_qualification)
+finds no blocking parity issue on the declared public path. The existing no-context guard owns
+absence; the sole private closeout caller supplies a normalized nonempty task ID. The refactor
+removes duplicate validation, redundant branches and two unused module-private token helpers
+(+3/-30 lines), preserving actionability, plan precedence, ordering, aggregates, four-detail bounds
+and custody. Root changed no product source, test, index, task, actor or lease.
 
-The current native library has **270 IDs and 591 choices**: 260 Git, six import and four
-independently owned local bindings. All 269 unaffected complete packages and native rows
-are unchanged. The Office source binds directly to the official complete subtree, so there
-is no new maintained distribution or active local source copy. Original Python 3.12 results
-remain 66 passed/one skipped; unchanged tests were not replayed.
+The saved final native sibling binds the current source **and** current test hashes: 134 cases,
+no failures/errors/skips; 143/143 statements and 66/66 branches, with no exclusions or missing
+coverage. All nine final saved native checks bind those hashes and pass. The earlier qualified
+result binds an older test and is not current-test acceptance. Root reran no tests or full proof.
+The exact owner producer is absent; required original evidence remains with tasks 2.1/2.2.
+Initial binary-index byte drift has an unproved cause; no reset is attempted. Root's native status
+refused the foreign actorless invocation; that is caller authority, not a product failure.
 
-Signed library `f1e92bb0` and 32 complete remote bodies/blobs/modes match; both retired
-package trees and metadata are absent remotely. The original native snapshot
-`sm-v-20261103-160751-5ab16a4` remains unchanged. Complete public originals, failures and
-native fixture history retain verified 0600 custody; the exact owned stage and generated
-namespace are removed through holder checks and no-follow identity verification.
-
-The original 79-source identities are accounted for as 77 accepted retained bindings
-(15 changed payload updates and 62 unchanged notice/historical-continuity routes) plus
-two explicitly approved retirements. This closes the Office source-identity cases, not
-the whole goal. W&B modern references/tasks/triggering, original five-consumer complete
-read/use/trigger/refusal/restore, MCP, MEMORY, adopter, stable-runtime recovery and closeout
-remain open. Office rendering, formula recalculation and actual deployed-consumer routing
-are unproved; the existing Hermes writer still owns runtime/Gateway/RepoWise and recovery.
-
-The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/f726216af1f5fabf07f1a8061a34bbb82f4c27fa/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-preserves every previous result and inherited commitment. All eight outcomes remain open.
-Reuse unchanged accepted gates; advance only changed original evidence.
-
-[Hallmark complete official maintenance](hallmark/lineage.json#native_20261103_official_200_maintenance_same_ID)
-accepts default-branch `52328cb3` (unchanged 2.0.0, not a new release tag): four added tests,
-six corrected helpers, no removal or entry/license change. All 21 original tests and isolated
-same-ID update/withdrawal/refusal/restoration/rollback pass. Native update preserves all 272 IDs
-and seven selections; all 187 files/modes and 1,309 alias reads agree. Signed library `efd94a50`
-and eleven complete remote blobs match. Warm Agent use/triggering and real-session transactions
-remain unproved; complete originals and rollback retain their named custody.
-
-[Alphasim portable MCP source and index-only retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Alphasim_portable_MCP_source_and_index_only_retirement_independent_qualification)
-accepts the nine complete public source files and native saved focused results. The only index-tree
-delta is removal of `.ai/mcp/mcp.json`; the local file remains ignored and was inspected only
-for metadata. The existing portable template supplies hydration/tests/docs. Saved RED has two
-failures/one pass, GREEN three passes and final siblings six passes; strict OpenSpec passes.
-Task 3.0.2.7.1 is locally complete, while its parent remains open. Root made no foreign mutation
-or test/proof rerun. Coherent-source signing, full proof, hosted GitLab, IDE loading, native
-assistant/projection equivalence and the other 36 client paths remain with the original writer.
-
-[Hermes original background Skills navigation](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes_original_background_Skills_navigation_noop_and_preserved_view)
-records exactly one click, not a successful library opening. The selected view and existing
-draft row stayed unchanged and the backend remained ready; no composer input, foreground
-escalation or restoration input followed. Asynchronous file-tree refresh does not establish
-whole-AX equality. This is an ineffective caller route, not a demonstrated upstream defect.
-Do not repeat it unchanged or infer full GUI/Skill transactions from App readiness.
-
-[Tool-stack read-error source and saved regression qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance)
-accepts signed `5db266959`: complete source/test bytes match current HEAD, index and worktree.
-The sole non-import runtime AST change removes swallowed `OSError`; the existing native CLI
-returns error code 2. Foreign-path handling and all remaining AST stay equal. Complete saved
-RED/GREEN and 57 cases across six classes agree, with no failure/error/skip and 95.60% module
-coverage. Root ran no tests, proof, source/runtime or lifecycle change. Later task-only `75b87646`
-and the original writer's dirty carrier state remain intact. Whole-source 95%, alpha.29/staged-format
-admission, candidate, hosted CI and retirement remain open. Ten complete public originals retain
-failed and successful reports; unchanged accepted source/module gates are not replayed.
-
-[Original RepoWise CJK source and current MCP boundary](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261104_Root_CJK_source_locator_and_original_MCP_fold_boundary)
-accepts all four complete public archive members, hashes, modes and owners. The first native
-source locator failed because the caller used the wrong installed subpath; the actual 4,426-byte
-selector matches its complete original. Mounted Hermes `913589be` contains the exact 9,634-byte,
-252-line C file, including all 49 core segmentation/bigram lines 117–165.
-
-The focused default `public_api=[]` selects three public candidates and excludes eight private
-functions without parsed docstrings. Original public-API-first selection can take supplied
-matching symbols; the actual pipeline prompt, configuration and exhausted alternatives remain
-unproved. The current original Root MCP `skeleton+` returns a body-elided triage view, not full
-source: `cjk_emit` remains folded despite `verified`/`mostly_full` flags. Its `get_symbol` fold
-hint is outside this Root projection. An already-permitted complete file read remains available;
-no tool policy, source, index, service or model was changed to conceal that boundary.
-
-The original writer reports preserved Page/history/cost/vector state and a coherent 65-table
-backup/restore. Root read public records only; private state, all 85 pages, generated prose,
-full App/crash/production recovery and selected-client 0.60.1 cutover remain unqualified.
-The complete preceding reader results, checkpoint and actions 1/3 remain at signed
-`043240ebb92fc7b32aa8d8eb58c44ff611faf208`, bound by pointer/blob/digest in the new receipt.
-No unchanged read, model generation or indexing is replayed. All eight outcomes remain open.
-
-[Diagram Design official parser update](diagram-design/native-primary-refresh-20261103.json)
-accepts the complete official default-branch package at `3eb03b8d` (plugin 2.6.139, not a
-standalone release tag). Three original parsers fix table rows, typed Excalidraw labels and long
-dotted Mermaid links. Original same-ID update/rollback/withdrawal/refusal/restoration passes in
-the isolated fixture; all 292 files/modes match the central library and three existing consumer
-paths. Source and library publication/readback are signed; all 272 IDs and 591 choices remain.
-The original installed Codex-path parser results agree. Warm invocation, natural triggering and
-consumer transactions remain open; no model, foreground or Hermes configuration change occurred.
-
-[RepoWise native dependency graph and original-consumer boundary](native-stable-supply-20261006.json#native_20261103_Root_RepoWise135_graph_26_dependency_changes_complete_custody_and_original_consumer_boundary)
-qualifies 26 dependency updates in the original 135-package UV environment. All 19,849 installed
-file bytes, 146 public originals and 32,760 native recovery objects agree; Python 3.12.16 and
-root 0.60.1 remain. Saved complete Page/version/retirement and vector read results agree, not
-all 85 pages or the original warm MCP. Two Filelock risks remain; the rejected candidate adds 11.
-Mutable session-sidecar writer/content and loaded long-lived consumers remain unproved. The
-original Semantica current-source read is now accepted below; stop the resolved idle-wait loop.
-No Root private-store read, reinstall, model call, indexing or restart occurred; full original
-recovery remains held.
-
-[Code Review Graph complete native graph and current installation](native-stable-supply-20261006.json#native_20261103_Root_CodeReviewGraph74_complete_graph_and_original_consumer_independent_acceptance)
-qualifies the original UV 74-package environment and its 18 compatible dependency updates.
-Root's current Python 3.12.16 read confirms all 4,548 nonempty RECORD hashes, both launcher links,
-the complete accepted package vector and unchanged 92 root-source files. The complete saved
-candidate/live/offline-predecessor exact-symbol results agree; native build parsed 83 files.
-Both saved 74-query OSV requests match their full vectors and return no matching records, not
-exhaustive security. The 11,654-member code/recovery archive is intact and the exact stage is absent.
-Warm MCP use, arbitrary-path executability, private-state/crash recovery and extended attributes
-remain unqualified; no installation, graph build, model call or service restart was replayed by Root.
-
-[Two original Homebrew App deliveries](native-stable-supply-20261006.json#native_20261103_Root_GrokBot0784_StablyOrca14247_original_Brew_code_recovery_and_exact_closeout)
-accepts Grok Bot 0.78.4 and Stably Orca 1.4.247 code installation. All 693 and 8,900 candidate
-objects match full bytes, types, modes and links, with native UID 501/GID 80; signatures pass.
-The 693/8,809-object isolated predecessor code recovery now preserves the original group through
-native tar `--same-owner`. Both DMGs and the exact 9,507-object scratch are gone. The earlier
-Grok App-executable diagnostic initialized runtime; its private effects remain unknown. Complete
-failures/recovery are retained with a named consumer. No App task, private-state/crash recovery
-or exhaustive binary-security claim is made; Hermes remains with its sole runtime writer.
-
-[DI Effect native MCP error-result correction](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_native_MCP_error_result_correction_independent_acceptance)
-resolves the actual false-green at its owning reader. Signed `61beec7d` changes only
-`result.is_error` semantically; all three parent/current/committed postimages and modes agree.
-All 98 original evidence entries match. Complete saved RED shows one real failure and five
-passing siblings; GREEN shows 32 passing cases. Actual original managed stdio maps
-`is_error=true` and `Unknown tool` to `tool_error=true`, `ok=false`. All 92 primary and four smoke
-state files plus Git state remain equal. Signed `14b3f5b` declares the existing AnyIO dependency
-and removes ineffective deptry metadata; no runtime installation or lock migration ran.
-
-[DI Effect complete native whole-source failure](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_complete_failed_whole_source_coverage_and_bounded_next_action)
-remains bound to `98928ba8` plus its saved dirty source: all 9,443 cases passed, but the command
-exited 1 at 78.61% against the unchanged 95% gate. Its 30,599-unit gap assumes that old denominator;
-it is not current post-retirement coverage or deletion authority.
-
-[Independent substantial-retirement source review](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_substantial_retirement_readonly_review_and_changed_next_action)
-accepts signed `56ae6109` and its complete 67-row selection: 24 deletions, one new spec and net
-5,047 fewer raw lines. Full pre/post blobs and retained modes agree; Root changed no foreign state.
-Removed static lossy-decode and retired-module refusals are not certified retained behavior.
-
-[Retained-consumer source and saved-test qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_eighteen_path_retained_consumer_source_and_saved_test_independent_acceptance)
-accepts the immutable `8786342d..d016f5b7` range: 18 exact paths, five valid signatures and complete
-committed/index/worktree postimages. All eight evidence digests and three excluded preimages match.
-The complete saved JUnit has 250 cases across 11 classes, no failure/error/skip; stdout records
-3.98 seconds and stderr is empty. Non-docstring guardrail/frontloading AST and retained assertions
-remain; tests follow existing native owners. Root found no blocking source/savepoint issue and ran
-no tests, proof or lifecycle action. This selected acceptance does not qualify all malformed-byte/
-config cases, remaining paradigm closure, new-source 95% proof, candidate or hosted retirement.
-
-[Hermes actual source, selection and loaded-generation qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_installed_source_loaded_generation_and_complete_RECORD_acceptance)
-accepts the official v0.22.6 baseline plus the necessary three-file REST history carry at
-`913589be` / tree `e2c9bac9`. Complete source review and the saved 14-check native gate bind that
-same tree; the two old routing carries are absent. Native version and Gateway status agree;
-old PID 5141 is absent and PID 43995 actually loads the new `c93a33` environment. The original
-PM selects that same generation with `all` + `anthropic`, no default groups and its Homeassistant
-member; its original current-selection probe passes without installing anything.
-All 106 distribution versions match the qualified candidate. All 7,736 nonempty RECORD hashes
-and sizes (250,290,356 bytes) pass, with 106 unhashed records and no outside-environment reads.
-
-The selected native workspace lock, not the checkout root lock, owns this environment. The
-initial psutil Git-pin comparison used the wrong baseline; the actual resolved registry 7.2.2
-matches the installation. No lock, reader policy or vendor source was changed to conceal it.
-[Original App readiness and actual Gateway connection](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_original_App_ready_and_actual_Gateway_connection_acceptance)
-now accepts the production window's `后端 就绪`, `⚚ ready` and backend `v0.22.6+1` label.
-Native ps/lsof pairs App PID 46362 / helper 46519 with Gateway 43995 through two established
-localhost connections. App bundle metadata remains `0.0.0`; the UI label is not its binary version.
-Root sent no UI input or foreground-activation request and did not edit the visible existing draft.
-This closes the original connection boundary, not new provider/Skill use, full GUI, security or
-recovery. The existing upstream
-PR 145459 is open, not draft, with mergeability currently unknown. Root ran no install, restart,
-model call or private-store mutation. Complete earlier saved-source/advisory/failure commitments
-remain in the linked predecessor receipt and immutable checkpoint.
-
-[TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
-and its complete archived original agree. The accepted two-dependency cutover is explicitly
-invocation-enforced; the 14-day policy is Hermes-project-effective, not workstation-global.
-The original archive and native tar/CLI remain verified. Historical intermediate restored-tree
-equality remains owner-recorded; the later updated clone does not prove that earlier vector.
-The failed inferred-lock `npm ci` recovery is still unrepaired. No accepted cutover is replayed.
-
-[Library.base original Root MCP current-source and reference acceptance](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Library_base_original_MCP_current_source_and_reference_acceptance)
-qualifies five complete original MCP results: the exact 357-byte edition, all 11 canonical metadata
-fields and three incoming reference IDs, directions, types, hops and full current bodies agree.
-The configured bridge was observed disconnected at 05:18:46 UTC after its native idle window;
-original Root MCP calls reconnected it with the same connection ID and daemon PID. No manual close,
-restart, registration, indexing, graph write or model call ran. The native neighbors result omits
-weights and full edge metadata. Real source withdrawal/refusal/restoration, unknown-outcome
-correlation and full recovery remain unqualified. Private graph/provenance and all-vault preservation
-remain writer-qualified; the complete selected public originals are retained with their recovery owner.
-
-[Frozen supplier evidence compaction](native-stable-supply-20261006.json#native_20261103_Root_frozen_supply_capture_reference_compaction)
-replaces two duplicate October 9/10 capture collections with fixed Git/blob/JSON-pointer references.
-All 25 complete originals (1,442,823 decoded bytes), their declared modes and hashes remain
-reconstructible; 16 are JSON and nine are native text outputs. Current supplier/consumer acceptance,
-failed evidence, recovery and all eight goal obligations are unchanged. This reduces the working
-evidence footprint, not Git history or capability debt.
-
-[Data-cleaner frozen-original custody](data-cleaner/native-source-correction-20261009.json#forward_compaction_20261103)
-replaces 97 embedded historical public bodies and the old complete cleanup plan with the same
-fixed Git/blob/JSON-pointer contract. All 2,857,283 decoded original bytes and 157 declared
-manifest rows match; the complete predecessor blob was independently read from GitHub before
-replacement. Official main is unchanged and PR 6 remains open/unmerged, so its qualified
-generic correction and carrier are preserved. This changes evidence footprint only: no Skill,
-ID, choice, source version, actual consumer or A3/B acceptance changes.
+The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/2483b4ffc0cc068093c7d23d4cc422fa16dfa1c3/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+preserves every earlier accepted scope and limit, including Office same-ID maintenance and its
+two authorized retirements, complete retained official sources, W&B experimental qualification,
+original Multica runtime, RepoWise/CJK, Hermes loaded generation and all supply/recovery records.
+Those completed operations were not replayed. The new receipt binds its exact byte range,
+Git blobs, digests and both complete predecessor actions; no history is rewritten.
 
 ### Unproved scope and next actions
 
-- **Action 1; original task writers:** finish inherited original source-faithful tasks and
-  natural selection under their existing permissions/budgets. The stopped-daemon prerequisite is
-  resolved, not the original Codex audit or provider/authentication/permission/recovery duties.
-- **Action 3; original client/Hermes writer:** qualify actual CJK generation inputs and supported
-  complete-source reading before separately admitted prose repair; finish selected native-definition
-  refresh/process correlation and all 85-page/source/prose/CJK/history/vector/recovery duties.
-  Disk/source bytes are already correct; do not repeat installation/indexing or treat a folded
-  triage result as full source. Preserve complete public and private evidence with its original owner.
-- **Action 4; original source/proof/CI writer:** qualify remaining native paradigm and required
-  malformed-byte/config consumers through tasks 2.1/2.2, then run the unchanged whole-source 95%
-  gate on changed qualified inputs. Do not repeat the accepted 18-path/250-case selection without
-  changed inputs. The old 9,443-pass/78.61% result is historical, not current coverage. Preserve
-  full seven-lane MCP/paradigm/custody and task 2.3 candidate/hosted/protected-ref/archive/recovery
-  under a released fixed runtime. Ignored SDK extras are not strict refusal; former static
-  lossy-decode checks are not current behavior proof.
-- **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
-  Library.base source-version withdrawal/refusal/restoration using the retained complete results.
-  Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
-- **Actions 0/6; original supply owners:** complete Hermes provider/selected-Skill and
-  predecessor/private-state/crash recovery, then release exact
-  superseded source/environment/backup residue natively. Current source, loaded generation,
-  native selection, all 106 distributions and 7,736 RECORD hashes/sizes are accepted above;
-  do not repeat those gates or the accepted original App connection, or infer security/recovery. Other
-  companion-pin and warm-consumer duties remain; Code Review Graph's accepted installation
-  and exact query are not replayed.
-- **Actions 0–7; original owners:** remaining five-consumer full source/read/use/trigger/
-  withdrawal, MCP/85-page/CJK/history/graph/vector, adopter, six MEMORY Repair 2.x and
-  exact local/remote closeout duties remain. Laya/Inspect acceptance is not model/ANE/RSI proof.
+- **Action 1; original native task writers:** finish inherited natural selection and the original
+  Codex local code-mode/MCP-merge task, with current provider/authentication/permission/budget
+  and recovery evidence. LOCA-26 delivery is accepted only within the limits above.
+- **Action 4; original source/proof/CI writers:** finish DI Effect tasks 2.1/2.2 native paradigm,
+  diagnostics, malformed-byte/config and alpha.29 duties, then unchanged whole-source 95% and
+  signed candidate. Task 2.3 retains hosted/protected-ref/archive/recovery. Alphasim retains its
+  coherent-source proof, native assistant/projection equivalence, GitLab closure and 36 client paths.
+- **Unchanged actions 0/2/3/5/6/7:** complete five-consumer read/use/trigger/withdrawal/refusal/
+  restoration and recovery, original Manager/Hermes GUI transactions, MCP/85-page/CJK/prose/
+  graph/history/vector/consent/lifecycle, six MEMORY Repair 2.x, latest-stable original runtime
+  recovery, and exact local/remote closeout. Deferred Humanizer upload and stricter manual/disabled
+  policies remain. The six complete native action strings are unchanged, not replaced by this list.
 
-### Complete predecessor and retrospective
+### Retrospective and custody
 
-The complete pre-review checkpoint and actions 2/4 remain at signed `2e249bb3a890c9acbaf9d212141897c22cd70bc7`.
-Both new linked receipts bind the exact checkpoint range, pointers and UTF-8 digests. The other
-six actions and all previous receipt values remain. Scoped source review and a failed GUI route
-change the next executable action, not full-goal acceptance or evidence-release authority.
-
-The complete prior checkpoint and actions 0/6 remain at signed
-`66c626e1cb156c97cc96dc9e61133392515491fc`; the current Hermes receipt binds their exact
-range/pointers and UTF-8 digests. The other six actions and all previous receipt values remain.
-Native execution now advances from source-only qualification to the actual selected and loaded
-environment; original provider/selected-Skill/recovery remain open; App connection is accepted. Two affected relative
-receipt links are corrected without changing their targets or historical evidence.
-
-The complete pre-compaction checkpoint and action 7 remain at signed
-`a559cb74d0557814959d184c5989b2b24edd5689`; the package receipt binds exact pointers, bytes
-and digests. Other seven actions, historical facts, all original failures and recovery remain.
-Frozen original payloads are read through the immutable references when their consumer needs
-them; current progress must not repeatedly load those bulk captures into the conversation.
-
-The complete previous checkpoint and actions 4/6 remain at signed `c3172403b0f1838ceb17f211eceecc620c65e0f2`.
-Both linked records bind exact pointers, checkpoint range, digests and all changed-file preimages.
-Other six actions, historical bodies, publisher packages, IDs, selections and recovery are preserved.
-The prior current-source increment binds the complete predecessor checkpoint and action 5 at signed
-`b4473c25ed2ef40d4844be750a107c32f3492d07`, with exact paths, byte range/pointer and digests in
-the linked MCP receipt. That increment preserved its other seven actions. Original-consumer acceptance
-replaces the resolved waiting step; it does not discharge any source-version or whole-goal obligation.
-The Code Review Graph receipt separately binds the complete checkpoint and action 6 at signed
-`a555dfe497df2cbbb3885fbe9b814ef379767092`. Its other seven actions and all historical receipts
-stay unchanged. Root's incorrect `lib/uv-receipt.toml` read was corrected to the exact native root;
-the original read-only caller failure is retained, not recast as a package defect or reinstall trigger.
-The strategy qualifies actual native errors rather than transport success. Root's literal-quote
-AST comparison and archive-suffix reader mistakes were corrected without changing sources or gates.
-No tests/calls are replayed, no foreign staging is changed, and no controller or ledger is added.
-
-The complete predecessor checkpoint and action 4 remain at signed 2be054c8fce0488ac1a29b11b689159e00b6ce75;
-the linked native whole-source receipt binds their full range/pointer and digests. The other
-seven actions and all earlier accepted/failed evidence remain unchanged. No completed gate is
-inferred from passing cases, source formatting, a handoff or the original process finishing.
-
-The complete pre-review checkpoint and action 4 remain at signed `6a7d9f49f6b1b7839a683b3e227122102735d5ea`;
-the compact source-review receipt binds their exact range/pointer and digests. The other seven
-actions and complete historical failed evidence are unchanged; savepoint approval is not release.
-
-The complete pre-consumer-review checkpoint and action 4 remain at signed
-`25d41d23c1b1878d6f2ddbd069389db0d5da4c00`; the linked retained-consumer receipt binds their exact
-range/pointer and UTF-8 digests. The other seven actions and all original evidence remain unchanged.
-Selected saved-test acceptance advances the next action, not whole-source proof or release.
-
-The complete pre-selection checkpoint and actions 0/6 remain at signed
-`c6dcd15b823152003bf12d9af8f9235479d6aa3a`; the native selection receipt binds exact pointers,
-UTF-8 digests and full raw export custody. Its other six actions and every original lock finding
-remain. Root corrects the install-scope prerequisite rather than bypassing an applicable choice.
+This increment converts already-delivered work into independently qualified evidence; it does
+not restart services, replay model tasks, change vendors or add a controller, ledger or scheduler.
+New selected public originals are completely reconstructible from the compact compressed receipt;
+private sessions, stores and unknown archive members were not read or copied. Original owner
+custody and required failed receipts remain. Publish signed bytes/modes, remove only the released
+Root stage after full readback and holder checks, and review changed original evidence on
+2026-11-05. Whole-goal completion and release of foreign recovery remain unproved.
 
 ## Facts
 

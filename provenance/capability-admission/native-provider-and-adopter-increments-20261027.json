@@ -3261,5 +3261,36 @@
     },
     "whole_eight_outcome_goal_complete": false,
     "review_date": "2026-11-04 or changed actual native selection/advisory/consumer evidence"
+  },
+  "native_20261104_Root_DI_Effect_coordination_source_parity_and_saved134_case_qualification": {
+    "receipt": "provenance/skill-stack-doctor/multica-loca26-and-coordination-20261104.json.gz",
+    "receipt_sha256": "0dfb7b493ac59695276ff9431f116d80a88688e1f84bd60b8643baf8e1a33ec7",
+    "pointer": "/coordination",
+    "complete_fixed_predecessor": {
+      "commit": "2483b4ffc0cc068093c7d23d4cc422fa16dfa1c3",
+      "inventory_path": "provenance/agents-installed-2026-09-30.json",
+      "inventory_blob": "bd0c23efa5115b3bc9277d72bd6701387d121bca",
+      "inventory_sha256": "e7a0fec1942d9ce11d14cce582581a64b8c2f6fafcfc12f135c85ad47075e222",
+      "actions": {
+        "1": {
+          "pointer": "/next_actions/1",
+          "raw_UTF8_sha256": "75936da387be1d66ef2a2a2f8e120ca357f508f0f4b40ec73ec1d887181e8249"
+        },
+        "4": {
+          "pointer": "/next_actions/4",
+          "raw_UTF8_sha256": "dd374f7a4aea30a750da5be97890e17a89e973a889be16be5eca70ea8392674b"
+        }
+      },
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_blob": "17dd08ae617e4ecf52ca281a11917449d11cddba",
+      "checkpoint_byte_range": [
+        301,
+        28331
+      ],
+      "checkpoint_raw_UTF8_sha256": "70ee50c2d915e403d28f2da4c108ea02477faf419d1a2e970b0a120155ed80e9",
+      "retention": "Complete predecessor commitments, every prior result/failure and other six unchanged actions remain authoritative by exact fixed Git references."
+    },
+    "accepted_scope": "Read-only source parity and current-hash qualification of saved original local reporting checks; no tests, product edits, full proof, actor impersonation or release.",
+    "whole_goal_complete": false
   }
 }
