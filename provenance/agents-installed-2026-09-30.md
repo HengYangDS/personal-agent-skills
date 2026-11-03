@@ -12,6 +12,21 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Official W&B vendor source and no-model qualification](weights-and-biases/lineage.json#native_20261103_official_vendor_primary_source_and_no_model_qualification)
+finds the complete 49-file `wandb/skills/wandb-primary` at fixed `4efbb9fd`, including
+a 74,038-byte entry. All 99 repository blobs and canonical fixture modes match. The publisher
+labels every package experimental; main publication is not a stable-release declaration.
+Original package validation, six benchmark-plumbing tests, CLI help and invalid-bound refusal
+pass. Native same-ID source preview resolves that exact commit without changing production.
+
+The wheel-only W&B 0.31.0 resolution contains 33 packages, including four prerelease versions.
+All 33 exact-version OSV results have no match; that is not a security guarantee. No SDK,
+model call, login, upload, source replacement or deployment occurred. The current complete
+continuity package and zero consumer choices remain. Vendor reference coverage, root Apache
+notice packaging, useful task/triggering and original replacement/recovery remain open;
+a toy offline run would not settle those gates. Complete unique results are published in
+a compact compressed receipt; bulky reproducible originals retain named, bounded local custody.
+
 [Complete official Office same-ID maintenance and two authorized retirements](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_Office2_same_ID_and_two_authorized_retirements)
 accepts the original Manager transition from docx to microsoft-office 2.0.0 under the same UUID
 and physical storage key. All 30 unmodified official v0.22.6 files, package-local MIT license

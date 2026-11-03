@@ -332,5 +332,123 @@
       "release_condition": "Release only when original source/consumer/recovery and known-reference task qualification release these complete public originals. Review date is not removal authority."
     },
     "source_binding_20261017_superseded_not_erased": true
+  },
+  "native_20261103_official_vendor_primary_source_and_no_model_qualification": {
+    "observed_at_utc": "2026-11-03T16:45:08.746042+00:00",
+    "owner": "Root original source/Manager W&B modernization qualifier",
+    "complete_predecessor": {
+      "commit": "8114abc20a589c3fa45f2cf2ca006cbe31dc971b",
+      "path": "provenance/weights-and-biases/lineage.json",
+      "raw_sha256": "c1483126d51bf2f7020d20d3eaa812f73db36325af859287dec6181d0c676b07"
+    },
+    "official_vendor_source": {
+      "repository": "https://github.com/wandb/skills",
+      "fixed_commit": "4efbb9fd82e8076cbe5d2332167b19f2bba90d85",
+      "subpath": "skills/wandb-primary",
+      "publisher_status": "experimental; main merges publish; no release returned",
+      "complete_primary_files": 49,
+      "entry_bytes": 74038,
+      "all99_original_blobs_and_canonical_fixture_modes_equal": true,
+      "source_archive_mode_boundary": "GitHub tarball modes0664 preserve executable status but are not literal Git checkout0644. Original archive retained unchanged; owned no-install source fixture uses canonical Git checkout modes.",
+      "license": "Apache-2.0; original root LICENSE must accompany distribution; primary subtree has no local LICENSE"
+    },
+    "original_no_model_qualification": {
+      "validator": "Public skill validation passed on all five complete packages",
+      "original_unittest": "six original SkillBench plumbing tests passed",
+      "count_runs_help_exit": 0,
+      "rank_runs_limit_zero_exit": 2,
+      "no_model_no_credentials": true,
+      "meaning": "Package/benchmark plumbing and CLI parser bounds only, not useful live platform operations or natural selection"
+    },
+    "native_same_ID_source_preview": {
+      "skill_id": "26f942cd-709a-494e-8fe3-8fd981876f04",
+      "name": "weights-and-biases",
+      "previous_source_type": "git",
+      "previous_source_ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "clone_url": "https://github.com/wandb/skills.git",
+      "subpath": "skills/wandb-primary",
+      "branch": "main",
+      "revision": "4efbb9fd82e8076cbe5d2332167b19f2bba90d85",
+      "content_changed": true,
+      "dry_run": true
+    },
+    "replacement_boundary": {
+      "removed_paths": [
+        "LICENSE",
+        "LICENSE.Orchestra",
+        "references/artifacts.md",
+        "references/integrations.md",
+        "references/sweeps.md"
+      ],
+      "added_files": 48,
+      "common_file": "SKILL.md",
+      "complete_framework_training_equivalence": "unproved"
+    },
+    "sdk_resolution": {
+      "exact_sdk": "wandb==0.31.0",
+      "wheel_only_resolved_packages": 33,
+      "exact_PyPI_OSV_queries": 33,
+      "advisory_matches": 0,
+      "security_guarantee": false,
+      "prerelease_versions": [
+        {
+          "name": "cwevals",
+          "version": "0.0.1b1"
+        },
+        {
+          "name": "opentelemetry-exporter-http-transport",
+          "version": "0.66b2"
+        },
+        {
+          "name": "opentelemetry-exporter-otlp-common",
+          "version": "0.66b2"
+        },
+        {
+          "name": "opentelemetry-semantic-conventions",
+          "version": "0.66b2"
+        }
+      ],
+      "runtime_installed": false,
+      "runtime_decision": "DON'T ADD for a credential-free toy logging test with no selected consumer or current platform task; 33-package resolution is not runtime acceptance"
+    },
+    "current_decision": {
+      "current_ID": "26f942cd-709a-494e-8fe3-8fd981876f04",
+      "current_source": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "preserved_deployments": [],
+      "preserved_presets": [],
+      "production_source_changed": false,
+      "vendor_candidate": "Retain fixed-source-qualified experimental candidate, not latest-stable production promotion",
+      "reason": "Official identity/fidelity and native preview are proved, but experimental source, license packaging, task coverage, actual use and same-ID replacement/recovery are separate unresolved gates. Keep complete current continuity source; never force or silently replace reference files.",
+      "next_action": "When a relevant original W&B task/consumer is selected, qualify complete vendor reference coverage, applicable root notice, original same-ID replacement/removal recovery and task/read/use/trigger/withdraw/refusal/restore before exposure; stable-only promotion requires a supported official stable declaration. No SDK installed merely to claim progress."
+    },
+    "complete_custody": {
+      "path": "provenance/weights-and-biases/vendor-primary-qualification-20261103.json.gz",
+      "bytes": 111989,
+      "sha256": "b211c5777aaf43531caf8dcc4fba4d2bf4a209f2c819777e6060c757e8f6858a",
+      "mode": "0600",
+      "decoded_bytes": 313414,
+      "decoded_sha256": "17666741eb7db84c695c070c5a4c053d48455aba398600ca8e4d977c86cfd4b6",
+      "complete_unique_native_records": 24,
+      "full_original_custody": {
+        "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/wandb-vendor-primary-20261103-full-public-capture.json.gz",
+        "bytes": 776466,
+        "sha256": "1f205333612ae2b0bc92f356ddbd96ba5735800bac349ecff21bc4cbac11e53e",
+        "mode": "0600",
+        "decoded_sha256": "db3be0845ea9ae3c48e84db8288283d4bcc93c9b78f934687d010a0d70201f37",
+        "owner": "Original W&B complete source/task/notice/consumer-recovery qualification",
+        "review_date": "2026-11-05",
+        "release_condition": "Retain complete public fixed-source/registry bodies until the existing original W&B task qualification no longer consumes them; stage cleanup is allowed because all complete bodies are preserved here and unique native result records are published separately."
+      },
+      "all_complete_roundtrip_bodies_verified": true
+    },
+    "unproved": [
+      "SDK offline or online task execution",
+      "Keras/framework coverage parity",
+      "All 49-file helper operations, Weave/Reports/Workspaces/Launch",
+      "Natural triggering and actual original consumer lifecycle/recovery",
+      "Production migration",
+      "All eight inherited outcomes"
+    ],
+    "whole_goal_complete": false
   }
 }
