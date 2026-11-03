@@ -12,47 +12,43 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[TeamAI official two-dependency cutover and recovery evidence scope](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_official_two_dependency_cutover_and_recovery_evidence_scope)
-qualifies the original npm update to `ansi-regex` 6.5.0 and `semver` 7.8.6, with the root package and
-launcher unchanged. Root verifies 68 production nodes, 1,868 unchanged original objects, all 59
-publisher files and modes, registry integrity, eight other manifests and both complete archives
-(6,391 and 5,792 objects). Original CLI and offline tar/CLI outputs are read, not replayed.
-The recorded 14-day policy is Hermes-project-effective and explicitly enforced for this cutover,
-not a workstation-global policy. The complete original archive is verified; historical intermediate
-restore equality remains owner-recorded, not inferred from the subsequently updated cleanup clone.
+[DI Effect native MCP error-result correction](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_native_MCP_error_result_correction_independent_acceptance)
+resolves the actual false-green at its owning reader. Signed `61beec7d` changes only
+`result.is_error` semantically; all three parent/current/committed postimages and modes agree.
+All 98 original evidence entries match. Complete saved RED shows one real failure and five
+passing siblings; GREEN shows 32 passing cases. Actual original managed stdio maps
+`is_error=true` and `Unknown tool` to `tool_error=true`, `ok=false`. All 92 primary and four smoke
+state files plus Git state remain equal. Signed `14b3f5b` declares the existing AnyIO dependency
+and removes ineffective deptry metadata; no runtime installation or lock migration ran.
 
-[DI Effect observation-only source and actual MCP qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_observation_only_signed_source_and_actual_MCP_refusal_qualification)
-verifies signed `d84ad3c28`, all ten parent/current/committed postimages, 117 original evidence entries
-and five saved green cases. The previous `spec-aligner` finding is resolved: `focus/watch` no longer
-automatically acquire a Lease; old CLI options exit 2. Actual original MCP calls refuse the removed
-commit tools. The extra `lease` argument is ignored without acquisition; normal focus retains its
-r29/r28 observation block. All 92 primary and four smoke state files plus Git state remain equal.
-The original smoke reader mislabels `is_error=true` results as success; its native owner is fixing
-that separate error. Source retirement does not certify the faulty smoke or the full Change.
+[TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
+and its complete archived original agree. The accepted two-dependency cutover is explicitly
+invocation-enforced; the 14-day policy is Hermes-project-effective, not workstation-global.
+The original archive and native tar/CLI remain verified. Historical intermediate restored-tree
+equality remains owner-recorded; the later updated clone does not prove that earlier vector.
+The failed inferred-lock `npm ci` recovery is still unrepaired. No accepted cutover is replayed.
 
 ### Unproved scope and next actions
 
-- **Action 4; original source/proof/CI writer:** finish native smoke error-result recognition and
-  actual-consumer regression, then full seven-lane proof, unchanged 95% coverage, hosted delivery,
-  candidate, landing, archive and recovery through tasks 2.1/2.2/2.3.
-- **Action 6; original supply owners:** qualify remaining five UV tools and companion pins; identify
-  existing intermediate TeamAI restore evidence or retain its owner-recorded qualification.
-  The failed inferred-lock `npm ci` path remains unrepaired. Do not repeat accepted cutovers.
-- **Actions 0/6; Hermes sole runtime writer:** finish its existing eight-advisory decision and
-  original runtime/Gateway recovery. The human-authorized handoff is not risk acceptance.
-- **Actions 0–7; original owners:** all remaining five-consumer source/read/use/trigger/withdrawal,
-  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x and local/remote
-  closeout obligations remain. Earlier Laya acceptance is retained without model/ANE/RSI claims.
+- **Action 4; original source/proof/CI writer:** continue tasks 2.1/2.2/2.3: full seven-lane
+  paradigm/custody closure, unchanged 95% whole-source coverage, hosted candidate/landing,
+  protected-ref readback, archive and recovery. The last 78.30% coverage is not passing.
+  The SDK ignores unknown extra arguments; strict argument refusal is not certified.
+- **Actions 0/6; original supply owners:** finish five changed UV tools and companion-pin
+  provenance/use/recovery; sole Hermes writer completes the authorized runtime/Gateway
+  update and its pending eight-advisory decision. Handoff is not risk acceptance.
+- **Actions 0–7; original owners:** remaining five-consumer full source/read/use/trigger/
+  withdrawal, MCP/85-page/CJK/history/graph/vector, adopter, six MEMORY Repair 2.x and
+  exact local/remote closeout duties remain. Laya/Inspect acceptance is not model/ANE/RSI proof.
 
 ### Complete predecessor and retrospective
 
-The complete previous checkpoint and actions 4/6 remain at signed `01908c685c5a36df8fccb09689b40a5fdf9f8a43`.
-Their exact pointers, byte range and hashes are retained in both linked records. Other six actions,
-all historical bodies, complete publisher packages, IDs, selections and original recovery remain.
-The changed strategy checks actual effects and protocol results rather than names or summaries.
-Two native-array schema errors and a clone-phase comparison error are preserved and corrected;
-no source/configuration mutation or installation replay follows from those reader mistakes.
-This batch creates no new manager, controller, service, archive, stage or progress ledger.
+The complete previous checkpoint and actions 4/6 remain at signed `c3172403b0f1838ceb17f211eceecc620c65e0f2`.
+Both linked records bind exact pointers, checkpoint range, digests and all changed-file preimages.
+Other six actions, historical bodies, publisher packages, IDs, selections and recovery are preserved.
+The strategy qualifies actual native errors rather than transport success. Root's literal-quote
+AST comparison and archive-suffix reader mistakes were corrected without changing sources or gates.
+No tests/calls are replayed, no foreign staging is changed, and no controller or ledger is added.
 
 ## Facts
 
