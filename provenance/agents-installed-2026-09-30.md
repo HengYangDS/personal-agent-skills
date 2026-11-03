@@ -12,55 +12,62 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Original Codex Code Mode helper](skill-stack-doctor/Codex166-native-helper-and-MCP-merge-20261104.json)
-now passes its narrow native execution boundary. Homebrew Codex 0.166.0 starts the original
-signed helper, negotiates the protocol and runs JavaScript without a model or tool delegate.
-The complete output is `{"marker":"native-code-mode-20261104","sum":1121,"tools":0}`;
-`error_text` is null. The cell and session close, further execution and session-ID reuse are
-refused, and the owned process exits 0 in 0.072 seconds. Both owned helper PIDs are absent.
-All six complete official source captures match their immutable Git blobs.
+[Manager 1.43.3 and approved Office closeout](capability-admission/manager1433-native-20261104-closeout.json)
+now have current, separate checks. Homebrew, the installed App plist, the original published CLI
+and its stamp agree on stable 1.43.3. Both current CLI copies match the complete signed DMG
+payload. The existing original 1.43.2/1.43.3 isolated return-and-restore journey is accepted for
+one ID and two fixture filesystem readers, not a running Agent session.
 
-This accepts the local helper prerequisite, **not** the original Multica model/task/token or
-MCP-merge effects, source-only invocation policy, natural triggering or running-App tool loop.
-Current Multica 0.8.0 source merges an empty MCP map with runtime defaults; emptiness is not
-withdrawal. The current endpoint documentation agrees with the HTTP/HTTPS parser. No unstable
-feature, model, permission, configuration, installation or protected session was changed.
+All 270 current native IDs, names, sources, tags, preset memberships, physical keys and 591
+explicit choices agree with the complete recovery map. Its signed library publication remains
+593591b73882e267c678dfe9f69af894a67b268d. The complete official manage-skills entry
+remains intact; its three selected links resolve to the same central original package. The
+repository-root notice remains with its original provenance owner, not inside the one-file subtree.
 
-The [complete signed predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/79fdb52d96a3c4cc41a9c6b0afb8e84eb9cefa1d/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-retains the 30-file complete Hermes Office read, central same-ID/library-only choice, approved
-`powerpoint`/`xlsx` retirements, six bilingual rendered pages, actual formula caches and all
-remaining consumer/recovery duties. Those accepted operations were not replayed. Its exact
-checkpoint and complete action 1 are bound by immutable path/range/pointer and digest in the
-new receipt. Actions 0 and 2 through 7 and every other JSON field are unchanged.
+Office 2.0 remains microsoft-office under the original docx ID and physical storage key. All
+30 current files match the fixed complete publisher blobs and executable modes. The approved
+undeployed powerpoint and xlsx predecessors are absent; complete history and native recovery
+are retained. The central Office package remains library-only. Its earlier render, formula,
+Codex-name and Hermes native-read acceptance was not replayed.
+
+The official Manager release incorporates the failed-subtree-comparison repair in PR 583.
+The exact failing case was not exercised by this local journey. Both full dependency locks
+change only root-package version labels; that is not a fresh vulnerability or binary-safety
+assurance. Original official macOS/Windows tests and Linux checks remain separately scoped.
 
 ### Unproved scope and next actions
 
-- **Action 1; original task owners:** finish permitted natural selection and the original
-  Multica Code Mode/MCP-merge task only on materially changed supported inputs within its
-  retained trial and recovery boundaries. Do not replay the two closed historical tasks or
-  LOCA-26, infer source-only compliance, or substitute this no-model primitive for useful work.
-- **Actions 0 and 2; original consumer writers:** retain the complete Office/native-name,
-  five-consumer use, original-session and GUI, triggering, withdrawal/refusal/restoration and
-  crash-recovery duties. Humanizer upload remains deferred; unchanged GUI refusals are not retried.
-- **Actions 3 through 7:** retain complete MCP/85-page/source/prose/graph/history/vector/consent/
-  lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, latest-stable recovery and exact
-  local/remote closeout duties. The native action strings and complete predecessors own them.
+- **Actions 0 and 2; original consumer writers:** finish the inherited five-consumer complete
+  read/use/trigger/withdraw/refuse/restore and crash-recovery duties through supported routes.
+  Keep Office deployment separate from its accepted source transition. Humanizer upload stays deferred.
+- **Action 1; original task owners:** finish the permitted Multica Code Mode/MCP-merge task
+  only on materially changed supported inputs. The accepted no-model helper is a prerequisite,
+  not useful model work. Do not replay the two closed tasks or LOCA-26.
+- **Action 6; original supply and consumer owners:** finish actual consumer/private-state and
+  predecessor/crash recovery; do not reinstall the qualified Manager or repeat its fixture.
+- **Actions 3 through 5 and 7:** retain complete MCP/85-page/source/prose/graph/history/vector/
+  consent/lifecycle, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x and local/remote closeout duties.
+  Their full native actions and fixed predecessors remain authoritative and unchanged.
 
 ### Retrospective and custody
 
-The first helper attempt failed because its caller used camelCase inside a strict snake_case
-payload, not because the native helper was broken. Reading the pinned official wire example
-and correcting only four field names delivered execution without a vendor patch or restart.
-The independent audit also checks the complete output body and null error, beyond the caller's
-transport-success assertions. Closed tasks and unchanged regressions were not replayed.
+The handoff's 1.43.2 observation and proposed Office retirement were superseded by real native
+operations. Current-state checks found them complete; neither was repeated. The first DMG
+comparison failure was a caller's false requirement that two independently signed official
+artifacts have identical bytes. The accepted journey uses the exact DMG payload instead.
 
-All 15 complete public stage files, including the initial failure, callers, passing transcript
-and original source captures, match their 0600 custody archive by full bytes, modes and owners.
-After no-holder and metadata/content-CAS checks, those exact files and their empty directory
-are removed; the exact stage is absent. User artifacts, required Office recovery, sources and
-foreign state are preserved. Native formatting/checks and signed publication/readback must
-finish this batch. This closure does not complete the whole goal. Review changed native
-inputs on 2026-11-05 rather than repeat an unchanged failed route.
+All 55 complete public originals, eight directories, nine official blob captures, original
+failure and full predecessor DMG are retained in one verified 0600 custody archive. The exact
+stage, its duplicate test binaries, two fixture links, generated secret/database/locks and
+23 directories are removed after no-holder and metadata/content-CAS checks. Generated secret
+and database values/hashes were neither read nor archived. Production state, Office recovery,
+user artifacts and all sibling resources remain intact.
+
+The complete predecessor checkpoint and action 6 are retained at signed
+ba855c3b4e4a9baf0903454ac9db99f108eb9de1 by exact range/pointer and digest in the new receipt.
+Every other historical JSON value and seven other action strings remain unchanged. Finish
+native formatting/checks and signed publication/readback before closing this batch; the whole
+goal remains open. Review on 2026-11-05 or materially changed original inputs, not a scheduler.
 
 ## Facts
 

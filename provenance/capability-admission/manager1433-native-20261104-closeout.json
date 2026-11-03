@@ -1,0 +1,311 @@
+{
+  "observed_at_utc": "2026-11-03T19:19:40.838349+00:00",
+  "owner": "Root original Manager installation/source and approved Office retirement closeout; no new controller or installation",
+  "predecessor": {
+    "signed_commit": "ba855c3b4e4a9baf0903454ac9db99f108eb9de1",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "inventory_sha256": "034d0f21fb93e14fdd56307fc2714e92a5eb9884f2360f7c5f40870d48bd0a1a",
+    "action_pointer": "/next_actions/6",
+    "action_raw_UTF8_sha256": "0bb37caf26e477abc157f988045325f2e65353a02c427b6b785e84ffc8a20e03",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_byte_range": [
+      301,
+      4377
+    ],
+    "checkpoint_sha256": "bf5e10f4d81ec52e2a18bc85f62f96b807ca5358e3cb9b8a2a3301315717e805"
+  },
+  "manager": {
+    "installation_owner": "Official Homebrew cask plus original App-published CLI",
+    "official_stable_release": "v1.43.3",
+    "official_release": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.43.3",
+    "release_commit": "d30530c0ce473bc7c74fdb5952ebc08f2097eff2",
+    "App_plist_CLI_and_published_stamp": "1.43.3",
+    "App_and_published_CLI_full_sha256": "ae3c3c12d29bac95e1a2772589974e8a78291fabad8c78d16a0f66970cd161ef",
+    "official_DMG_sha256": "fb49fd15194a8292fc51adc60ee7cd716c92815f1de00ec6235e95bba01f74ae",
+    "installed_signature_verified": true,
+    "native_DMG_original_signature_and_notarization": "native-DMG-signature.json in complete custody",
+    "native_no_model_journey": {
+      "same_ID": "45bfb30a-cb2c-4437-9395-f68bebaff0d7",
+      "all_terminal_exit_codes_zero": true,
+      "original1432_1433_DMG_payload_upgrade_return_restore": true,
+      "two_fixture_filesystem_consumers_complete_reads_and_removed_link_absence": true,
+      "scope": "Original CLI/fixture filesystem readers, not user App/session or exact failed-subtree-comparison case"
+    },
+    "dependency_delta": "Both complete lockfiles differ only in three root-package version fields. Dependency packages/versions/edges/integrities are unchanged; no fresh all-binary security or zero-vulnerability claim.",
+    "original_official_check_results": "official-final-commit-checks.json in complete custody; macOS/Windows Rust tests and Linux check succeeded. Not a local failure-case execution.",
+    "official_fix": "Release explicitly incorporates PR583: failed subtree comparisons become error/last_check_error, not update_available; exact local failed-comparison case was not exercised.",
+    "original_1432_DMG_preserved": "original-1.43.2.dmg in complete custody"
+  },
+  "native_library": {
+    "physical_skills_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "all270_IDs_names_sources_tags_presets_physical_keys_and591_choices_match_full_native_map": true,
+    "counts": {
+      "packages": 270,
+      "git": 260,
+      "import": 6,
+      "local": 4,
+      "explicit_deployment_pairs": 591,
+      "consumers": 16,
+      "retained_undeployed": 109
+    },
+    "manage_skills": {
+      "id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+      "official_branch": "v1.43.3",
+      "complete_entry_bytes": 18351,
+      "entry_sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+      "complete_original_LICENSE_preserved": true,
+      "three_selected_literal_links_and_file_bodies": [
+        {
+          "agent": "claude_code",
+          "native_target": "/Users/yheng/.claude/skills/manage-skills",
+          "full_bytes": 18351,
+          "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+          "current_mode": "0o644",
+          "current_UID_GID": [
+            501,
+            20
+          ],
+          "actual_literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills"
+        },
+        {
+          "agent": "codex",
+          "native_target": "/Users/yheng/.codex/skills/manage-skills",
+          "full_bytes": 18351,
+          "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+          "current_mode": "0o644",
+          "current_UID_GID": [
+            501,
+            20
+          ],
+          "actual_literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills"
+        },
+        {
+          "agent": "hermes",
+          "native_target": "/Users/yheng/.hermes/skills/manage-skills",
+          "full_bytes": 18351,
+          "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+          "current_mode": "0o644",
+          "current_UID_GID": [
+            501,
+            20
+          ],
+          "actual_literal_link": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills"
+        }
+      ],
+      "source_bind_only_no_package_body_or_selection_change": true,
+      "original_root_notice_custody": {
+        "path": "provenance/manage-skills/upstream/LICENSE",
+        "full_sha256": "85296e22a24b1af83b2f8e859052f71999dbdf0d631a1d118004b56c21e2f50d",
+        "complete_current_release_notice_equal": true,
+        "boundary": "The official package subtree contains only SKILL.md. Its root LICENSE is preserved by the existing provenance owner and complete release custody, not bundled inside the direct subtree. No license file was deleted or publisher file edited."
+      }
+    },
+    "current_native_Git_backup_clean": true,
+    "library_publication": {
+      "observed_utc": "2026-11-03T19:12:30.972453+00:00",
+      "commit": "593591b73882e267c678dfe9f69af894a67b268d",
+      "signature_verified": true,
+      "full_changed_remote_blobs_and_modes": [
+        {
+          "path": "deployment-targets.json",
+          "blob": "c55e8e1d89aa823a51a2dabadb2f1f0e7c279b6c",
+          "mode": "100644",
+          "bytes": 712186,
+          "sha256": "d562d271a2ff2f4dcb9c04b9dd3ed48f296917ff28d004078c907ac33475f04a",
+          "complete_remote_local_bytes_equal": true
+        },
+        {
+          "path": ".skills-manager/skills/1d86f12d-8bc9-4498-a35c-bd5f336b972e.json",
+          "blob": "eb0a302e21b204b21ae625f56efc6027abca7bf4",
+          "mode": "100644",
+          "bytes": 391,
+          "sha256": "8e2098b8d1841d8281cfb051cee4f3814df092383c102e5a393b0defa517be21",
+          "complete_remote_local_bytes_equal": true
+        }
+      ],
+      "branch_head": "593591b73882e267c678dfe9f69af894a67b268d",
+      "working_tree_clean": true,
+      "native_unsigned_predecessor_preserved": "d458aae103ec4bd1567f2400dcf43af29130d0d6",
+      "native_backup_identity_and_key_unchanged": true
+    },
+    "verification_scope": "Current full native metadata/map and selected Office/manage-skills full-source checks, not a fresh270-package byte-preservation assay or warm-consumer read."
+  },
+  "Office_authorized_decision": {
+    "reused_not_repeated": "skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#/native_20261103_Office2_same_ID_and_two_authorized_retirements",
+    "current_successor_ID": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+    "name": "microsoft-office",
+    "version": "2.0.0",
+    "physical_storage_key": "docx",
+    "current_original_source_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "current30_full_original_Git_blobs_and_executable_modes_equal": true,
+    "extra_files": 0,
+    "current_deployments": [],
+    "powerpoint_and_xlsx_native_rows_and_central_paths_absent": true,
+    "complete_history_and_native_recovery_retained": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/Office2-native-ID-transition-20261103.tar.gz",
+      "sha256": "3c2a389f36ab144e70b1db2fc1128a521d32dcb27ab462e33824d4c9d66c9d28",
+      "current_digest_equal": true
+    }
+  },
+  "custody": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/Manager1433-native-qualification-20261104.tar.gz",
+    "sha256": "83a1dca1c3afc6fe2fccc7f2e481394fb0374e4e1487a3a9b267f2ae73f7031b",
+    "bytes": 41140930,
+    "mode": "0600",
+    "public_regular_files": 55,
+    "public_directories": 8,
+    "full_bytes_modes_UID_GID_equal": true,
+    "official_full_blobs_verified": 9,
+    "official_source_manifest": [
+      {
+        "ref": "v1.43.2",
+        "source_path": "src-tauri/Cargo.lock",
+        "Git_blob": "fd687602d791f91c4c8f6ed6ed233c0e0731059e",
+        "bytes": 189731,
+        "sha256": "d6391be9d1168ecba2f4fc174832d1bd2d2fc247132988c646741c5bda7b4183",
+        "capture": "v1.43.2-src-tauri__Cargo.lock.api.json",
+        "decoded": "v1.43.2-src-tauri__Cargo.lock"
+      },
+      {
+        "ref": "v1.43.2",
+        "source_path": "package-lock.json",
+        "Git_blob": "28eb6d8525030e6cb1cf4a9ed1b007971d9b2e41",
+        "bytes": 252373,
+        "sha256": "07d3da1ec1510c18816d85857da1499d75b1aff57ae7ec2edae36f70da9da3cf",
+        "capture": "v1.43.2-package-lock.json.api.json",
+        "decoded": "v1.43.2-package-lock.json"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "src-tauri/Cargo.lock",
+        "Git_blob": "df1aac61c384b23dd1b26386eff36da669455862",
+        "bytes": 189731,
+        "sha256": "38ce7314359b38eac98d7278a3fd2395054ae932076e18434fd64c513f22e0e9",
+        "capture": "v1.43.3-src-tauri__Cargo.lock.api.json",
+        "decoded": "v1.43.3-src-tauri__Cargo.lock"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "package-lock.json",
+        "Git_blob": "715db3cdad0a787267d6c3c574de1adab5ff1b52",
+        "bytes": 252373,
+        "sha256": "ca57e10abb8f3118d586e1fa6e9be6c710184c68f6d6abc989b0f17450b638b7",
+        "capture": "v1.43.3-package-lock.json.api.json",
+        "decoded": "v1.43.3-package-lock.json"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "src-tauri/src/commands/skills.rs",
+        "Git_blob": "f275a3ff8a441fc83eedd2948d27e3fe662bc069",
+        "bytes": 188186,
+        "sha256": "2c610f31c4a6d85138b60eb505686065370b8deda6d0ba5379f8c060911eade0",
+        "capture": "v1.43.3-src-tauri__src__commands__skills.rs.api.json",
+        "decoded": "v1.43.3-src-tauri__src__commands__skills.rs"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "src-tauri/src/core/git_fetcher.rs",
+        "Git_blob": "ea664e57bcfdf5c1c444b5833ba862ded502d858",
+        "bytes": 111098,
+        "sha256": "c64673b3adfc0ad8bd7ea2b1dcec0612717c1225e22ad596b45728f1de4d1dcd",
+        "capture": "v1.43.3-src-tauri__src__core__git_fetcher.rs.api.json",
+        "decoded": "v1.43.3-src-tauri__src__core__git_fetcher.rs"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "src-tauri/src/core/tool_adapters.rs",
+        "Git_blob": "f941f59ff20f450c8f34e069b6f3836ba5ef118f",
+        "bytes": 55411,
+        "sha256": "69d18f218942804d8ec15a307b77edbc529f04cfb8d3acdbc76eecc7d7d7dbe4",
+        "capture": "v1.43.3-src-tauri__src__core__tool_adapters.rs.api.json",
+        "decoded": "v1.43.3-src-tauri__src__core__tool_adapters.rs"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "skills/manage-skills/SKILL.md",
+        "Git_blob": "3bf4101d3fc101bfa2f8ca0bd4aeb1c8a18bfb42",
+        "bytes": 18351,
+        "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+        "capture": "v1.43.3-skills__manage-skills__SKILL.md.api.json",
+        "decoded": "v1.43.3-skills__manage-skills__SKILL.md"
+      },
+      {
+        "ref": "v1.43.3",
+        "source_path": "LICENSE",
+        "Git_blob": "2ca9080b0ef5639a1205cafb14ec77a4ace980e6",
+        "bytes": 1072,
+        "sha256": "85296e22a24b1af83b2f8e859052f71999dbdf0d631a1d118004b56c21e2f50d",
+        "capture": "v1.43.3-LICENSE.api.json",
+        "decoded": "v1.43.3-LICENSE"
+      }
+    ],
+    "consumer": "Remaining Manager original-App/source-check and upgrade/recovery acceptance; required complete failure/predecessor originals",
+    "release_condition": "Retain until those native consumers release unique originals/recovery; no age-based deletion",
+    "review_date": "2026-11-05"
+  },
+  "housekeeping": {
+    "plan": "/Users/yheng/projects/personal-agent-skills/build/evidence/Manager1433-native-qualification-20261104-cleanup-plan.json",
+    "plan_sha256": "857b5015f22cbebb83305b399f85d42e3546f2d01314d7eb5307cf977c549c46",
+    "observed_at_utc": "2026-11-03T19:18:08.736501+00:00",
+    "full_public_custody_preserved": true,
+    "exact_stage_absent": true,
+    "zero_stage_holders": true,
+    "removed_regular_files": 59,
+    "removed_links": 2,
+    "removed_directories_including_stage": 23,
+    "private_generated_contents_or_hashes_read": false,
+    "preservation": "Original App/resolver, central library/map, Office archive, user/private stores, sessions and every foreign sibling preserved"
+  },
+  "unproved": [
+    "Exact native failed-subtree-comparison integration case",
+    "Running App/session read/use/trigger/withdraw/refuse/restore and crash recovery",
+    "Five-consumer Skills and all inherited MCP/MEMORY/adopter/supply/eight-outcome obligations"
+  ],
+  "whole_goal_complete": false,
+  "qualification_caller_correction": {
+    "post_formatter_read_exit": 1,
+    "cause": "Caller incorrectly looked for the repository-root LICENSE inside the one-file official subtree. Exact native show and preserved provenance root LICENSE establish the actual two source owners; not package damage or native failure.",
+    "original_error": "FileNotFoundError: /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/manage-skills/LICENSE",
+    "new_installation_or_publisher_change": false
+  },
+  "current_source_lineage_correction": {
+    "path": "provenance/manage-skills/lineage.json",
+    "changed_current_fields": [
+      "fixed_commit",
+      "selected_stable_version",
+      "current_source_ref"
+    ],
+    "complete_predecessor_sha256": "5c0541db81a422afb84b190127829d6cd399f79cc4f29b35418cfbceabc9a627",
+    "all_historical_values_preserved": true
+  },
+  "operational_acceptance": {
+    "native_fmt_exit": 0,
+    "native_check_exit": 0,
+    "git_diff_check_exit": 0,
+    "original_formatter_and_all_declared_unedited_inputs_preserved": true,
+    "publisher_packages_not_formatted": true,
+    "unchanged20_formatter_regressions_reused_at_signed_commit": "ba855c3b4e4a9baf0903454ac9db99f108eb9de1",
+    "current_three_manage_entries_literal_links_modes_owners_and_original_notice_verified": true,
+    "all625_predecessor_root_values_except_action6_and_all7_other_actions_preserved": true,
+    "current_full_fixed_library_remote_readback": [
+      {
+        "path": "deployment-targets.json",
+        "bytes": 712186,
+        "full_current_remote_local_bytes_equal": true,
+        "native_consumer": "Original authenticated gh api; no prompt and closed stdin"
+      },
+      {
+        "path": ".skills-manager/skills/1d86f12d-8bc9-4498-a35c-bd5f336b972e.json",
+        "bytes": 391,
+        "full_current_remote_local_bytes_equal": true,
+        "native_consumer": "Original authenticated gh api; no prompt and closed stdin"
+      }
+    ],
+    "self_review_only_no_subagents": true
+  },
+  "remote_read_caller_boundary": {
+    "initial_unauthenticated_raw_endpoint": "HTTP404; does not prove repository or blob absence",
+    "changed_native_consumer": "Existing authenticated gh api read exact immutable blobs, without reading or copying credentials",
+    "original_failure_preserved": "This original Codex conversation terminal tool result"
+  }
+}
