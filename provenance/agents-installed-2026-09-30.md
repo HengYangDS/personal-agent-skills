@@ -12,48 +12,37 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Independent Inspect native graph acceptance](native-stable-supply-20261006.json#native_20261103_Root_Inspect_complete_native_graph_recovery_and_changed_owner_boundary_independent_acceptance)
-qualifies the original UV owner's real Inspect AI 0.3.287 dependency transition: 86 distributions
-remain, with 27 dependencies upgraded. Root verifies all 8,838 native RECORD hashes, 27 official
-wheel hashes and 3,648 complete source/native members. Original requirements, Python, options and
-entrypoints remain; one member has the original UV script relocation/trampoline, not a vendor patch.
+[Changed native graphs and authorized Hermes handoff](native-stable-supply-20261006.json#native_20261103_Root_five_Claude_UV_graph_integrity_and_authorized_Hermes_handoff)
+resolves the five later tool changes to the original Claude/Hermes baseline. Root verifies
+667 installed distributions and all 98,624 SHA256/size-bearing native RECORD entries: no missing,
+mismatched or out-of-root paths. Original requirements, Python, entrypoints and options are preserved.
+All five native compatibility checks pass. The 667 own RECORD files have no declared content hash.
 
-The complete original, candidate, live and offline rollback graphs agree. Three full six-member
-native evaluation logs preserve selected inputs, `READY` output, match score C, usage and retries.
-These are original saved mock evaluations and log reads, not Root reruns, paid calls or RSI proof.
-Root independently verifies all 32,478 outer archive members and 13,105 embedded old-tool objects,
-including complete bytes, types, modes, owners and literal links. Native AppleDouble extensions
-remain metadata, not invented source files. Exact stage and 27 superseded metadata paths are absent;
-original receipt, index and archive retain 0600 modes and named recovery/failure consumers.
+The human-authorized runtime handoff was sent to the existing Hermes Agent as sole writer.
+Fresh native state still shows runtime `01f2a05` and live Gateway `5141`; the primary stable release
+is `v0.22.6/f0d9488`. The separately updated Skill does not update that service. Root did not
+install, restart, change configuration or read the foreign `semantica.log`.
 
 ### Unproved scope and next actions
 
-- **Action 6; original source/installation writers:** qualify later native transitions and actual
-  cold/warm recovery. Five other tool vectors and four native receipt byte values changed after
-  this Inspect batch closed. The earlier 24-tool preservation is dated evidence, not current fleet
-  equality; do not infer damage, authorized authorship or readiness, or roll back foreign changes.
-- **Original companion-pin owner:** qualify necessity/update of the existing OpenAI 3.22.1 pin;
-  current registry 3.42.1 was not applied. Existing metadata is not new human intent or global currency.
-- **Actions 0–7; original owners:** preserve all five-consumer source/read/use/trigger/withdrawal,
-  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, native supply
-  and exact local/remote closeout duties. Prior import-form, SQLMesh/Scanner and DDWG evidence
-  retains its recorded scope. No full outcome is closed by selected dependency or mock acceptance.
+- **Action 0; Hermes sole runtime writer:** use the original pending eight-advisory decision, then
+  qualify the stock native update, in-flight safety, actual consumer tasks and full recovery.
+  This handoff is not risk acceptance; do not repeat the question or bypass approval.
+- **Action 6; original Claude/source owners:** qualify complete primary changed-wheel provenance,
+  exact security findings, actual useful tasks and cold/warm recovery. Native RECORD equality
+  and compatible versions do not prove those boundaries. Existing companion-pin duties remain.
+- **Actions 0–7; original owners:** every five-consumer source/read/use/trigger/withdrawal,
+  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, native
+  supplier and local/remote recovery/closeout commitment remains open. Do not replay accepted
+  Inspect work or unchanged unavailable GUI paths.
 
 ### Complete predecessor and retrospective
 
-The complete preceding checkpoint and action 6 remain at signed
-090acf996a966f2423db84d8b5bbfa292087c26c, `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-and `provenance/agents-installed-2026-09-30.json#/next_actions/6`. Their raw UTF-8 body hashes are
-`b4131904f179af9bbf55a309283f4a7fde16ce24c131e42df1ecd7b5090f351c` and
-`2cbafc270711cc279a15094705d8d2491f1edfd25eb7361f77c8d01182ced048`. Only action 6 changes;
-the other seven bodies, historical sections and every acceptance commitment are preserved.
-
-This batch follows a newly completed original installation instead of rechecking releases or
-replaying tests. Initial Root derivations confused native archive parents and ordered vector pairs;
-complete native inputs resolved those caller errors. Later real cross-owner changes require separate
-current qualification, not forced equality. Complete original failure inputs/results remain in
-native Root history. Preserve exact scope, publish compact evidence, read back full remote bytes
-and modes, and keep the original recovery/failure custody with its existing owner.
+The complete preceding checkpoint and actions 0/6 remain at signed `6db372d45d3c2143b6d458ea5de9c3a9536974fb`.
+Their exact paths, pointers and raw UTF-8 hashes are retained in the linked receipt.
+Only the authorized handoff and changed-installation verification update current actions;
+the other six actions, historical bodies, full sources, IDs, selections and recovery stay intact.
+No new ledger, source copy, controller, service or bulk evidence was created.
 
 ## Facts
 
