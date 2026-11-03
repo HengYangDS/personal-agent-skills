@@ -28,12 +28,22 @@ The original archive and native tar/CLI remain verified. Historical intermediate
 equality remains owner-recorded; the later updated clone does not prove that earlier vector.
 The failed inferred-lock `npm ci` recovery is still unrepaired. No accepted cutover is replayed.
 
+[Library.base public source and original MCP boundary](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Library_base_complete_public_source_and_original_MCP_stale_boundary)
+qualifies the complete 357-byte source, 11 canonical metadata fields, three current source/reference
+bindings and two-level public lineage. Root's original MCP still returns `node: null` for this exact
+new edition. The latest official MCPorter remains installed stable 0.16.1; no newer lifecycle fix
+was found. A fresh SDK read does not repair this warm connection. Private graph/provenance and
+all-vault preservation remain writer-qualified; Root reads selected public originals only.
+
 ### Unproved scope and next actions
 
 - **Action 4; original source/proof/CI writer:** continue tasks 2.1/2.2/2.3: full seven-lane
   paradigm/custody closure, unchanged 95% whole-source coverage, hosted candidate/landing,
   protected-ref readback, archive and recovery. The last 78.30% coverage is not passing.
   The SDK ignores unknown extra arguments; strict argument refusal is not certified.
+- **Action 5; original lifecycle owner:** after observed native idle disconnect or a materially
+  changed supported operation, read this exact source and references once; qualify original
+  unknown-outcome correlation and real withdrawal/refusal/restoration. No unchanged close retry.
 - **Actions 0/6; original supply owners:** finish five changed UV tools and companion-pin
   provenance/use/recovery; sole Hermes writer completes the authorized runtime/Gateway
   update and its pending eight-advisory decision. Handoff is not risk acceptance.
