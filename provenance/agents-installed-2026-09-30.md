@@ -12,41 +12,42 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Root's original RepoWise complete-document call](agents-installed-2026-09-30.json#/native_20261104_Root_CJK_full_doc_complete_source_annotation_use)
-returns the entire 687-byte CJK generated body, a separate 2,146-byte source annotation and
-12 symbols. Six algorithm claims were checked against the complete 9,634-byte original C file;
-its stated note revision and current installed source have identical bytes.
+[Root's post-cutover Semantica native read](agents-installed-2026-09-30.json#/native_20261104_Root_post_dependency_cutover_Semantica_complete_MCP_read)
+returns the entire 3,278-byte reviewed public note and all 14 canonical metadata fields through
+the existing MCP consumer. Both complete content fields match the current source and preserved
+original edition after the original owner changed the installed dependency graph.
 
-The existing allowed MCP `full_doc` path now qualifies useful algorithm reading without adding
-an unexposed get_symbol tool, another service or a vendor patch. The annotation is agent-authored,
-not publisher content or generated-prose repair. Root sent only the exact incremental acceptance
-to the already authorized original RepoWise writer; source/config/index/models were not changed.
+The broker PID and generation remain unchanged; the selected connection remains at generation 20.
+Its usage timestamp advances, and current MCP process 94927 is parented by broker 37083.
+The unrelated unknown-outcome connection is unchanged. The old two selected processes and
+the declared cutover-stage are absent. Full dependency, reversal and GUI tests remain the
+bound original owner's evidence; Root did not replay them or read private stores.
 
-The previous native Hindsight 0.8.5 installation and staging-layout correction remain accepted;
-the unchanged full Skill, all 270 Manager rows and 591 choices were not replayed. Office still
-uses the original docx ID and its two authorized predecessors remain retired. The existing
-searchable HTML and 59-page PDF remain local, unchanged reference deliverables.
+The earlier complete RepoWise annotation read and Hindsight 0.8.5 installation remain accepted
+at their complete predecessor. Office still uses the original docx ID, is library-only,
+and its two authorized old packages remain retired; the complete recovery archive hash matches.
+The earlier searchable HTML and 59-page PDF are dated references, not new acceptance.
 
 ### Unproved scope and next actions
 
-The automatic CJK body still repeats two struct names and does not explain the algorithm.
-Native freshness is stale and index scope partial. The original writer continues actual generation
-inputs, public API selection, weights/configuration and supported alternatives; the focused default
-selector result is not proof of a whole-pipeline or vendor defect.
+The original Semantica owner continues canonical source-version withdrawal/refusal/restoration,
+Library.base and reviewed-note lifecycle, independent unknown-outcome correlation and crash
+recovery. A current read and process observation do not prove those boundaries. Inherited
+Explorer backport necessity, current upstream state and removal remain unqualified.
 
-All useful/natural-trigger, five-consumer, warm-session withdrawal/refusal/restoration, actual
-source-version and complete recovery, MCP/85-page/consent/history, adopter and six MEMORY Repair2
-obligations remain. Running clients loading Hindsight 0.8.5 are still unproved. Humanizer account
-upload stays deferred. Do not repeat the now accepted full source-annotation read.
+All five-consumer useful-task, natural-trigger, warm-session and complete recovery duties,
+RepoWise generated-prose/current-index/85-page duties, adopter delivery and six MEMORY Repair2
+obligations remain. Running Hindsight-client refresh remains unproved; Humanizer account upload
+stays deferred. Do not repeat accepted node, source, dependency or GUI assays.
 
 ### Retrospective and custody
 
-This batch moves from update metadata to actual existing-consumer use and removes an unnecessary
-missing-tool dependency for that specific reading task. Complete native public output is retained
-once in the compact source receipt; immutable Git retains the original C bytes. No scratch
-namespace, private store, foreground operation, model request, vendor modification or controller
-was introduced. All seven other actions and historical values are preserved at signed
-cfa14ecce8ec7be4e81579414c36520570d01e30 with exact predecessor pointers and digests in the inventory.
+This batch verifies a materially changed installation on the existing Root consumer rather than
+running another inventory or waiting for the owner's GUI tests. One compact committed gzip keeps
+the complete public native result and selected lifecycle evidence; exact predecessor references
+preserve all removed checkpoint content and action commitments. All seven other actions and
+historical JSON values are unchanged. No Root scratch namespace, service restart, model call,
+vendor modification, private-store read, controller or foreground operation was introduced.
 Finish signed affected-source publication/readback before the next batch. Review2026-11-05;
 no scheduler.
 
