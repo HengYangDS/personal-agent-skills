@@ -12,6 +12,17 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+The existing [codebase-design original reader transaction](agents-installed-2026-09-30.json#native_20261104_Root_Hermes_reference_transaction_independent_acceptance)
+now has independent partial acceptance: complete 6,446-byte entry, HTTP 200/404/200, restored
+original Manager ID and 15 choices, and equal saved six stored/one live summary projections.
+The original writer reports one running backend; these saved results and session summaries
+are not independent process/connection correlation across the calls.
+All 49 original files, their directory and 50 native metadata envelopes verify in full.
+This is not complete configuration recovery: the original byte assertion failed and its
+full live preimage is missing. Official issue 147594 remains open. The public quotation
+fixture cannot reconstruct that historical file. A later official v1.3.2 reference update
+also remains unread by that archived backend. Original transaction and source are not replayed.
+
 An existing Hermes management task now has [independent full-original acceptance](agents-installed-2026-09-30.json#native_20261104_Root_Hermes_management_task_complete_independent_acceptance).
 Without a named Skill in its query, the original oneshot task selected analysis-memo-writer,
 read its complete 13,814-byte entry/reference pair and returned a source-faithful 190-word
@@ -46,9 +57,13 @@ assurance. Original official macOS/Windows tests and Linux checks remain separat
 
 ### Unproved scope and next actions
 
-- **Actions 0 and 2; original consumer writers:** finish the inherited five-consumer complete
-  read/use/trigger/withdraw/refuse/restore and crash-recovery duties through supported routes.
-  Keep Office deployment separate from its accepted source transition. Humanizer upload stays deferred.
+- **Action 2; original Hermes writer:** qualify supported native durable backup and exact
+  recovery before another structural config write. Preserve the restored selection; do not
+  repeat the accepted entry transaction or guess the lost configuration. Complete current
+  references and original-session catalog/invocation/recovery at a supported boundary.
+- **Action 0 and inherited action 2; original consumer writers:** finish five-consumer
+  read/use/trigger/withdraw/refuse/restore and crash recovery. Keep Office deployment separate
+  from its accepted source transition. Humanizer upload stays deferred.
 - **Action 1; original task owners:** provide existing warm-session transaction originals
   for independent acceptance; finish Multica Code Mode/MCP-merge only on materially changed
   supported inputs. The accepted management task proves one useful natural selection,
@@ -61,6 +76,13 @@ assurance. Original official macOS/Windows tests and Linux checks remain separat
   Their full native actions and fixed predecessors remain authoritative and unchanged.
 
 ### Retrospective and custody
+
+This independent check separated the original reader success from failed complete-config
+recovery instead of replaying withdrawal. It also found an admitted newer reference and
+corrected a caller-only JSON assumption about the native CLI table. Original failures
+and complete public custody remain with the original owner; no user config, credential,
+model, session, source package or foreground was changed. The missing historical preimage
+remains a real acceptance gap, not an instruction to manufacture a replacement.
 
 This batch reused the complete existing task export rather than another model trial. The
 first byte assertion was a caller error: the saved Markdown already had its final newline.
@@ -83,11 +105,13 @@ user artifacts and all sibling resources remain intact.
 
 The complete predecessor checkpoint and action 6 are retained at signed
 ba855c3b4e4a9baf0903454ac9db99f108eb9de1 by exact range/pointer and digest in the new receipt.
-The new independent-task receipt binds this complete preceding checkpoint and action 1 to
-signed d2acd8f996440b4e550653b18a19b06c3ff64b6c with exact pointers and digests. Every
-other historical JSON value and seven other action strings remain unchanged. Finish native
-formatting/checks and signed publication/readback before closing this batch; the whole goal
-remains open. Review on 2026-11-05 or materially changed original inputs, not a scheduler.
+The independent-task receipt retains its full preceding checkpoint and action 1 at signed
+d2acd8f996440b4e550653b18a19b06c3ff64b6c. The new partial-transaction receipt binds this
+complete preceding checkpoint and action 2 to signed 0300fe0c10cf9019499120ec6727784e18038b5d
+with exact pointers and digests. Every other historical JSON value and seven other action
+strings remain unchanged. Finish native formatting/checks and signed publication/readback
+before closing this batch; the whole goal remains open. Review on 2026-11-05 or materially
+changed original inputs, not a scheduler.
 
 ## Facts
 
