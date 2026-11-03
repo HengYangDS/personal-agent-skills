@@ -21,8 +21,23 @@ bindings now track the existing complete notice-preserving distribution. Signed 
 package/metadata/map matches and its original native snapshot tag. These are not direct
 primary-upstream tracking or model-use claims.
 
-The preceding 79-source group now has 14 updates and 65 current-binding gaps: 51 unchanged
-old subpaths, ten unchanged relocated subtrees and four consolidated/renamed role questions.
+[Complete Office successor and W&B source decision](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_complete_Office_and_WandB_source_decision)
+qualifies the full official `microsoft-office` 2.0.0 successor: 30 files, no missing old supporting
+path, and 66 original tests passed / one skipped under Python 3.12. No dependency installation,
+LibreOffice, model or production effect occurred; visual rendering and actual recalculation
+remain unproved. Preserve the three undeployed old IDs until a native identity/consumer/recovery
+transition qualifies; do not create duplicate names or a fourth unused central package.
+
+Retain complete official Hermes-derived W&B 1.0.1 rather than downgrade to author main 1.0.0.
+The author entry would revert literal sweep bounds to exponent semantics and replace the dedicated
+Keras callbacks confirmed by stable SDK v0.31.0. The archived official documentation corroborates
+those exact semantics, not current published-site parity or full training compatibility. Native
+source continuity and task acceptance remain open. All four complete packages and their empty
+consumer/preset choices are unchanged. Complete originals, native results and the caller failure
+are preserved in verified 0600 custody; only the exact owned staging tree is a cleanup target.
+
+The preceding 79-source group still has 14 updates and 65 current-binding gaps: 51 unchanged
+old subpaths, ten relocated subtrees, three qualified-but-unmigrated Office IDs and W&B continuity.
 A changed SSH transport completes the original Box official-source preview, but it returns
 `content_changed=true`; no force, package write or notice removal followed. Do not repeat the
 unchanged timed-out HTTPS preview or native force-check. Complete originals and failures are
