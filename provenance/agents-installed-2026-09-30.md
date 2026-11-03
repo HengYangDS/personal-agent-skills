@@ -8,44 +8,44 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`next_actions/0` through `next_actions/7` owns executable actions and acceptance.
+`next_actions/0` through `next_actions/7` remains the sole executable progress owner.
 
 ### Facts and evidence
 
-The [current local Skills reference](agents-installed-2026-09-30.json#/native_20261104_current_local_Skills_reference_and_exact_closeout)
-now presents the original Manager 1.43.3 catalog: 270 packages, 591 explicit choices and
-16 consumer classes. Compared with its predecessor, 78 rows changed and the two authorized
-Office predecessors retired. This is a dated reference, not a new installation or deployment.
+[Official Hindsight coding-agents 0.8.5](hindsight-coding-agent/native-085-runtime-supply-20261104.json)
+is installed through its existing npm owner and copied through the original native runtime updater.
+All 67 installed files, native modes, 65 staged files and 39 unchanged command links are verified.
+The isolated original npm/runtime update, predecessor return and restoration are qualified.
 
-The existing renderer produces searchable HTML and a 59-page PDF. All package names, complete
-native descriptions, IDs, sources and selections match the catalog. The browser reads the full
-8,073-byte Microsoft Office entry and confirms it is library-only, absent from Codex selection.
-Its original docx ID and physical key are preserved. No Agent choice is changed.
+The native staging rehearsal exposed a concrete false-success result: the derived Skill-directory
+symlink rejected the original directory copy after dist replacement. Restoring that one derived
+path to the original full-directory shape makes the native update succeed. No vendor code,
+controller, config, credential, model, service or protected user session changed.
 
-Root checked every complete entry against current physical bytes/modes and immutable library
-Git blobs. Native catalog and recovery-map bytes remain unchanged. Four rendered PDF pages
-and desktop/mobile HTML views were inspected; this is not every-page visual or accessibility
-acceptance. The full local original archive and native download agree byte-for-byte.
+The complete 83,037-byte Skill did not change. The same Manager ID/source, all 270 rows and
+591 choices remain byte-equal in the native catalog. Unchanged consumer assays were not repeated.
+Office 2.0 still uses the original docx ID; powerpoint/xlsx rows and central paths are absent,
+and their complete native recovery archive is verified. Their accepted transition was not replayed.
+The previously delivered searchable HTML/59-page PDF remains the unchanged local reference.
 
 ### Unproved scope and next actions
 
-All eight action strings remain unchanged. Their existing owners still owe natural triggering,
-current connected/warm-session lifecycle, five-consumer coverage, supported complete recovery,
-MCP/85-page/consent/history, ETHOS/OpenSpec/adopter, six MEMORY Repair2 and native supply closure.
-Humanizer account upload remains deferred. The reference does not qualify those outcomes.
+Already-running clients loading 0.8.5 and actual changed toast/survey behavior are not accepted.
+The empty Syft component lists do not clear bundled vulnerabilities; the 539-entry upstream lock
+changed only its root version. All natural-trigger, five-consumer, warm-session lifecycle,
+complete recovery, MCP/85-page/consent/history, adopter and six MEMORY Repair2 obligations remain.
+Humanizer account upload stays deferred. Finish the next legitimate native consumer action,
+not another unchanged source/read/status replay.
 
 ### Retrospective and custody
 
-This changed deliverable reuses the existing renderer and removes repeated hand-maintained
-counts. Original publisher Skills, sources and explicit choices are untouched. Unchanged tests,
-keyboard/filter/font gates and accepted Office retirement were not replayed. No new manager,
-controller, ledger, service, model request or foreground operation was introduced.
-
-Complete predecessor checkpoint and all eight actions remain at signed
-516974aade394bf97123a421009bef852c8d94d6 with exact pointers and digests in the receipt.
-Required local originals have a named consumer and release condition; remote HTML/PDF/archive
-publication remains unproved. Finish signed affected-source readback and exact archive-qualified
-cleanup before another batch. Review2026-11-05; no scheduler.
+This batch advances a newly published stable patch and removes an observed local staging obstacle.
+Complete originals and native rollback/failure evidence remain in the named restrictive archive;
+only exact archive-qualified disposable stage/cache/rehearsal objects are cleanup inputs.
+All seven other actions and historical values are preserved. The complete predecessor checkpoint
+and action6 remain at signed aae4b7aba74a16d4a7b8cd04d92a619d60ce40ef with exact digests in the receipt.
+Finish signed affected-source readback and exact cleanup before another batch. Review2026-11-05;
+no scheduler or foreground operation.
 
 ## Facts
 
