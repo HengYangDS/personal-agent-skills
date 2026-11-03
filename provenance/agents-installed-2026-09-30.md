@@ -12,57 +12,44 @@ next_actions/0 through next_actions/7 preserves the existing owner/action/accept
 
 ### Facts and evidence
 
-- [Official PDF successor qualification](skill-stack-doctor/hermes-import-official-ancestry-20261103.json#native_20261103_official_PDF_stable_full_source_and_original_helper_task)
-  now binds the latest stable NousResearch v0.22.6 package: all 21 complete files and
-  111,294 bytes match the primary tree and every decoded original blob. The 15,308-byte entry
-  includes native dependency ownership; the selected native checkout differs in 15 PDF paths.
-- The original helpers pass a bounded actual digital PDF create/text/table/metadata/render task.
-  All six table cells and the full known paragraph agree. The image-only control returns an
-  explicit OCR warning and empty text layer; invalid page 0 exits 4 without an output directory.
-  Root reviewed the rendered English page. No dependency install or model call occurred.
-- Original Python 3.12.14 already supplies the required libraries, a route explicitly supported
-  by the stable publisher. This is not a new Hermes dev/test environment or production repair.
-- Current native Hermes reports v0.22.5+3.g01f2a05, not the latest stable runtime.
-  Its builtin PDF catalog label does not prove NousResearch content: the actual selected
-  flat PDF link resolves to the central OpenAI source. That package and all five imports remain.
-- All 99 complete public originals and 106 native AppleDouble members remain in one restrictive
-  271,837-byte archive. Exactly 106 stage objects are absent after full preservation, no-holder
-  and no-follow byte/mode/owner/inode checks; only the archive and guard manifest remain.
-
-- [Scanned-page render and visual handoff](skill-stack-doctor/hermes-import-official-ancestry-20261103.json#native_20261103_official_PDF_scanned_page_render_and_Root_visual_handoff)
-  now passes a different real input boundary: the image-only PDF has no text layer, but the
-  original 150-DPI pdftoppm route produces a readable page. Root transcribed the exact heading,
-  full paragraph and six table cells from that image. This is not a Hermes vision_analyze call,
-  marker-pdf OCR, warm-session invocation or same-ID migration.
-- The complete nine-object scan task and nine native AppleDouble members remain in one
-  51,613-byte restrictive archive. All nine stage objects are absent after complete native
-  byte/mode/owner equality, no-holder and no-follow inode/device checks.
+- [Original RepoWise terminal](native-stable-supply-20261006.json#native_20261103_RepoWise0601_original_single_writer_terminal_and_document_defer_boundary)
+  now has independently verified exit 0 at 2026-11-03 00:00:35 UTC and a complete native
+  done event after 1,710.11358 seconds. Exact parent 60512, deadline 60528 and updater 60530
+  are absent. Both complete small public originals are preserved in the signed source record.
+- This operation rebuilt the index with documentation deferred: generated pages are 0 and
+  stale page markers are 17,718. Those fields do not prove the requested 85-page freshness,
+  current graph semantics, protected data/vector preservation or original warm MCP recovery.
+- Root sent the precise terminal event once to the authorized sole writer. Root did not poll
+  or terminate its session, invoke warm tools, read a live index/private store, restart a
+  service, repeat the update, change a vendor/package/model/credential or take the foreground.
+- Manager remains off-current-Space; no failed AX read was repeated. The prior official
+  PDF helper and scanned-page handoff remain accepted at their exact scopes and source.
 
 ### Unproved scope and next actions
 
-- **Action 0; original Hermes source/runtime owner:** qualify latest stable runtime and actual
-  PDF/plan source/read/task/withdraw/refuse/restore under the existing pending handoff boundary.
-  Keep the selected OpenAI PDF; do not confuse same-name publishers or install another PDF
-  merely to obtain a green count. OCR engines, nano-pdf model editing, natural triggering
-  and warm-user consumer transactions remain unqualified.
-- **Actions 0–7; original owners:** finish the other official successors, consumer transactions,
-  MCP/85-page RepoWise freshness, ETHOS/OpenSpec/adopter proof, six MEMORY Repair2,
-  native stable recovery and exact local/remote closeout. Live-index, deferred foreground,
-  protected sessions and native choices remain unchanged.
+- **Action 3; original RepoWise writer:** consume the original terminal, qualify exact current
+  source/graph/analyzer and protected data/vector preservation plus all late-writer ownership,
+  then release the original MCP boundary. Root accepts complete current sources and the
+  exact 85 pages only after that release. No bulk generation or retry is implied.
+- **Actions 0–7; original owners:** finish the official successors, consumer transactions,
+  MCP GUI/consent/lifecycle, ETHOS/OpenSpec/adopter proof, six MEMORY Repair 2.x actions,
+  native stable recovery and exact local/remote closeout. Original sessions, foreground
+  deferrals, models, stricter/manual choices and unique failure/recovery evidence remain.
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint and action 0: signed 2334f485575ad68d1eee9cd12c40de1c02c8102b,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 5faa2c0a05c57bded3c47160ad10fe32dba0634291f2dcf5dd5800000c926505;
-provenance/agents-installed-2026-09-30.json /next_actions/0, raw UTF-8 SHA256 4a7918755bcf6841cc3187c4d09751564e9f25c9f230308d4207ce457a00e0ac.
-Only action 0, this checkpoint and the existing ancestry receipt change; all seven other actions,
-prior acceptance, complete originals and unresolved duties remain.
+Complete preceding checkpoint and action 3: signed f27e70c9c7938e0b014141a5fccd52572c433689,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 c894819933fa6a68f629b1a44094a17ce2e03c197aef504b26774b10151f0b1e;
+provenance/agents-installed-2026-09-30.json /next_actions/3, raw UTF-8 SHA256 a35e966169fd018b31ab546ee9a47a33d97321d86fdc1439dc344a93a3d8bb90.
+Only action 3, this checkpoint and the existing supply receipt change. Seven other actions,
+complete prior results and all immediate/inherited acceptance duties remain preserved.
 
-This batch advances the official one-page scan handoff without repeating the accepted digital
-helper task or blocked namespace/GUI checks. MEMORY's exact six native Repair 2.x actions
-remain unchecked; its dependency refresh is not their acceptance. RepoWise's sole writer
-still owns live-index release. Complete signed publication, full affected remote bytes/modes
-and clean postflight; no whole-goal completion follows.
+The previous batch was actual scan-task acceptance. This batch replaces a stale running
+assumption with the original terminal and keeps the documentation-defer boundary explicit.
+A requested 20-minute App event wait was refused by its native 120-second maximum; it did
+not execute or extend the stopped operation. The bounded owner wait remains a conversation
+observation, not evidence of a live writer. Complete signed remote readback and clean closeout;
+no whole-goal completion follows.
 
 ## Facts
 
