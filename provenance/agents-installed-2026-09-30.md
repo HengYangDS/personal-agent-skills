@@ -12,6 +12,22 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Alphasim portable MCP source and index-only retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Alphasim_portable_MCP_source_and_index_only_retirement_independent_qualification)
+accepts the nine complete public source files and native saved focused results. The only index-tree
+delta is removal of `.ai/mcp/mcp.json`; the local file remains ignored and was inspected only
+for metadata. The existing portable template supplies hydration/tests/docs. Saved RED has two
+failures/one pass, GREEN three passes and final siblings six passes; strict OpenSpec passes.
+Task 3.0.2.7.1 is locally complete, while its parent remains open. Root made no foreign mutation
+or test/proof rerun. Coherent-source signing, full proof, hosted GitLab, IDE loading, native
+assistant/projection equivalence and the other 36 client paths remain with the original writer.
+
+[Hermes original background Skills navigation](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes_original_background_Skills_navigation_noop_and_preserved_view)
+records exactly one click, not a successful library opening. The selected view and existing
+draft row stayed unchanged and the backend remained ready; no composer input, foreground
+escalation or restoration input followed. Asynchronous file-tree refresh does not establish
+whole-AX equality. This is an ineffective caller route, not a demonstrated upstream defect.
+Do not repeat it unchanged or infer full GUI/Skill transactions from App readiness.
+
 [Tool-stack read-error source and saved regression qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance)
 accepts signed `5db266959`: complete source/test bytes match current HEAD, index and worktree.
 The sole non-import runtime AST change removes swallowed `OSError`; the existing native CLI
@@ -171,11 +187,11 @@ ID, choice, source version, actual consumer or A3/B acceptance changes.
 - **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
   Library.base source-version withdrawal/refusal/restoration using the retained complete results.
   Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
-- **Actions 0/6; original supply owners:** finish the original Hermes App connection,
-  provider/selected-Skill and predecessor/private-state/crash recovery, then release exact
+- **Actions 0/6; original supply owners:** complete Hermes provider/selected-Skill and
+  predecessor/private-state/crash recovery, then release exact
   superseded source/environment/backup residue natively. Current source, loaded generation,
   native selection, all 106 distributions and 7,736 RECORD hashes/sizes are accepted above;
-  do not repeat those gates or mistake them for App, security or recovery acceptance. Other
+  do not repeat those gates or the accepted original App connection, or infer security/recovery. Other
   companion-pin and warm-consumer duties remain; Code Review Graph's accepted installation
   and exact query are not replayed.
 - **Actions 0–7; original owners:** remaining five-consumer full source/read/use/trigger/
@@ -184,11 +200,16 @@ ID, choice, source version, actual consumer or A3/B acceptance changes.
 
 ### Complete predecessor and retrospective
 
+The complete pre-review checkpoint and actions 2/4 remain at signed `2e249bb3a890c9acbaf9d212141897c22cd70bc7`.
+Both new linked receipts bind the exact checkpoint range, pointers and UTF-8 digests. The other
+six actions and all previous receipt values remain. Scoped source review and a failed GUI route
+change the next executable action, not full-goal acceptance or evidence-release authority.
+
 The complete prior checkpoint and actions 0/6 remain at signed
 `66c626e1cb156c97cc96dc9e61133392515491fc`; the current Hermes receipt binds their exact
 range/pointers and UTF-8 digests. The other six actions and all previous receipt values remain.
 Native execution now advances from source-only qualification to the actual selected and loaded
-environment; the original App/provider/recovery boundaries remain open. Two affected relative
+environment; original provider/selected-Skill/recovery remain open; App connection is accepted. Two affected relative
 receipt links are corrected without changing their targets or historical evidence.
 
 The complete pre-compaction checkpoint and action 7 remain at signed
