@@ -12,46 +12,53 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [current OMH runtime qualification](capability-admission/OMH405-native-activation-current-20261104.json)
-accepts the original Hermes writer's one native activation and Root's independent current
-`plugins.list` / `tools.list` reads on the same running Gateway. OMH 4.0.5 registers 28 tools
-and 10 hooks. All 213 plugin files, 27 managed Skill files, 69 plugin selections, memory/context
-selections and private-file metadata match the writer's preflight; private bodies were not read.
+The [current OMH native task qualification](capability-admission/OMH405-native-activation-current-20261104.json)
+now accepts one actual status-tool journey from the original Hermes writer. Root reads the
+complete 6,913-byte/six-message native export: native discovery is followed by exactly one
+`omh_status` call with `limit=1`, and the 98-word final answer agrees with the returned evidence.
+The task is terminal. After the original writer deletes its exact owned test session, Root's
+original detail and export readers both return 404; the three declared native artifacts are absent.
 
-The original activation response classifies 28 Python tools and four prompt sections as
-**next-session only**. Registered hooks are available to the runtime, not proved executed.
-No model request, new session, activation replay, config write, service restart or foreground
-operation was performed by Root.
+The query explicitly names the tool; this is **not natural selection or a coding workflow**.
+The tool reports no runs and no coding/review/CI/merge outcome. Its old 3.0.0 update note is
+not a current release field. Original native export integrity/identity/parsed-count checks pass;
+current private DB bodies and preservation snapshots were not read by Root.
 
-The [provider-source qualification](capability-admission/Hermes0226-provider-stable-source-current-20261104.json)
-remains accepted for source inclusion and six complete public-file reads only.
-The retained Hermes-owner transcript delta, accepted Office and codebase-design read journeys,
-and required failed recovery evidence are preserved; none was replayed.
+The accepted same-runtime registry (28 tools/10 hooks), complete official file preservation,
+provider-source inclusion and prior Office/codebase-design journeys remain available.
+No model request, new session, activation/deletion replay, config write, service restart
+or foreground operation was performed by Root.
 
 ### Unproved scope and next actions
 
-- **Action 6; original Hermes writer:** qualify actual OMH tool/hook use under the official
-  cache boundary, without changing existing prompt snapshots or forcing a user-session restart.
+- **Action 6; original Hermes writer:** qualify OMH on an existing actual coding/review/CI task;
+  do not repeat the now-accepted status probe or force changes to existing prompt snapshots.
+  Hook execution, other tool paths, natural triggering, warm user-session and crash recovery remain open.
 - **Actions 2 and 6; original Hermes/provider writer:** qualify supported native durable backup
-  and exact recovery before another structural config write, then complete original
-  provider/session behavior, catalog/invocation/lifecycle and qualified carry retirement.
-  The earlier full-config rollback failed and has no complete durable preimage.
-- Remaining Office/five-consumer, useful-task, MCP/85-page/consent/graph/history/vector,
-  ETHOS/OpenSpec/adopter, six MEMORY Repair2, supply and exact-closeout commitments remain
-  unchanged. Humanizer upload remains deferred.
+  and exact recovery before another structural config write, then finish provider/session
+  behavior, catalog/invocation/lifecycle and qualified carry retirement. Earlier full-config
+  rollback failed and has no complete durable preimage.
+- All remaining Office/five-consumer, useful-task, MCP/85-page/consent/graph/history/vector,
+  ETHOS/OpenSpec/adopter, six MEMORY Repair2, supply and exact-closeout commitments remain.
+  Humanizer upload remains deferred.
 
 ### Retrospective and custody
 
-This batch advances from installed-package and source claims to the original running
-plugin/tool registry. Registration is not actual model use or recovery; only changed acceptance
-is recorded. The complete native read and three exact owner originals have a named consumer
-and release condition in the receipt; no redundant archive or disposable helper was created.
+This batch advances from registration to actual native tool dispatch and exact owned-session
+refusal after retirement. A current selected-source check and cached Brew inventory found
+no update candidates; neither proves automatic primary-publisher currency or model benefit.
+Stop status-only repetitions and use the original runtime on real work.
 
-The complete predecessor checkpoint and action 6 remain at signed
-426c4843a653547a6f620db1e612cf2c7e1113ef, bound by byte range/pointer and digest in the receipt.
-All prior inventory values and the other seven action strings are preserved. Complete native
-format/check, signed publication and full affected remote byte/mode readback before another batch.
-Review on 2026-11-05 or materially changed original evidence; this is not a scheduler.
+Complete original task/export/deletion/failure receipts and Root's refusal result remain at
+0700/0600 in the existing evidence owner with the receipt's consumer and release condition.
+Private metadata snapshots are not duplicated. The original export is preserved byte-exact,
+including its export-time header; later settled metadata is not substituted into it.
+
+The complete predecessor checkpoint, action 6 and prior receipt remain at signed
+7a09453181fd25113b035a145b262b8ad53d429d with fixed pointers/byte range and digests.
+All previous inventory values and seven unaffected action strings are preserved.
+Complete native format/check, signed publication and full affected remote byte/mode readback
+before another batch. Review on 2026-11-05 or materially changed evidence; no scheduler.
 
 ## Facts
 
