@@ -51,13 +51,19 @@ state files plus Git state remain equal. Signed `14b3f5b` declares the existing 
 and removes ineffective deptry metadata; no runtime installation or lock migration ran.
 
 [DI Effect complete native whole-source failure](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_complete_failed_whole_source_coverage_and_bounded_next_action)
-confirms all 9,443 cases passed without failures, errors or skips, while the original command exited 1
-at 78.61% combined coverage against the unchanged 95% gate. The saved source covers 146,797 of
-186,732 statement/branch units; an unchanged denominator needs 30,599 more covered units.
-Tooling accounts for 29,873 missing units and CLI for 7,047. These are diagnostics, not proof of
-redundancy or deletion authority. The existing writer must close declared duplicate responsibilities
-and test retained behavior before another full run; no source/test input was changed or rerun by Root.
-Complete originals and the dirty-source binding stay with the existing native evidence owner.
+remains bound to `98928ba8` plus its saved dirty source: all 9,443 cases passed, but the command
+exited 1 at 78.61% against the unchanged 95% gate. Its 30,599-unit gap assumes that old denominator;
+it is not current post-retirement coverage or deletion authority.
+
+[Independent substantial-retirement source review](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_substantial_retirement_readonly_review_and_changed_next_action)
+accepts signed `56ae6109` against its exact parent and complete 67-row selection. All pre/post blob
+digests and line counts match: 24 deletions, one new spec and net 5,047 fewer raw lines, with unchanged
+retained modes and no extra path. The three excluded carriers and 22 other staged paths are unchanged
+in this commit; Root did not mutate their live state. The read-only review found no blocking
+source/savepoint issue. Public/config/JSON and native hook decode consumers remain byte-identical;
+that does not certify whole-goal behavior. Removed literal lossy-decode and retired-module static
+refusals are not described as retained. Required semantic consumers, carrier admission, new-source
+95% proof and hosted delivery remain open; Root ran no tests, proof or lifecycle action.
 
 [TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
 and its complete archived original agree. The accepted two-dependency cutover is explicitly
@@ -85,12 +91,13 @@ evidence footprint, not Git history or capability debt.
 
 ### Unproved scope and next actions
 
-- **Action 4; original source/proof/CI writer:** finish declared duplicate-responsibility
-  migration/retirement and tests of retained behavior before another full run. The original
-  9,443-pass run still fails the unchanged whole-source 95% gate at 78.61%; small fixes or
-  unchanged reruns cannot close the measured gap. Preserve full seven-lane paradigm/custody,
-  hosted candidate/landing, protected-ref readback, archive and recovery through tasks 2.1/2.2/2.3.
-  The SDK ignores unknown extra arguments; strict argument refusal is not certified.
+- **Action 4; original source/proof/CI writer:** finish legacy-carrier admission and retained
+  semantic-consumer tests through tasks 2.1/2.2, then run the unchanged whole-source 95% gate on
+  changed qualified inputs. The selected scanner families are retired in signed `56ae6109`; the
+  old 9,443-pass/78.61% result is historical, not current coverage. Preserve full seven-lane
+  paradigm/custody, hosted candidate/landing, protected-ref readback, archive and recovery through
+  task 2.3. Ignored SDK extras are not strict refusal; former static lossy-decode checks are not
+  current behavior proof.
 - **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
   Library.base source-version withdrawal/refusal/restoration using the retained complete results.
   Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
@@ -123,6 +130,10 @@ The complete predecessor checkpoint and action 4 remain at signed 2be054c8fce048
 the linked native whole-source receipt binds their full range/pointer and digests. The other
 seven actions and all earlier accepted/failed evidence remain unchanged. No completed gate is
 inferred from passing cases, source formatting, a handoff or the original process finishing.
+
+The complete pre-review checkpoint and action 4 remain at signed `6a7d9f49f6b1b7839a683b3e227122102735d5ea`;
+the compact source-review receipt binds their exact range/pointer and digests. The other seven
+actions and complete historical failed evidence are unchanged; savepoint approval is not release.
 
 ## Facts
 
