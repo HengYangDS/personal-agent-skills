@@ -12,6 +12,15 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+[Diagram Design official parser update](diagram-design/native-primary-refresh-20261103.json)
+accepts the complete official default-branch package at `3eb03b8d` (plugin 2.6.139, not a
+standalone release tag). Three original parsers fix table rows, typed Excalidraw labels and long
+dotted Mermaid links. Original same-ID update/rollback/withdrawal/refusal/restoration passes in
+the isolated fixture; all 292 files/modes match the central library and three existing consumer
+paths. Source and library publication/readback are signed; all 272 IDs and 591 choices remain.
+The original installed Codex-path parser results agree. Warm invocation, natural triggering and
+consumer transactions remain open; no model, foreground or Hermes configuration change occurred.
+
 [RepoWise native dependency graph and original-consumer boundary](native-stable-supply-20261006.json#native_20261103_Root_RepoWise135_graph_26_dependency_changes_complete_custody_and_original_consumer_boundary)
 qualifies 26 dependency updates in the original 135-package UV environment. All 19,849 installed
 file bytes, 146 public originals and 32,760 native recovery objects agree; Python 3.12.16 and
