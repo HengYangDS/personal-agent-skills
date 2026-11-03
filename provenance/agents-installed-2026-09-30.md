@@ -12,25 +12,29 @@ next_actions/0 through next_actions/7 preserves the existing owner/action/accept
 
 ### Facts and evidence
 
-- [Original RepoWise terminal](native-stable-supply-20261006.json#native_20261103_RepoWise0601_original_single_writer_terminal_and_document_defer_boundary)
-  now has independently verified exit 0 at 2026-11-03 00:00:35 UTC and a complete native
-  done event after 1,710.11358 seconds. Exact parent 60512, deadline 60528 and updater 60530
-  are absent. Both complete small public originals are preserved in the signed source record.
-- This operation rebuilt the index with documentation deferred: generated pages are 0 and
-  stale page markers are 17,718. Those fields do not prove the requested 85-page freshness,
-  current graph semantics, protected data/vector preservation or original warm MCP recovery.
-- Root sent the precise terminal event once to the authorized sole writer. Root did not poll
-  or terminate its session, invoke warm tools, read a live index/private store, restart a
-  service, repeat the update, change a vendor/package/model/credential or take the foreground.
-- Manager remains off-current-Space; no failed AX read was repeated. The prior official
-  PDF helper and scanned-page handoff remain accepted at their exact scopes and source.
+- [Original native probe retirement](native-stable-supply-20261006.json#native_20261103_Root_two_probe_native_idle_retirement_and_original_view_boundary)
+  closes two Root CLI-probe transports through their original idle lifecycle. Both were live
+  before the bounded wait and are now disconnected with zero active calls, unchanged last-use
+  and generation. All four exact earlier container IDs are absent. The same daemon PID 37083
+  and generation remain; Root did not stop, restart, kill or reconfigure it or the other container.
+- The original RepoWise owner released the write/persistence barrier for existing official
+  0.60.1 readonly clients at fixed HEAD only. Its protected Page/PageVersion/cost/vector
+  preservation remains writer-qualified, not a Root private-store comparison.
+- Original Root warm MCP remains unaccepted until a supported selected-client refresh.
+  The original consumer reports an unavailable Codex control interface and GUI refusal.
+  A new SDK/CLI view, image label or probe version does not prove that original transition.
+- Documentation remains deferred: generated pages are 0, stale page markers are 17,718 and
+  CJK prose remains incomplete. Native exit 0 is not the requested 85-page freshness.
+- Current native checks find no changed selected Archify, Diagram Design or Humanizer source.
+  Official Archify stable is 3.2.0 and Humanizer stable is 3.1.0. These diagnostics and the
+  already completed Feishu upgrade are not additional delivery.
 
 ### Unproved scope and next actions
 
-- **Action 3; original RepoWise writer:** consume the original terminal, qualify exact current
-  source/graph/analyzer and protected data/vector preservation plus all late-writer ownership,
-  then release the original MCP boundary. Root accepts complete current sources and the
-  exact 85 pages only after that release. No bulk generation or retry is implied.
+- **Action 3; original consumer owner, then Root:** perform the supported selected-client
+  refresh when its actual control surface becomes available; qualify complete original MCP
+  bodies and the exact 85 Pages/CJK/current source/graph/document/history/vector and recovery.
+  Do not recreate probes, repeat indexing, substitute a new client or weaken acceptance.
 - **Actions 0–7; original owners:** finish the official successors, consumer transactions,
   MCP GUI/consent/lifecycle, ETHOS/OpenSpec/adopter proof, six MEMORY Repair 2.x actions,
   native stable recovery and exact local/remote closeout. Original sessions, foreground
@@ -38,18 +42,21 @@ next_actions/0 through next_actions/7 preserves the existing owner/action/accept
 
 ### Complete predecessor and retrospective
 
-Complete preceding checkpoint and action 3: signed f27e70c9c7938e0b014141a5fccd52572c433689,
-provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 c894819933fa6a68f629b1a44094a17ce2e03c197aef504b26774b10151f0b1e;
-provenance/agents-installed-2026-09-30.json /next_actions/3, raw UTF-8 SHA256 a35e966169fd018b31ab546ee9a47a33d97321d86fdc1439dc344a93a3d8bb90.
-Only action 3, this checkpoint and the existing supply receipt change. Seven other actions,
-complete prior results and all immediate/inherited acceptance duties remain preserved.
+Complete preceding checkpoint and actions 1/3 remain at signed
+7c1269cbb6b4ed9da5b3a8f406a45f6094b0e1ca,
+provenance/agents-installed-2026-09-30.md#current-checkpoint, UTF-8 SHA256 f08731158cd004e9844c3a1ebf5702830555ed8404df3b54e288db5127d6ed38;
+provenance/agents-installed-2026-09-30.json /next_actions/1, raw UTF-8 SHA256 1901436f1a1a7812ce93e86e5cf55352c6ba07b64aee15618abe7a565e9ee624;
+and /next_actions/3, raw UTF-8 SHA256 06b86c183395799f002a81314fec394dadb1f678d3558677118900bac9f1d188.
+Only those action boundaries, this checkpoint and the existing supply receipt change.
+Every other action, complete prior result and immediate/inherited outcome duty is preserved.
 
-The previous batch was actual scan-task acceptance. This batch replaces a stale running
-assumption with the original terminal and keeps the documentation-defer boundary explicit.
-A requested 20-minute App event wait was refused by its native 120-second maximum; it did
-not execute or extend the stopped operation. The bounded owner wait remains a conversation
-observation, not evidence of a live writer. Complete signed remote readback and clean closeout;
-no whole-goal completion follows.
+The preceding goal turn was no progress: it restated the completed Feishu upgrade.
+This batch closes actual probe-resource residue through a verified live idle wait and
+replaces the stale blanket read hold with the original owner's precise release boundary.
+No Root warm MCP call, live index/private-store read, package change, service restart or
+foreground operation follows. Preserve complete native postflight and existing recovery.
+Publish signed source and read back complete affected remote bytes/modes; all eight outcomes
+remain open.
 
 ## Facts
 

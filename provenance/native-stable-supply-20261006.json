@@ -1,4 +1,131 @@
 {
+  "native_20261103_Root_two_probe_native_idle_retirement_and_original_view_boundary": {
+    "observed_at_utc": "2026-11-03T00:48:22.653108+00:00",
+    "scope": "Original native idle retirement of the two Root probe connections and exact container absence; not original Root MCP refresh, live index reading or 85-Page acceptance.",
+    "original_owner_release": {
+      "owner": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "registration": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/manifest.json",
+      "receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise0601-native-preserving-index-20261103-acceptance-and-housekeeping.json",
+      "receipt_sha256": "7d6bbc8d4154b9d1573d0840cc05ebca10c9c40e12049d6ea386f9da570f523e",
+      "root_read_hold": false,
+      "boundary": "Existing official 0.60.1 readonly clients at fixed HEAD only; no writer/generation. Original exposed 0.60.0 snapshot remains unaccepted pending supported selected-client reload/reconnect.",
+      "protected_data_and_vectors": "Original-owner-qualified only; Root did not independently read private stores.",
+      "CJK_and_original_85": "Incomplete; original done.pages_generated=0, docs_deferred=true, stale_pages=17718.",
+      "terminal_operation_id": "RepoWise_native_single_writer_continuation_0601_20261103",
+      "qualified_source_HEAD_at_release": "01f2a05a4eddcaf11ff8db4002fb312646b093a3",
+      "current_source_HEAD_metadata": "01f2a05a4eddcaf11ff8db4002fb312646b093a3"
+    },
+    "probe_preflight": {
+      "source": "Complete Root native tool journal at 2026-11-03 00:33:52 UTC; no separately archived full preflight stdout is claimed.",
+      "connections": [
+        {
+          "connectionId": "2bb518fb-2c49-458c-9ecf-c6b012da8069",
+          "connected": true,
+          "activeCalls": 0,
+          "lastUsedAt": 1793665005064,
+          "idleTimeoutMs": 1800000
+        },
+        {
+          "connectionId": "16b55f22-41a1-4bc6-a0ff-f147a2c39d78",
+          "connected": true,
+          "activeCalls": 0,
+          "lastUsedAt": 1793665059858,
+          "idleTimeoutMs": 1800000
+        }
+      ],
+      "wait": "Original clock.sleep 832000 ms, completed after 832.0113 seconds; a verified live transport idle wait, not a conversation/job wait."
+    },
+    "acceptance": {
+      "connections": [
+        {
+          "name": "2bb518fb-2c49-458c-9ecf-c6b012da8069",
+          "connectionId": "2bb518fb-2c49-458c-9ecf-c6b012da8069",
+          "connectionGeneration": 1,
+          "connected": false,
+          "activeCalls": 0,
+          "lastUsedAt": 1793665005064,
+          "idleTimeoutMs": 1800000
+        },
+        {
+          "name": "16b55f22-41a1-4bc6-a0ff-f147a2c39d78",
+          "connectionId": "16b55f22-41a1-4bc6-a0ff-f147a2c39d78",
+          "connectionGeneration": 1,
+          "connected": false,
+          "activeCalls": 0,
+          "lastUsedAt": 1793665059858,
+          "idleTimeoutMs": 1800000
+        }
+      ],
+      "daemon": {
+        "pid": 37083,
+        "generation": "116ee95f-c17f-48d5-bd53-651164532f1b",
+        "protocolVersion": 3,
+        "views": 9
+      },
+      "previous_four_container_IDs": [
+        "07d7ec50a5517f5f390b1f62a24e3cef880ae53ebadb8f3fb9789b130e8fb5af",
+        "3d0cd25e1c5deffeda0001f76b2c5cae168df96db767e2cf29c6e9397ca84a75",
+        "649c9988115a84bf85dc3454f3c0fc487cfe7e8adff652905a0ba2056be8f827",
+        "83a78178846f4ec947047a4742cdf03dbb6a6dc7a6c3a77a6c45b5ac41bc7f81"
+      ],
+      "previous_containers_still_present": [],
+      "other_current_container": {
+        "ID": "bd9b51a65401928016a4955a366680ab1ab522d9276b83a542106f30bd8320d1",
+        "Image": "sha256:840cb3429d20a8be3ecb62bb9ae45d83a16ae75a58c920150a56b96da1008f1e",
+        "Status": "Up 13 minutes",
+        "CreatedAt": "2026-11-03 08:34:30 +0800 CST"
+      },
+      "same_daemon_pid_and_generation": true,
+      "no_Root_close_stop_restart_kill_or_config_change": true,
+      "container_to_connection_mapping": "Not independently proved; no individual container was deleted by inferred age/label. All four exact prior IDs are absent after native retirement.",
+      "registry_records": "The original daemon retains disconnected identity records; those are native state, not resources to delete.",
+      "extra_probe_recreation": false
+    },
+    "complete_native_public_postflight": {
+      "status_command": [
+        "/opt/homebrew/bin/mcporter",
+        "daemon",
+        "status",
+        "--json"
+      ],
+      "status_stdout": "{\"pid\":37083,\"protocolVersion\":3,\"startedAt\":1793621047816,\"configPath\":\"\",\"socketPath\":\"/Users/yheng/.mcporter/daemon/user.sock\",\"generation\":\"116ee95f-c17f-48d5-bd53-651164532f1b\",\"views\":9,\"servers\":[{\"name\":\"68aad138-be73-41d7-9224-e7a33949486a\",\"connectionId\":\"68aad138-be73-41d7-9224-e7a33949486a\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793621123079,\"idleTimeoutMs\":1800000},{\"name\":\"ea81ff99-c183-44a4-b21d-1e7ef84b9bdd\",\"connectionId\":\"ea81ff99-c183-44a4-b21d-1e7ef84b9bdd\",\"connectionGeneration\":8,\"connected\":true,\"activeCalls\":0,\"lastUsedAt\":1793666082974,\"idleTimeoutMs\":1800000},{\"name\":\"27674da3-ec5b-409a-95cb-a7c7f37f07a6\",\"connectionId\":\"27674da3-ec5b-409a-95cb-a7c7f37f07a6\",\"connectionGeneration\":5,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793655874639,\"idleTimeoutMs\":1800000},{\"name\":\"98b4b3f4-7116-4ebe-b471-20b17378f24e\",\"connectionId\":\"98b4b3f4-7116-4ebe-b471-20b17378f24e\",\"connectionGeneration\":1,\"connected\":true,\"activeCalls\":0,\"lastUsedAt\":1793666083782},{\"name\":\"d9ac3fed-b6c8-45dd-8a73-4d6ddeb04af4\",\"connectionId\":\"d9ac3fed-b6c8-45dd-8a73-4d6ddeb04af4\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793635770015,\"idleTimeoutMs\":1800000},{\"name\":\"4835268a-00bc-4de5-8b24-004174a9a4ff\",\"connectionId\":\"4835268a-00bc-4de5-8b24-004174a9a4ff\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793637314358,\"idleTimeoutMs\":1800000},{\"name\":\"99f24c15-1deb-4bf2-892b-c8078f3bcee4\",\"connectionId\":\"99f24c15-1deb-4bf2-892b-c8078f3bcee4\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793637428737,\"idleTimeoutMs\":1800000},{\"name\":\"393469e0-7cf2-4cfe-a803-056bb10ceaa8\",\"connectionId\":\"393469e0-7cf2-4cfe-a803-056bb10ceaa8\",\"connectionGeneration\":2,\"connected\":true,\"activeCalls\":0,\"lastUsedAt\":1793666082950,\"idleTimeoutMs\":1800000},{\"name\":\"17825452-b0fe-4fff-9be8-36aa693b9264\",\"connectionId\":\"17825452-b0fe-4fff-9be8-36aa693b9264\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793651128085,\"idleTimeoutMs\":1800000},{\"name\":\"a5e8c49c-1700-4fb8-8dfe-e57e86a419e1\",\"connectionId\":\"a5e8c49c-1700-4fb8-8dfe-e57e86a419e1\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793651182689,\"idleTimeoutMs\":1800000},{\"name\":\"1e06d155-616f-4e3c-99d6-e9461c6e550f\",\"connectionId\":\"1e06d155-616f-4e3c-99d6-e9461c6e550f\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793651206114,\"idleTimeoutMs\":1800000},{\"name\":\"b7794be2-6fa7-4344-a36b-49b0dad9d755\",\"connectionId\":\"b7794be2-6fa7-4344-a36b-49b0dad9d755\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793651335043,\"idleTimeoutMs\":1800000},{\"name\":\"cde06723-d9f9-4be2-a3d6-02a26c0035f5\",\"connectionId\":\"cde06723-d9f9-4be2-a3d6-02a26c0035f5\",\"connectionGeneration\":1,\"connected\":true,\"activeCalls\":0,\"lastUsedAt\":1793655982357},{\"name\":\"acaa4c60-f432-40c7-952f-f13df57915f5\",\"connectionId\":\"acaa4c60-f432-40c7-952f-f13df57915f5\",\"connectionGeneration\":1,\"connected\":true,\"activeCalls\":0,\"lastUsedAt\":1793655995681},{\"name\":\"4e899131-2a77-44dd-ae30-0ed2267b6aac\",\"connectionId\":\"4e899131-2a77-44dd-ae30-0ed2267b6aac\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793659292240,\"idleTimeoutMs\":1800000},{\"name\":\"5c59ed30-d649-4bfe-a63d-1df23624cf01\",\"connectionId\":\"5c59ed30-d649-4bfe-a63d-1df23624cf01\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793664380210,\"idleTimeoutMs\":1800000},{\"name\":\"e2e50a7a-979c-450a-b35f-f2126dbf4a54\",\"connectionId\":\"e2e50a7a-979c-450a-b35f-f2126dbf4a54\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793664484138,\"idleTimeoutMs\":1800000},{\"name\":\"2bb518fb-2c49-458c-9ecf-c6b012da8069\",\"connectionId\":\"2bb518fb-2c49-458c-9ecf-c6b012da8069\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793665005064,\"idleTimeoutMs\":1800000},{\"name\":\"16b55f22-41a1-4bc6-a0ff-f147a2c39d78\",\"connectionId\":\"16b55f22-41a1-4bc6-a0ff-f147a2c39d78\",\"connectionGeneration\":1,\"connected\":false,\"activeCalls\":0,\"lastUsedAt\":1793665059858,\"idleTimeoutMs\":1800000}],\"idleShutdownBlocked\":false}\n",
+      "status_stderr": "",
+      "status_exit": 0,
+      "docker_command": [
+        "/opt/homebrew/bin/docker",
+        "ps",
+        "-a",
+        "--filter",
+        "label=mcporter.server=repowise-hermes-readonly",
+        "--no-trunc",
+        "--format",
+        "{{json .}}"
+      ],
+      "docker_stdout": "{\"Command\":\"\\\"sh -c 'exec 'repowise' \\\\\\\"$@\\\\\\\"' -- mcp /Users/yheng/.hermes/hermes-agent --tools get_context,get_health,get_dependency_path,get_overview --no-workspace\\\"\",\"CreatedAt\":\"2026-11-03 08:34:30 +0800 CST\",\"HealthStatus\":\"none\",\"ID\":\"bd9b51a65401928016a4955a366680ab1ab522d9276b83a542106f30bd8320d1\",\"Image\":\"sha256:840cb3429d20a8be3ecb62bb9ae45d83a16ae75a58c920150a56b96da1008f1e\",\"Labels\":\"mcporter.server=repowise-hermes-readonly\",\"LocalVolumes\":\"0\",\"Mounts\":\"/Users/yheng/.hermes/hermes-agent/.repowise/wiki.db,/Users/yheng/.hermes/hermes-agent,/Users/yheng/.hermes/hermes-agent/.repowise/omissions\",\"Names\":\"elastic_moore\",\"Networks\":\"none\",\"Platform\":null,\"Ports\":\"\",\"RunningFor\":\"13 minutes ago\",\"Size\":\"35.2kB (virtual 4.92GB)\",\"State\":\"running\",\"Status\":\"Up 13 minutes\"}\n",
+      "docker_stderr": "",
+      "docker_exit": 0
+    },
+    "current_original_contract": {
+      "public_API": "Installed original MCPorter 0.16.1 Runtime.close(server) / DaemonClient.closeServer are view-alias scoped. A new SDK/CLI view is not original-bridge refresh acceptance.",
+      "original_serve": "Installed serve.js and cli/serve-command.js bind the original configuration/runtime view at startup; no native serve reload flag is advertised.",
+      "actual_probe_image_version": "Original docker exec on an existing 840cb342 image reports repowise 0.60.1. This is not negotiated version proof for the original Root bridge.",
+      "caller_failure": "System Python importlib.metadata did not find repowise; the same existing container's native repowise --version succeeded. No package was installed or repaired.",
+      "unsupported_original_client": "Original consumer owner reports Codex control interface unavailable and GUI tool refusal; no bypass or protected/shared restart is admitted."
+    },
+    "progress_and_preservation": {
+      "previous_goal_turn": "No progress: it restated completed Feishu upgrade. This turn closes the live probe-resource residue; package checks are diagnostics only.",
+      "source_base": "7c1269cbb6b4ed9da5b3a8f406a45f6094b0e1ca",
+      "library_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+      "library_HEAD": "d61166451faf4d0eefec727ca86ba59bc8a867ae",
+      "library_clean": true,
+      "source_packages_IDs_choices_notices_unchanged": true,
+      "fresh_native_update_checks": "Archify, Diagram Design and Humanizer up_to_date; Archify official stable v3.2.0 and Humanizer v3.1.0. Diagram Design's latest package-path commit d39a365 is the already qualified predecessor. Ordinary Brew outdated list is empty; this is not all auto-updating applications or global currency proof.",
+      "new_stage_archive_controller_or_service": false
+    },
+    "next_action": "Original consumer owner performs supported selected-client refresh when the actual control surface is available; Root then qualifies the original 0.60.1 MCP full bodies and exact 85 Pages/CJK/current source/history/vector/recovery. Do not recreate probes, repeat indexing, substitute a new client or weaken original acceptance.",
+    "review_date": "2026-11-04 or materially changed original client/source evidence",
+    "whole_goal_complete": false
+  },
   "native_20261102_WeChat_current_loaded_supply_and_Doubao_native_stable_delivery": {
     "observed_utc": "2026-11-02T13:36:02.940564+00:00",
     "authority": "Original installed Homebrew and native app/code-signature/mtree/process owners; no vendor modification or installation owner change",
