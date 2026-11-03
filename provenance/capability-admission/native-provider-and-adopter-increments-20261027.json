@@ -166,21 +166,52 @@
     "predecessor": "49e181afce5d4aa23599ecb3041b12eefba51fe8:provenance/capability-admission/native-provider-and-adopter-increments-20261027.json#/native_20261102_DI_Effect_ten_source_savepoint_and_original_full_suite_failure",
     "original_writer": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
     "source_root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
-    "signed_savepoints": ["fce424dd41b5388a78539da1de737c81368304e5", "396d2e55add77f732b3d39c7ab9d720b5bc920aa"],
+    "signed_savepoints": [
+      "fce424dd41b5388a78539da1de737c81368304e5",
+      "396d2e55add77f732b3d39c7ab9d720b5bc920aa"
+    ],
     "signatures": "Both current native Git verifications are G; source owner used normal hooks. No protected ref or remote publication is inferred.",
     "complete_postimages": [
-      {"path": ".ethos/profile.toml", "bytes": 3228, "sha256": "59ddeef4b2720d9e8cd8dc6449c4103f196be04e95885d7d17cc9b4e5561b1e7", "git_mode": "100644"},
-      {"path": ".ethos/rules.toml", "deleted_in_commit_and_live_tree": true},
-      {"path": "rules/lint/README.md", "bytes": 3005, "sha256": "ddbe1e87f0c583d1b3ced317dc75e5df99cc970ba8aeec276a8beaf5009c858c", "git_mode": "100644"},
-      {"path": "packages/di-effect-tooling/src/di_effect_tooling/repo/policy/checks/surfaces/config/ci_runtime_policy.py", "bytes": 22622, "sha256": "a9353643a333b63091b842cd1a45d0bd09c81c535f94e6e9538025948ef792f6", "git_mode": "100644"}
+      {
+        "path": ".ethos/profile.toml",
+        "bytes": 3228,
+        "sha256": "59ddeef4b2720d9e8cd8dc6449c4103f196be04e95885d7d17cc9b4e5561b1e7",
+        "git_mode": "100644"
+      },
+      {
+        "path": ".ethos/rules.toml",
+        "deleted_in_commit_and_live_tree": true
+      },
+      {
+        "path": "rules/lint/README.md",
+        "bytes": 3005,
+        "sha256": "ddbe1e87f0c583d1b3ced317dc75e5df99cc970ba8aeec276a8beaf5009c858c",
+        "git_mode": "100644"
+      },
+      {
+        "path": "packages/di-effect-tooling/src/di_effect_tooling/repo/policy/checks/surfaces/config/ci_runtime_policy.py",
+        "bytes": 22622,
+        "sha256": "a9353643a333b63091b842cd1a45d0bd09c81c535f94e6e9538025948ef792f6",
+        "git_mode": "100644"
+      }
     ],
     "semantic_preservation": {
       "AST": "Committed AST equals the complete predecessor after removing only four layout imports, two layout-only constants, the duplicate layout function and its call; native quote formatting has no other AST effect.",
       "profile": "Complete TOML equality after removing only python-size from code_correctness_gates and its unavailable provider gate.",
-      "unchanged_gates": ["di-effect-policy", "di-effect-coverage", "di-effect-python-matrix", "github-workflow-syntax", "ci-shell-format", "native-toml-syntax"],
+      "unchanged_gates": [
+        "di-effect-policy",
+        "di-effect-coverage",
+        "di-effect-python-matrix",
+        "github-workflow-syntax",
+        "ci-shell-format",
+        "native-toml-syntax"
+      ],
       "native_code_ceiling": 500,
       "coverage_floor": 95,
-      "CI_runtime_ELOC": [511, 480]
+      "CI_runtime_ELOC": [
+        511,
+        480
+      ]
     },
     "original_result_acceptance": {
       "runtime": "Python 3.12.15; original source-owner execution, not a Root rerun.",
@@ -191,13 +222,37 @@
     },
     "complete_original_references": {
       "base": "Original source_root; complete originals remain with the existing source writer until native evidence custody is qualified before any retirement.",
-      "checkpoint": {"path": "build/evidence/quality/structure/semantic-owner/native-governance-dedup-checkpoint-20261102.json", "bytes": 2813, "sha256": "9c8e98ed0c3f012fdc47ce12dac6966d526cd18a7636e52d524cc805d7564bb3"},
-      "qualification": {"path": "build/evidence/quality/structure/semantic-owner/native-governance-dedup-qualification-20261102.json", "bytes": 6870, "sha256": "3a42e125644726bcd9badeff1bf903aa31f73fa77ed3a24d0ff128ca7f3b53dc"},
-      "readiness": {"path": "build/evidence/quality/structure/semantic-owner/native-size-provider-after-proof-readiness-20261102.json", "bytes": 104896, "sha256": "be337494f360f51b79137ff9d9d7232c0ec008b05fa176b8d67ab9f5738b7eb2"},
-      "summary": {"path": "build/runtime/work/ci-runtime-duplicate-focused-20261102/reports/summary.json", "bytes": 4843, "sha256": "645885e8ed8576da227b9100c09e31347fd3cbe024f90c21bd97b1bca44f0cb2"},
-      "JUnit": {"path": "build/runtime/work/ci-runtime-duplicate-focused-20261102/reports/junit.xml", "bytes": 4038, "sha256": "3059a86259f0e4841fc472997a2d5a9f3581bbe6f5536ce50bf4b8e496a0b8e9"}
+      "checkpoint": {
+        "path": "build/evidence/quality/structure/semantic-owner/native-governance-dedup-checkpoint-20261102.json",
+        "bytes": 2813,
+        "sha256": "9c8e98ed0c3f012fdc47ce12dac6966d526cd18a7636e52d524cc805d7564bb3"
+      },
+      "qualification": {
+        "path": "build/evidence/quality/structure/semantic-owner/native-governance-dedup-qualification-20261102.json",
+        "bytes": 6870,
+        "sha256": "3a42e125644726bcd9badeff1bf903aa31f73fa77ed3a24d0ff128ca7f3b53dc"
+      },
+      "readiness": {
+        "path": "build/evidence/quality/structure/semantic-owner/native-size-provider-after-proof-readiness-20261102.json",
+        "bytes": 104896,
+        "sha256": "be337494f360f51b79137ff9d9d7232c0ec008b05fa176b8d67ab9f5738b7eb2"
+      },
+      "summary": {
+        "path": "build/runtime/work/ci-runtime-duplicate-focused-20261102/reports/summary.json",
+        "bytes": 4843,
+        "sha256": "645885e8ed8576da227b9100c09e31347fd3cbe024f90c21bd97b1bca44f0cb2"
+      },
+      "JUnit": {
+        "path": "build/runtime/work/ci-runtime-duplicate-focused-20261102/reports/junit.xml",
+        "bytes": 4038,
+        "sha256": "3059a86259f0e4841fc472997a2d5a9f3581bbe6f5536ce50bf4b8e496a0b8e9"
+      }
     },
-    "limits": ["Full combined coverage remains last measured 78.20%, below unchanged 95%; after-dedup full coverage and Python matrix remain unproved.", "Whole-change review, accepted integration producer migration, hosted acceptance and exact legacy-role retirement remain open.", "Source writer's other-unstaged preservation is original-writer-qualified; Root did not modify the lane or replay its gates."],
+    "limits": [
+      "Full combined coverage remains last measured 78.20%, below unchanged 95%; after-dedup full coverage and Python matrix remain unproved.",
+      "Whole-change review, accepted integration producer migration, hosted acceptance and exact legacy-role retirement remain open.",
+      "Source writer's other-unstaged preservation is original-writer-qualified; Root did not modify the lane or replay its gates."
+    ],
     "next_action": "Existing source owner resolves redundant responsibility families at their native owners before meaningful source deletion and the unchanged full gate; preserve original evidence and all inherited consumer/25-scenario obligations.",
     "whole_goal_complete": false
   },
@@ -610,7 +665,10 @@
       "change": "Remove five redundant native-owned role/signature declarations; retain four deliberate legacy role names and the subject policy. Add eight positive artifact/task rules at the original OpenSpec configuration owner."
     },
     "original_native_acceptance": {
-      "preview_binding_gaps_before_after": [10, 1],
+      "preview_binding_gaps_before_after": [
+        10,
+        1
+      ],
       "nine_resolved": "Four OpenSpec artifact-rule bindings, three branch-role declarations and two commit-signature declarations.",
       "retained_formatter_preview": "repository_paradigm_formatter_binding:.config/checks/ruff/ruff.toml",
       "all781_report_only_obligations_equal": true,
@@ -631,10 +689,26 @@
     "public_originals": {
       "parent": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/structure/semantic-owner",
       "files": [
-        {"name": "native-integration-native-paradigm-repair-preview-20261102.json", "bytes": 259162, "sha256": "283b3604f63f7973720be250600603d1e2191793b0d7383bb38f58816a12d9e1"},
-        {"name": "native-integration-paradigm-binding-final-preview-20261102.json", "bytes": 247254, "sha256": "df3210d03f3ac6f55befffab81c91e3023a1406d1d502245c2c4ec55d0fac5f3"},
-        {"name": "native-integration-binding-openspec-final-validation-20261102.json", "bytes": 531, "sha256": "21880b442b618bccf0c755e4c67fc2858ede10e9189c37f54f84a23ee0990a8d"},
-        {"name": "native-integration-binding-signed-status-20261102.json", "bytes": 7875, "sha256": "82b9fedf843e7bbd88693844a9f3fe6471d17090e6d8ca205e1ef623f35ca6e7"}
+        {
+          "name": "native-integration-native-paradigm-repair-preview-20261102.json",
+          "bytes": 259162,
+          "sha256": "283b3604f63f7973720be250600603d1e2191793b0d7383bb38f58816a12d9e1"
+        },
+        {
+          "name": "native-integration-paradigm-binding-final-preview-20261102.json",
+          "bytes": 247254,
+          "sha256": "df3210d03f3ac6f55befffab81c91e3023a1406d1d502245c2c4ec55d0fac5f3"
+        },
+        {
+          "name": "native-integration-binding-openspec-final-validation-20261102.json",
+          "bytes": 531,
+          "sha256": "21880b442b618bccf0c755e4c67fc2858ede10e9189c37f54f84a23ee0990a8d"
+        },
+        {
+          "name": "native-integration-binding-signed-status-20261102.json",
+          "bytes": 7875,
+          "sha256": "82b9fedf843e7bbd88693844a9f3fe6471d17090e6d8ca205e1ef623f35ca6e7"
+        }
       ],
       "all_physical_mode_uid_gid": "0644 / 501 / 20",
       "owner": "Existing DI Effect source/evidence owner",
@@ -1599,5 +1673,79 @@
     ],
     "next_action": "Existing lifecycle/MEMORY writer qualifies exact request/result correlation for the independent unknown-outcome connection and source-version withdrawal/refusal/restoration. Reuse these two full current-source bodies and incoming references; do not replay the canonical publication, successful reads or shared restart.",
     "whole_goal_complete": false
+  },
+  "native_20261103_DI_Effect_import_form_retirement_complete_source_index_original_tests_independent_acceptance": {
+    "observed_at_utc": "2026-11-03T02:48:22.166796+00:00",
+    "scope": "Independent complete public original/source/index qualification of the existing writer batch; no source, tests, CLI, proof, profile, service, model or lifecycle replay/mutation.",
+    "source_owner": {
+      "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "HEAD": "7037d10d0010a4b03e7ba383642ef983000324c6",
+      "source_state": "33 selected staged paths in an existing dirty owned lane; uncommitted, unlanded and unpublished."
+    },
+    "complete_original_custody": {
+      "root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/structure/semantic-owner/native-import-form-retirement-20261103",
+      "manifest": "MANIFEST.sha256",
+      "manifest_SHA256": "0cbd998426349b0781dca25bbecbcc82c1c991310a3352597faed85a2dd62fc6",
+      "complete_files": 225,
+      "all_member_names_and_SHA256_equal": true,
+      "closure_receipt_SHA256": "6a19481b82791b0f239a4315fe8a094c232ca8661af24d6138140120c2b3ff8c",
+      "source_plan_SHA256": "83a2ae8023e432f9d89f2300ea6b19e42b1b6f1cf65ad5810f75bf4f474716c7",
+      "all_required_source_preimages_present_in_complete_manifest": true,
+      "consumer": "Existing tooling-core-runtime-convergence tasks2.1/2.2/2.3 and source-owner recovery/qualification; retain at original evidence owner until its complete source/proof/hosted-delivery consumer accepts and releases. No archive copy or age-based release."
+    },
+    "source_index_acceptance": {
+      "selected_paths": 33,
+      "five_retired_files_absent_in_worktree_and_index": true,
+      "all28_retained_current_full_file_bytes_and_staged_blobs_equal_declared_postimages": true,
+      "all28_retained_worktree_and_index_modes": "0644/100644",
+      "outside_selected_paths_unchanged_index_entries": 10421,
+      "current_complete_index_equal_original_saved_postimage": true,
+      "complete_source_preimages_retained": true,
+      "net_physical_lines": -1210,
+      "python_source_net_lines": -863,
+      "test_net_lines": -418,
+      "qualification": "Source reduction retires sentence-form enforcement, not public-symbol/private/dependency semantics. No source commit, release or accepted-root migration is proved."
+    },
+    "saved_original_native_consumers": {
+      "focused_JUnit_complete_cases": 27,
+      "consumer_JUnit_complete_cases": 95,
+      "complete_cases": 122,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "native_commands": "Original ./di-effect test run; --no-coverage/--no-report/--skip-registry-sync. Complete named paths and saved native results retain their exact scope. No Root test rerun or full-coverage claim.",
+      "full_CLI_help_rows": 347,
+      "all_rows_and_all_other_lock_metadata_equal_predecessor": true,
+      "only_removed_command": "di-effect repo check imports style",
+      "all_retained_help_exit_codes": 0,
+      "saved_public_import_CLI": "Public import contract passed.",
+      "saved_retired_CLI": "No such command style; refusal is not an execution defect.",
+      "original_OpenSpec_strict_result": "one Change valid, issues empty, zero failed; 10/13 tasks remain, completion flags unchanged."
+    },
+    "native_binding_and_gaps": {
+      "di_effect_owned_lane": "pass, original alpha.27",
+      "alphasim_owned_lane": "pass, original alpha.27",
+      "alphasim_accepted_root": "block: repository_profile_invalid:.ethos/profile.toml",
+      "qualification": "Owned-lane success does not repair or qualify the accepted root. Alpha.28 risk decision and local binding remain separate; no approval or upgrade is inferred."
+    },
+    "exact_housekeeping": {
+      "original_owned_runtime_work_root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/runtime/work/native-import-form-retirement-20261103",
+      "current_absence_independently_verified": true,
+      "all225_required_original_files_retained": true,
+      "Root_new_temp_files_or_archives": 0,
+      "foreign_source_index_refs_lease_services_and_other_consumers_not_written": true
+    },
+    "complete_predecessor": {
+      "commit": "a214c1480cd18bab1223554e7c9ab09ec5e938af",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/4",
+      "action_UTF8SHA256": "86cdc28470f9ac4e3993795459bb7b5e29d41253f6c9843bcac1dc1d9ad18428",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
+      "checkpoint_body_UTF8SHA256": "1049224fd4482f31e42184a13ea9a039dcb5b2f9847e55299f3cbdf01eb6ffd7"
+    },
+    "unproved": "Unchanged95% whole-source branch coverage (last full measurement78.30%), complete seven-lane/native paradigm proof/Attestation, alpha.28 supply acceptance, accepted-root profile migration, signed candidate/landing/GitLab hosted publication/archive/recovery and every other eight-outcome obligation remain open.",
+    "next_action": "Existing source/proof/CI owners close tasks2.1/2.2/2.3 and accepted-root profile admission; process the exact pending alpha.28 supply decision separately. Reuse the complete225 original files and347 native help/122 test results instead of replaying them. Review2026-11-04 or changed original-owner evidence.",
+    "whole_eight_outcome_goal_complete": false
   }
 }

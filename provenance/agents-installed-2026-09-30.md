@@ -12,47 +12,49 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Independent SQLMesh/Skill Scanner acceptance](native-stable-supply-20261006.json#native_20261103_Root_SQLMesh_SkillScanner_complete_native_graph_consumers_recovery_independent_acceptance)
-qualifies the original UV owner's two complete compatible graphs: SQLMesh 0.236.4 has
-75 distributions, with 14 dependencies upgraded; Skill Scanner 2.3.2 has 103, with
-28 upgraded and three added. Python compatibility, extras and publisher constraints remain.
+[Independent import-form retirement acceptance](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_DI_Effect_import_form_retirement_complete_source_index_original_tests_independent_acceptance)
+qualifies the existing di-effect writer's 33-path staged batch at HEAD
+7037d10d0010a4b03e7ba383642ef983000324c6: five obsolete files are absent and the source
+batch removes 1,210 physical lines. It retires sentence-form enforcement, not public-symbol,
+private-boundary or dependency semantics. The source is not committed, landed or published.
 
-The complete original/candidate SQL results agree: three models, 87 rows and nine passed
-audits. The original/candidate/live Scanner results agree outside six explicit timing
-fields. One original INFO finding remains; the selected package's physical LICENSE exists.
-The exact project, Skill and CSV paths, complete bytes, modes and ownership are preserved.
-Both complete old dependency graphs and successful native offline rollback checks agree.
-These are saved actual consumer/recovery results, not replayed tests.
+Root verifies all 225 complete original file bindings, every retained current/staged postimage
+and mode, and 10,421 unrelated preserved index entries. The two saved original native JUnit
+results contain 122 complete cases without failures, errors or skips. All 347 retained CLI-help
+rows and other lock metadata equal the predecessor; only `imports style` is removed.
+Original strict OpenSpec validation passes with 10/13 task flags unchanged. No test or CLI is replayed.
 
-The prior independent 26,732 installed RECORD checks and 45,903-member complete archive
-comparison remain qualified. Current custody metadata and exact stage absence are verified.
-Full caches, pins, source/state preimages and failures stay in their existing restrictive
-archive, with the original named consumer and release condition; they are not copied to Git.
+The source owner's complete preimages, failures and native outputs remain in its existing
+225-file evidence custody. Its exact temporary runtime root is absent. Root creates no temporary
+archive and does not write its source, index, refs, lease, profile or services.
 
 ### Unproved scope and next actions
 
-- **Action 6; original supply and consumer owners:** finish remaining warm-client refresh,
-  historical recovery and official vendor-exception replacement. Keep patched filelock 4.2.7
-  and native-compatible LiteLLM 1.103.10; overriding official constraints is not an upgrade.
-  MarkItDown's prior future-offline-media limitation remains open.
-- **Actions 0–7; original owners:** retain all five-consumer source/read/task/trigger/withdrawal,
-  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x,
-  stable supply and exact local/remote closeout duties. Selected workload parity is not
-  whole-library safety, DuckDB 2/PIT acceptance or whole-fleet currency. No outcome closes.
+- **Action 4; original source/proof/CI owners:** close tasks 2.1/2.2/2.3, unchanged 95% full-source
+  coverage, seven-lane/native paradigm proof, Attestation, signed candidate, hosted delivery,
+  landing and recovery. The last full branch-coverage measurement remains 78.30%.
+- **Alphasim's original profile owner:** repair accepted-root admission; it currently reports
+  `repository_profile_invalid:.ethos/profile.toml`. Its separately passing owned lane does not
+  qualify that root. The precise alpha.28 supply decision remains pending; bindings stay alpha.27.
+- **Actions 0–7; original owners:** preserve all five-consumer source/read/use/trigger/withdrawal,
+  MCP/85-Page/CJK/history/graph/vector, six MEMORY Repair 2.x, native supply and exact local/remote
+  closeout duties. Prior SQLMesh/Skill Scanner and DDWG evidence retains its recorded scope.
+  No full outcome is closed by this source reduction or selected tests.
 
 ### Complete predecessor and retrospective
 
-The complete previous checkpoint remains at signed 941f48934840ed50f8ebfcbd9ef0b871cf7ff309,
-`provenance/agents-installed-2026-09-30.md#current-checkpoint`, raw UTF-8 SHA-256
-`6edabbd7221140d444b4897df161e98bc73170f1684147347cbf4595e9ef677c`. Its complete inventory `/next_actions/6` has raw UTF-8 SHA-256
-`81af26fdc54732c36f2704554bd3ae40fcfd879ed9f970e93cc700538ca8d4a9`. Only action 6 changes; the other seven bodies and all commitments remain.
+The complete preceding checkpoint and action 4 remain at signed
+a214c1480cd18bab1223554e7c9ab09ec5e938af, `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+and `provenance/agents-installed-2026-09-30.json#/next_actions/4`. Their raw UTF-8 body hashes are
+`1049224fd4482f31e42184a13ea9a039dcb5b2f9847e55299f3cbdf01eb6ffd7` and
+`86cdc28470f9ac4e3993795459bb7b5e29d41253f6c9843bcac1dc1d9ad18428`. Only action 4 changes;
+the other seven bodies, historical sections and every acceptance commitment are preserved.
 
-Initial derivations missed nested timing fields and confused SQL timestamp presentation
-with an aware instant; exact native shapes resolved those caller errors without changing
-policy, sources or consumers. A raw-log display was needlessly truncated; the final
-source-bound derivation returned only counts and digests from complete originals.
-No accepted workload, scan, upgrade, recovery or refused GUI path is replayed. Publish this
-compact qualification, read back full remote bytes/modes and finish exact batch closeout.
+The preceding Feishu check added no repair progress. This batch instead qualifies a newly
+completed source-owner delivery, avoiding unchanged tests, release searches and GUI attempts.
+Source reduction, selected test acceptance and full product qualification remain distinct.
+Publish this compact evidence, verify full remote bytes/modes, and retain the original
+source-owner custody through its existing consumer and release condition.
 
 ## Facts
 
