@@ -1,0 +1,233 @@
+{
+  "verified_at_utc": "2026-11-03T21:27:05.720891+00:00",
+  "owner": "Root independent native runtime/read qualifier; original Hermes Agent remains the sole plugin/config/service writer",
+  "scope": "One official activation performed by original Hermes writer and independent same-runtime current registry/preservation acceptance; not actual model use or recovery",
+  "complete_predecessor": {
+    "signed_commit": "426c4843a653547a6f620db1e612cf2c7e1113ef",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "inventory_sha256": "202cb6831c1ef5f6b3ca87e809a10765365805c78976dcab5fe422bdf21fdd36",
+    "action_pointer": "/next_actions/6",
+    "action_raw_UTF8_sha256": "14186d01741faf49530ef36da6e05702a6cf42ab17c897cd38d6405ea14c22a8",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_byte_start": 301,
+    "checkpoint_byte_end_exclusive": 3689,
+    "checkpoint_sha256": "0932dd823852f4b3b6cf4caed8b05a07057936c32c875c1f89bf9e8eebd4f821"
+  },
+  "source_and_current_runtime": {
+    "official_Brew_owner": "omh",
+    "installed_version": "4.0.5",
+    "original_writer_thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "endpoint": {
+      "api_origin": "http://127.0.0.1:50767",
+      "profile_id": "/Users/yheng/.hermes",
+      "instance_id": "b3bcfa28d88d4df3a1b8e225e81cf8bb",
+      "authority_epoch": 24,
+      "code_sha": "913589be2916d1d2b5a2c87900a1dedf38828d37"
+    },
+    "observed_status": {
+      "version": "0.22.6",
+      "gateway_running": true,
+      "gateway_state": "running",
+      "gateway_busy": false,
+      "active_agents": 0,
+      "active_sessions": 0,
+      "overall": "ok"
+    },
+    "exact_unmodified_Hermes_stable_not_claimed": true,
+    "native_Brew_cli": "/opt/homebrew/Cellar/omh/4.0.5/libexec/bin/omh",
+    "original_Brew_bundle": "/opt/homebrew/Cellar/omh/4.0.5/libexec/lib/python3.14/site-packages/omh/plugin_bundle/omh",
+    "all212_publisher_file_bodies_and_modes_equal_current_original_Brew_bundle": true,
+    "only_installer_extra": ".omh-plugin-manifest.json"
+  },
+  "original_activation": {
+    "operation": "OMH405 original unified gateway native activation",
+    "executed_at": "2026-11-03T21:21:54.825115+00:00",
+    "method": "POST",
+    "path": "/api/dashboard/agent-plugins/activate",
+    "http_status": 200,
+    "caller_exit_code": 0,
+    "activation": {
+      "name": "omh",
+      "key": "omh",
+      "activated_now": {
+        "gateway_transforms": ["transform_llm_output", "transform_tool_result"],
+        "hooks": [
+          "on_session_end",
+          "on_session_start",
+          "post_tool_call",
+          "pre_llm_call",
+          "pre_tool_call",
+          "pre_verify",
+          "subagent_start",
+          "subagent_stop"
+        ]
+      },
+      "deferred": {
+        "tools": [
+          "lsp_definition",
+          "lsp_diagnostics",
+          "lsp_references",
+          "lsp_rename",
+          "omh_agent_board",
+          "omh_capabilities",
+          "omh_context",
+          "omh_dag",
+          "omh_decision_gate",
+          "omh_delegate_route",
+          "omh_document_plan",
+          "omh_gather_evidence",
+          "omh_hud",
+          "omh_interact",
+          "omh_jev_ask",
+          "omh_loop",
+          "omh_memory",
+          "omh_probe",
+          "omh_recommend",
+          "omh_resume",
+          "omh_role",
+          "omh_route_answer",
+          "omh_run_summary",
+          "omh_search",
+          "omh_source_trust",
+          "omh_status",
+          "omh_team",
+          "omh_todo"
+        ],
+        "prompt": [
+          "omh.awareness",
+          "omh.child-calibration",
+          "omh.delegation-protocol",
+          "omh.main-calibration"
+        ]
+      },
+      "live_now": {
+        "mcp_servers": [],
+        "skills": []
+      }
+    },
+    "Root_did_not_replay_activation": true
+  },
+  "independent_current_read": {
+    "observed_at": "2026-11-03T21:27:05.720891+00:00",
+    "original_launcher": "hermes_cli._launchers.runtime_command(code=...)",
+    "discovery": "hermes_cli.gateway_runtime.discover_gateway_endpoint(home, timeout=3); never ensure/start",
+    "transport": "Original same-user one-use native-http and interactive tickets; no secret read/log/hash/copy or unchanged auth retry",
+    "invocation": {
+      "http_gets": ["/api/status", "/api/dashboard/plugins/hub"],
+      "rpc_methods": ["tools.list", "plugins.list"],
+      "already_discovered_endpoint_only": true,
+      "no_model_or_session_method": true
+    },
+    "omh_plugin_row": {
+      "name": "omh",
+      "key": "omh",
+      "version": "4.0.5",
+      "enabled": true,
+      "tools": 28,
+      "hooks": 10,
+      "commands": 0,
+      "error": ""
+    },
+    "omh_toolset_row": {
+      "name": "omh",
+      "description": "Plugin toolset: omh",
+      "tool_count": 24,
+      "enabled": true,
+      "tools": [
+        "omh_agent_board",
+        "omh_capabilities",
+        "omh_context",
+        "omh_dag",
+        "omh_decision_gate",
+        "omh_delegate_route",
+        "omh_document_plan",
+        "omh_gather_evidence",
+        "omh_hud",
+        "omh_interact",
+        "omh_jev_ask",
+        "omh_loop",
+        "omh_memory",
+        "omh_probe",
+        "omh_recommend",
+        "omh_resume",
+        "omh_role",
+        "omh_route_answer",
+        "omh_run_summary",
+        "omh_search",
+        "omh_source_trust",
+        "omh_status",
+        "omh_team",
+        "omh_todo"
+      ]
+    },
+    "complete_public_read_bytes": 84391,
+    "preservation": {
+      "all213_plugin_and27_managed_Skill_files_equal": true,
+      "private_file_metadata_equal_no_body_read": true,
+      "choices_equal": true,
+      "caller_exit_code": 0,
+      "stderr_bytes": 0
+    },
+    "plugin_choices_count": 69,
+    "whole_plugin_and_managed_Skill_file_count": 240
+  },
+  "complete_original_custody": {
+    "root": "/Users/yheng/projects/personal-agent-skills/build/evidence/OMH405-native-activation-20261104-root",
+    "directory_mode": "0700",
+    "files": [
+      {
+        "path": "native-activation-preview.json",
+        "bytes": 71694,
+        "sha256": "7f8f08d8c97ab8883b1f91f21d9d99939c8bc1f070e0549ded888bb4e7bfa7d6",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "original_source_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/OMH405-standalone-plugin-native-20261104/native-activation-preview.json",
+        "original_source_mode": "0o644"
+      },
+      {
+        "path": "native-activation-result.json",
+        "bytes": 1839,
+        "sha256": "926e15b934cefd58d889be451aea67ff6b55ef22aa9e2e273e30b3abdd4eabc2",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "original_source_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/OMH405-standalone-plugin-native-20261104/native-activation-result.json",
+        "original_source_mode": "0o644"
+      },
+      {
+        "path": "native-activation-acceptance.json",
+        "bytes": 2213,
+        "sha256": "fdcd1a55d5bfbc95fc7dcf635b3227a0294cadd2448348649dea62d49dbfa855",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "original_source_path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/OMH405-standalone-plugin-native-20261104/native-activation-acceptance.json",
+        "original_source_mode": "0o644"
+      },
+      {
+        "path": "native-public-read.json",
+        "bytes": 84391,
+        "sha256": "b227a3ec8935c34417184fb13fc8d0d2f440e397de503631215a8e1bfa1a6b24",
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "original_source_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/OMH405-native-activation-20261104-root/native-public-read.json",
+        "original_source_mode": "0o600"
+      }
+    ],
+    "consumer": "Original Hermes OMH actual tool/hook use, cache-boundary and recovery owner; Root current-runtime independent qualification",
+    "release_condition": "Original consumer/recovery owner completes the related acceptance, preserves required originals with its durable owner and explicitly releases these exact files; no age-only removal",
+    "review_date": "2026-11-05"
+  },
+  "preserved_predecessor": "All previous JSON values and seven unaffected next_actions remain equal; complete removed checkpoint and action6 reconstruct from the fixed signed predecessor",
+  "unproved": [
+    "Model-selected OMH tool execution, execution of registered hooks, changed-source warm session behavior and general triggering",
+    "Next-session prompt/tool acceptance; current existing prompt snapshots are not modified",
+    "Full private config exact-byte recovery and durable preimage; Issue147594 and required failed originals remain",
+    "Provider branch/original-session recovery, complete vendor-carry retirement and all inherited supply/predecessor/crash duties",
+    "All eight requested outcome groups remain open"
+  ],
+  "next_action": "Original Hermes writer qualifies actual OMH tool/hook use without forcing existing-session cache changes; qualifies native durable backup/exact recovery before structural config writes, then completes inherited provider/carry/recovery obligations.",
+  "whole_goal_complete": false
+}

@@ -12,44 +12,43 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [current provider-source qualification](capability-admission/Hermes0226-provider-stable-source-current-20261104.json)
-accepts inclusion of the native provider-identity replacement in reviewed official stable v0.22.6
-and current Hermes source. Six complete bodies from the running original Gateway, totaling
-259,912 bytes, equal current public files and official stable Git blobs. All nine saved originals,
-full before/after equality and selected current-file bytes/modes/ownership/inodes were independently
-verified. The annotated upstream tag is unsigned; no cryptographic tag assurance is claimed.
+The [current OMH runtime qualification](capability-admission/OMH405-native-activation-current-20261104.json)
+accepts the original Hermes writer's one native activation and Root's independent current
+`plugins.list` / `tools.list` reads on the same running Gateway. OMH 4.0.5 registers 28 tools
+and 10 hooks. All 213 plugin files, 27 managed Skill files, 69 plugin selections, memory/context
+selections and private-file metadata match the writer's preflight; private bodies were not read.
 
-Current source 913589be is **not exact unmodified stable**: it retains three transcript-related
-files owned by the original Hermes writer. They are preserved, not reviewed, changed or retired.
-The accepted [codebase-design complete reference read](skill-stack-doctor/codebase-design-Hermes-full-reference-read-20261104.json)
-and [Manager Office GUI journey](skill-stack-doctor/Office2-Manager-native-GUI-20261104.json)
-remain available. Office stays library-only. Those journeys and the accepted 109 tests were not replayed.
+The original activation response classifies 28 Python tools and four prompt sections as
+**next-session only**. Registered hooks are available to the runtime, not proved executed.
+No model request, new session, activation replay, config write, service restart or foreground
+operation was performed by Root.
+
+The [provider-source qualification](capability-admission/Hermes0226-provider-stable-source-current-20261104.json)
+remains accepted for source inclusion and six complete public-file reads only.
+The retained Hermes-owner transcript delta, accepted Office and codebase-design read journeys,
+and required failed recovery evidence are preserved; none was replayed.
 
 ### Unproved scope and next actions
 
+- **Action 6; original Hermes writer:** qualify actual OMH tool/hook use under the official
+  cache boundary, without changing existing prompt snapshots or forcing a user-session restart.
 - **Actions 2 and 6; original Hermes/provider writer:** qualify supported native durable backup
-  and exact recovery before another structural config write, then complete actual original
+  and exact recovery before another structural config write, then complete original
   provider/session behavior, catalog/invocation/lifecycle and qualified carry retirement.
-  The earlier full-config rollback failed and has no complete durable preimage; source inclusion
-  and file reads do not close that failure or prove affected-session recovery.
-- **Action 0; original consumer owners:** finish remaining Office and inherited five-consumer
-  complete reads, useful tasks, natural selection and lifecycle/crash recovery.
-- **Action 5; original Semantica lifecycle owner:** finish Library.base and reviewed-note
-  source-version withdrawal/refusal/restoration and unknown-outcome recovery.
-- All other source, useful-task, MCP/85-page/consent/graph/history/vector, ETHOS/OpenSpec/adopter,
-  latest-stable supply, exact closeout and six MEMORY Repair2 commitments remain unchanged.
-  Humanizer upload remains deferred.
+  The earlier full-config rollback failed and has no complete durable preimage.
+- Remaining Office/five-consumer, useful-task, MCP/85-page/consent/graph/history/vector,
+  ETHOS/OpenSpec/adopter, six MEMORY Repair2, supply and exact-closeout commitments remain
+  unchanged. Humanizer upload remains deferred.
 
 ### Retrospective and custody
 
-Move qualification from already-accepted source inclusion to actual original-consumer behavior
-and supported exact recovery; another source check cannot close those boundaries. No new model,
-credential, config, session, test, upgrade, restart or foreground operation was run in this read batch.
-Nine complete originals remain at 0600 in the existing 0700 evidence owner, with their full manifest,
-named consumer and release condition in the receipt. Do not retire them before consumer release.
+This batch advances from installed-package and source claims to the original running
+plugin/tool registry. Registration is not actual model use or recovery; only changed acceptance
+is recorded. The complete native read and three exact owner originals have a named consumer
+and release condition in the receipt; no redundant archive or disposable helper was created.
 
 The complete predecessor checkpoint and action 6 remain at signed
-769917ea480ad6013e3c2e8466d3a37048c01eca, bound by byte range/pointer and digest in the new receipt.
+426c4843a653547a6f620db1e612cf2c7e1113ef, bound by byte range/pointer and digest in the receipt.
 All prior inventory values and the other seven action strings are preserved. Complete native
 format/check, signed publication and full affected remote byte/mode readback before another batch.
 Review on 2026-11-05 or materially changed original evidence; this is not a scheduler.
