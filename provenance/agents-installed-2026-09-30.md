@@ -78,6 +78,19 @@ remain; tests follow existing native owners. Root found no blocking source/savep
 no tests, proof or lifecycle action. This selected acceptance does not qualify all malformed-byte/
 config cases, remaining paradigm closure, new-source 95% proof, candidate or hosted retirement.
 
+[Hermes source-selection and native risk qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_saved_selection_frozen_native_export_and_risk_boundary)
+uses complete preserved manifests and original offline frozen UV exports for saved `all` +
+`anthropic` choices. Both commands exit 0 with empty stderr and unchanged inputs. Standard PEP 508
+filtering for the exact native Mac/Python 3.14.9 gives 106 predecessor-source and 105 candidate-source
+pairs, all covered by the saved lock queries. Neither complete export contains pypdf or filelock;
+all eight new lock findings are outside this projection. Four saved pyasn1 findings remain in both,
+not a fresh or actual-installed comparison. The mixed Python 3.15/3.14.9 derivation is retained as
+failed evidence; requalification reads all marker fields from the exact interpreter and rejects
+the inconsistent environment. All selected pairs and saved advisories remain equal. Full native
+output and failed-derivation custody are preserved; the exact 21-object stage is absent.
+Actual PM/plugin selection, fresh risk and runtime/Gateway/recovery
+acceptance stay with the original writer. Root installed nothing and accepted no risk exception.
+
 [TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
 and its complete archived original agree. The accepted two-dependency cutover is explicitly
 invocation-enforced; the 14-day policy is Hermes-project-effective, not workstation-global.
@@ -116,8 +129,10 @@ evidence footprint, not Git history or capability debt.
   Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
 - **Actions 0/6; original supply owners:** finish remaining companion-pin provenance and
   warm-consumer/private-state/crash recovery; Code Review Graph's accepted installation and
-  exact query are not repeated. Sole Hermes writer completes the authorized runtime/Gateway
-  update and its pending eight-advisory decision. Handoff is not risk acceptance.
+  exact query are not repeated. Sole Hermes writer binds current PM/plugin selection and the
+  installed predecessor, audits the full resolved candidate, then applies only relevant existing
+  human choices before native runtime/Gateway cutover. Whole-lock findings are not the selected
+  install vector; the saved source projection is not actual-runtime or vulnerability-free acceptance.
 - **Actions 0–7; original owners:** remaining five-consumer full source/read/use/trigger/
   withdrawal, MCP/85-page/CJK/history/graph/vector, adopter, six MEMORY Repair 2.x and
   exact local/remote closeout duties remain. Laya/Inspect acceptance is not model/ANE/RSI proof.
@@ -152,6 +167,11 @@ The complete pre-consumer-review checkpoint and action 4 remain at signed
 `25d41d23c1b1878d6f2ddbd069389db0d5da4c00`; the linked retained-consumer receipt binds their exact
 range/pointer and UTF-8 digests. The other seven actions and all original evidence remain unchanged.
 Selected saved-test acceptance advances the next action, not whole-source proof or release.
+
+The complete pre-selection checkpoint and actions 0/6 remain at signed
+`c6dcd15b823152003bf12d9af8f9235479d6aa3a`; the native selection receipt binds exact pointers,
+UTF-8 digests and full raw export custody. Its other six actions and every original lock finding
+remain. Root corrects the install-scope prerequisite rather than bypassing an applicable choice.
 
 ## Facts
 

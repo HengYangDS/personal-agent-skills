@@ -2524,5 +2524,209 @@
     },
     "whole_eight_outcome_goal_complete": false,
     "review_date": "2026-11-04 or changed native source/test/consumer evidence"
+  },
+  "native_20261103_Root_Hermes0226_saved_selection_frozen_native_export_and_risk_boundary": {
+    "observed_at_utc": "2026-11-03T07:49:53.476197+00:00",
+    "scope": "Original offline frozen source export and requalified saved-advisory projection close the whole-lock-versus-selected-input ambiguity; erroneous mixed marker environment is retained as failed evidence and not current acceptance. No install, vendor patch, runtime/Gateway change, model call, private-store read or risk acceptance.",
+    "original_runtime_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "candidate_primary_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "complete_source_and_saved_audit_owner": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-official-stable-20261103-source-and-advisory-originals.tar.gz",
+      "sha256": "86f548960196916e85fb4406d7ef845e7d9667f8d01395a17b61772de422732d",
+      "members": [
+        "qualification-disposition.json",
+        "candidate/pyproject.toml",
+        "candidate/uv.lock",
+        "candidate/osv-query.json",
+        "candidate/osv-batch.json",
+        "predecessor/pyproject.toml",
+        "predecessor/uv.lock",
+        "predecessor/osv-query.json",
+        "predecessor/osv-batch.json"
+      ],
+      "source_and_saved_audit_boundary": "Preserved complete originals are from the original source-only admission, not installed generations or fresh advisory queries."
+    },
+    "native_projection": {
+      "executable": "/opt/homebrew/bin/uv",
+      "version": "0.13.6 Homebrew",
+      "source_inputs": "Four complete archived predecessor/candidate manifests read back equal after both native commands",
+      "saved_extras": [
+        "all",
+        "anthropic"
+      ],
+      "candidate_declared_default_groups": [],
+      "operation": "export --frozen --extra all --extra anthropic --no-default-groups --no-emit-project --no-hashes --no-annotate --no-header --format requirements.txt; exact existing Python3.14.9; offline/no-build/no-python-downloads; bound project/directory/cache",
+      "native_exit_codes": [
+        0,
+        0
+      ],
+      "stderr_empty": true,
+      "export_bytes": [
+        7810,
+        7761
+      ],
+      "PEP508_parser": "packaging 26.3",
+      "target_marker_fields": {
+        "implementation_name": "cpython",
+        "implementation_version": "3.14.9",
+        "os_name": "posix",
+        "platform_machine": "arm64",
+        "platform_release": "27.0.0",
+        "platform_system": "Darwin",
+        "platform_version": "Darwin Kernel Version 27.0.0: Tue Aug 11 21:06:40 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T6050",
+        "python_full_version": "3.14.9",
+        "platform_python_implementation": "CPython",
+        "python_version": "3.14",
+        "sys_platform": "darwin"
+      },
+      "projected_pairs": [
+        106,
+        105
+      ],
+      "every_selected_pair_matches_original_lock_query": true,
+      "pypdf_and_filelock_absent_from_both_complete_exports": true,
+      "eight_new_lock_advisories_outside_this_projection": true,
+      "new_selected_saved_advisory_identities": [],
+      "remaining_saved_source_advisories": "Four unchanged identities on pyasn1==0.6.4 in both archived source projections; not an installed-runtime risk comparison",
+      "derivation_correction": {
+        "requalified_at_utc": "2026-11-03 07:56:18 UTC",
+        "target_interpreter": "/Users/yheng/.hermes/tools/python-3.14.9+20261021-darwin-arm64/bin/python3",
+        "target_environment_read_argv": [
+          "/Users/yheng/.hermes/tools/python-3.14.9+20261021-darwin-arm64/bin/python3",
+          "-I",
+          "-c",
+          "import sys,platform,os,json; v=sys.implementation.version; iv=\".\".join(map(str,v[:3])); iv += \"\" if v.releaselevel == \"final\" else v.releaselevel[0]+str(v.serial); print(json.dumps({\"implementation_name\":sys.implementation.name,\"implementation_version\":iv,\"os_name\":os.name,\"platform_machine\":platform.machine(),\"platform_release\":platform.release(),\"platform_system\":platform.system(),\"platform_version\":platform.version(),\"python_full_version\":platform.python_version(),\"platform_python_implementation\":platform.python_implementation(),\"python_version\":\".\".join(map(str,sys.version_info[:2])),\"sys_platform\":sys.platform},sort_keys=True))"
+        ],
+        "target_environment_stdout_sha256": "64be149afb6dea4243c1d96c2d756611cccb98f5033c6d5fc3a064392a549d42",
+        "coherent_target_environment_pointer": "/native_projection/target_marker_fields",
+        "method": "All eleven marker fields read from the exact native interpreter using only standard library; no default_environment merge. Parse every original UV requirement and evaluate its full marker against the complete target environment, then compare every selected pair with its saved original lock query/result.",
+        "invalid_predecessor_environment_rejected": true,
+        "failed_original_member": "selected-source-audit.json",
+        "failed_original_sha256": "0a8182853dd975453b0936d06f490a6a2b2cb55673bbb2ee73edb9858479ceca",
+        "changed_marker_fields": {
+          "python_version": {
+            "before": "3.15",
+            "after": "3.14"
+          }
+        },
+        "recomputed_reports": {
+          "predecessor": {
+            "complete_export_requirement_lines": 119,
+            "selected_count": 106,
+            "selected_pair_compact_json_sha256": "ba4854a487ae3ee4eec90100e6032d2066a53581153cc7a05592a34189b819e8",
+            "selected_pairs_equal_preserved_original": true,
+            "saved_advisory_rows_equal_preserved_original": true,
+            "unselected_requirements": 13
+          },
+          "candidate": {
+            "complete_export_requirement_lines": 118,
+            "selected_count": 105,
+            "selected_pair_compact_json_sha256": "39a9da6dbdefcae1396542bdd7887186e08cf1bf3f86c0cb28c4df2b0b12fbbd",
+            "selected_pairs_equal_preserved_original": true,
+            "saved_advisory_rows_equal_preserved_original": true,
+            "unselected_requirements": 13
+          }
+        },
+        "new_entire_lock_rows_verified_against_originals": 8,
+        "derived_pair_and_advisory_results_unchanged": true,
+        "raw_native_exports_reused_not_rerun": true,
+        "scope": "Saved all+anthropic source projections only; not actual effective plugins/generation, installed-predecessor comparison, fresh audit, risk approval, installation or Gateway acceptance."
+      }
+    },
+    "complete_new_originals": {
+      "path": "provenance/capability-admission/hermes0226-selected-native-export-20261103.tar.gz",
+      "bytes": 4870,
+      "mode": "0644",
+      "sha256": "aaa812dbaf95e190a4bcb22f65304567f54b58ee5a5dbdc05fdb3e8bbe7937df",
+      "members": [
+        {
+          "name": "selected-source-audit.json",
+          "bytes": 16137,
+          "mode": "0o644",
+          "sha256": "0a8182853dd975453b0936d06f490a6a2b2cb55673bbb2ee73edb9858479ceca"
+        },
+        {
+          "name": "predecessor/selected-requirements.txt",
+          "bytes": 7810,
+          "mode": "0o644",
+          "sha256": "0eda370b974aaa0e47f4fb1661ce668e6a1589f72e268ea34afa9824591681ba"
+        },
+        {
+          "name": "predecessor/export-stderr",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "predecessor/invocation.json",
+          "bytes": 1080,
+          "mode": "0o644",
+          "sha256": "2de6b314262d7f44be827d1b0422e49c32818a5ba583c7041df291940e8b327d"
+        },
+        {
+          "name": "candidate/selected-requirements.txt",
+          "bytes": 7761,
+          "mode": "0o644",
+          "sha256": "68360b2002e8901e4149f149bf0192bb762fb371eab33bb80ec9e4c095dd1248"
+        },
+        {
+          "name": "candidate/export-stderr",
+          "bytes": 0,
+          "mode": "0o644",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "candidate/invocation.json",
+          "bytes": 1076,
+          "mode": "0o644",
+          "sha256": "00212bf8f17ce1c2b8d7bdb245ff342049eb28e3d8aa8e4c3fb6bee833b948b2"
+        }
+      ],
+      "full_members_bytes_modes_equal_before_stage_retirement": true,
+      "consumer": "Existing Hermes source/runtime/Gateway admission writer and Root independent selection/risk qualification",
+      "release_condition": "Retain exact source exports and caller inputs until native actual-selection/advisory/runtime/recovery acceptance or a qualified successor releases this evidence.",
+      "evidence_status": "Six complete native output/invocation members remain valid. selected-source-audit.json is preserved byte-exact as failed derivation evidence: its python_version=3.15 contradicts native3.14.9; current derivation_correction rejects that environment and fully requalifies the unchanged selected pairs and saved advisories."
+    },
+    "current_runtime_boundary": "Original native version remains v0.22.5+3.g01f2a05 at01f2a05; this source-only projection does not install v0.22.6 or qualify the active Gateway.",
+    "unproved": [
+      "Current effective PM extras/plugins/generation and actual installed predecessor vector",
+      "Fresh full selected-candidate advisory comparison and any applicable human risk choice",
+      "Stock dependency environment, source-carry necessity, original provider/local-reset contracts",
+      "Native runtime/Gateway cutover, retained-consumer results, recovery and exact patch retirement"
+    ],
+    "next_action": "Original runtime writer verifies its actual current PM/generation/plugin selection and installed predecessor, audits that full resolved candidate, and applies only genuinely relevant existing human choices before the authorized original update and consumer/recovery acceptance. Do not block this saved105-package/non-development projection on its unselected pypdf/filelock findings or call it vulnerability-free. Preserve original eight lock reports for other selections; no dropping extras, lock edits or approval bypass.",
+    "owner_feedback": "Root-Hermes0226-native-selected-export-unblocks-admission-20261103; original transport acknowledged the existing writer, not acceptance.",
+    "complete_predecessor": {
+      "signed_commit": "c6dcd15b823152003bf12d9af8f9235479d6aa3a",
+      "actions": {
+        "0": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/0",
+          "raw_utf8_sha256": "9b15b210997611e8423c59196dc2df1cd48a5629c762754906700f5bc72d21ee"
+        },
+        "6": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/6",
+          "raw_utf8_sha256": "e1c2ed124881cf269422e36c33d8c3cf479cafe8aa5e01ff60922b4a164a0094"
+        }
+      },
+      "checkpoint": {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "selector": "## Current checkpoint through immediately before ## Facts",
+        "bytes": 12800,
+        "sha256": "c5993cac737f81ebff385a2409801b2075264c2670d7d5104de82a113df73375"
+      }
+    },
+    "housekeeping": {
+      "exact_stage_absent": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/hermes0226-selected-native-graph-20261103",
+      "objects_retired": 21,
+      "regular_file_bytes_retired": 2590297,
+      "original_native_lsof_no_holders": true,
+      "cache_entries_metadata_only": 5,
+      "complete_source_and_output_custody_preserved": true,
+      "required_caller_failure": "Initial directory-size CAS failed after13 exact objects were removed. Fresh exact inventory preceded the remaining8-object continuation; directory identity/type/mode/UID/GID plus native empty-rmdir, and regular-file size, gated completion. The original failed tool result remains in this Root journal."
+    },
+    "whole_eight_outcome_goal_complete": false,
+    "review_date": "2026-11-04 or changed actual native selection/advisory/consumer evidence"
   }
 }
