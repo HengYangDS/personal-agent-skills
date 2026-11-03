@@ -12,7 +12,7 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Tool-stack read-error source and saved regression qualification](provenance/capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance)
+[Tool-stack read-error source and saved regression qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance)
 accepts signed `5db266959`: complete source/test bytes match current HEAD, index and worktree.
 The sole non-import runtime AST change removes swallowed `OSError`; the existing native CLI
 returns error code 2. Foreign-path handling and all remaining AST stay equal. Complete saved
@@ -22,7 +22,7 @@ and the original writer's dirty carrier state remain intact. Whole-source 95%, a
 admission, candidate, hosted CI and retirement remain open. Ten complete public originals retain
 failed and successful reports; unchanged accepted source/module gates are not replayed.
 
-[Original RepoWise selected-definition mismatch](provenance/skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_selected_definition_snapshot_mismatch_and_native_writer_handoff)
+[Original RepoWise selected-definition mismatch](skill-stack-doctor/hermes-warm-repowise-root-20261028.json#native_20261103_Root_original_selected_definition_snapshot_mismatch_and_native_writer_handoff)
 identifies the real next operation. Current native disk configuration already selects the qualified
 0.60.1 image, but the original daemon child and newly started labelled container still execute
 0.60.0 / Python 3.12.15. Installed native serve/epoch code retains its startup definition; container
@@ -99,18 +99,24 @@ remain; tests follow existing native owners. Root found no blocking source/savep
 no tests, proof or lifecycle action. This selected acceptance does not qualify all malformed-byte/
 config cases, remaining paradigm closure, new-source 95% proof, candidate or hosted retirement.
 
-[Hermes source-selection and native risk qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_saved_selection_frozen_native_export_and_risk_boundary)
-uses complete preserved manifests and original offline frozen UV exports for saved `all` +
-`anthropic` choices. Both commands exit 0 with empty stderr and unchanged inputs. Standard PEP 508
-filtering for the exact native Mac/Python 3.14.9 gives 106 predecessor-source and 105 candidate-source
-pairs, all covered by the saved lock queries. Neither complete export contains pypdf or filelock;
-all eight new lock findings are outside this projection. Four saved pyasn1 findings remain in both,
-not a fresh or actual-installed comparison. The mixed Python 3.15/3.14.9 derivation is retained as
-failed evidence; requalification reads all marker fields from the exact interpreter and rejects
-the inconsistent environment. All selected pairs and saved advisories remain equal. Full native
-output and failed-derivation custody are preserved; the exact 21-object stage is absent.
-Actual PM/plugin selection, fresh risk and runtime/Gateway/recovery
-acceptance stay with the original writer. Root installed nothing and accepted no risk exception.
+[Hermes actual source, selection and loaded-generation qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_installed_source_loaded_generation_and_complete_RECORD_acceptance)
+accepts the official v0.22.6 baseline plus the necessary three-file REST history carry at
+`913589be` / tree `e2c9bac9`. Complete source review and the saved 14-check native gate bind that
+same tree; the two old routing carries are absent. Native version and Gateway status agree;
+old PID 5141 is absent and PID 43995 actually loads the new `c93a33` environment. The original
+PM selects that same generation with `all` + `anthropic`, no default groups and its Homeassistant
+member; its original current-selection probe passes without installing anything.
+All 106 distribution versions match the qualified candidate. All 7,736 nonempty RECORD hashes
+and sizes (250,290,356 bytes) pass, with 106 unhashed records and no outside-environment reads.
+
+The selected native workspace lock, not the checkout root lock, owns this environment. The
+initial psutil Git-pin comparison used the wrong baseline; the actual resolved registry 7.2.2
+matches the installation. No lock, reader policy or vendor source was changed to conceal it.
+The original App connection remains unaccepted; source, selection and file integrity do not
+prove provider/Skill use, current security, private-state or crash recovery. The existing upstream
+PR 145459 is open, not draft, with mergeability currently unknown. Root ran no install, restart,
+model call or private-store mutation. Complete earlier saved-source/advisory/failure commitments
+remain in the linked predecessor receipt and immutable checkpoint.
 
 [TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
 and its complete archived original agree. The accepted two-dependency cutover is explicitly
@@ -160,17 +166,25 @@ ID, choice, source version, actual consumer or A3/B acceptance changes.
 - **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
   Library.base source-version withdrawal/refusal/restoration using the retained complete results.
   Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
-- **Actions 0/6; original supply owners:** finish remaining companion-pin provenance and
-  warm-consumer/private-state/crash recovery; Code Review Graph's accepted installation and
-  exact query are not repeated. Sole Hermes writer binds current PM/plugin selection and the
-  installed predecessor, audits the full resolved candidate, then applies only relevant existing
-  human choices before native runtime/Gateway cutover. Whole-lock findings are not the selected
-  install vector; the saved source projection is not actual-runtime or vulnerability-free acceptance.
+- **Actions 0/6; original supply owners:** finish the original Hermes App connection,
+  provider/selected-Skill and predecessor/private-state/crash recovery, then release exact
+  superseded source/environment/backup residue natively. Current source, loaded generation,
+  native selection, all 106 distributions and 7,736 RECORD hashes/sizes are accepted above;
+  do not repeat those gates or mistake them for App, security or recovery acceptance. Other
+  companion-pin and warm-consumer duties remain; Code Review Graph's accepted installation
+  and exact query are not replayed.
 - **Actions 0–7; original owners:** remaining five-consumer full source/read/use/trigger/
   withdrawal, MCP/85-page/CJK/history/graph/vector, adopter, six MEMORY Repair 2.x and
   exact local/remote closeout duties remain. Laya/Inspect acceptance is not model/ANE/RSI proof.
 
 ### Complete predecessor and retrospective
+
+The complete prior checkpoint and actions 0/6 remain at signed
+`66c626e1cb156c97cc96dc9e61133392515491fc`; the current Hermes receipt binds their exact
+range/pointers and UTF-8 digests. The other six actions and all previous receipt values remain.
+Native execution now advances from source-only qualification to the actual selected and loaded
+environment; the original App/provider/recovery boundaries remain open. Two affected relative
+receipt links are corrected without changing their targets or historical evidence.
 
 The complete pre-compaction checkpoint and action 7 remain at signed
 `a559cb74d0557814959d184c5989b2b24edd5689`; the package receipt binds exact pointers, bytes

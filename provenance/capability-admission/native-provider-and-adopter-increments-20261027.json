@@ -1,4 +1,132 @@
 {
+  "native_20261103_Root_Hermes0226_installed_source_loaded_generation_and_complete_RECORD_acceptance": {
+    "observed_at_utc": "2026-11-03T09:12:01.819652+00:00",
+    "scope": "Original stable source/update log and actual loaded Gateway generation, native PM selection, complete distribution vector and nonempty RECORD hash/size readback. App/provider/Skill-use, private-state, crash recovery and whole-goal acceptance remain open.",
+    "original_runtime_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "installed_source": {
+      "root": "/Users/yheng/.hermes/hermes-agent",
+      "official_stable": "v0.22.6",
+      "official_commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "actual_commit": "913589be2916d1d2b5a2c87900a1dedf38828d37",
+      "tree": "e2c9bac933517531e8e0e8370966fc0a83199628",
+      "index_and_worktree_clean": true,
+      "changed_from_stable": [
+        "hermes_cli/web_routers/sessions.py",
+        "tests/hermes_cli/test_history_commentary_display.py",
+        "tests/hermes_cli/test_local_reset_transcript.py"
+      ],
+      "source_review": "All three complete changes, existing local receipt/lineage validation and every renamed helper caller read. REST preserves the logical address and reads the current physical transcript; legacy exact history and original owner checks remain. No blocking source finding; no Root test or product edit.",
+      "two_old_routing_carries_absent": true,
+      "native_14_check_saved_gate_tree_equals_actual_tree": true,
+      "signed_installed_commit_claimed": false
+    },
+    "actual_runtime": {
+      "native_gateway_status_exit": 0,
+      "pid": 43995,
+      "ppid": 43842,
+      "native_start_local": "2026-11-03 16:52:10 Asia/Shanghai",
+      "old_pid_5141_absent": true,
+      "native_version_exit": 0,
+      "native_version": "Hermes Agent v0.22.6+1.g913589b (2026.9.24) · stable · local 913589be2916",
+      "python": "3.14.9",
+      "openai_sdk": "2.54.0",
+      "actual_loaded_environment": "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/c93a33d197fd42f4ba2058d08d7191e7/venv",
+      "native_ps_lsof_exits": [
+        0,
+        0
+      ],
+      "loaded_extensions_bind_actual_environment": true,
+      "native_PM_selected_and_recorded_environment_equal_loaded_environment": true,
+      "native_current_selection_probe": true,
+      "native_current_selection_probe_exit": 0,
+      "native_current_selection_probe_stderr_empty": true,
+      "selected_extras": [
+        "all",
+        "anthropic"
+      ],
+      "default_groups": [],
+      "native_workspace_members": [
+        "plugin-sources/homeassistant-81a8b7047976ed4a"
+      ]
+    },
+    "complete_distribution_readback": {
+      "native_isolated_interpreter_exit": 0,
+      "package_count": 106,
+      "entire_normalized_name_version_vector_equals_original_qualified_candidate": true,
+      "only_saved": [],
+      "only_actual": [],
+      "public_vector_compact_json_sha256": "90701a479e46c1a8d691f29cd2e9421168fef4072304c251a959cd3c2718dcf3",
+      "original_qualified_candidate": {
+        "path": "/Users/yheng/projects/hermes-agent-worktrees/20261103-official-v0226-native-pm/build/runtime/work/qualification/candidate-runtime-record-verification.json",
+        "bytes": 1754486,
+        "sha256": "e3f6467a97452c16a5a2f4f436bd462965a380e9b1d20a5bd2dea7d2e3b399b8",
+        "consumer": "Original runtime writer and Root independent recovery qualification; retain with original evidence custody until this transition releases it."
+      }
+    },
+    "actual_complete_RECORD_readback": {
+      "native_isolated_interpreter_exit": 0,
+      "hashed_members": 7736,
+      "unhashed_members": 106,
+      "hashed_bytes": 250290356,
+      "hash_or_size_mismatches": [],
+      "unread_outside_environment": [],
+      "boundary": "Every declared nonempty hash/size inside the actual environment; not unrecorded editable source, exhaustive security or provider/App/recovery acceptance."
+    },
+    "caller_corrections": {
+      "invalid_source_pin_comparison": "Initial psutil Git-pin comparison used the checkout root uv.lock, not the original PM-selected resolved workspace. It found registry7.2.2 versus the unselected root Git pin and is rejected as an invalid baseline, not a vendor defect.",
+      "native_resolved_lock": "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/c93a33d197fd42f4ba2058d08d7191e7/workspace/uv.lock",
+      "resolved_psutil": "7.2.2 from https://pypi.org/simple",
+      "native_workspace_source_keys_empty": true,
+      "no_lock_or_reader_policy_changed": true,
+      "publication_transport": "Inherited SSH socket was stale. Native launchctl selected the existing live socket; exact native ssh-add -T signing identity and native BatchMode Git remote read passed. No agent, key loading, credential copy, authentication prompt or persistent config change. Manual signing uses original /usr/bin/ssh-keygen per invocation with that existing native agent."
+    },
+    "existing_upstream_request": {
+      "url": "https://github.com/NousResearch/hermes-agent/pull/145459",
+      "native_gh_exit": 0,
+      "state": "OPEN",
+      "is_draft": false,
+      "head": "262105df67bdb1141b2a3a8467c045f2961e4380",
+      "base": "main",
+      "mergeable": "UNKNOWN",
+      "remote_merge_not_claimed": true
+    },
+    "unproved": [
+      "Original App connection and user-visible task; writer reported connecting, Root did not accept its UI",
+      "Original provider and chosen Skill full read/use/withdraw/refuse/restore",
+      "Full current advisory and predecessor/private-state/crash recovery acceptance",
+      "Original Root RepoWise client definition refresh, warm0.60.1 and all85/CJK/source/prose/graph/history/vector/recovery",
+      "Whole eight-outcome completion"
+    ],
+    "complete_predecessor": {
+      "signed_commit": "66c626e1cb156c97cc96dc9e61133392515491fc",
+      "actions": {
+        "0": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/0",
+          "raw_utf8_sha256": "7c7a11c51d0d1243c8d8dad529cb4994b48db7164b60ab4db8a4b7e401ebd5c9"
+        },
+        "6": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/6",
+          "raw_utf8_sha256": "80b779f043214136176243370b618821a40f4371866b782f73e967ec402cec65"
+        }
+      },
+      "checkpoint": {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "selector": "## Current checkpoint through immediately before ## Facts",
+        "bytes": 18202,
+        "sha256": "ef8d71dc9257ffcdd95859129946424692995a6b624362b3f2b31f2fa0024a53"
+      }
+    },
+    "housekeeping": {
+      "Root_repo_scratch_created": false,
+      "owned_observation_processes_terminal": true,
+      "foreign_source_evidence_and_recovery_not_retired": true,
+      "Root_install_restart_model_credential_or_private_store_mutation": false
+    },
+    "whole_eight_outcome_goal_complete": false,
+    "review_date": "2026-11-04 or changed original App/consumer/recovery evidence"
+  },
   "native_20261103_Root_DI_Effect_tool_stack_read_error_source_and_saved_native_regression_acceptance": {
     "at_utc": "2026-11-03T08:39:33.273951+00:00",
     "scope": "Independent exact signed source/current-input and complete saved native regression qualification; no Root test/proof/foreign source/runtime/lifecycle action.",
