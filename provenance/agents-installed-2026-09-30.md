@@ -65,14 +65,18 @@ exited 1 at 78.61% against the unchanged 95% gate. Its 30,599-unit gap assumes t
 it is not current post-retirement coverage or deletion authority.
 
 [Independent substantial-retirement source review](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_substantial_retirement_readonly_review_and_changed_next_action)
-accepts signed `56ae6109` against its exact parent and complete 67-row selection. All pre/post blob
-digests and line counts match: 24 deletions, one new spec and net 5,047 fewer raw lines, with unchanged
-retained modes and no extra path. The three excluded carriers and 22 other staged paths are unchanged
-in this commit; Root did not mutate their live state. The read-only review found no blocking
-source/savepoint issue. Public/config/JSON and native hook decode consumers remain byte-identical;
-that does not certify whole-goal behavior. Removed literal lossy-decode and retired-module static
-refusals are not described as retained. Required semantic consumers, carrier admission, new-source
-95% proof and hosted delivery remain open; Root ran no tests, proof or lifecycle action.
+accepts signed `56ae6109` and its complete 67-row selection: 24 deletions, one new spec and net
+5,047 fewer raw lines. Full pre/post blobs and retained modes agree; Root changed no foreign state.
+Removed static lossy-decode and retired-module refusals are not certified retained behavior.
+
+[Retained-consumer source and saved-test qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_DI_Effect_eighteen_path_retained_consumer_source_and_saved_test_independent_acceptance)
+accepts the immutable `8786342d..d016f5b7` range: 18 exact paths, five valid signatures and complete
+committed/index/worktree postimages. All eight evidence digests and three excluded preimages match.
+The complete saved JUnit has 250 cases across 11 classes, no failure/error/skip; stdout records
+3.98 seconds and stderr is empty. Non-docstring guardrail/frontloading AST and retained assertions
+remain; tests follow existing native owners. Root found no blocking source/savepoint issue and ran
+no tests, proof or lifecycle action. This selected acceptance does not qualify all malformed-byte/
+config cases, remaining paradigm closure, new-source 95% proof, candidate or hosted retirement.
 
 [TeamAI terminal scope correction](native-stable-supply-20261006.json#native_20261103_Root_TeamAI_native_scope_correction_and_complete_public_original_readback)
 and its complete archived original agree. The accepted two-dependency cutover is explicitly
@@ -100,13 +104,13 @@ evidence footprint, not Git history or capability debt.
 
 ### Unproved scope and next actions
 
-- **Action 4; original source/proof/CI writer:** finish legacy-carrier admission and retained
-  semantic-consumer tests through tasks 2.1/2.2, then run the unchanged whole-source 95% gate on
-  changed qualified inputs. The selected scanner families are retired in signed `56ae6109`; the
-  old 9,443-pass/78.61% result is historical, not current coverage. Preserve full seven-lane
-  paradigm/custody, hosted candidate/landing, protected-ref readback, archive and recovery through
-  task 2.3. Ignored SDK extras are not strict refusal; former static lossy-decode checks are not
-  current behavior proof.
+- **Action 4; original source/proof/CI writer:** qualify remaining native paradigm and required
+  malformed-byte/config consumers through tasks 2.1/2.2, then run the unchanged whole-source 95%
+  gate on changed qualified inputs. Do not repeat the accepted 18-path/250-case selection without
+  changed inputs. The old 9,443-pass/78.61% result is historical, not current coverage. Preserve
+  full seven-lane MCP/paradigm/custody and task 2.3 candidate/hosted/protected-ref/archive/recovery
+  under a released fixed runtime. Ignored SDK extras are not strict refusal; former static
+  lossy-decode checks are not current behavior proof.
 - **Action 5; original lifecycle owner:** qualify original unknown-outcome correlation and real
   Library.base source-version withdrawal/refusal/restoration using the retained complete results.
   Current-edition/reference reads passed; do not repeat resolved idle waits or unchanged close calls.
@@ -143,6 +147,11 @@ inferred from passing cases, source formatting, a handoff or the original proces
 The complete pre-review checkpoint and action 4 remain at signed `6a7d9f49f6b1b7839a683b3e227122102735d5ea`;
 the compact source-review receipt binds their exact range/pointer and digests. The other seven
 actions and complete historical failed evidence are unchanged; savepoint approval is not release.
+
+The complete pre-consumer-review checkpoint and action 4 remain at signed
+`25d41d23c1b1878d6f2ddbd069389db0d5da4c00`; the linked retained-consumer receipt binds their exact
+range/pointer and UTF-8 digests. The other seven actions and all original evidence remain unchanged.
+Selected saved-test acceptance advances the next action, not whole-source proof or release.
 
 ## Facts
 
