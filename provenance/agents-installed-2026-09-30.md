@@ -12,49 +12,48 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Independent import-form retirement acceptance](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_DI_Effect_import_form_retirement_complete_source_index_original_tests_independent_acceptance)
-qualifies the existing di-effect writer's 33-path staged batch at HEAD
-7037d10d0010a4b03e7ba383642ef983000324c6: five obsolete files are absent and the source
-batch removes 1,210 physical lines. It retires sentence-form enforcement, not public-symbol,
-private-boundary or dependency semantics. The source is not committed, landed or published.
+[Independent Inspect native graph acceptance](native-stable-supply-20261006.json#native_20261103_Root_Inspect_complete_native_graph_recovery_and_changed_owner_boundary_independent_acceptance)
+qualifies the original UV owner's real Inspect AI 0.3.287 dependency transition: 86 distributions
+remain, with 27 dependencies upgraded. Root verifies all 8,838 native RECORD hashes, 27 official
+wheel hashes and 3,648 complete source/native members. Original requirements, Python, options and
+entrypoints remain; one member has the original UV script relocation/trampoline, not a vendor patch.
 
-Root verifies all 225 complete original file bindings, every retained current/staged postimage
-and mode, and 10,421 unrelated preserved index entries. The two saved original native JUnit
-results contain 122 complete cases without failures, errors or skips. All 347 retained CLI-help
-rows and other lock metadata equal the predecessor; only `imports style` is removed.
-Original strict OpenSpec validation passes with 10/13 task flags unchanged. No test or CLI is replayed.
-
-The source owner's complete preimages, failures and native outputs remain in its existing
-225-file evidence custody. Its exact temporary runtime root is absent. Root creates no temporary
-archive and does not write its source, index, refs, lease, profile or services.
+The complete original, candidate, live and offline rollback graphs agree. Three full six-member
+native evaluation logs preserve selected inputs, `READY` output, match score C, usage and retries.
+These are original saved mock evaluations and log reads, not Root reruns, paid calls or RSI proof.
+Root independently verifies all 32,478 outer archive members and 13,105 embedded old-tool objects,
+including complete bytes, types, modes, owners and literal links. Native AppleDouble extensions
+remain metadata, not invented source files. Exact stage and 27 superseded metadata paths are absent;
+original receipt, index and archive retain 0600 modes and named recovery/failure consumers.
 
 ### Unproved scope and next actions
 
-- **Action 4; original source/proof/CI owners:** close tasks 2.1/2.2/2.3, unchanged 95% full-source
-  coverage, seven-lane/native paradigm proof, Attestation, signed candidate, hosted delivery,
-  landing and recovery. The last full branch-coverage measurement remains 78.30%.
-- **Alphasim's original profile owner:** repair accepted-root admission; it currently reports
-  `repository_profile_invalid:.ethos/profile.toml`. Its separately passing owned lane does not
-  qualify that root. The precise alpha.28 supply decision remains pending; bindings stay alpha.27.
+- **Action 6; original source/installation writers:** qualify later native transitions and actual
+  cold/warm recovery. Five other tool vectors and four native receipt byte values changed after
+  this Inspect batch closed. The earlier 24-tool preservation is dated evidence, not current fleet
+  equality; do not infer damage, authorized authorship or readiness, or roll back foreign changes.
+- **Original companion-pin owner:** qualify necessity/update of the existing OpenAI 3.22.1 pin;
+  current registry 3.42.1 was not applied. Existing metadata is not new human intent or global currency.
 - **Actions 0–7; original owners:** preserve all five-consumer source/read/use/trigger/withdrawal,
-  MCP/85-Page/CJK/history/graph/vector, six MEMORY Repair 2.x, native supply and exact local/remote
-  closeout duties. Prior SQLMesh/Skill Scanner and DDWG evidence retains its recorded scope.
-  No full outcome is closed by this source reduction or selected tests.
+  MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x, native supply
+  and exact local/remote closeout duties. Prior import-form, SQLMesh/Scanner and DDWG evidence
+  retains its recorded scope. No full outcome is closed by selected dependency or mock acceptance.
 
 ### Complete predecessor and retrospective
 
-The complete preceding checkpoint and action 4 remain at signed
-a214c1480cd18bab1223554e7c9ab09ec5e938af, `provenance/agents-installed-2026-09-30.md#current-checkpoint`
-and `provenance/agents-installed-2026-09-30.json#/next_actions/4`. Their raw UTF-8 body hashes are
-`1049224fd4482f31e42184a13ea9a039dcb5b2f9847e55299f3cbdf01eb6ffd7` and
-`86cdc28470f9ac4e3993795459bb7b5e29d41253f6c9843bcac1dc1d9ad18428`. Only action 4 changes;
+The complete preceding checkpoint and action 6 remain at signed
+090acf996a966f2423db84d8b5bbfa292087c26c, `provenance/agents-installed-2026-09-30.md#current-checkpoint`
+and `provenance/agents-installed-2026-09-30.json#/next_actions/6`. Their raw UTF-8 body hashes are
+`b4131904f179af9bbf55a309283f4a7fde16ce24c131e42df1ecd7b5090f351c` and
+`2cbafc270711cc279a15094705d8d2491f1edfd25eb7361f77c8d01182ced048`. Only action 6 changes;
 the other seven bodies, historical sections and every acceptance commitment are preserved.
 
-The preceding Feishu check added no repair progress. This batch instead qualifies a newly
-completed source-owner delivery, avoiding unchanged tests, release searches and GUI attempts.
-Source reduction, selected test acceptance and full product qualification remain distinct.
-Publish this compact evidence, verify full remote bytes/modes, and retain the original
-source-owner custody through its existing consumer and release condition.
+This batch follows a newly completed original installation instead of rechecking releases or
+replaying tests. Initial Root derivations confused native archive parents and ordered vector pairs;
+complete native inputs resolved those caller errors. Later real cross-owner changes require separate
+current qualification, not forced equality. Complete original failure inputs/results remain in
+native Root history. Preserve exact scope, publish compact evidence, read back full remote bytes
+and modes, and keep the original recovery/failure custody with its existing owner.
 
 ## Facts
 
