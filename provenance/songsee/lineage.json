@@ -80,7 +80,7 @@
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
   },
   "native_relocated_notice_route_20261103": {
-    "status": "Complete stable relocated source and existing notices qualified; native binding pending",
+    "status": "Original same-ID no-force source binding accepted; package remains undeployed",
     "native_manager_id": "01eef586-c98c-4f5d-b8fe-bc66d2e0e908",
     "primary_publisher": {
       "repository": "NousResearch/hermes-agent",
@@ -103,6 +103,14 @@
     },
     "shared_original_recovery_and_distribution_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
     "review_date": "2026-11-04",
-    "runtime_use_or_whole_goal_acceptance": false
+    "runtime_use_or_whole_goal_acceptance": false,
+    "distribution_source": {
+      "type": "git",
+      "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "branch": "main",
+      "subpath": "skills/songsee",
+      "observed_installed_revision": "4678f893c88a03389eae4f40b93b4776e3f9ca7a"
+    },
+    "acceptance_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_relocated_notice_preserving_source_routes"
   }
 }

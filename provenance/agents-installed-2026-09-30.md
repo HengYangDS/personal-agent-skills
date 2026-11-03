@@ -12,32 +12,30 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-[Forty-nine unchanged complete Hermes source routes](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes)
-are accepted through original same-ID, no-force Manager operations. All 196 phase results succeeded;
-277 complete files preserve 212 official publisher files and 65 existing notices, including their
-bytes, executable modes and ownership. Full native reads agree. The library retains 272 IDs and
-591 choices; all 223 unaffected rows and every non-source recovery field are unchanged. No package
-was newly deployed. Signed library `b5254c0` has 50 complete remote file/blob/mode matches and retains
-the original recovery snapshot tag. Signed source `8a32fed` contains the independently verified
-complete packages and predecessor lineages.
+[Ten relocated complete Hermes source routes](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_relocated_notice_preserving_source_routes)
+are accepted through original same-ID, no-force Manager operations at official stable v0.22.6.
+All 40 phase results and ten complete native reads succeeded. The 32 files preserve 22 full
+publisher files and ten exact MIT notices, including the original `LICENSE` and `LICENSE.Hermes`
+names. All bytes, executable modes and ownership agree. The library retains 272 IDs and 591 choices;
+262 unaffected rows and every non-source recovery field are unchanged. No package was newly deployed.
+Signed source `4678f89` has 42 complete remote blob/mode matches; signed library `dfd6d51` has 43.
+Both original old/current native snapshot tags were also read back from the remote.
 
-The original 79-source group has 63 accepted bindings: 14 changed payload updates and these
-49 unchanged notice-preserving routes. Sixteen remain: two Hermes-selected entries, ten unselected
-relocated packages, three Office identity transitions and W&B source continuity. Original native
-recovery restored all 49 old IDs and full packages/sources/tags; the cached installed revision
-requires the separately qualified no-force native rebind, not snapshot reindex alone.
+Together with the [49 preceding unchanged routes](skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes),
+the original 79-source group has 73 accepted bindings: 14 changed payload updates and 59 unchanged
+notice-preserving routes. Six remain: two selected Hermes entries, three Office identity transitions
+and W&B source continuity. The complete source/recovery originals retain named 0600 custody.
+The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/a98049120fa7c93ecc3b935179f232db65f7b44b/provenance/agents-installed-2026-09-30.md#current-checkpoint)
+retains the full earlier commitments and acceptance boundaries.
 
-The complete official Office 2.0.0 successor remains qualified by 66 original tests passed and one
-skipped under Python 3.12. Preserve its three undeployed predecessor IDs until a native identity,
-consumer and recovery transition qualifies. Retain correct Hermes-derived W&B 1.0.1 rather than
-downgrade to author main 1.0.0. Source maintenance still needs its native continuity and task gate.
-Complete notice-bearing originals, results and failures retain named 0600 custody in the linked
-receipt. The [complete predecessor checkpoint](https://github.com/HengYangDS/personal-agent-skills/blob/6645846fde163d3fa537f49999e93278b2d93767/provenance/agents-installed-2026-09-30.md#current-checkpoint)
-retains the previous full action and scope.
+Preserve the three undeployed Office predecessor IDs until an original native identity, selection,
+consumer and recovery transition qualifies. Its full official 2.0.0 successor remains qualified
+by 66 original tests passed and one skipped under Python 3.12. Retain correct Hermes-derived
+W&B 1.0.1 rather than downgrade to author main 1.0.0; native continuity and task acceptance remain open.
 
 The existing Hermes writer owns runtime/Gateway, provider use and recovery. Prior independent
-installation, RECORD and App-to-Gateway acceptance is recorded in `next_actions/6`; this source
-batch changed no Hermes runtime, configuration or RepoWise service. Running-session use,
+installation, RECORD and App-to-Gateway acceptance stays in `next_actions/6`; this source batch
+changed no Hermes runtime, configuration or RepoWise service. Running-session use,
 withdrawal/refusal/restoration, reliable triggering, five-consumer coverage and all eight outcomes
 remain open. The notice-preserving distribution does not automatically track the primary publisher.
 
