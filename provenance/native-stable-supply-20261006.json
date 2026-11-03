@@ -17007,5 +17007,145 @@
       "checkpoint_path": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
       "checkpoint_utf8_sha256": "6eb6bc45ebd423803deef67d807cb8115677a89a9c5b41eb6dc3580f6c113a3f"
     }
+  },
+  "native_20261103_Root_SQLMesh_SkillScanner_complete_native_graph_consumers_recovery_independent_acceptance": {
+    "observed_at_utc": "2026-11-03T02:09:39.111023+00:00",
+    "scope": "Independent qualification of the original sole UV writer’s two compatible full-graph upgrades, saved actual consumer/recovery results and preserved current inputs. No workload, scan, cutover or recovery replay.",
+    "original_single_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "original_owner_receipt": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-selected-full-graphs-native-20261103-acceptance-and-housekeeping.json",
+      "bytes": 6695,
+      "sha256": "3483c7a2158af79e6f46b50b61680a2b9b76412f9cda6c7548c3771315fe3f03",
+      "terminal_utc": "2026-11-03T01:53:39.663064+00:00"
+    },
+    "current_native_installations": {
+      "sqlmesh": {
+        "root_version": "0.236.4",
+        "python": "3.14.10",
+        "distributions_before": 76,
+        "distributions_after": 75,
+        "dependencies_upgraded": 14,
+        "removed": "six 1.17.0",
+        "extras_preserved": [
+          "web",
+          "lsp",
+          "duckdb"
+        ],
+        "constraints_preserved": "DuckDB<2, pandas<3, dateparser<=1.2.1, sqlglot~=30.8.0, uvicorn==0.22.0, pygls<2",
+        "current_receipt_sha256": "8f8dca0b02dd5556163591281fca8abdd84b6d6f95c547e0a714d0968642fc23",
+        "native_RECORD_hashed_entries_verified": 13498
+      },
+      "cisco_skill_scanner": {
+        "root_version": "2.3.2",
+        "python": "3.12.16; original compatibility line preserved",
+        "distributions_before": 100,
+        "distributions_after": 103,
+        "dependencies_upgraded": 28,
+        "added": [
+          "httpx2 2.16.0",
+          "httpcore2 2.16.0",
+          "truststore 0.10.5"
+        ],
+        "current_receipt_sha256": "e890d39dd58ab00f82ee953a4fe754915777332bee8184d3de81d4f8e5177318",
+        "native_RECORD_hashed_entries_verified": 13234,
+        "security_selection": "Rejected filelock3.32.7 before installation; patched4.2.7 retained. Highest native-compatible LiteLLM1.103.10 is below latest1.106.6 because the newer official metadata requires filelock<4 and huggingface-hub<2. No dependency override."
+      },
+      "independently_completed_before_resumption": "All25 current graphs and receipt hashes matched retained records;26732 selected installed RECORD hashes had zero mismatches. The other23 current receipt bytes, full graphs and launcher identities were preserved. Accepted checks were not rerun.",
+      "integrity_limit": "Installed RECORD integrity and retained official-wheel equality are distinct from independent rebuilding, universal vulnerability absence and whole-fleet latest-version acceptance."
+    },
+    "saved_actual_consumer_and_recovery_results": {
+      "sqlmesh": {
+        "archive_member": "sqlmesh/native-all-rows-consumer-comparison.json",
+        "bytes": 83728,
+        "sha256": "484f57ab91d31fe9479f5739f0565741ea68ec1dd203bbbecf4ecda8f4a0a5d9",
+        "complete_baseline_and_candidate_records_equal": true,
+        "models": 3,
+        "rows": 87,
+        "native_audits_passed": 9,
+        "current_CSV_relationship": "All87 rows match the29-row current source by declared date/base/quote identity, seven literal source fields and the native timezone-aware available_at_utc instant. SQL timestamp presentation and row order are not source-byte equality.",
+        "original_live_query": "Original owner’s saved live-launcher execution returned29 rows and29 currencies; not replayed by Root.",
+        "native_execution_logs": "Both full original/candidate logs show3 evaluated snapshots,3 audited snapshots and final environment publication, with no ERROR record. These logs do not substitute for the nine audit results."
+      },
+      "scanner": {
+        "archive_member": "cisco-ai-skill-scanner/native-complete-scan-comparison.json",
+        "bytes": 2863,
+        "sha256": "e44e6db9580d7e0bd2ba8e3ec624b46e72672e359b2a45320fcab2572609a9ba",
+        "complete_original_candidate_live_non_timing_results_equal": true,
+        "excluded_timing_fields": [
+          "scan_duration_seconds",
+          "duration_ms",
+          "timestamp",
+          "scan_metadata/cel/elapsed_ms",
+          "scan_metadata/cel/evaluation_ms",
+          "scan_metadata/cel/projection_ms"
+        ],
+        "all_policy_findings_analyzers_and_remaining_metadata_preserved": true,
+        "actual_selected_skill": "market-data-contract-test",
+        "remaining": "One original INFO MANIFEST_MISSING_LICENSE finding: manifest lacks license frontmatter; physical LICENSE is present. No source change or suppression.",
+        "live_body_sha256": "1eca56b029b87b9f506259058546a22ffa398d868586089f7e92de2ca665a718"
+      },
+      "native_offline_rollback": "Complete archived rollback graphs exactly equal the original76/100-distribution inputs; both original native pip checks succeeded. Candidate offline replay and native live cutover are original execution evidence, not Root replay."
+    },
+    "current_original_input_preservation": {
+      "archive_member": "selected-complete-consumer-inputs.json",
+      "sha256": "24178b3da7d6dbccf64abee579f1680951330e60fc95c491fb3ed2dc6b27d2b5",
+      "complete_project_inventory_entries": 17,
+      "complete_skill_inventory_entries": 5,
+      "all_paths_bytes_hashes_types_modes_uid_gid_literal_links_equal": true,
+      "CSV_bytes": 6051,
+      "CSV_sha256": "494c300ec3cab497a7f7db0ce48a883cd441bf48762b7ac595f8e263075f890d",
+      "CSV_mode": "0644",
+      "CSV_uid": 501,
+      "CSV_gid": 20
+    },
+    "custody": {
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-selected-full-graphs-native-20261103-originals.tar.gz",
+      "archive_bytes": 511010672,
+      "archive_sha256": "7e7ecb89653370ca19192bdd4e25e47ef52d289346f3eebc3df6246ead40e2cb",
+      "archive_mode": "0600",
+      "uid": 501,
+      "gid": 20,
+      "complete_members": 45903,
+      "files": 38459,
+      "directories": 7223,
+      "links": 221,
+      "every_member_bytes_types_modes_uid_gid_and_literal_links_independently_verified_before_resumption": true,
+      "preservation_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-selected-full-graphs-native-20261103-preservation.json",
+      "preservation_receipt_sha256": "9ae9fc21e91affc415747f14393aae960e0f27738aaa3f9ffc12c0ebb493fca0",
+      "sole_progress_preimages": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-selected-full-graphs-native-20261103-sole-progress-preimages.tar.gz",
+      "sole_progress_preimages_sha256": "bcfff65a377d0ab5c5d53a81f828f8fee71405526f52f3d936bd164d029216df",
+      "native_registration": "Existing manifest.json operation UV-selected-full-graphs-native-20261103; no archive copied into Git or uploaded.",
+      "consumer": "Existing whole-workstation supply contract native graph rollback/offline replay and selected source/state recovery; failed inputs retain diagnosis provenance.",
+      "retention_exit": "Accepted superseding native graph/recovery plus consuming reviewer release, not elapsed time."
+    },
+    "caller_diagnostics": {
+      "archive_comparison": "Full member comparison succeeded before a subsequent optional metadata display assumed list/object shape and failed; no overall-success exit is invented. Subsequent graph/RECORD validation succeeded.",
+      "consumer_comparison": "Initial Root derivations missed three nested CEL timing fields and compared SQL timestamp spelling literally. Exact native shapes were inspected; only six explicit timing fields and timezone-aware instant parsing were used. The original/candidate SQL records themselves are fully equal. Failed tool outputs remain in this conversation, not product defects or approvals.",
+      "large_input": "An unnecessary raw-log display was truncated; the final source-bound derivation read all complete saved logs and returned only execution counts/digests. No test was replayed."
+    },
+    "housekeeping": {
+      "exact_released_stage": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/UV-managed-full-graph-native-20261103T0123Z",
+      "lstat_absent": true,
+      "Root_new_stage_archive_session_service_or_probe": false,
+      "Root_package_Skill_library_selection_vendor_model_credential_protected_session_or_foreground_change": false
+    },
+    "limits": [
+      "Selected public ECB reference workload only; not DuckDB2, enterprise IAM, market/PIT or all SQLMesh features.",
+      "One selected complete Skill only; not whole-library security, LLM/API/analyzer-account testing or universal safety.",
+      "Native-compatible stable selection is not an assertion that every dependency is globally highest.",
+      "Prior MarkItDown future-offline-media limit and all original warm-client recovery/vendor-exception duties remain open."
+    ],
+    "progress_preservation": {
+      "predecessor_commit": "941f48934840ed50f8ebfcbd9ef0b871cf7ff309",
+      "inventory_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "/next_actions/6",
+      "action_raw_utf8_sha256": "81af26fdc54732c36f2704554bd3ae40fcfd879ed9f970e93cc700538ca8d4a9",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_heading": "current-checkpoint",
+      "checkpoint_raw_utf8_sha256": "6edabbd7221140d444b4897df161e98bc73170f1684147347cbf4595e9ef677c",
+      "effect": "Only action6/current checkpoint changed; seven other action bodies and every inherited outcome preserved."
+    },
+    "review_date": "2026-11-04",
+    "whole_goal_complete": false
   }
 }

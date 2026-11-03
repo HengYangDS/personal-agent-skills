@@ -8,48 +8,51 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`next_actions/0` through `next_actions/7` owns the current executable boundaries.
+`next_actions/0` through `next_actions/7` owns the executable boundaries.
 
 ### Facts and evidence
 
-[Independent MarkItDown acceptance](native-stable-supply-20261006.json#native_20261103_Root_MarkItDown_complete_native_graph_and_preserved_task_independent_acceptance)
-qualifies the original UV owner's changed 38-package graph: eight dependencies upgraded,
-one added and one removed. The current graph, constraints, native options and 5,132 hashed
-RECORD entries agree. All 251 preserved archive members match complete bytes, types, modes
-and ownership; the original released stage is absent.
+[Independent SQLMesh/Skill Scanner acceptance](native-stable-supply-20261006.json#native_20261103_Root_SQLMesh_SkillScanner_complete_native_graph_consumers_recovery_independent_acceptance)
+qualifies the original UV owner's two complete compatible graphs: SQLMesh 0.236.4 has
+75 distributions, with 14 dependencies upgraded; Skill Scanner 2.3.2 has 103, with
+28 upgraded and three added. Python compatibility, extras and publisher constraints remain.
 
-The four complete original/candidate/rollback/live conversion bodies are byte-identical,
-and both retained recovery graphs match their exact inputs. The current workbook is
-unchanged. This is preserved behavior and original execution evidence, not another task
-or recovery replay. The prior Root Hindsight entry read, Manager detail/view acceptance
-and other verified results remain at the complete predecessor below.
+The complete original/candidate SQL results agree: three models, 87 rows and nine passed
+audits. The original/candidate/live Scanner results agree outside six explicit timing
+fields. One original INFO finding remains; the selected package's physical LICENSE exists.
+The exact project, Skill and CSV paths, complete bytes, modes and ownership are preserved.
+Both complete old dependency graphs and successful native offline rollback checks agree.
+These are saved actual consumer/recovery results, not replayed tests.
+
+The prior independent 26,732 installed RECORD checks and 45,903-member complete archive
+comparison remain qualified. Current custody metadata and exact stage absence are verified.
+Full caches, pins, source/state preimages and failures stay in their existing restrictive
+archive, with the original named consumer and release condition; they are not copied to Git.
 
 ### Unproved scope and next actions
 
 - **Action 6; original supply and consumer owners:** finish remaining warm-client refresh,
-  historical recovery and official vendor-exception replacement. Future offline installation
-  media was not retained for MarkItDown; exact requirements, official wheel references and
-  successful original recovery evidence remain, but publisher availability is not guaranteed.
-- **Actions 0–7; original owners:** preserve all consumer source/read/task/trigger/withdrawal,
+  historical recovery and official vendor-exception replacement. Keep patched filelock 4.2.7
+  and native-compatible LiteLLM 1.103.10; overriding official constraints is not an upgrade.
+  MarkItDown's prior future-offline-media limitation remains open.
+- **Actions 0–7; original owners:** retain all five-consumer source/read/task/trigger/withdrawal,
   MCP/85-Page/CJK/history/graph/vector, ETHOS/OpenSpec/adopter, six MEMORY Repair 2.x,
-  stable supply and exact local/remote closeout commitments. No whole outcome is closed.
-  Original Multica stop intent and supported warm-client routes remain unresolved;
-  no closed batch, rejected GUI route, retired probe or unchanged passed task is reopened.
+  stable supply and exact local/remote closeout duties. Selected workload parity is not
+  whole-library safety, DuckDB 2/PIT acceptance or whole-fleet currency. No outcome closes.
 
 ### Complete predecessor and retrospective
 
-The complete preceding checkpoint remains at signed 4e93cfbff127c7fb0e971e45da84f7c6dd1fac0b,
+The complete previous checkpoint remains at signed 941f48934840ed50f8ebfcbd9ef0b871cf7ff309,
 `provenance/agents-installed-2026-09-30.md#current-checkpoint`, raw UTF-8 SHA-256
-`5d12b1e7842d3d204a2e32e6bce59a0ee0693ef282350c4f67461ffe0734d8e9`.
-At that commit, the complete inventory `/next_actions/6` has raw UTF-8 SHA-256
-`6754043ce68045d65ee5eef98df310a01a8ef14091e7d4f8a1c6fc2e9a5d1028`.
-Only action 6 changes; the seven other actions and all eight outcome commitments remain.
+`6edabbd7221140d444b4897df161e98bc73170f1684147347cbf4595e9ef677c`. Its complete inventory `/next_actions/6` has raw UTF-8 SHA-256
+`81af26fdc54732c36f2704554bd3ae40fcfd879ed9f970e93cc700538ca8d4a9`. Only action 6 changes; the other seven bodies and all commitments remain.
 
-This batch independently qualifies changed original-owner delivery instead of repeating
-unchanged inventories. Four malformed digest labels in the old operational checkpoint
-are corrected without changing their immutable originals. No package, Skill, vendor,
-consumer selection, credential, model, protected session or foreground operation changes.
-Publish the compact source update, verify complete remote bytes/modes and clean closeout.
+Initial derivations missed nested timing fields and confused SQL timestamp presentation
+with an aware instant; exact native shapes resolved those caller errors without changing
+policy, sources or consumers. A raw-log display was needlessly truncated; the final
+source-bound derivation returned only counts and digests from complete originals.
+No accepted workload, scan, upgrade, recovery or refused GUI path is replayed. Publish this
+compact qualification, read back full remote bytes/modes and finish exact batch closeout.
 
 ## Facts
 
