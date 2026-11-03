@@ -1,4 +1,116 @@
 {
+  "native_20261103_Root_Hermes0226_original_App_ready_and_actual_Gateway_connection_acceptance": {
+    "recorded_at_utc": "2026-11-03T09:34:42.390462+00:00",
+    "observed_interval_utc": [
+      "2026-11-03T09:28:02Z",
+      "2026-11-03T09:32:39Z"
+    ],
+    "scope": "Read-only original production Hermes App readiness and actual App-helper/Gateway socket pairing. No new provider inference, Skill use/withdrawal/refusal/restoration, full GUI or recovery acceptance.",
+    "original_runtime_writer": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "original_consumer": {
+      "root_thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "application": "/Applications/Hermes.app",
+      "bundle_id": "com.nousresearch.hermes",
+      "pid": 46362,
+      "ppid": 1,
+      "started_at_local": "2026-11-03 16:53:06 Asia/Shanghai",
+      "loaded_renderer": "file:///Applications/Hermes.app/Contents/Resources/app.asar.unpacked/dist/index.html"
+    },
+    "native_GUI_observation": {
+      "tool": "mcp__cua_repl.js / cua.getState then exact cua.getApp path",
+      "exact_selected_rows": [
+        "334 弹出式按钮 后端 就绪",
+        "337 文本 就绪",
+        "344 按钮 ⚚ ready",
+        "346 文本 ready",
+        "357 按钮 v0.22.6+1 (更新)",
+        "359 文本 v0.22.6+1 (更新)"
+      ],
+      "interpretation": "The original displayed backend is ready, superseding the earlier connecting observation. Retained rendered history is not a new current-provider call. The visible current draft was left untouched and is not copied into this public receipt.",
+      "CFBundleShortVersionString": "0.0.0",
+      "CFBundleVersion": "0.0.0",
+      "version_boundary": "v0.22.6+1 is the displayed backend version, not the App bundle version or a qualified official binary release.",
+      "original_complete_UI_result_custody": "Existing Root conversation native tool result titled 只读现有生产 Hermes 窗口，排除同名回退副本; private draft/history bodies are not republished."
+    },
+    "actual_socket_pairing": {
+      "native_command": [
+        "lsof",
+        "-nP",
+        "-a",
+        "-p",
+        "46362,46518,46519,46534,43995",
+        "-iTCP"
+      ],
+      "App_network_helper": {
+        "pid": 46519,
+        "ppid": 46362,
+        "executable": "/Applications/Hermes.app/Contents/Frameworks/Hermes Helper.app/Contents/MacOS/Hermes Helper",
+        "started_at_local": "2026-11-03 16:53:10 Asia/Shanghai"
+      },
+      "Gateway_pid": 43995,
+      "Gateway_listener": "127.0.0.1:50767",
+      "two_bidirectional_established_pairs": [
+        [
+          "App helper46519 127.0.0.1:51024 -> Gateway43995 127.0.0.1:50767",
+          "Gateway43995 127.0.0.1:50767 -> App helper46519 127.0.0.1:51024"
+        ],
+        [
+          "App helper46519 127.0.0.1:51087 -> Gateway43995 127.0.0.1:50767",
+          "Gateway43995 127.0.0.1:50767 -> App helper46519 127.0.0.1:51087"
+        ]
+      ],
+      "other_observed_socket": "Gateway43995 127.0.0.1:61215 -> 127.0.0.1:8878 CLOSE_WAIT; cause/service health is unqualified, with no lifecycle action."
+    },
+    "native_source_now": {
+      "root": "/Users/yheng/.hermes/hermes-agent",
+      "HEAD": "913589be2916d1d2b5a2c87900a1dedf38828d37",
+      "worktree_index_clean": true,
+      "source_commit_signed": false,
+      "unchanged_complete_source_environment_acceptance": "provenance/capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_installed_source_loaded_generation_and_complete_RECORD_acceptance",
+      "no_source_or_7736_RECORD_replay": true
+    },
+    "caller_corrections": [
+      "Initial bundle-ID selection was refused as ambiguous between production /Applications/Hermes.app and an existing retained predecessor recovery App. No App launched on that refusal. Native ps proved the active production executable before exact-path selection; the consumed recovery App was not changed.",
+      "The first checkpoint dry-run used a substring that matched ### Facts and selected192 bytes; exact document-level newline-delimited ## Facts yields the complete19176-byte checkpoint before any file write. The failed preview remains in the original Root tool journal."
+    ],
+    "predecessor": {
+      "signed_commit": "9c74d9fc4e985282bca5d43a94db8bbb41539445",
+      "actions": {
+        "0": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/0",
+          "raw_utf8_sha256": "8cc7d148721d952fc6cd968d8da3c2599aa78c87a8e24b1f7369f1c2e75dd8ef"
+        },
+        "6": {
+          "path": "provenance/agents-installed-2026-09-30.json",
+          "pointer": "/next_actions/6",
+          "raw_utf8_sha256": "1af0f4f3b5bb30dd9466f027071d6c2570b72b57078147e75300f2e37c7da245"
+        }
+      },
+      "checkpoint": {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "selector": "## Current checkpoint through immediately before document-level ## Facts",
+        "bytes": 19176,
+        "sha256": "637385b60dec7797358e83fcdbace746db691a3c944944b9783f68398debb0f2"
+      }
+    },
+    "preserved": "No UI input, click, foreground activation, new conversation, model call, service/daemon restart, Skill/ID/choice, package/source, permission, private store, credential or session mutation. Existing draft, user windows, native extras and consumed predecessor recovery remain untouched. No new scratch or controller was created.",
+    "remaining": [
+      "Original current provider and selected PDF/plan task; full selected sources and permitted natural triggering.",
+      "Original consumer Skill withdrawal/refusal/restoration and predecessor/private-state/crash recovery.",
+      "Retained OCR/editing/petdex/session-librarian and all other five-consumer/source obligations.",
+      "Original Root RepoWise definition refresh/current0.60.1, exact85/current source/prose/CJK/history/vector and recovery; App readiness does not refresh another consumer.",
+      "All six MEMORY Repair2 and remaining adopter/supply/local-remote closeout obligations."
+    ],
+    "next_action": "Reuse this accepted original App connection and unchanged source/environment gates. The sole Hermes writer completes current-provider/selected-Skill/transaction/recovery after its presently active agent-desktop task; do not infer execution from that unrelated active task or repair a connection now observed ready.",
+    "housekeeping": {
+      "new_scratch": false,
+      "exact_disposable_targets": [],
+      "release_boundary": "Existing recovery evidence and generations remain consumed by unqualified predecessor/Skill/private-state/crash recovery; readiness does not release them.",
+      "review_date": "2026-11-04 or changed exact original consumer evidence"
+    },
+    "whole_eight_outcome_goal_complete": false
+  },
   "native_20261103_Root_Hermes0226_installed_source_loaded_generation_and_complete_RECORD_acceptance": {
     "observed_at_utc": "2026-11-03T09:12:01.819652+00:00",
     "scope": "Original stable source/update log and actual loaded Gateway generation, native PM selection, complete distribution vector and nonempty RECORD hash/size readback. App/provider/Skill-use, private-state, crash recovery and whole-goal acceptance remain open.",

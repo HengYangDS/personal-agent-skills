@@ -112,8 +112,13 @@ and sizes (250,290,356 bytes) pass, with 106 unhashed records and no outside-env
 The selected native workspace lock, not the checkout root lock, owns this environment. The
 initial psutil Git-pin comparison used the wrong baseline; the actual resolved registry 7.2.2
 matches the installation. No lock, reader policy or vendor source was changed to conceal it.
-The original App connection remains unaccepted; source, selection and file integrity do not
-prove provider/Skill use, current security, private-state or crash recovery. The existing upstream
+[Original App readiness and actual Gateway connection](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261103_Root_Hermes0226_original_App_ready_and_actual_Gateway_connection_acceptance)
+now accepts the production window's `后端 就绪`, `⚚ ready` and backend `v0.22.6+1` label.
+Native ps/lsof pairs App PID 46362 / helper 46519 with Gateway 43995 through two established
+localhost connections. App bundle metadata remains `0.0.0`; the UI label is not its binary version.
+Root sent no UI input or foreground-activation request and did not edit the visible existing draft.
+This closes the original connection boundary, not new provider/Skill use, full GUI, security or
+recovery. The existing upstream
 PR 145459 is open, not draft, with mergeability currently unknown. Root ran no install, restart,
 model call or private-store mutation. Complete earlier saved-source/advisory/failure commitments
 remain in the linked predecessor receipt and immutable checkpoint.
