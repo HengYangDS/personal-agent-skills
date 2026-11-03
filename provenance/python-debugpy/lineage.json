@@ -110,5 +110,31 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_relocated_notice_route_20261103": {
+    "status": "Complete stable relocated source and existing notices qualified; native binding pending",
+    "native_manager_id": "c63cab5a-f7ed-4d67-8f13-0debad48e524",
+    "primary_publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.22.6",
+      "fixed_source": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "subpath": "optional-skills/software-development/python-debugpy"
+    },
+    "complete_package_files": 2,
+    "publisher_body_or_mode_edits": false,
+    "existing_notice_names": [
+      "LICENSE.Hermes"
+    ],
+    "source_path": "skills/python-debugpy",
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "predecessor": {
+      "commit": "a98049120fa7c93ecc3b935179f232db65f7b44b",
+      "path": "provenance/python-debugpy/lineage.json",
+      "file_sha256": "881393c698c214641f1417a3f84cf24812edb174add2f1fc0a5c867f65dbe319"
+    },
+    "shared_original_recovery_and_distribution_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
+    "review_date": "2026-11-04",
+    "runtime_use_or_whole_goal_acceptance": false
   }
 }
