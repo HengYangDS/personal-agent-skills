@@ -1,7 +1,7 @@
 {
   "observed_at_utc": "2026-11-04T00:01:00.884022+00:00",
   "owner": "Root original Homebrew maintenance; native consumer/config/service owners preserved",
-  "scope": "Official Mise2026.11.0 native host installation, complete predecessor code and isolated public Python3.12 task; not live private-config recovery, all projects or eight-outcome completion",
+  "scope": "Historical 2026-11-04 00:01 UTC Mise2026.11.0 promotion and scoped Python3.12 code task; current selected native installation is independently observed as pinned2026.10.25. Not compliant pre-cutover qualification, live private-config recovery, all-project or eight-outcome completion.",
   "predecessor": {
     "signed_commit": "5e2e0233a0e9e7cd844e198c2aba299d1bc3ef3e",
     "inventory_path": "provenance/agents-installed-2026-09-30.json",
@@ -88,9 +88,9 @@
     "sha256": "1ba77392740437452f8295b1b6229de914537d60bdefae464608c67648979e12",
     "mode": "0600",
     "original_live_old_keg_retained": "/opt/homebrew/Cellar/mise/2026.10.25",
-    "consumer": "Root and original installation owner; native code predecessor restoration and future supplier upgrade recovery",
-    "exit_condition": "Release only after the next qualified supplier transition accepts its complete replacement recovery and explicitly releases this predecessor; no automatic cleanup",
-    "review_date": "2026-11-05",
+    "consumer": "Root and existing native Mise pin owner; exact predecessor code recovery for the unfinished safe+locked supplier transition, not a generic indefinite backup",
+    "exit_condition": "Keep while the actual pinned2026.10.25 supplier transition is unfinished; release only when its existing owner qualifies safe+locked consumers, accepts replacement recovery and explicitly releases this predecessor.",
+    "review_date": "2026-11-06",
     "unproved": "Exact live Homebrew link/config/private-state rollback; isolated complete code/exec restoration only"
   },
   "housekeeping": {
@@ -110,7 +110,65 @@
     "verified_at_utc": "2026-11-04T00:05:28.582170+00:00",
     "lstat_absent": true,
     "all_owned_native_tasks_terminal": true,
-    "native_generated_state_removed_metadata_only": true
+    "native_generated_state_removed_metadata_only": true,
+    "bounded_closeout_20261104": {
+      "observed_at_utc": "2026-11-04T02:50:37.559356+00:00",
+      "released_mise_stage_absent": true,
+      "superseded_20261102_catalog_output_absent": true,
+      "current_catalog_retained": [
+        "build/artifacts/skills-usage-reference-20261104/skills-reference.html",
+        "build/artifacts/skills-usage-reference-20261104/skills-reference.pdf"
+      ],
+      "current_catalog_evidence_retained": [
+        "build/evidence/skills-reference-20261104/originals.zip",
+        "build/evidence/skills-reference-20261104/custody.json",
+        "build/evidence/skills-reference-20261104/archive-download-acceptance.json",
+        "build/evidence/skills-reference-20261104/publication-readback.json",
+        "build/evidence/skills-reference-20261104/native-operational-checks.json"
+      ],
+      "disposable_loose_catalog_members_present": false,
+      "no_repeated_stage_removal_or_foreign_cleanup": true,
+      "complete_code_recovery_bytes": 78614160,
+      "complete_code_recovery_sha256_verified": true,
+      "complete_code_recovery_mode": "0600",
+      "preservation_baseline": {
+        "observed_at_utc": "2026-11-04T02:47:26.337980+00:00",
+        "source_head": "d849c2ec6116ef65256736ec0ab0330e13a783c8",
+        "library_head": "593591b73882e267c678dfe9f69af894a67b268d",
+        "packages": 270,
+        "pairs": 591,
+        "native_rows_sha256": "d83a442b0246adab8821d2ce304c5b044a4d72d96045cb7b01382a7887406d74",
+        "public_package_objects": 3476,
+        "public_regular_files": 2942,
+        "public_regular_bytes": 82388453,
+        "public_package_vector_sha256": "194a24cdf0ad4981e0aa2927ae429ec0049378c385d3b7a080da63b4f53571f8",
+        "consumer_symlinks": 592,
+        "consumer_link_vector_sha256": "d7117cece33baf8539ee70f67f26b44670001ecc8f2c5bb528f5849f6f1653ef",
+        "deployment_map_sha256": "d562d271a2ff2f4dcb9c04b9dd3ed48f296917ff28d004078c907ac33475f04a"
+      },
+      "preservation_after": {
+        "observed_at_utc": "2026-11-04T02:55:37.549486+00:00",
+        "baseline_equal": true,
+        "compared_fields": [
+          "library_head",
+          "packages",
+          "pairs",
+          "native_rows_sha256",
+          "public_package_objects",
+          "public_regular_files",
+          "public_regular_bytes",
+          "public_package_vector_sha256",
+          "consumer_symlinks",
+          "consumer_link_vector_sha256",
+          "deployment_map_sha256"
+        ],
+        "library_clean": true,
+        "native_mise_pin_and_version_preserved": true,
+        "exact_released_targets_and_native_test_residue_absent": true,
+        "named_catalog_and_recovery_retained": true,
+        "qualification": "Original native Manager rows, complete public package object bytes/modes/owners/inodes and literal consumer links equal the recorded baseline. This is preservation and exact residue acceptance, not new consumer-use or all-eight-outcome acceptance."
+      }
+    }
   },
   "unproved": [
     "Live private configuration/selection-state rollback and all-project compatibility",
@@ -158,5 +216,67 @@
         "complete_readback_equal": true
       }
     ]
+  },
+  "current_native_installation_20261104": {
+    "observed_at_utc": "2026-11-04T02:50:37.559356+00:00",
+    "native_command": [
+      "/opt/homebrew/bin/mise",
+      "--version"
+    ],
+    "exit_code": 0,
+    "complete_stdout": "2026.10.25 macos-arm64 (2026-10-31)\n",
+    "Homebrew_command": [
+      "/opt/homebrew/bin/brew",
+      "info",
+      "--json=v2",
+      "mise"
+    ],
+    "Homebrew_exit_code": 0,
+    "selected_native_fields": {
+      "full_name": "mise",
+      "versions": {
+        "stable": "2026.11.0",
+        "head": "HEAD",
+        "bottle": true
+      },
+      "linked_keg": "2026.10.25",
+      "installed": [
+        {
+          "sbom": "/opt/homebrew/Cellar/mise/2026.10.25/sbom.spdx.json",
+          "version": "2026.10.25",
+          "used_options": [],
+          "built_as_bottle": true,
+          "poured_from_bottle": true,
+          "time": 1793515023,
+          "runtime_dependencies": [],
+          "installed_on_request": true
+        }
+      ],
+      "pinned": true,
+      "outdated": true
+    },
+    "literal_command_link": "../Cellar/mise/2026.10.25/bin/mise",
+    "canonical_command": "/opt/homebrew/Cellar/mise/2026.10.25/bin/mise",
+    "newer_keg_present": false,
+    "pin_and_installation_not_changed": true,
+    "qualification": "Current original installation metadata, not a replay of the historical task or current all-project acceptance",
+    "peer_report": {
+      "source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Mise-native-owner-freeze-notice-20261104/native-owner-pin-preservation-acceptance.json",
+      "sha256": "d1e9e895a83d26ab880877c86bd7feecd6e41ef135b96e6c64c71452dc1428cc",
+      "owner": "Claude fbee0c",
+      "reported_gap": "mise#15235 safe+locked npm sidecar resolution regression; not reproduced by this batch",
+      "reported_release_condition": "ETHOS alpha.30 owner a225 or upstream repair proves safe+locked resolution on web-ingestion-benchmark, aigw-cli and architecture-publisher under mise>=2026.11.0; original pin owner releases",
+      "review_date": "2026-11-06",
+      "not_independently_reproduced_or_accepted": true
+    },
+    "next_action": "Existing pin owner qualifies the reported safe+locked resolution boundary and releases its native pin; this closeout batch does not unpin, upgrade or reproduce foreign project proof."
+  },
+  "historical_predecessor_custody": {
+    "signed_commit": "d849c2ec6116ef65256736ec0ab0330e13a783c8",
+    "path": "provenance/capability-admission/mise2026110-native-20261104-closeout.json",
+    "sha256": "f7d4eb1d5d3fee4e8bcba5c1e9465521d0390cce22a657e4f9e82720a615aab8",
+    "complete29_public_originals_path": "provenance/capability-admission/mise2026110-native-20261104-public.json.gz",
+    "complete29_public_originals_sha256": "ba67b9951e89c3e94d1ee49fa5cb20fb872495f6177a2d51d5b0aa836ed0d961",
+    "qualification": "Complete pending original evidence and previous cleanup record sealed locally before this forward correction; final remote publication remains a separate acceptance gate."
   }
 }

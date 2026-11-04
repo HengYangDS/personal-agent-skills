@@ -8,45 +8,45 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`next_actions/0` through `next_actions/7` is the sole executable progress owner.
+`next_actions/0` through `next_actions/7` remains the sole executable progress owner.
 
 ### Facts and evidence
 
-[Mise's official native update](capability-admission/mise2026110-native-20261104-closeout.json)
-installs stable 2026.11.0 through Homebrew. The old, candidate, restored predecessor and
-installed original binaries all complete the same offline CSV task through Python 3.12.
-All 29 old code entries, the original Python link and installed runtime-directory metadata
-remain unchanged. Skills automatic synchronization stays disabled; no second Skill owner
-or project configuration is introduced. The same existing gix High advisory remains in both
-original source locks; complete binary applicability is unproved.
+The [current original Mise observation](capability-admission/mise2026110-native-20261104-closeout.json#/current_native_installation_20261104)
+confirms Homebrew and the CLI select **pinned 2026.10.25**, not 2026.11.0. The existing
+pin owner reports a safe+locked resolution regression and owns its three-project
+qualification and release condition. That cause and foreign release proof were not
+reproduced here. Preserve the pin; do not repeat the supplier upgrade.
 
-The prior Office full-name/read/reload, Semantica post-cutover, RepoWise complete annotation
-and Hindsight 0.8.5 results retain their exact acceptance scopes. Office remains library-only
-under its original ID; the authorized PowerPoint/XLSX retirements are not replayed.
+The dated 2026.11.0 promotion and old/candidate/restored/installed Python 3.12 CSV task
+remain historical scoped evidence. They do not qualify current installation, private
+configuration recovery or the reported safe+locked boundary. The same source-lock
+advisory and complete-binary applicability limit remain recorded, not erased.
 
 ### Unproved scope and next actions
 
-Original consumer owners still qualify selected native references, actual use and natural
-triggering, existing-session withdrawal/refusal/restoration and full recovery. Semantica
-source-version/crash recovery, RepoWise generated prose/current index/exact 85 pages,
-adopter delivery and all six MEMORY Repair2 duties remain open. Reuse the complete previous
-checkpoint at signed `5e2e0233a0e9e7cd844e198c2aba299d1bc3ef3e`; its full obligations survive.
-Humanizer upload is deferred: no already authenticated Claude browser workspace was present
-in the one read-only inventory. Do not change workspace, login or take the foreground.
-Notion 7.42.1 still requires supplier qualification; ChatGPT and Claude sessions are preserved.
+Original owners retain all eight source, actual-use, natural-triggering, warm-session,
+withdrawal/refusal/restoration, complete-recovery, MCP, MEMORY and adopter duties.
+The complete preceding checkpoint is preserved at signed `d849c2ec6116ef65256736ec0ab0330e13a783c8`,
+`provenance/agents-installed-2026-09-30.md`, bytes 301:2995,
+SHA-256 `9fb230f7fc0a9e0b8ebaf62f068cf281221a4ea33e496273e3aefd7b06abac8f`.
+Humanizer workspace upload stays deferred; this batch does not change authentication,
+foreground, ChatGPT/Claude sessions, native service versions or another owner's task.
 
 ### Retrospective and custody
 
-The initial recovery extraction changed two restrictive modes and failed before testing.
-Root incorrectly promoted before reviewing a positive prerequisite result. Corrected complete
-code restoration and the actual installed task pass afterward; this is not compliant
-pre-cutover acceptance or a vendor defect. Preserve the failure and review each positive
-terminal prerequisite before the next native promotion.
+The initial extraction changed two restrictive modes and failed before qualification;
+Root promoted prematurely. Post-cutover recovery success is not pre-cutover acceptance.
+Review each terminal positive prerequisite before another native promotion.
 
-Complete public source, scan, task and failure originals are preserved together; the code
-predecessor remains in its exact named recovery archive and original Homebrew keg. Finish
-signed full remote readback, then retire only the released exact test stage after holder checks.
-Other seven actions and every historical JSON value stay unchanged. Review2026-11-05; no scheduler.
+All 29 complete public originals, including both original caller failures, are sealed
+at signed `d849c2ec6116ef65256736ec0ab0330e13a783c8`. The released Mise test stage and superseded 2026-11-02
+catalog output are absent; no repeated deletion is needed. Current HTML/PDF and their
+five evidence records remain, and the complete 0600 code predecessor is retained for
+the actual pinned-supplier transition. Original Manager IDs, complete sources and
+explicit selections are preserved. Signed publication, full changed-blob/mode readback
+and clean Git status remain the bounded batch's separate completion gates.
+Review 2026-11-06 or an original-owner release; no scheduler.
 
 ## Facts
 
