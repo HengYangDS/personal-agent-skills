@@ -12,6 +12,19 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
+The [retained Diagram Design stage closeout](diagram-design/retained-stage-closeout-20261104.json)
+removed exactly **1,356 files and 277 directories / 37,812,781 logical bytes** from
+the obsolete Oct28 source expansion, empty native fixture and its independent
+Manager state namespace. Full original publisher bodies/executable flags, native
+five-commit snapshot history and the complete public source/selection inputs were
+preserved before removal. All current 292 package files/modes, the three literal
+Codex/Claude Code/Hermes links and native source/choices remain equal. Private
+fixture state was classified by metadata only; no secret value or hash was read.
+The retained full originals still have their existing recovery custodian and
+2026-11-06 release review. This is exact housekeeping, not Skill invocation or
+whole-goal completion. The full preceding checkpoint and action7 remain at signed
+`daecadb02185f5f4fd3d773e1f8794793b2a0468`; complete action digest and custody pointers are in the receipt.
+
 The [changed stable-source qualification](skill-stack-doctor/Hermes-stable-noop-20261104.json)
 confirms three complete Hermes-related packages equal official **v0.22.7** at
 `b200f5bc60e31588ba2cb60e288029c4a54ba5fa`: 54 publisher files, Git modes and
