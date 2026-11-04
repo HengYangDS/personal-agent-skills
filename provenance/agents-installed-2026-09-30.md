@@ -61,6 +61,16 @@ archive-rewrite RED remains retained. This is not full quality, 95-percent cover
 or hosted delivery; the original writer owns those remaining gates and exact Vale
 disposition. See the [scoped qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_Prettier_ignore_carrier_source_and_archive_qualification).
 
+The original **skill-stack-doctor** pair also passed native lookup and the existing
+Gateway-hosted Dashboard GET withdrawal/refusal/restoration. Root qualified both
+complete 19,211-byte saved bodies against the current source, all three restored
+links, all 270 IDs and the other 269 unchanged Manager records. The exact private
+candidate is absent; private byte comparisons remain with the original custodian.
+This does not qualify Desktop bound-session catalog/invocation/UI or model use, nor
+withdraw the retained local-mem0-memory native extra. See the [scoped reader qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_Hermes_skill_doctor_lookup_and_Dashboard_reader_lifecycle_qualification).
+The complete preceding checkpoint/actions0,2 remain at signed
+`113bb897f8f0df503bf989466d99dd2da287a42e` and the exact pointers/digests in that record.
+
 ### Unproved scope and next actions
 
 The original Hermes writer completed the current native **configuration byte backup
