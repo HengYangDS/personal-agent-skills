@@ -8,47 +8,49 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes in this batch.
+is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`1ff31cde1e47907ca1a0219cc660220d0db98a2c`, bound by
-`native_20261105_Raycast_XMind_official_source_and_recovery_independent_acceptance/predecessor`.
+`fbe8934c4b8c418c5f7716d397ec7a6e3454978c`, bound by
+`native_20261105_DI_Effect_direct_CI_and_shared_Skill_authority_independent_qualification/predecessor`.
 
 ### Facts and evidence
 
-[Raycast/XMind independent acceptance](agents-installed-2026-09-30.json#native_20261105_Raycast_XMind_official_source_and_recovery_independent_acceptance)
-verifies Raycast **2.11.1.0** and XMind **27.01.05087**, their 5,548 complete
-installed objects and all 5,548 old-code ZIP payload objects. Bytes, object types
-and link targets agree. Raycast modes agree; XMind retains the two native
-0755/publisher 0744 `.editorconfig` differences without vendor edits.
-All seven frozen official-DMG/advisory custody objects and their seven native
-AppleDouble carriers were read; complete public originals remain preserved.
-The original signature/Gatekeeper and isolated recovery reports are retained,
-not replayed. XMind's fourteen known advisory IDs remain; this is not exhaustive
-binary dependency or exploitability assurance.
+[Current DI Effect source qualification](agents-installed-2026-09-30.json#native_20261105_DI_Effect_direct_CI_and_shared_Skill_authority_independent_qualification)
+verifies that full rollout uses the native CI-emulation registry with exactly
+one mode argument. The obsolete helper and its masking mock are gone; the
+focused test compares the complete native argv. The duplicate 197-line Serena
+Skill delta is absent from the worktree, while OpenSpec, ETHOS and domain
+portfolio ownership remains explicit. This is not index or hosted retirement.
 
-[The context-mode caller correction](agents-installed-2026-09-30.json#native_20261105_context_mode_caller_shape_and_bounded_original_answer)
-establishes that the eight actions are strings, not objects. Character-key
-enumeration produced 174,959 bytes, above the native 102,400-byte auto-index
-threshold. Correct selection produced 1,583 bytes. Original `ctx_execute_file`
-returns the complete selected action; the README's guarded recipe succeeds on
-the actual input and refuses an object-valued action. No restart, vendor edit,
-installation, hook or permission change was needed for this caller defect.
+Complete saved original command/results and JUnit parsing establish **112**
+cases with no failures, errors or skips, plus Ruff and formatter checks on
+**28** inputs. Root reads source and original evidence, without replaying gates.
+The original volume result retains **4,451/4,466** paths and now reports
+OpenSpec **+4,608/+4,840**. Earlier +4,910 failure and +4,810 success remain.
+
+The saved native plan and host-Skill subset pass; **full readiness does not**.
+It is `block/gapped`, with 1,161 gap entries, not 1,161 independently diagnosed
+defects. The separate DocOS check reports stale `docs/_meta/fact_ledger.json`.
+Neither a subset pass nor a layout suggestion authorizes source relocation,
+policy weakening or a false completion state.
 
 ### Unproved scope and next action
 
-The original supply writer qualifies actual Raycast/XMind App use. ZIP UID/GID
-restoration, live/warm/private/crash recovery and universal model coverage remain
-unproved. Original context-mode serving/loaded adoption, necessary exception,
-native recovery and official intake/removal remain open; its exact handoff awaits
-authorization and is not dispatched or renewed. Preserve the fourteen-day stable
-waiting policy, Mise pin and all existing models, credentials and sessions.
+The original writer resolves full-readiness and generated DocOS coherence at
+their existing owners, then qualifies locked Python 3.12 all-source and actual
+CI/consumer cutover, signed publication and hosted retirement. Its source,
+index, refs, Lease and complete failed/preimage evidence remain untouched.
 
-Actions **0–5** and **7** retain their complete contracts, including DI Effect
-current-source/CI/retirement, Nous PDF/OCR confirmation, MEMORY and native Stop
-binding recovery. No unchanged failed GUI or accepted supply test is replayed.
-The original supply stage and old cask directories are independently absent;
-Root created no evidence stage or mount. Review **2026-11-06** or changed owner
-evidence.
+MCPorter [PR 484](https://github.com/openclaw/mcporter/pull/484) is still open,
+unmerged. Its current CI and CodeQL runs are `completed/action_required`, not
+passing execution. Official Homebrew 0.16.1 and the shared daemon are unchanged;
+Root runs no daemon lifecycle/help command and installs no patch or shim.
+
+Actions **0–3** and **5–7** retain complete contracts and accepted supply/caller
+results. Manager/PDF-OCR, MEMORY, native Stop binding, warm/private/crash and
+five-consumer recovery remain open. No evidence stage, foreign cleanup or
+protected session/model/credential/foreground operation was created.
+Review **2026-11-06** or materially changed owner evidence.
 
 ## Facts
 
