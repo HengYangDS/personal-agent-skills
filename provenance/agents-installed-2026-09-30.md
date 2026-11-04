@@ -48,9 +48,9 @@ before selected-ID migration; no second PDF or reference-folder install.
 
 Continue all inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
 adopter, rights and recovery duties through original owners. Humanizer remains
-foreground-deferred; Mise **2026.10.25** stays pinned. Cleanup of this isolated
-public fixture stage follows complete signed remote custody, exact metadata and
-holder checks; no catch-all cleanup or disposal of unqualified evidence.
+foreground-deferred; Mise **2026.10.25** stays pinned. The isolated public stage is now absent after complete signed `c81b0a2` remote
+source/result/fixture/message reconstruction and exact metadata/holder checks.
+The addressed original-consumer trial notice remains active; no other cleanup occurred.
 
 The complete previous checkpoint and changed actions **0 / 7** remain at signed
 `14f76a28bbb8100aae10be7fe219f3b691617ed6`, with exact pointers and digests in

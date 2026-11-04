@@ -264,7 +264,80 @@
     ],
     "result_reconstruction": "Serialize native_PoC with two-space indentation and one final newline; exact result.json bytes.",
     "message_reconstruction": "Encode original_consumer_handoff.complete_message as UTF-8; exact consumer-handoff.txt bytes.",
-    "performed": false
+    "performed": true,
+    "verified_at_utc": "2026-11-04T14:17:32.347185+00:00",
+    "exact_regular_files_removed": 7,
+    "exact_descendant_directories_removed": 4,
+    "stage_absent": true,
+    "remote_custody_commit": "c81b0a2c481d928bfc2b7208b7b896aa830eb570",
+    "complete_changed_remote_readback": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "bytes": 3477698,
+        "sha256": "4c96d27eee04a8189c01ea2654c41ecdd8a4e5eee47683dc35c0bedfeea32d09",
+        "remote_git_mode": "100644",
+        "local_mode": "0644",
+        "local_uid": 501,
+        "complete_bytes_equal": true
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "bytes": 306321,
+        "sha256": "0e9be87b70aff529422fb4fef42546c01fe7453e4890aab504b68922009af209",
+        "remote_git_mode": "100644",
+        "local_mode": "0644",
+        "local_uid": 501,
+        "complete_bytes_equal": true
+      },
+      {
+        "path": "provenance/codex-thread-messaging/host-channel-20261104/native-notification-evaluation-20261104.json",
+        "bytes": 17127,
+        "sha256": "9cd6e283d104d9f162add7137a87db44d8d00980824228f873a602c3fe2cfd5c",
+        "remote_git_mode": "100644",
+        "local_mode": "0644",
+        "local_uid": 501,
+        "complete_bytes_equal": true
+      },
+      {
+        "path": "provenance/codex-thread-messaging/host-channel-20261104/original-claude-inbox-notify.zsh",
+        "bytes": 1495,
+        "sha256": "8f2ffcf57e4b7ecae477335f680a8b6b0b52cf1328e14b760c22985ef7fa59cb",
+        "remote_git_mode": "100644",
+        "local_mode": "0644",
+        "local_uid": 501,
+        "complete_bytes_equal": true
+      },
+      {
+        "path": "provenance/codex-thread-messaging/host-channel-20261104/original-claude-inbox-seed.zsh",
+        "bytes": 550,
+        "sha256": "3dcadb7b848ad86702fa642ee14a267d5b027b3cac90a5f5a7aea43ae0d5ca91",
+        "remote_git_mode": "100644",
+        "local_mode": "0644",
+        "local_uid": 501,
+        "complete_bytes_equal": true
+      },
+      {
+        "path": "provenance/codex-thread-messaging/host-channel-20261104/qualification.json",
+        "bytes": 35298,
+        "sha256": "6c0e6eb018544ce0a59262044c8b3cfb54d2ab07c4e0ddc531839c6c8274d1f2",
+        "remote_git_mode": "100644",
+        "local_mode": "0644",
+        "local_uid": 501,
+        "complete_bytes_equal": true
+      }
+    ],
+    "source_signature": "G",
+    "lsof_exit": 1,
+    "lsof_stdout_stderr_empty": true,
+    "current_owned_fswatch_match_count": 0,
+    "first_attempt_failure": "Complete remote blob and fixture readbacks finished, but text-mode ps capture raised UnicodeDecodeError before any deletion. The changed retry compares exact ASCII owner/argv tokens in native bytes, never decodes or records unrelated process arguments.",
+    "protected_scope": "Only recorded public Root stage removed. Live notify/seed/hook/sender, shared inbox and addressed handoff, donor originals, Trash copy and other build state preserved.",
+    "complete_action7_predecessor": {
+      "commit": "c81b0a2c481d928bfc2b7208b7b896aa830eb570",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/7",
+      "raw_UTF8_sha256": "e223bdccce72fbfd7e82df8c41173b36cd7144c3283c7737fbed22ba4c2973ae"
+    }
   },
   "native_binding_boundary": {
     "original_report_marker": "root-channel-binding-closeout-20261104T1340",
