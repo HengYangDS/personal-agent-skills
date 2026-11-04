@@ -172,7 +172,18 @@
       "3e060a2f5205dbb529d820d73231e3d8643a663c8611df8ea4e4c860f65ddfa8": "native inspect: no such object"
     },
     "complete_native_ps_all_matching_RepoWise_names_or_images": 0,
-    "interpretation": "Earlier container records are historical, not live runtime authority. Successful actual native MCP reading does not identify its present launcher or adopted image. No service failure or restoration need inferred.",
+    "exact_current_accepted_image_filter": {
+      "observed_at_utc": "2026-11-04T12:15:07+00:00",
+      "native_argument": "docker ps --all --no-trunc --filter ancestor=sha256:da2b0771fc02a3ba813ce8ea49eb0bdd4912febbde27ddb56f820a93e94bfac6",
+      "image": "sha256:da2b0771fc02a3ba813ce8ea49eb0bdd4912febbde27ddb56f820a93e94bfac6",
+      "running_container_IDs": [
+        "cfc6820c6ce5316c2409d013f8b1278253460f5d6efebf2e45b26700f9759983",
+        "2d31b36f2ae2dfe691f7221cafdccc068a48b1d953dea9e4dc5e779f690563ce"
+      ],
+      "native_image_column_equals_accepted_image": true,
+      "scope": "Current immutable-image presence with successor container IDs. Random native names and digest-only image columns explain the earlier zero name matches. Exact Root connection-to-container mapping remains unproved."
+    },
+    "interpretation": "Earlier container IDs are historical, not live runtime authority. The accepted image has two running successor containers; zero name matches did not mean zero RepoWise runtimes. Successful actual native MCP reading does not alone identify its adopted image. No service failure or restoration need inferred.",
     "source_owner": "Existing Hermes/RepoWise runtime writer019f73f9; Root does not restore or replace an installation from these obsolete IDs."
   },
   "public_original_custody": {
