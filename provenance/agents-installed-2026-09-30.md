@@ -31,8 +31,8 @@ The actual Claude-only package, source binding, selection and two live files
 remain unchanged. Its pending candidate does not update the live lineage manifest
 or deployment map. New bulk evidence stays in the existing ignored `build`
 custody with an exact consumer, release condition and review date; no ignore
-rule is bypassed. The temporary native stage still requires exact release after
-signed source custody.
+rule is bypassed. The exact native stage and its isolated Manager state are now absent after
+signed source custody and complete Git-blob reconstruction.
 
 Prior accepted scopes retain their original receipts: [source/supply](capability-admission/frozen-source-supply-20261104.json),
 [Hermes catalog](skill-stack-doctor/Hermes-original-session-catalog-20261104.json),
