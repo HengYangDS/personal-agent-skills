@@ -8,47 +8,48 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-remains the sole executable progress owner. Only actions **0** and **5** change.
-Their complete predecessor and checkpoint remain at signed `0247b920`, bound by
-`native_20261105_Manager_fixture_terminal_and_MEMORY_source_review/predecessor`.
+remains the sole executable progress owner. Only action **0** changes. Its complete
+predecessor and checkpoint remain at signed `8d780371`, bound by
+`native_20261105_original_GUI_single_update_and_optional_API_boundary/predecessor`.
 
 ### Facts and evidence
 
-The [original Manager fixture receipt](ocr-and-documents/Manager1433-app-visible-guard-20261105.json)
-qualifies exact cleanup, not an upgrade. Both library-only fixtures were removed
-natively; all **270** identity/source/preset/selection rows, five production OCR
-files/modes and three protected literal links remain equal. The current GUI
-shows **270**, with search/filter restored and detail closed. The authorized
-pixel action returned `noWindowsAvailable` before confirmation. `Raise` returning
-is not proof of App activation; exact foreground duration and original foreground
-restoration remain unverified. No candidate upgrade, same-ID rollback or
-production migration occurred. Full failed controls and recovery remain retained.
+The [original Manager route and exact cleanup receipt](ocr-and-documents/Manager1433-app-visible-guard-20261105.json#native_optional_activation_boundary)
+distinguishes three original-source routes: single-card updates lead to deletion
+confirmation;
+bulk update only withholds removals; the detail component has no update callback.
+The unique unexposed fixture's update pill was visible. The next call failed before
+execution because the documented optional `cua.computer.launch_app` is absent in
+this runtime. Calling an unprovided optional method was a caller routing error,
+not a Manager defect. No foreground takeover or candidate upgrade occurred.
 
-The [MEMORY signed-source review](skill-stack-doctor/Memory-native-candidates-source-review-20261105.json)
-verifies both complete patch bytes against signed **f9b1a257** and the current
-original plan's **54** checkboxes and **six** unchecked Repair2 composites.
-Its Hindsight **17** and Semantica **43/11** test results remain original-owner
-reports, not Root-replayed tests or production acceptance. The owner repository
-has no configured remote. Its implementation window ended at **18:00 UTC** on
-November 4; this review does not renew it or admit a runtime cutover.
+The fixture was removed natively. GUI and native counts are **270**; all original
+ID/name/source/preset/selection rows, five production OCR files/modes and three
+protected literal links remain equal. Search and navigation were restored in the
+background. Complete required controls and the candidate remain in verified
+**0600** archive custody; the duplicate source stage is absent.
+
+Installed original **Cua Driver 0.38.0** advertises exact-window foreground input
+with prior-app restoration, and exposes the original frontmost identity. Its
+`launch_app` is a background/no-op launch, not activation. These are inspected
+native contracts, not actual GUI delivery, confirmation, rollback or restoration
+acceptance. The human's CLI-method choice is pending; no mode or permission changed.
 
 ### Unproved scope and next action
 
-Resolve the supported original Cua activation/window/input contract before a
-newly admitted bounded confirmation; do not replay the failed click or ask the
-same unchanged approval again. Qualify native same-ID Nous PDF/OCR update and
-rollback, then coordinate the original Hermes reference/full-read/refusal/restore
-transaction. Preserve both central IDs, Claude's OpenAI PDF choice, all other
-selections and complete old-package recovery. Only OpenAI PDF's Hermes projection
-may be withdrawn after acceptance.
+If that method is approved, bind the original window and frontmost identity and
+use the same bounded single-package foreground journey. Qualify complete same-ID
+Nous PDF/OCR update and rollback before the original Hermes production reference,
+full-read, withdrawal/refusal/restoration transaction. Preserve both central IDs,
+Claude's OpenAI PDF choice, all other selections and complete recovery. Do not
+repeat the unavailable REPL method, `Raise`, bulk/detail routes or guessed APIs.
 
-Original MEMORY owners retain source-semantic, frozen-budget, failed-history,
-all-entry/crash and original-consumer obligations. All inherited useful-task,
-MCP, adopter, stable-supply, rights, PR and recovery duties remain open with their
-original owners. Humanizer remains foreground-deferred; Mise **2026.10.25**
-retains its original release gate. Review **2026-11-06** or materially changed
-evidence. No vendor patch, new controller, private-store read, session restart
-or disposal of uniquely consumed recovery; no proof-only follow-up commit.
+The preceding [MEMORY signed-source review](skill-stack-doctor/Memory-native-candidates-source-review-20261105.json)
+remains scoped evidence, not runtime adoption or a renewed owner window. All
+inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and recovery
+duties remain open with their original owners. Review **2026-11-06** or the pending
+method decision. No vendor patch, new controller, private-store read, protected
+session restart or disposal of uniquely consumed recovery.
 
 ## Facts
 
