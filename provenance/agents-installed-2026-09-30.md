@@ -10,8 +10,8 @@ separate acceptance.
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **7** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`d0dad76204377738e97c63a8faec5131ee32d16a`, bound by
-`native_20261105_Codex166_channel_protocol_and_binding_status/predecessor`.
+`323290037aeccc250d9f986f32a22ff52a169e24`, bound by
+`native_20261105_Stop_binding_owner_status/predecessor`.
 
 ### Facts and evidence
 
@@ -30,17 +30,21 @@ close. That is not proof of a leak, a fix or the first group's retirement.
 Complete schemas and failed controls retain verified **0600** archive custody;
 all **477** ordinary files pass byte/mode readback. The owned stage is absent.
 
-One authorized status-only question was published through the canonical outbox
-to existing session **fbee0c**. Its complete **1441** bytes, **0600** mode and exact
-partial absence are verified. Only local publication is proved; delivery,
-recipient liveness and response remain unproved. No waiter or notifier started.
-Package, runtime, bindings, trust, Manager state and protected resources are unchanged.
+The [correlated status reply](codex-thread-messaging/native166-protocol-20261105.json#owner_status_reply)
+arrived through a Root user-delivered message attributed to **fbee0c**. The owner
+reports **not performed** as of **2026-11-05 03:15 CST**: one optional human
+hook-browser decision received no answer; no repeated prompt or hook/config/trust
+change was made. Neither refusal nor restoration was observed. This is an owner
+report, not Root-observed native operation or original outbox transport acceptance.
+The recipient reports its own independently authorized notifier remains running;
+Root neither verified nor operated it. Source, runtime and protected state are unchanged.
 
 ### Unproved scope and next action
 
-Consume only an actually arriving authorized status reply. Native Stop binding
-withdrawal/refusal/restoration and notifier startup/event/lifecycle remain open;
-no resend, repeated prompt, new trial or guessed process cleanup is justified.
+No status wait remains. Native Stop binding withdrawal/refusal/restoration and
+notifier startup/event/lifecycle remain open pending the existing human decision
+and actual evidence. Do not repeat the prompt, resend, operate the hook browser,
+edit binding/trust, touch the recipient notifier or start another trial.
 
 Actions **0–6** retain their existing owner/action contracts. The consumed Manager
 confirmation trial, Nous PDF/OCR migration hold and modified context-mode
