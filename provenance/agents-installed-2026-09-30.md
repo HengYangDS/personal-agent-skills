@@ -10,40 +10,40 @@ separate acceptance.
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`b13b13d87b30059b20f031876c4c9bd25321f22f`, bound by
-`native_20261105_domain_package_independent_qualification/predecessor`.
+`554465d7b15e9a048f26d9659e5e867e46c9ef49`, bound by
+`native_20261105_Path_containment_signed_source_parity/predecessor`.
 
 ### Facts and evidence
 
-[Four domain packages and native validation](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_Root_four_domain_package_source_and_native_validator_qualification)
-are independently qualified at signed DI Effect
-`0e0e43fb0786cd1c39d0273d766c09bc27a6c408`: all **20** complete selected files
-match source bytes and modes. The **17** changed paths add **324** and remove
-**778** lines. All **seven** original native package validators return `pass`,
-empty required gaps and matching declared digests. Source remained clean and at
-the same HEAD before and after this read-only validation; no foreign write occurred.
+[The signed path-containment relocation](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_Path_containment_signed_source_parity)
+is independently accepted at DI Effect `49cd9608d8fc472b445bec7c8b30e0fa6928f427`.
+The complete moved function is text-identical. Five callers retain identical
+ASTs after import-module normalization, and both modules retain all other ASTs.
+The rule still rejects resolved parent and symlink escapes; no forwarding shell
+is added. This preserves the real refactor-report safety consumer while breaking
+its dependency on the retiring Skills governance module.
 
-The four procedures distinguish code/domain proof, coupled workspace/role-matrix,
-actual CI provider/runner and standalone MCP projection. They retain native ETHOS
-admission and unchanged domain proof as separate owners. The signed design calls
-for consumer migration before generic wrapper retirement, not repackaging by count.
+The added source tests cover relative/absolute inputs and parent/symlink refusal.
+The writer's **21-pass** execution is attributed, not independently rerun. Review
+binds the fixed eight-file signed diff, not the concurrently changing portfolio.
+The prior complete domain-package/native-validator acceptance remains reusable.
 
 ### Unproved scope and next action
 
-Original owners still complete native routing/registry and active-reader migration,
-then remove the redundant engine and wrappers. Manifest validation does not prove
-complete old-to-new procedure equivalence, actual command use, natural selection,
-model advantage, running-consumer recovery or hosted acceptance. All inherited
-quality, malformed-byte/config, whole-source95%, candidate, hosted, custody and
-Alphasim obligations remain open; Root does not repeat accepted source assays.
+The original portfolio writer still completes native routing/registry and
+active-reader migration before retiring the redundant engine and wrappers.
+The source parity review does not prove natural selection, domain execution,
+running-consumer recovery, whole-source95%, Python matrix, hosted/protected-ref
+or Alphasim acceptance. No foreign write or unchanged test replay occurred.
 
-Actions **0–3** and **5–7** retain their existing contracts. The accepted context-mode
-source identity and latest **2.0.1** product distinction remain in the predecessor;
-Engine Desktop adoption/recovery is unfinished and shared **1.0.169** is preserved.
-The Manager confirmation trial, Nous PDF/OCR migration and native Stop disable,
-refusal and restoration remain unfinished. No new prompt, waiter, hook/trust edit,
-foreground takeover or competing writer is implied. Review **2026-11-06** or
-materially changed owner evidence; preserve failures, source history and protected state.
+Actions **0–3** and **5–7** retain their contracts. Original Manager/App/CLI and
+official latest stable remain **1.43.3**; Nous remains **v0.22.7**. No materially
+changed confirmation remedy appeared, so the terminal GUI trial is not repeated.
+Nous PDF/OCR update/rollback, native Stop disable/refusal/restoration and shared
+context-mode adoption/recovery remain unfinished. No new prompt, waiter, hook,
+trust, foreground or competing-writer action follows this checkpoint.
+Review **2026-11-06** or changed owner evidence; preserve required failures,
+source history and protected state.
 
 ## Facts
 
