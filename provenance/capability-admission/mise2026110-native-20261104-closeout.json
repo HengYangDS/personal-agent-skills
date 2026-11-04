@@ -74,11 +74,13 @@
   },
   "complete_public_originals": {
     "path": "provenance/capability-admission/mise2026110-native-20261104-public.json.gz",
-    "bytes": 1317543,
-    "sha256": "a002926d6f71689fb73b16665077a96d8e52627334b6e3a094f679984265cf57",
-    "files": 28,
+    "bytes": 1318355,
+    "sha256": "ba67b9951e89c3e94d1ee49fa5cb20fb872495f6177a2d51d5b0aa836ed0d961",
+    "files": 29,
     "all_complete_member_bodies_verified": true,
-    "mode": "0644"
+    "mode": "0644",
+    "first28_originals_signed_custody_commit": "0724ab74af2ea332d6dfdac48a59bdc0e791fbba",
+    "required_original_caller_tracebacks_copied_from_complete_current_tool_output": true
   },
   "complete_code_recovery": {
     "path": "build/evidence/mise2026110-predecessor-20261104.tar.gz",
@@ -93,8 +95,22 @@
   },
   "housekeeping": {
     "exact_stage": "/Users/yheng/projects/personal-agent-skills/build/evidence/mise2026110-native-20261104-root",
-    "state": "awaiting signed complete original custody and exact no-holder retirement",
-    "do_not_read_hash_publish_native_generated_private_state_bodies": true
+    "state": "exact stage retired after signed complete first28 originals custody and full remaining tracebacks custody verification",
+    "do_not_read_hash_publish_native_generated_private_state_bodies": true,
+    "plan": {
+      "owned_stage_entry_count": 128,
+      "regular_files": 89,
+      "directories_including_stage": 40,
+      "symlinks": 0,
+      "native_generated_files_metadata_only": 1,
+      "no_holders": true,
+      "full_predecessor_outside_stage_preserved": "build/evidence/mise2026110-predecessor-20261104.tar.gz",
+      "all_original_public_bodies_current_archive_verified": true
+    },
+    "verified_at_utc": "2026-11-04T00:05:28.582170+00:00",
+    "lstat_absent": true,
+    "all_owned_native_tasks_terminal": true,
+    "native_generated_state_removed_metadata_only": true
   },
   "unproved": [
     "Live private configuration/selection-state rollback and all-project compatibility",
@@ -103,5 +119,44 @@
     "Notion7.42.1 is a pending supplier qualification, not upgraded; ChatGPT/Claude current sessions preserved",
     "All eight requested outcomes"
   ],
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "source_publication_before_housekeeping": {
+    "head": "0724ab74af2ea332d6dfdac48a59bdc0e791fbba",
+    "remote_main_equal": true,
+    "forge_signature_verified": true,
+    "full_remote_blobs_modes": [
+      {
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "git_blob": "a93eae9365e13a6d5f7e8df2112ced1397d03654",
+        "mode": "100644",
+        "bytes": 3444482,
+        "sha256": "10b41f9aadfd6199eaf1da9be7fe076ae3528a6be90152e70532c8f4733eba31",
+        "complete_readback_equal": true
+      },
+      {
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "git_blob": "ae312d76c099da38c979e1f3a64a380e6115f78b",
+        "mode": "100644",
+        "bytes": 305917,
+        "sha256": "09f4324d4a81f8b2fef5f4122f4449f298f6dc052a51f5405593ee78a91253a0",
+        "complete_readback_equal": true
+      },
+      {
+        "path": "provenance/capability-admission/mise2026110-native-20261104-closeout.json",
+        "git_blob": "9e001d9803adbbbaca3f7c2cbb591ee9330dda22",
+        "mode": "100644",
+        "bytes": 5111,
+        "sha256": "9f2882a83b5f257fc3eeb149ded7e52e19f43e26c1761d1b7615c0af2f4afa12",
+        "complete_readback_equal": true
+      },
+      {
+        "path": "provenance/capability-admission/mise2026110-native-20261104-public.json.gz",
+        "git_blob": "8ff768103a903daa21dc4e8414dd7f73ac710bbc",
+        "mode": "100644",
+        "bytes": 1317543,
+        "sha256": "a002926d6f71689fb73b16665077a96d8e52627334b6e3a094f679984265cf57",
+        "complete_readback_equal": true
+      }
+    ]
+  }
 }
