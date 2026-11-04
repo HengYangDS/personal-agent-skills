@@ -48,11 +48,35 @@
     "manifest": [
       {
         "path": "SKILL.md",
-        "kind": "file",
+        "bytes": 10515,
+        "sha256": "c9b7b5ac122eada658fc63f94096ae696c89fa63df55d3c78478a4eb131cc101",
+        "git_blob": "d2733bf02dada4737d5136a5f27a5026579481cc",
         "mode": 420,
-        "bytes": 6254,
-        "sha256": "f25e0cd503c71b042b1cf5870380ff10d46828fd808d0f40fb031830b4f2b6bd",
-        "git_blob": "19bf3dfa6e318d8e823c9f18eca82182a52df7dc"
+        "kind": "file"
+      },
+      {
+        "path": "scripts/agent-channel/claude-outbox.py",
+        "bytes": 3319,
+        "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+        "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
+        "mode": 448,
+        "kind": "file"
+      },
+      {
+        "path": "scripts/agent-channel/codex-reply-inbox-hook.py",
+        "bytes": 3385,
+        "sha256": "7a6f1de205cd674cb1d6a868d16ebae5aaee2b15e29d8e0ed6b86e6c9d2759ff",
+        "git_blob": "020644456c6c1a2678d7b8f2e09a82ae6f8e3165",
+        "mode": 448,
+        "kind": "file"
+      },
+      {
+        "path": "scripts/read_codex_thread.py",
+        "bytes": 12336,
+        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+        "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+        "mode": 420,
+        "kind": "file"
       },
       {
         "path": "scripts",
@@ -60,18 +84,17 @@
         "mode": 493
       },
       {
-        "path": "scripts/read_codex_thread.py",
-        "kind": "file",
-        "mode": 420,
-        "bytes": 12336,
-        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
-        "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41"
+        "path": "scripts/agent-channel",
+        "kind": "directory",
+        "mode": 493
       }
     ],
-    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope. Metadata success also requires the returned thread id to equal the canonical requested identity; missing or mismatched identity is a schema failure, not recipient confirmation.",
+    "adaptation": "Full local reader with exact marked-request and later final_answer reply-prefix correlation across turn boundaries, complete text output, absolute request/total deadlines, argument validation and owned process cleanup. The original handoff remains byte-exact in provenance. Cleanup now terminates descendants remaining in the owned process group after its leader exits; escaped sessions are outside scope. CLI SIGINT/SIGTERM cancellation unwinds the same cleanup with exit130/143; SIGKILL is explicitly outside scope. Metadata success also requires the returned thread id to equal the canonical requested identity; missing or mismatched identity is a schema failure, not recipient confirmation. Package also ships the optional canonical sender and UUID-admitted exclusive-hard-link Stop publisher; update installs no Hook binding, notifier or seed.",
     "reversible_patch": "local-maintenance.patch",
-    "source_revision": "b52a8320a0fc497f129e1829c7555b6bc6101960",
-    "resolved_default_branch": "main"
+    "source_revision": "2d45e33648eede58443ba271e720d830728a930c",
+    "resolved_default_branch": "main",
+    "revision_boundary": "Verified complete immutable content, not external DB selected revision or a user pin. Native URL/subpath/branch and Claude-only selection unchanged.",
+    "reversible_patch_boundary": "local-maintenance.patch preserves the historical original-reader adaptation. Current host additions withdraw through the complete signed preimage and qualified same-ID package rollback in host-channel-20261104/qualification.json, not that earlier two-file patch alone."
   },
   "consumer_selection": {
     "requested": [
@@ -180,14 +203,15 @@
         "new_public_members": 16,
         "sha256": "56f9f577783b231a575ddd7cb360469830d42d4e0c0010fafb0ac7c48d482418"
       }
-    }
+    },
+    "current_host_channel": "host-channel-20261104/qualification.json: four complete source/central/Claude-alias files and signed source/backup accepted; warm use and native Stop unfinished."
   },
   "external_effects": {
     "reader": "Starts one original app-server over stdio; reads one specified local thread; no resume, turn start, model call, credential extraction or queue mutation.",
     "queue": "Separate human-authorized codex queue command triggers recipient work. Queue acceptance is not completion.",
     "consumer": "Only exact native Claude deployment and owned no-model read/reload fixture; unrelated choices retained."
   },
-  "pending_host_channel_candidate": {
+  "host_channel_increment": {
     "qualification": "host-channel-20261104/qualification.json",
     "manifest": [
       {
@@ -219,10 +243,16 @@
         "mode": "0644"
       }
     ],
-    "source_status": "Source/native-fixture-qualified; not live deployed or remotely published.",
+    "source_status": "Signed remote source and same-ID production package accepted; warm Claude and validated native Hook lifecycle unfinished.",
     "canonical_sender": "scripts/agent-channel/claude-outbox.py",
-    "current_maintenance_manifest_unchanged": true,
+    "current_maintenance_manifest_unchanged": false,
     "remaining_programs": "Hook source/four-file no-model fixture qualified; validated-hook runtime/native Stop acceptance remains with original custodian. Notifier/seed remain staging originals pending necessity and complete lifecycle/consumer acceptance, not shipped or activated by Root.",
-    "source_ownership": "Canonical package owns the four proposed programs; ETHOS directory is staging custody, not proof all four ship."
+    "source_ownership": "Canonical package owns the four proposed programs; ETHOS directory is staging custody, not proof all four ship.",
+    "publication_and_native_package": "host-channel-20261104/qualification.json#/publication_acceptance",
+    "previous_lineage": {
+      "commit": "2d45e33648eede58443ba271e720d830728a930c",
+      "path": "provenance/codex-thread-messaging/lineage.json",
+      "sha256": "7254ca676bdb84b3829169902a25c49d18d71899c68988e00f9fea257554b41f"
+    }
   }
 }

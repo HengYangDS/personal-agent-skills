@@ -13,52 +13,52 @@ is the sole executable progress owner.
 ### Facts and evidence
 
 The [channel qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
-accepts a complete **four-file source candidate**. Seven Hook controls and the full
-**28-test Python 3.12** suite pass. Original v3 loses five of six concurrent
-successful deliveries; numbered exclusive-hard-link publication preserves all six
-complete files and cleans owned partials after failure. Author v4 fixes the race;
-Root additionally rejects reproduced adversarial non-UUID path escape. This is
-not evidence that Codex emitted such an event.
+now accepts signed source `2d45e33648eede58443ba271e720d830728a930c` and the original
+Manager's **same-ID production update to all four complete files**. The actual
+central package and Claude alias equal the source; both helpers retain **0700**.
+ID, Git URL/subpath/branch, Claude-only selection, tags and presets are unchanged.
 
-One original Manager **1.43.3** / Claude **2.1.318** / SDK **0.3.285** no-model
-connection reads **10,515 / 12,336 / 3,319 / 3,385 bytes**, accepts same-ID rollback
-with both helpers refused, restoration, withdrawal with all four reads refused,
-and final restoration. The **175,853-byte** full original reconstructs exactly
-from **11,377-byte** references and immutable Git blobs. Native release and exact source-stage/isolated-namespace cleanup are complete
-after signed custody and no-follow owner/holder checks. Failed controls, both
-authored originals and active evidence archives remain preserved.
+Signed library backup `59349c4b002d49ccff01d1a0514d4ec83dc5a2ba` includes the exact
+native metadata and updated deployment/recovery map. Root completely read six
+immutable remote blobs and modes from each repository: **350,199 source bytes**
+and **744,632 backup bytes**. The map preserves the prior revision observation
+and separates verified content from external DB revision, which native backup
+does not export. No DB or native backup identity/history was rewritten. Earlier
+Git/API degradation is dated resolved history, not a current blocker.
 
-Installed sender equals canonical source; current Hook matches author v4. Root
-has **not** installed its UUID-validated Hook. Actual Claude-only Manager ID,
-Git binding, selection and two-file live package remain unchanged. Warm use,
-native Stop delivery, notification, triggering and notifier/seed are unproved.
+Previously accepted controls and original no-model recovery remain valid:
+**28 Python 3.12 tests**, one Manager **1.43.3** / Claude **2.1.318** / SDK
+**0.3.285** connection, four complete reads, rollback of both helpers, withdrawal
+refusal and restoration. The **175,853-byte** original is Git-reconstructible.
+Exact source fixture and isolated namespace are absent. Complete originals,
+failed controls and named active archives remain preserved.
 
+Installed sender equals canonical source; runtime Hook still matches author v4.
+Root has **not** installed its UUID-validated Hook or changed trust/bindings.
 [Hermes source admission](skill-stack-doctor/Hermes-original-session-catalog-20261104.json)
-establishes potential metrics-store consent reconciliation before collection gating
-and lazy plugin setup. Original `plugins list --json` can migrate installer metadata,
-so Root did not execute it as a pure read. The existing sole writer has the precise
-changed-effect handoff; enabled callbacks and current private preimage remain its
-duty. No old unknown request is replayed.
-
-Last bounded official sample: **Git Operations and API Requests both degraded**,
-incident `smtdswd1h2w4` investigating, updated **11:17:52 UTC**. Publication is
-unfinished; no unchanged write, API substitute or authentication retry.
+still separates potentially effectful metrics/plugin discovery from pure reads;
+the original writer owns its current preimage and consumer qualification.
 
 ### Unproved scope and next action
 
-Publish and update the qualified package through its original owner after Git
-recovery, then finish warm consumer and original-custodian Hook acceptance.
-Continue existing five-consumer useful-task/trigger/recovery, MCP/MEMORY,
-stable-supply and adopter duties without new managers or progress owners.
-Humanizer workspace upload is deferred by foreground restriction; preserve
-pinned Mise **2026.10.25**.
+The original Claude consumer must qualify complete native Skill loading, actual
+use and same-consumer withdrawal/refusal/restoration. Its source/runtime custodian
+must qualify the validated Hook's actual native Stop lifecycle. Notifier/seed
+necessity and finite lifecycle, triggering, model advantage and other hosts remain
+unproved. No unchanged fixture/model/GUI replay follows.
 
-Complete preceding checkpoint and actions **0 / 2 / 7** remain at signed
-`3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0`, with exact paths/digests in the channel
-receipt. Actions **1 / 3 / 4 / 5 / 6** are unchanged. Active ignored `build/evidence`
-custody names consumers, release conditions and review **2026-11-05**. Source
-fixtures are not live-session or whole-goal completion. Concurrent unrelated
-native Docs records and their original writer's dirty work remain preserved.
+Continue all inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
+adopter and recovery duties through existing owners. Humanizer workspace upload
+remains deferred by foreground restriction; preserve pinned Mise **2026.10.25**.
+Source/package/backup acceptance is not whole-goal completion.
+
+Complete preceding checkpoint and actions **0 / 7** remain at signed
+`2d45e33648eede58443ba271e720d830728a930c`, with exact paths/digests in the channel
+receipt. Actions **1 / 2 / 3 / 4 / 5 / 6** are unchanged. Three small public
+production captures have complete existing versioned custody; temporary copies
+release only after signed publication and equality/holder checks. Active ignored
+archives retain named consumers and review **2026-11-05**. Foreign work remains
+preserved.
 
 ## Facts
 

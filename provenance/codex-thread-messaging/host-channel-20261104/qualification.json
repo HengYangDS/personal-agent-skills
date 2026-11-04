@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-qualification-v1",
-  "observed_at_utc": "2026-11-04T11:43:52.066261+00:00",
+  "observed_at_utc": "2026-11-04T12:09:54.959839+00:00",
   "package": "codex-thread-messaging",
-  "decision": "Qualify complete four-file source candidate and original no-model native fixture; live package, warm use and native Stop acceptance remain unfinished.",
+  "decision": "Complete four-file source and no-model fixture qualified; signed source publication and same-ID production package/alias/backup accepted. Warm Claude use and native Stop lifecycle remain unfinished.",
   "current_manager_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
   "preserved_selection": [
     "claude_code"
@@ -101,13 +101,27 @@
     "scope": "Earlier three-file candidate; complete source at signed3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0:provenance/codex-thread-messaging/host-channel-20261104/qualification.json#/native_fixture"
   },
   "preserved_live_state": {
-    "entry_sha256": "f25e0cd503c71b042b1cf5870380ff10d46828fd808d0f40fb031830b4f2b6bd",
-    "reader_sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
-    "sender_deployed": false,
-    "source_binding": "Existing Git source and Claude-only selection unchanged; deployment-targets.json needs no candidate revision."
+    "id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+    "source_type": "git",
+    "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "deployed_to": [
+      "claude_code"
+    ],
+    "tags": [
+      "agent-tooling"
+    ],
+    "preset_ids": [],
+    "central_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging",
+    "literal_alias_target": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging",
+    "read_scope": "Complete native Manager entry plus exact source/alias filesystem reads, not warm original Claude Skill invocation or withdrawal.",
+    "complete_manifest": "candidate_manifest",
+    "source_content_commit": "2d45e33648eede58443ba271e720d830728a930c",
+    "all_four_source_central_alias_bytes_equal": true,
+    "helper_modes": "0700",
+    "native_update": "Original Manager check --force reported available; same-ID update returned refreshed=true without removal guard. ID/binding/selection/license unchanged.",
+    "source_revision_boundary": "Original public native backup omits external DB revision; recovery map separates verified content and historical observation, not a user pin."
   },
   "unproved": [
-    "Signed remote publication and original same-ID live four-file package update",
     "Warm Claude full read/use/withdrawal/refusal/restoration",
     "Original-custodian validated-hook cutover and native Stop delivery/withdrawal/restoration",
     "Notifier/seed necessity, finite lifecycle and actual-consumer source acceptance",
@@ -132,7 +146,8 @@
     "signed_source_custody": "554925a357aef7d09672c1f6075cb8452fe249ef",
     "hook_native_stage": "Exact53-entry source/native stage and6-entry isolated Manager namespace absent after native undeploy/remove, terminal client0, signedb627c532 custody, full175853-byte Git reconstruction and no-follow UID/type/holder checks. No links, special files or holders. Generated private stores metadata-only; five duplicate public logs removed after committed complete-output equality.",
     "hook_native_stage_absent": true,
-    "hook_fixture_namespace_absent": true
+    "hook_fixture_namespace_absent": true,
+    "production_public_captures": "Three exact public captures preserved byte-completely in hook-public-tool-results.json; release temporary copies after signed source/remote custody and equality/holder admission."
   },
   "publication_hold": {
     "official_endpoint": "https://www.githubstatus.com/api/v2/summary.json",
@@ -143,7 +158,9 @@
     "unchanged_push_not_repeated": true,
     "page_updated_at": "2026-11-04T11:17:52.053Z",
     "api_component_updated_at": "2026-11-04T11:11:30.660Z",
-    "observation": "This turn original deadline-bounded curl sample; Git and API degraded. No unchanged publication/authentication retry."
+    "observation": "This turn original deadline-bounded curl sample; Git and API degraded. No unchanged publication/authentication retry.",
+    "resolved": true,
+    "resolved_by": "publication_acceptance; original degraded sample remains dated history."
   },
   "complete_predecessor": {
     "commit": "10bd8a9cb2a554fb9a0cfe733bc91844dcd4525a",
@@ -259,5 +276,44 @@
     "end": "\\n## Facts",
     "bytes": 3327,
     "sha256": "cb2e0e31b99848c3ec66c779eec824511112751087e93d4fa46fc3c763fac10b"
+  },
+  "publication_acceptance": {
+    "source_commit": "2d45e33648eede58443ba271e720d830728a930c",
+    "source_signature": "G",
+    "root_non_force_source_push_completed": true,
+    "source_complete_remote_blobs": 6,
+    "source_complete_remote_bytes": 350199,
+    "source_originals": "hook-public-tool-results.json#/production_update_captures",
+    "library_backup_commit": "59349c4b002d49ccff01d1a0514d4ec83dc5a2ba",
+    "library_manual_signature": "G",
+    "library_complete_remote_blobs": 6,
+    "library_complete_remote_bytes": 744632,
+    "library_full_readback": "hook-public-tool-results.json#/library_backup_readback",
+    "native_backup_identity_preserved": "yheng-macbook-pro / yheng-macbook-pro@skills-manager.local. Signed maintainer record used invocation-only identity; automatic unsigned history unchanged.",
+    "scope": "Complete immutable bytes/modes and actual source/package/alias/backup, not warm Skill invocation, Stop, triggering or whole-goal completion."
+  },
+  "production_transaction_predecessor": {
+    "commit": "2d45e33648eede58443ba271e720d830728a930c",
+    "qualification_path": "provenance/codex-thread-messaging/host-channel-20261104/qualification.json",
+    "qualification_sha256": "b9ce1a2a0b9ac11dc4740a1c6b1a110c641236456faf8abdc80b05d951057d82",
+    "lineage_path": "provenance/codex-thread-messaging/lineage.json",
+    "lineage_sha256": "7254ca676bdb84b3829169902a25c49d18d71899c68988e00f9fea257554b41f",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_bytes": 3255,
+    "checkpoint_sha256": "6ab4e91da01399ab1c6e5d78a8bfb8994545bd90ca5530ae251a07db67bae70f"
+  },
+  "production_action_predecessors": {
+    "0": {
+      "commit": "2d45e33648eede58443ba271e720d830728a930c",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "raw_utf8_sha256": "9a532a247c5758647f720c4fc6b1eed2643fa44e8ce3db60d60d6263c5cf4bb4"
+    },
+    "7": {
+      "commit": "2d45e33648eede58443ba271e720d830728a930c",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/7",
+      "raw_utf8_sha256": "943c78c63aac666853929b9bcc1ff86556a80985f01c1345c644a1c345a51204"
+    }
   }
 }
