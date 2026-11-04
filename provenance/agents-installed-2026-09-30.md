@@ -8,43 +8,47 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only actions **0** and **6** change. Their
-complete predecessors and checkpoint remain at signed `3c2c47156e3e5e37104b56ac001eaa4887a8dab7`,
-bound by `native_20261105_Manager_CLI_terminal_and_context_mode20_admission/predecessor`.
+is the sole executable progress owner. Only action **7** changes in this batch.
+Its complete predecessor and checkpoint remain at signed
+`d0dad76204377738e97c63a8faec5131ee32d16a`, bound by
+`native_20261105_Codex166_channel_protocol_and_binding_status/predecessor`.
 
 ### Facts and evidence
 
-The [approved original Cua Driver CLI trial](ocr-and-documents/Manager1433-app-visible-guard-20261105.json#original_cli_terminal)
-is terminal: one foreground HID click did not open Manager's deletion confirmation.
-No candidate update, same-ID rollback or production migration passed. The CLI
-session and own fixture are retired; all **270** complete native metadata rows,
-five source files/modes and three literal links remain equal. The App and shared
-daemon remain running. Exact prior-app restoration and foreground duration are
-**unverified**, not acceptance. Full failed controls retain verified **0600**
-archive custody; duplicate stages are absent. The pre-existing wrong-root
-namespace/database/key/lock remain preserved.
+The [unchanged deployed channel reader](codex-thread-messaging/native166-protocol-20261105.json)
+accepts only `final_answer` across the original Codex **0.166.0** schema controls;
+`commentary` and the newly admitted `partial_answer` do not qualify. This is
+no-model control evidence, not an actual new partial-answer turn. The deployed
+helper also read the historical correlated final: exit **0**, empty stderr and
+**162** complete stdout bytes equal to the native Stop notification. All four
+consumer files equal source; the tree has no bytecode or other extras.
 
-[Official context-mode 2.0.0](capability-admission/context-mode20-Desktop-admission-20261105.json)
-is stable, but the publisher explicitly excludes Codex Desktop and instructs its
-users to stay on **1.0.169**. A banner is not migration authority. The shared
-installation remains on that version; three selected runtime files differ from
-its verified original npm tar. No install, restart, config or source write was
-performed. Original-owner fork evidence does not qualify official delivery or
-loaded adoption.
+The initial cleanup control failed before retaining its PID. Its original group
+identity and state remain **unproved**. A changed observation retained exact next
+PID **8075** and found no group members immediately, at **200 ms** or **1 s** after
+close. That is not proof of a leak, a fix or the first group's retirement.
+Complete schemas and failed controls retain verified **0600** archive custody;
+all **477** ordinary files pass byte/mode readback. The owned stage is absent.
+
+One authorized status-only question was published through the canonical outbox
+to existing session **fbee0c**. Its complete **1441** bytes, **0600** mode and exact
+partial absence are verified. Only local publication is proved; delivery,
+recipient liveness and response remain unproved. No waiter or notifier started.
+Package, runtime, bindings, trust, Manager state and protected resources are unchanged.
 
 ### Unproved scope and next action
 
-Require a materially supported native confirmation-delivery remedy before the
-same-ID Nous PDF/OCR update/rollback and Hermes cutover. Reuse the accepted prepared
-reader and complete recovery; preserve both IDs and Claude's OpenAI PDF choice.
-Do not repeat the consumed foreground/CLI/fixture/approval loop or bypass the guard.
+Consume only an actually arriving authorized status reply. Native Stop binding
+withdrawal/refusal/restoration and notifier startup/event/lifecycle remain open;
+no resend, repeated prompt, new trial or guessed process cleanup is justified.
 
-The original context-mode repair owner must resolve exact installed patch source,
-exception authority, loaded adoption, recovery and official intake/removal. Do not
-blindly upgrade the protected shared Desktop consumer or overwrite foreign repair.
-All inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and recovery
-duties remain open with their original owners. Review **2026-11-06** or materially
-changed original evidence. No new manager, controller or parallel ledger.
+Actions **0–6** retain their existing owner/action contracts. The consumed Manager
+confirmation trial, Nous PDF/OCR migration hold and modified context-mode
+**1.0.169** source/adoption boundary remain unresolved in their linked receipts.
+All inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and
+recovery duties stay open. Continue independent admitted owner work; review
+**2026-11-06** or materially changed native evidence. No new manager, controller
+or parallel ledger.
 
 ## Facts
 

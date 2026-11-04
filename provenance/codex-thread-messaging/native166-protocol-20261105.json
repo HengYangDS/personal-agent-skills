@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "subject": "Unchanged deployed channel reader under original codex-cli 0.166.0",
+  "observed_at_utc": "2026-11-04T19:16:27.902408+00:00",
+  "receipt_qualified_at_utc": "2026-11-04T19:29:48.286526+00:00",
+  "source_commit": "d0dad76204377738e97c63a8faec5131ee32d16a",
+  "authority": "Original experimental app-server schemas, exact deployed helper and retained native correlated final; no model or new partial-answer turn",
+  "executable": {
+    "path": "/opt/homebrew/bin/codex",
+    "version": "0.166.0"
+  },
+  "schema_control": {
+    "command": "codex app-server generate-json-schema --experimental --out <owned-stage>/schema",
+    "MessagePhase": ["commentary", "partial_answer", "final_answer"],
+    "deployed_reader_acceptance": {
+      "commentary": false,
+      "partial_answer": false,
+      "final_answer": true
+    },
+    "qualification": "Focused controls derived from the complete native schema, not an actual new partial-answer turn"
+  },
+  "actual_correlated_read": {
+    "command": "python3 -I -B /Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py 019f746f-26be-7f11-965a-4f75e4a8e257 --marker fbee0c-hook-canonical-019f746f-1104 --pages 100 --timeout 30",
+    "exit_code": 0,
+    "stderr_bytes": 0,
+    "stdout_bytes": 162,
+    "stdout_sha256": "62513629f9a4f83a7b5d5e6e64bf57351277ebf8c10004d0012137cff0803924",
+    "native_notification": "/Users/yheng/.local/state/agent-channel/codex-replies/fbee0c-hook-canonical-019f746f-1104.md",
+    "notification_body_equal": true,
+    "turn_id": "01a1a69f-de83-73b1-9692-e6171ab88ee4"
+  },
+  "deployed_source": {
+    "consumer": "claude_code",
+    "realpath": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging",
+    "manifest": [
+      {
+        "path": "SKILL.md",
+        "bytes": 10515,
+        "sha256": "c9b7b5ac122eada658fc63f94096ae696c89fa63df55d3c78478a4eb131cc101",
+        "consumer_mode": "0644"
+      },
+      {
+        "path": "scripts/agent-channel/claude-outbox.py",
+        "bytes": 3319,
+        "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+        "consumer_mode": "0700"
+      },
+      {
+        "path": "scripts/agent-channel/codex-reply-inbox-hook.py",
+        "bytes": 3385,
+        "sha256": "7a6f1de205cd674cb1d6a868d16ebae5aaee2b15e29d8e0ed6b86e6c9d2759ff",
+        "consumer_mode": "0700"
+      },
+      {
+        "path": "scripts/read_codex_thread.py",
+        "bytes": 12336,
+        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+        "consumer_mode": "0644"
+      }
+    ],
+    "complete_four_file_tree_equal": true,
+    "no_bytecode_or_other_extras": true
+  },
+  "cleanup_qualification": {
+    "failed_control": "AssertionError: owned app-server group survived cleanup",
+    "original_PID_not_retained": true,
+    "original_group_identity_and_state": "Unproved; no leak, zombie, timing race or fixed defect inferred; no name-based process cleanup",
+    "changed_observation": "Exact next owned PID saved before native request; see archived owned-group-observation.json",
+    "owned_PID": 8075,
+    "close_seconds": 0.06447166705038399,
+    "observed_group_members_after_close": {
+      "immediate": [],
+      "200ms": [],
+      "1s": []
+    },
+    "scope": "Only PID8075 and its observed native group; the second observation does not resolve the first unidentified group",
+    "source_patch_made": false
+  },
+  "authorized_status_question": {
+    "recipient": "fbee0c",
+    "recipient_session_id": "c543df80-67b6-4da7-89a5-1bcba1e8e2cf",
+    "subject": "Status only of previously proposed human native Stop disable/re-enable and refusal/restoration",
+    "marker": "root-channel-binding-status-20261105",
+    "outbox_path": "/Users/yheng/.local/state/agent-channel/codex-replies/fbee0c-from-codex-019f746f-20261104T191350Z.md",
+    "bytes": 1441,
+    "mode": "0600",
+    "sha256": "75d02234db52737fa3926c4b258ffcab983ffa8246e9550fc8fc0b63156a2795",
+    "complete_body_equal": true,
+    "exact_partial_absent": true,
+    "qualification": "Local publication only; delivery, receiver liveness and response remain unproved",
+    "boundary": "No repeated human prompt, resend, GUI/config/trust operation, restart, trial or notifier re-arm"
+  },
+  "custody": {
+    "archive": "build/evidence/channel-codex166-20261105/native-protocol-and-status-question.tar.gz",
+    "bytes": 532286,
+    "mode": "0600",
+    "sha256": "d81bfbf12c44025844ccd7f972f80964c252b4c05c95be046c7a19313c82de06",
+    "ordinary_files": 477,
+    "all_file_bytes_and_modes_verified": true,
+    "manifest": "build/evidence/channel-codex166-20261105/custody.json",
+    "manifest_sha256": "614934b619120ab063f2d983cefd227a791a324c662f8b9e70b0fa627119ce52",
+    "member_prefix": "native-protocol-and-status-question/",
+    "consumer": "Root current protocol and native channel recovery qualification",
+    "release_condition": "Preserve complete native schemas, required failed control and originals until this consumer explicitly releases them; digest alone is not custody",
+    "retired_owned_stage": "build/runtime/work/channel-codex166-20261105",
+    "stage_absence_verified": true,
+    "archive_holder_check": "No holders observed before exact stage retirement; shared pending message preserved",
+    "bulk_not_committed_or_sent_to_Trash": true
+  },
+  "unproved": [
+    "Native Stop binding withdrawal/refusal/restoration",
+    "Notifier startup/event race and complete lifecycle",
+    "Actual new partial-answer turn",
+    "First unidentified cleanup-control group state",
+    "Nous PDF/OCR migration and the other eight-outcome commitments"
+  ],
+  "preserved": "Package, runtime programs, hook binding/trust, Manager IDs/selections, models, credentials, sessions, foreground and all seven other next actions",
+  "predecessor": {
+    "commit": "d0dad76204377738e97c63a8faec5131ee32d16a",
+    "json_path": "provenance/agents-installed-2026-09-30.json",
+    "json_sha256": "712ff892b3672e46d81c5129fe7f78a2e089923d28500201dc69736393a5175d",
+    "actions": [
+      {
+        "pointer": "#/next_actions/7",
+        "raw_UTF8_sha256": "291d3ef1edf50497aafc4f001d658959d0c0e724044dbdc09e9795bab785928c"
+      }
+    ],
+    "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+    "Markdown_sha256": "e85121d31377125401313f07d0982083ff7b9d725ab598765e326338e7576662",
+    "checkpoint_heading": "Current checkpoint",
+    "checkpoint_raw_UTF8_sha256": "e82d14acba2f2932bd9bc751934ef15c8003d3dfa11f20bde101d75f96da9e8c"
+  },
+  "next_action": "Consume only an actually arriving authorized status reply; qualify evidence scope without repeating prompts or trials. Continue independent admitted owner work. All eight outcomes remain open; review 2026-11-06 or changed native evidence."
+}
