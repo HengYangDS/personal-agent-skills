@@ -127,5 +127,175 @@
     "decision": "Current stable maintenance is unfinished, despite complete historical parity. Resolve actual selected Hermes PDF/OCR availability before the original source/Manager and Hermes consumer transaction; preserve the existing OpenAI PDF owner. Do not install the reference directory as a standalone Skill or force-switch by name.",
     "progress_owner": "provenance/agents-installed-2026-09-30.json#/next_actions/0",
     "review_date": "2026-11-05"
+  },
+  "native_name_probe_20261104": {
+    "official_commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "source_path": "skills/productivity/pdf",
+    "source_manifest": [
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+        "mode": "0o644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 15308,
+        "sha256": "407a5c1afdf9b596e6835499483ac2f712774250c1367f459efafb1293f6ef45",
+        "mode": "0o644"
+      },
+      {
+        "path": "references/forms.md",
+        "bytes": 3950,
+        "sha256": "471517e0b154fb765d04416f089b7e999103804b964a84675af49e2d53ee8da0",
+        "mode": "0o644"
+      },
+      {
+        "path": "references/nano-pdf-editing.md",
+        "bytes": 1342,
+        "sha256": "2f0b15bd1ebbd45cf37ed257723ad63aa70b623b97f5242c886c14f8968cd773",
+        "mode": "0o644"
+      },
+      {
+        "path": "references/ocr-extraction.md",
+        "bytes": 8739,
+        "sha256": "070921cb4de98207f9bb05e9b29851ee9c080b6d88c556105fe7592bb221d222",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/_raster.py",
+        "bytes": 2679,
+        "sha256": "4c76a4037404177b3dcb8d28397d258a103e0e96c9dc97557a1815bbb73a1dd7",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/extract_marker.py",
+        "bytes": 3458,
+        "sha256": "a115ee1da5b88f7ab61c480ef9efb2b371350bed8f1cface7668898ba80aae38",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/extract_pymupdf.py",
+        "bytes": 3671,
+        "sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_create.py",
+        "bytes": 4638,
+        "sha256": "fa8fcfaf609c45cb33cb9872eaa33e2e191f10755607c4f6f04f0ab8ec9a54bd",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_fill_form.py",
+        "bytes": 4721,
+        "sha256": "4f0d90d37c951dac3cac49e925085ea7621845df49f37f7b20b33010bcc0e779",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_form_layout.py",
+        "bytes": 7131,
+        "sha256": "f654e386a8b1e5a26a1530b16d36177310dd48c6cb589ec6cf3dc1898a8ccdf9",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_make_form.py",
+        "bytes": 6064,
+        "sha256": "74ecfcbad0e49fdc5bfd018c75f53201e13a70be8ed9babd6e26dd7073095d6e",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_merge.py",
+        "bytes": 1762,
+        "sha256": "3d98a3f91cb1708503d5e02493f7e52029751dacb37d8d04c50f7559cbb40e51",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_meta.py",
+        "bytes": 4534,
+        "sha256": "7119b7e5672dd95ca614e5e7e634aa3d7dc39586d958a45f7c0c67ed1e94d7db",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_page_image.py",
+        "bytes": 3665,
+        "sha256": "6d877773e990d1f131868647421f9fcf3f715a57396dae71b240e46d453bf2cc",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_read.py",
+        "bytes": 5971,
+        "sha256": "a6db8a581b7d2e1c8230b2bb5fd7d21acdc383f3c81eb87b07c690ee829d8504",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_secure.py",
+        "bytes": 2755,
+        "sha256": "fd0c1885f5da2627c70bf7b6df6b0514fe59c2e57cdfa93a5f2e1839d65951ca",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_split.py",
+        "bytes": 3121,
+        "sha256": "6a691e4d9d60c224279b40c9758d7bb6c07b08559f368be8a64226d66c7db9e4",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_stamp.py",
+        "bytes": 5855,
+        "sha256": "f4c3a83899d75249ecfa93cd3f60b107e3ebc6c6c1cd97193ab40bad9b36cd36",
+        "mode": "0o644"
+      },
+      {
+        "path": "scripts/pdf_watermark.py",
+        "bytes": 1928,
+        "sha256": "9eae814f1c53773703cc0df65a69972b348b0e14f348d10aeefe673e118d6396",
+        "mode": "0o644"
+      },
+      {
+        "path": "tests/test_pdf_skill.py",
+        "bytes": 18932,
+        "sha256": "07605dd13db140c189eb57633afb213cfbe677bceaa0c69e36b97e45b8c5ceaa",
+        "mode": "0o644"
+      }
+    ],
+    "native_install_argv": [
+      "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+      "--json",
+      "--skills-root",
+      "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-native-name-20261104-root/library/skills",
+      "skills",
+      "install",
+      "--local",
+      "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-native-name-20261104-root/source/skills/productivity/pdf",
+      "--name",
+      "ocr-and-documents"
+    ],
+    "native_install_exit": 0,
+    "fixture_ID": "2acb8149-1e9a-493f-9b8f-d25e62e3aa7c",
+    "requested_name": "ocr-and-documents",
+    "physical_directory_name": "ocr-and-documents",
+    "native_catalog_name": "pdf",
+    "frontmatter_unmodified": true,
+    "all21_complete_bodies_and_modes_equal": true,
+    "deployed_to": [],
+    "same_ID_or_production_Hermes_resolution_qualified": false,
+    "interpretation": "Original --name selects the storage directory only; official frontmatter remains pdf and native catalog reads pdf. This is not an accepted collision-free same-ID transition or Hermes native resolution.",
+    "at_utc": "2026-11-04T15:26:08.347754+00:00",
+    "native_install_and_list_chunks": [
+      "f36735"
+    ],
+    "comparison_chunk": "73ad1c",
+    "native_remove_preview_chunk": "73ad1c",
+    "native_remove_exit": 0,
+    "native_remove_and_zero_skill_status_chunk": "c07b6b",
+    "fixture_namespace": "/Users/yheng/.skills-manager/external/skills-0c0ec7bbfd",
+    "holder_checks": {
+      "both_lsof_exit": 1,
+      "both_output_empty": true
+    },
+    "production_install_or_deploy_executed": false,
+    "exact_fixture_stage_and_native_namespace_absent": true,
+    "all270_production_ID_sources_selections_equal_during_cleanup": true
   }
 }

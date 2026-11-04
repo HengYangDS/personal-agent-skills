@@ -8,81 +8,76 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner; fixed predecessors preserve inherited duties.
+is the sole executable progress owner. The complete preceding actions and checkpoint
+remain fixed at signed `ac6d17c`, with exact pointers and digests in
+`native_20261104_OCR_name_and_recovery_terminal_scope/predecessor`.
 
 ### Facts and evidence
 
-The accepted original Claude full-read/use and **141-second** warm Skill
-withdrawal/refusal/restoration remain unchanged. Reuse the recorded source/library
-and native notification/MCP results; do not replay passing controls.
+The [original Manager name probe](ocr-and-documents/lineage.json#/native_name_probe_20261104)
+now has a terminal result: `--name ocr-and-documents` sets the storage directory,
+while the unmodified official frontmatter and native catalog still say `pdf`.
+All **21 files / 111,294 bytes** and modes match the reviewed official package.
+This does not qualify collision-free same-ID migration or Hermes discovery.
+The unexposed fixture was removed natively; its exact stage and fresh Manager
+namespace are absent. All 270 production ID/source/selection records remained
+equal across that cleanup. No production install or deployment was executed.
 
-The [native notification evaluation](codex-thread-messaging/host-channel-20261104/native-notification-evaluation-20261104.json)
-now preserves both complete current notify/seed sources. Neither is shipped or
-started by this batch. The existing official Homebrew **fswatch 1.22.0** needs no
-installation. In isolated public fixtures, it ignored foreign/partial files,
-reported atomic complete-file publication in **0.225 seconds**, and exited at the
-five-second deadline with no output for pre-existing-only input. An immediate
-publication **was missed** before monitor setup. This is a real startup boundary,
-not reliable push acceptance; the original correlated reader remains authoritative.
-No Root-owned watcher remains in the exact current process scan.
+The [Hermes terminal recovery increment](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json#/old_code_recovery_terminal_increment)
+records original-custodian restoration of **7,696 regular bodies/modes** and
+native raw reading of **1,899 messages / 51,287 fields** with 46 preserved tables.
+The independent peer verified 114 public modules against the old source ref.
+The correct raw route does not enable compacted display deduplication; the
+previous caller error is not a source or archive defect.
 
-The original fbee0c consumer reports that Codex has no supported noninteractive
-hook-disable command. Its human must disable/re-enable only the canonical Stop
-hook in the original Hooks UI. No binding has changed; Root will not edit
-`hooks.json`, bypass protected GUI policy, or duplicate that human request.
-This native binding lifecycle is distinct from accepted Skill withdrawal.
+Retained-state write/reopen still fails with `OperationalError`; its exact cause
+is unproved. The same old environment and bounded policy succeed on a fresh
+public database. Separate native OS recovery preserves all six public xattr
+values on three objects. Neither result proves retained write recovery, private
+xattrs, crash or warm App recovery. The complete public archives are preserved;
+the old private clone and both public stages are currently absent. The one
+credential-bearing-copy approval is **spent**, not another executable action.
+Root has not read, copied or hashed private contents.
 
-Root previously compared v4 and three donor rollback copies with signed originals.
-The original custodian has answered the disposition question. Both exact reported
-Trash folders are now **absent**, while all four complete public originals still
-equal signed `2d45e33`. Trash timestamps do not prove the deletion actor/process/time
-or exclusive custody. No reconstruction or further donor cleanup is needed;
-unpublished/private originals, active messages and runtime remain preserved.
+The [channel cache correction](codex-thread-messaging/host-channel-20261104/qualification.json#/native_derived_cache_housekeeping_20261104)
+preserves the earlier exact 22,032-byte derived-file cleanup as history. A later
+same-path bytecode file is currently present, so **current no-extra acceptance
+is false**. Its creator is unproved. The native test task already uses `-I -B`
+and imports repository source, not the Claude alias; neither channel program
+imports the reader. No speculative hook edit or repeated unlink was performed.
 
-The [Hermes public cold-mode qualification](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json)
-is now source-owner accepted. Four complete files equal official **v0.22.7**.
-In the preserved public fixture, ordinary import makes new **0600 / 0755** files
-**0644**; macOS `ditto` preserves their modes and the restored tool executes.
-This follows the importer's new-file umask contract, not a malformed archive.
-Do not weaken existing-target/setuid protections or patch the vendor to hide it.
-The complete **4,669-byte** public archive and its 37-member metadata are verified;
-five original controls and selected complete bodies/modes reconstruct. The exact
-public stage is absent. Retain that archive under the original custodian's exit condition.
-The original native user item now approves **one exact isolated old-code recovery**.
-Hermes alone executes it offline in the named backup child, without Gateway/App,
-account use or current-history overwrite; actual recovery and exact cleanup remain unaccepted.
-Root reads no private store and will not repeat the approval question.
-
-The original Claude queued the one event-trial question. Root answered once;
-the actual completed native final and **362-byte / 0600** notification agree.
-The original background task is now terminal **124** with no reported event.
-Hook delivery occurred **93 seconds after** its deadline: native event/startup
-reliability remains unproved, not failed. The later original reader returned **0**
-with equal final text, and current native process inventory has no fswatch/gtimeout.
-The [complete result and predecessor](codex-thread-messaging/host-channel-20261104/native-notification-evaluation-20261104.json) preserve the timeout and all qualifications.
+The [original RepoWise image association](agents-installed-2026-09-30.json#/native_20261104_RepoWise_original_image_association_increment)
+is now independently qualified: the complete **19,384-byte** exposed MCP result
+matches one native container response and current image through the same broker.
+The complete public archive is preserved and its exact stage is absent.
+No additional reconnect is needed for this boundary. The response still declares
+truncation and partial/stale index `50142d450246`; current-source semantics,
+CJK/full-body and actual Hermes warm/recovery duties remain unproved.
 
 ### Unproved scope and next action
 
-Next: original owners finish the native Stop-binding lifecycle and Hermes
-old-code write/crash recovery with exact isolated cleanup. The donor-disposition
-question and event trial are closed in their tested scopes; no actor investigation,
-reconstruction, second trial, automatic rearm or live notifier cutover.
-The original custodian handles native Stop disable/refusal/re-enable/delivery.
-The original Hermes writer still resolves the collision-free official OCR route
-before selected-ID migration; no second PDF or reference-folder install.
+The original Hermes custodian resolves its existing archived-state-only diagnostic
+request and retained-writer error. The original consumer writer qualifies the
+supported categorized OCR route before migration. Root qualifies an actual
+importing caller before changing the bytecode boundary, then publishes this
+bounded source/receipt batch with full remote readback.
 
-Continue all inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
-adopter, rights and recovery duties through original owners. Humanizer remains
-foreground-deferred; Mise **2026.10.25** stays pinned. The isolated public stage is now absent after complete signed `c81b0a2` remote
-source/result/fixture/message reconstruction and exact metadata/holder checks.
-The addressed original-consumer trial notice remains active; no other cleanup occurred.
+Reuse the accepted channel full-read/use, warm **141-second** withdrawal/refusal/
+restoration and correlated final delivery. Its one event trial timed out **124**;
+delivery came **93 seconds after** the deadline, so event/startup reliability
+remains unproved. No repeated trial, automatic rearm or notifier cutover.
+Native Stop disable/refuse/re-enable/delivery belongs to the custodian's human.
+The donor-disposition question is closed; signed originals remain preserved.
 
-This increment changes only action **7** from signed
-`cc81468cf07bfe9c793440bd393cb55ddfd1f9ef`. The complete predecessor action and checkpoint
-remain pinned by path, pointer and digest in the custodian-disposition closure.
-Actions **0–6** remain unchanged, including the original Hermes recovery writer's
-contract. Review **2026-11-05** or materially changed owner evidence. All eight
-outcomes remain open; this batch does not complete the goal.
+Continue every inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
+adopter, rights and recovery duty through its original owner. Humanizer remains
+foreground-deferred. Mise **2026.10.25** stays pinned: the frozen record lacks the
+exact owner/project gate pointers, and Root will not invent them.
+
+This batch changes only actions **0, 2, 3, 6 and 7**; actions **1, 4 and 5** are
+unchanged. Review **2026-11-05**, or the supply boundary on **2026-11-06**, or
+materially changed original evidence. No new manager, controller, ledger, vendor
+patch, protected restart or model/credential/foreground change is introduced.
 
 ## Facts
 
