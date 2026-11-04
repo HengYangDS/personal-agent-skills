@@ -12,80 +12,50 @@ is the sole executable progress owner; fixed predecessors preserve inherited dut
 
 ### Facts and evidence
 
-The [channel qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
-includes the actual completed Codex turn and its complete **375-byte** notification.
-Thread, turn, marker and full final body agree; the regular file is **0600 / UID 501**,
-with no matching partial. Root did not invoke a synthetic publisher. This accepts
-that observed delivery, not binding withdrawal/recovery.
+The accepted original Claude full-read/use and **141-second** warm Skill
+withdrawal/refusal/restoration remain unchanged. Reuse the recorded source/library
+and native notification/MCP results; do not replay passing controls.
 
-The original Claude consumer reports native Skill-tool loading, all four complete
-published-file reads and metadata-reader exit **0**. Its BEFORE readiness preceded
-the original Manager's one-pair withdrawal at **13:22:27 UTC**. The same running
-session reports **Unknown skill** and four alias-read refusals at **13:23:00 UTC**.
-Native restoration completed at **13:24:48 UTC**, within **141 seconds**; all 270
-native rows, the literal alias and four complete files/modes equal the preimage.
-The exit trap's second deploy changed zero pairs. The same original session's
-**21:27:14–21:27:27 CST AFTER** load is accepted and re-presents the full body;
-all four files, modes, link and tree equal BEFORE. The original consumer reports
-all three phases without a restart. Historical context and host bindings remain separate.
-Canonical source/library/alias/sender/Hook and the cold fixture remain accepted
-without replay. Notifier/seed are still unshipped.
+The [native notification evaluation](codex-thread-messaging/host-channel-20261104/native-notification-evaluation-20261104.json)
+now preserves both complete current notify/seed sources. Neither is shipped or
+started by this batch. The existing official Homebrew **fswatch 1.22.0** needs no
+installation. In isolated public fixtures, it ignored foreign/partial files,
+reported atomic complete-file publication in **0.225 seconds**, and exited at the
+five-second deadline with no output for pre-existing-only input. An immediate
+publication **was missed** before monitor setup. This is a real startup boundary,
+not reliable push acceptance; the original correlated reader remains authoritative.
+No Root-owned watcher remains in the exact current process scan.
 
-Signed `2ad44bf4f03af141d40df2574c98d05db46848ae` accepts original-custodian
-complete preimage equality and the archive method's fail-closed enumeration repair.
-The original source, exact inverse and public RED/GREEN are independently qualified;
-Root does not replay them or read private archives. Actual private verification,
-holder checks and specimen cleanup still belong to the original Hermes writer.
+The original fbee0c consumer reports that Codex has no supported noninteractive
+hook-disable command. Its human must disable/re-enable only the canonical Stop
+hook in the original Hooks UI. No binding has changed; Root will not edit
+`hooks.json`, bypass protected GUI policy, or duplicate that human request.
+This native binding lifecycle is distinct from accepted Skill withdrawal.
 
-Root freshly discovered the configured readonly RepoWise server through original
-MCPorter CLI and completed one new OCR-document triage: **exit 0**, complete
-**1,537-byte** JSON, no stderr. It returns a preview, not the document body;
-provenance is withheld at zero coverage. This is CLI acceptance, not repair of the
-existing Codex MCP bridge or full-source/index/history acceptance. Native file
-read owns complete source. No old request or restart/configuration action followed.
-
-Signed `6f0848d77cb00b6463334cb90a79503905aa4ec1` is published and freshly fetched;
-all four changed blobs and Git modes agree. The complete invocation, stdout and
-stderr reconstruct from that source. Their three exact temporary files and empty
-stage are now absent after byte, ownership and holder checks; native state is kept.
-
-The peer's **-32603 / changed daemon generation** refusal remains attributed
-history. After native tools were re-added, this Root completed a different direct
-MCP query for the two PDF helpers. Its complete **7,660-byte** result is retained:
-both skeletons are body-elided, index status is partial, provenance is withheld
-at zero coverage, and freshness says stale. This accepts the current direct
-operation, not complete source bytes, current-index semantics or same-connection
-recovery. Official argparse code is in the folded main sections; these metadata
-alone do not prove that the helper bytes are old. The existing Hermes writer has
-this precise update; do not repeat registration because of the older peer refusal.
-The [independent native resumption receipt](skill-stack-doctor/Root-native-RepoWise-resumption-20261104.json)
-accepts a separate new call and exact declared-fold/source equality, without
-replaying it. Its protected GUI policy refusal is not a lock-screen diagnosis.
+Root independently read back the preserved v4 copy in Trash, and byte-compared
+three donor rollback copies against signed originals with no exact file holders.
+Root deleted none. Unpublished/private originals, active messages, source archives
+and the shared inbox remain preserved.
 
 ### Unproved scope and next action
 
-Reuse the accepted original Claude read/use and three-phase transaction;
-do not repeat withdrawal or the passing notification test. Finish the channel
-binding lifecycle through its original custodian's one readiness handoff, without
-assuming new trust or foreground authority. The Hermes writer has the exact OCR
-source/selection request: preserve both selected IDs and OpenAI PDF; resolve the
-supported native route before complete official migration and actual task.
-Manager's storage-name override does not prove frontmatter/reader compatibility.
+Next: one authorized original-Claude native background-task trial of the existing
+one-shot event command, with a fresh marker and original reader on event **or**
+timeout; no automatic rearm, seed/registry controller or live notifier replacement.
+The original custodian handles native Stop disable/refusal/re-enable/delivery.
+The original Hermes writer still resolves the collision-free official OCR route
+before selected-ID migration; no second PDF or reference-folder install.
 
-Continue unchanged five-consumer, useful-task, MCP/MEMORY, stable-supply, adopter,
-rights and recovery duties through original owners. Humanizer remains
-foreground-deferred; Mise **2026.10.25** stays pinned. Preserve active notices,
-backups, failed originals, native caches and foreign work. Do not repeat resolved
-backup comparisons, public repair controls, closed models or unchanged GUI routes.
+Continue all inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
+adopter, rights and recovery duties through original owners. Humanizer remains
+foreground-deferred; Mise **2026.10.25** stays pinned. Cleanup of this isolated
+public fixture stage follows complete signed remote custody, exact metadata and
+holder checks; no catch-all cleanup or disposal of unqualified evidence.
 
-The complete preceding checkpoint and actions **0 / 2 / 3** remain at signed
-`2ad44bf4f03af141d40df2574c98d05db46848ae`, with exact pointers/digests in the
-channel receipt's `complete_native_increment_predecessor`.
-Actions **1 / 2 / 4 / 5 / 6 / 7** are unchanged from signed `77f31f3`; the new
-action **0 / 3** predecessors are fixed in their source receipts. Current increments
-accept original Claude restoration and one direct MCP operation, not the whole goal.
-Review **2026-11-05** or materially
-changed owner evidence. These increments do not complete the whole goal.
+The complete previous checkpoint and changed actions **0 / 7** remain at signed
+`14f76a28bbb8100aae10be7fe219f3b691617ed6`, with exact pointers and digests in
+the evaluation receipt. Actions **1–6** are unchanged. Review **2026-11-05** or
+materially changed original-owner evidence. This batch does not complete the goal.
 
 ## Facts
 
