@@ -74,6 +74,18 @@ Further unchanged pushes are stopped; exact signed local commits and original
 remote custody are preserved. Resume publication only after the existing native
 write consumer recovers, then verify all affected remote bytes and modes.
 
+The [original Git write/status qualification](agents-installed-2026-09-30.json#native_20261104_original_Git_write_controls_and_official_status)
+passes exact native ref reads, local graph connectivity and complete-pack
+dry-run; actual complete-pack publication still returns a remote error. The
+complete official status captured at **10:16 UTC** reports **Git Operations
+degraded / API Requests operational**, with incident `smtdswd1h2w4` investigating.
+The configured public key remains registered; public API identity and push
+metadata do not prove Git authentication or publication. No missing key or
+need for a password, trust, scope or source change is established. Wait for
+materially changed official Git status before one rechecked native publication;
+do not substitute another publisher or repeated authentication attempts. The
+official incident does not prove every preceding failure has that same cause.
+
 ### Unproved scope and next actions
 
 - **Consumers:** the original Hermes writer qualifies existing native
