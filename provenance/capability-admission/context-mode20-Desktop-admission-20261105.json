@@ -22,7 +22,7 @@
       "exit_condition": "Retain until compatibility and source-exception disposition closes; fixed tag/source plus accepted successor must preserve required original before release."
     }
   },
-  "decision": "Do not upgrade the shared Codex Desktop 1.x installation to 2.0.0. The publisher explicitly excludes Codex Desktop and instructs its users to stay on 1.0.169; the banner is not migration authority. Retain the existing installation pending original-owner source/adoption qualification, not as a claim of unmodified official parity.",
+  "decision": "Latest official stable is 2.0.1; its Gateway Desktop Apps list is a separate hosted-product statement, not Engine Desktop migration acceptance. Preserve the shared 1.0.169 installation pending full exception authority, actual serving adoption, native recovery and official intake/removal. Selected modified artifacts match the canonical repair source and its published signed entry bundle; neither fork equality nor executor ancestry proves those unfinished outcomes.",
   "breaking_boundaries": [
     "No automatic 1.x data migration; a new per-project context.db is created.",
     "Bun and better-sqlite3 removed; node:sqlite required.",
@@ -73,11 +73,161 @@
     "Root_new_submission": false
   },
   "unproved": [
-    "Exact installed patch writer/exception authority and equality with the signed fork source.",
+    "Exact installation exception authority and minimal necessity/alternative exhaustion. Selected installed artifact equality with the canonical signed fork entry is now proved; this is not official-source parity or a complete rebuild.",
     "Current actual loaded adoption and complete original consumer recovery/rollback.",
     "A 2.0 matching reproduction and official accepted repair; a 1.x fork is not that evidence."
   ],
-  "next_action": "Original repair owner confirms exact installed patch source, approval, necessity, actual loaded adoption, native recovery and official intake/removal disposition. Qualify 2.0 only for an explicitly selected supported consumer, separately from the protected shared Desktop installation; no automatic side installation or restart.",
+  "next_action": "Original repair owner closes full exception authority, minimal necessity, current serving process/loaded adoption, actual native recovery and official intake/removal. Reuse verified canonical/source/remote entry equality and #/official_stable_refresh_v201 rather than repeat settled source probes. Preserve shared Desktop 1.0.169: latest stable 2.0.1 does not establish Engine Desktop compatibility; Gateway is separate. No automatic migration, parallel installation, foreign write or protected-session restart.",
   "owner": "Original context-mode repair/installation writer; Root independent source qualification",
-  "review_date": "2026-11-06 or materially changed original-owner evidence"
+  "review_date": "2026-11-06 or materially changed original-owner evidence",
+  "installed_source_identity_20261105": {
+    "observed_at_utc": "2026-11-04T19:48:49.665563+00:00",
+    "scope": "Read-only source equality, full immutable remote entry blob and actual native executor ancestry; no install, rebuild, restart, config or source write",
+    "canonical_root": "/Users/yheng/projects/context-mode",
+    "canonical_HEAD": "ba468e130d03159c5299d21591dbb2482b454d1c",
+    "signature_status": "G",
+    "branch": "fix/preserve-shared-content-stores",
+    "clean_checkout": true,
+    "installation_owner": "Existing global npm package at /opt/homebrew/lib/node_modules/context-mode",
+    "selected_artifact_identity_ref": "#/installed_selected_source/modified",
+    "comparisons": [
+      {
+        "path": "build/store.js",
+        "source_and_installed_equal": true,
+        "source_mode": "0644",
+        "installed_mode": "0644",
+        "tracked_at_signed_commit": false
+      },
+      {
+        "path": "build/server.js",
+        "source_and_installed_equal": true,
+        "source_mode": "0644",
+        "installed_mode": "0644",
+        "tracked_at_signed_commit": false
+      },
+      {
+        "path": "server.bundle.mjs",
+        "source_and_installed_equal": true,
+        "source_mode": "0755",
+        "installed_mode": "0755",
+        "tracked_at_signed_commit": true
+      }
+    ],
+    "full_remote_entry": {
+      "fork_PR": "https://github.com/HengYangDS/context-mode/pull/1",
+      "state": "open",
+      "draft": false,
+      "merged_at": null,
+      "head": "ba468e130d03159c5299d21591dbb2482b454d1c",
+      "base": "843570277671ae4df0df9137e8a5b9da2d89171b",
+      "path": "server.bundle.mjs",
+      "git_blob": "891dff5db7f76be624f90bb6f2b76bdbf3dd6588",
+      "git_blob_recomputed_equal": true,
+      "bytes": 670975,
+      "sha256": "0a1592b16ad6d3ac32b8be6acbb22bd40df6e472554825c544c7361ef946efb2",
+      "complete_remote_canonical_and_installed_equal": true,
+      "qualification": "Published signed fork source, not official release, maintainer acceptance, full rebuild or current in-memory adoption"
+    },
+    "source_delta_review": {
+      "baseline": "843570277671ae4df0df9137e8a5b9da2d89171b",
+      "selected_paths": ["src/store.ts", "src/server.ts"],
+      "summary": "The fork removes startup database/WAL/SHM unlinking and retains transactional source expiry; the compatibility cleanup export returns zero. Session-scoped purge retains the shared store handle; only project-scoped purge closes it. Source review is not current service behavior or lifecycle qualification.",
+      "native_options_qualification": "The selected original startup block invokes cleanup directly; the bounded source search is not a claim that every supported alternative was exhausted."
+    },
+    "native_executor_observation": {
+      "initial_parent_candidate_PID": 15269,
+      "global_entry_argument_match": false,
+      "corrected_actual_caller_ancestry": [
+        {
+          "PID": 15269,
+          "PPID": 10547,
+          "executable": "/opt/homebrew/bin/bun",
+          "eval_wrapper": true
+        },
+        {
+          "PID": 10547,
+          "PPID": 84257,
+          "executable": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+        },
+        {
+          "PID": 84257,
+          "PPID": 1,
+          "executable": "/Applications/ChatGPT.app/Contents/MacOS/ChatGPT"
+        }
+      ],
+      "context_mode_public_script_found_in_inspected_ancestry": false,
+      "qualification": "The immediate parent is an eval wrapper, not identified as the MCP server. This bounded native-call ancestry does not identify the serving context-mode process or its loaded bytes; no product defect is inferred.",
+      "raw_eval_or_unrelated_arguments_recorded": false,
+      "protected_processes_touched": false
+    },
+    "unproved": [
+      "Full installation exception authority and minimal necessity/alternative exhaustion",
+      "Current serving MCP identity and in-memory adoption",
+      "Complete actual-consumer read/withdrawal/refusal/restoration and crash/recovery",
+      "Official accepted repair or justified future removal condition"
+    ],
+    "predecessor": {
+      "commit": "b03284f9c123daed44e476c21a41cb3e0e3e67bd",
+      "json_path": "provenance/agents-installed-2026-09-30.json",
+      "json_sha256": "836d763166b898153a012aad2ed842ec2a7f1682d0f65e9af5a510d01615fb5d",
+      "actions": [
+        {
+          "pointer": "#/next_actions/6",
+          "raw_UTF8_sha256": "d3c77acd379d3341464356bc75aaad4e1664160e6a7e06b9472b38cf3799bdc2"
+        }
+      ],
+      "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+      "Markdown_sha256": "2253f36c67e2d73b7a1e71a343ccf9c14e2863b108a311eb9219602b89d6ba92",
+      "checkpoint_heading": "Current checkpoint",
+      "checkpoint_raw_UTF8_sha256": "7317406836fbe6e80d81129ba4c8b6fbf1300484390b28275808e05a9f84f2e7",
+      "receipt_path": "provenance/capability-admission/context-mode20-Desktop-admission-20261105.json",
+      "receipt_sha256": "aabdecd9eacbc663ca65529bbb16634d319d82119ab8522704384a356b531a67"
+    }
+  },
+  "official_stable_refresh_v201": {
+    "observed_at_utc": "2026-11-04T19:57:13Z",
+    "scope": "Public official release/latest, versioned README and comparison read; no installer, Gateway account, credential, hook, trust, routing, service or protected-session operation.",
+    "release": {
+      "url": "https://github.com/mksglu/context-mode/releases/tag/v2.0.1",
+      "tag": "v2.0.1",
+      "latest_stable_observed": true,
+      "published_at": "2026-11-04T19:39:39Z",
+      "draft": false,
+      "prerelease": false,
+      "complete_release_body": "### Fixes\n- fix(release): every manifest gets the release version; the plugin copy never nests\n- fix(release): stable notes start at the previous stable tag"
+    },
+    "comparison": {
+      "url": "https://github.com/mksglu/context-mode/compare/v2.0.0...v2.0.1",
+      "base": "053b457da872e282b08f8ba1d6d21a2997bf3582",
+      "head": "4ca374904dfc3e89819ef9609c0423d1e0d01ab2",
+      "commits": 3,
+      "returned_changed_files": 26,
+      "response_below_300_file_cap": true,
+      "root_README_in_changed_paths": false,
+      "engine_src_in_changed_paths": false,
+      "qualification": "Returned paths include manifests, release/build scripts, generated plugin payloads and tests. No claim that all generated behavior is unchanged."
+    },
+    "versioned_README": {
+      "url": "https://github.com/mksglu/context-mode/blob/v2.0.1/README.md",
+      "git_blob": "705a07047e8a04ab6aa3c31682dfa8ce0056fc84",
+      "bytes": 49813,
+      "sha256": "1a832219de9572fb5bb004a6f840b8365730ef1c6cc2264cddc2118e62fb1cdb",
+      "full_decoded_blob_digest_verified": true,
+      "complete_selected_sections_read": [
+        [80, 100],
+        [589, 608]
+      ],
+      "product_boundary": "Lines 591-599 distinguish the complete local plugin from Context Mode Gateway, a separate hosted account/subscription service. The Apps list that names Codex Desktop at line 608 belongs to Gateway, not Engine Desktop compatibility. Lines 80-100 document Codex CLI plugin/setup and one-time hook trust, not an accepted Desktop migration."
+    },
+    "historical_200_guidance_ref": "#/official_release",
+    "decision": "Latest stable is now 2.0.1. Retain 2.0.0 exclusion guidance as historical official evidence; no new evidence qualifies Engine 2 Desktop migration. Preserve the shared 1.0.169 installation, its existing native owner and unfinished source-exception/adoption/recovery obligations. Do not install Gateway or execute README setup instructions.",
+    "research_controls": {
+      "Context7_resolution": "Monthly quota exceeded; no unchanged retry or credential change; public primary GitHub sources used.",
+      "prior_README_caller_failure": "Caller assumed exactly three matching bullet lines; the publisher README did not have that structure. Failure preceded decoded identity output. Changed read removed the assumed count and verified full immutable identity. This is a caller parser failure, not a package defect.",
+      "prior_native_stage": "/var/folders/sq/_3r9tn5n579fvx8x1y_r9wfr0000gn/T/.ctx-mode-bEZ3Cd",
+      "prior_native_stage_verified_absent": true,
+      "refresh_created_local_stage_or_source_copy": false,
+      "precommit_checkpoint_reader": "First verifier included the document-level trailing separator and failed its digest assertion; later shell commands completed but did not qualify that failed verifier. Exact preserved checkpoint identity matches the complete heading/body with one final newline. Corrected verification uses that bound scope; original digest and historical bytes are unchanged. Caller extraction mismatch, not source corruption."
+    }
+  }
 }

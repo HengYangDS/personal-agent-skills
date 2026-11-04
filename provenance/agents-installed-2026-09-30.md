@@ -8,51 +8,47 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **7** changes in this batch.
+is the sole executable progress owner. Only action **6** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`323290037aeccc250d9f986f32a22ff52a169e24`, bound by
-`native_20261105_Stop_binding_owner_status/predecessor`.
+`b03284f9c123daed44e476c21a41cb3e0e3e67bd`, bound by
+`native_20261105_context_mode_selected_source_identity/predecessor`.
 
 ### Facts and evidence
 
-The [unchanged deployed channel reader](codex-thread-messaging/native166-protocol-20261105.json)
-accepts only `final_answer` across the original Codex **0.166.0** schema controls;
-`commentary` and the newly admitted `partial_answer` do not qualify. This is
-no-model control evidence, not an actual new partial-answer turn. The deployed
-helper also read the historical correlated final: exit **0**, empty stderr and
-**162** complete stdout bytes equal to the native Stop notification. All four
-consumer files equal source; the tree has no bytecode or other extras.
+[Selected context-mode source identity](capability-admission/context-mode20-Desktop-admission-20261105.json#installed_source_identity_20261105)
+is now qualified: all three modified installed **1.0.169** artifacts equal the
+canonical repair tree. The executable entry also equals the complete remote
+**670975-byte** Git blob from signed `ba468e130d03159c5299d21591dbb2482b454d1c`.
+Its fork PR **1** is open, non-draft and unmerged. The two `build/` artifacts are
+generated and untracked; equality does not prove a complete source rebuild,
+official release or maintainer acceptance. No package or runtime write occurred.
 
-The initial cleanup control failed before retaining its PID. Its original group
-identity and state remain **unproved**. A changed observation retained exact next
-PID **8075** and found no group members immediately, at **200 ms** or **1 s** after
-close. That is not proof of a leak, a fix or the first group's retirement.
-Complete schemas and failed controls retain verified **0600** archive custody;
-all **477** ordinary files pass byte/mode readback. The owned stage is absent.
-
-The [correlated status reply](codex-thread-messaging/native166-protocol-20261105.json#owner_status_reply)
-arrived through a Root user-delivered message attributed to **fbee0c**. The owner
-reports **not performed** as of **2026-11-05 03:15 CST**: one optional human
-hook-browser decision received no answer; no repeated prompt or hook/config/trust
-change was made. Neither refusal nor restoration was observed. This is an owner
-report, not Root-observed native operation or original outbox transport acceptance.
-The recipient reports its own independently authorized notifier remains running;
-Root neither verified nor operated it. Source, runtime and protected state are unchanged.
+The initial native parent candidate is a Bun eval wrapper. A bounded actual-call
+ancestry reaches the protected ChatGPT/Codex execution engine, but identifies no
+context-mode script in that chain. This does not locate the serving MCP process
+or fingerprint its in-memory program. Raw eval/other arguments were not recorded;
+no process, binding, trust, permission, session or foreground state was changed.
 
 ### Unproved scope and next action
 
-No status wait remains. Native Stop binding withdrawal/refusal/restoration and
-notifier startup/event/lifecycle remain open pending the existing human decision
-and actual evidence. Do not repeat the prompt, resend, operate the hook browser,
-edit binding/trust, touch the recipient notifier or start another trial.
+The original repair owner closes full exception authority and minimal necessity,
+serving-process/loaded adoption, actual native recovery and official intake/removal.
+Reuse accepted source equality rather than repeat its probes. Latest official stable
+[**2.0.1**](capability-admission/context-mode20-Desktop-admission-20261105.json#official_stable_refresh_v201)
+fixes release packaging. Its versioned README lists Codex Desktop under **Gateway**,
+a separate hosted account/subscription product, not Engine support. Retain official
+**2.0.0** exclusion guidance; shared Desktop stays on **1.0.169** pending actual
+Engine compatibility and recovery qualification. No automatic migration, parallel
+installation, Gateway account or routing change.
 
-Actions **0–6** retain their existing owner/action contracts. The consumed Manager
-confirmation trial, Nous PDF/OCR migration hold and modified context-mode
-**1.0.169** source/adoption boundary remain unresolved in their linked receipts.
+Actions **0–5** and **7** retain their existing contracts. The consumed Manager
+confirmation trial and Nous PDF/OCR migration remain unfinished. The correlated
+Stop status reply is consumed, but its owner reports native disable/refusal/restore
+**not performed**; no repeated prompt or notifier operation is authorized.
 All inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and
-recovery duties stay open. Continue independent admitted owner work; review
-**2026-11-06** or materially changed native evidence. No new manager, controller
-or parallel ledger.
+recovery duties remain open. Continue independent admitted owner work; review
+**2026-11-06** or materially changed evidence. Preserve original failure/archive
+custody and all protected resources; no new manager, controller or parallel ledger.
 
 ## Facts
 
