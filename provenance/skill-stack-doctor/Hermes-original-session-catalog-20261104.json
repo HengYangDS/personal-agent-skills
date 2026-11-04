@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T09:11:13Z",
+  "scope": "Independent qualification of the original terminal catalog result and current public dispatch/helper sources; not a new RPC, full directive, consumer withdrawal or private-state acceptance",
+  "owner": "Original Hermes writer019f73f9; Root independent Skills qualification",
+  "complete_public_receipts": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/skills-original-session-native/changed-source-native-discovery-20261104/native-discovery-result.json",
+      "bytes": 1124,
+      "sha256": "0e1103b5abe8e188d15d9b9c63a0d301b994b43f2259154422c8098aee27a357"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/skills-original-session-native/changed-source-native-discovery-20261104/acceptance-and-housekeeping.json",
+      "bytes": 5973,
+      "sha256": "46784c0715942eec00aa591a6fea8b3898af37d91f7715f90af5ce57c3f6bc85"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/skills-original-session-native/changed-source-native-discovery-20261104/progress-readback.json",
+      "bytes": 2149,
+      "sha256": "ec243f4538f54c409cc4f0bfb2ea4f315c91a8a7a8723dd3d885141479478661"
+    }
+  ],
+  "accepted_original_result": {
+    "session_id": "20260716_113442_a98f5a",
+    "instance_id": "8e9bb3bc1eca42fea72d3e06abce9fc5",
+    "authority_epoch": 25,
+    "code_sha": "e38ffacc9a58b236944f8677a781ea8b4c1613da",
+    "api_origin": "http://127.0.0.1:60038",
+    "method": "commands.catalog",
+    "native_default_RPC_seconds": 30,
+    "actual_elapsed_seconds": 0.7823,
+    "selected_entry": "/skill-stack-doctor",
+    "selected_occurrences": 1,
+    "selected_quick_plugin_registry_shadow": false,
+    "plugin_discovery_error": false,
+    "global_catalog_warning_present_but_meaning_unqualified": true,
+    "catalog_usage_value_as_recorded": 8,
+    "native_child_exit": 0,
+    "connection_and_owned_process_group_closed_as_recorded": true,
+    "terminal_at_utc": "2026-11-04T08:50:34.431915+00:00",
+    "later_requested_0902_deadline_is_not_a_live_operation": true
+  },
+  "root_caller_correction": {
+    "canonical_owner": "gateway/session_commands.py::execute_command, not legacy tui_gateway/methods_tools.py",
+    "five_complete_current_source_bindings_match": "All five paths, lengths and SHA256 values in the original acceptance receipt's source_corrections/source_bindings match current installed files",
+    "verified_current_source_HEAD": "e38ffacc9a58b236944f8677a781ea8b4c1613da",
+    "skill_path": "execute_command -> _skill_directive -> build_skill_invocation_message -> _load_skill_payload/skill_view(preprocess=False) -> _render_skill_block -> bump_use",
+    "native_effect": "No automatic model submission in this canonical branch. After a successful native write, bump_use updates use_count, last_used_at, patch_generation and last_reused_patch_generation in the native .usage.json map and emits on_skill_lifecycle through the original first-party observer and plugin-hook dispatcher. Failures are best-effort; this is not an idempotent pure read.",
+    "additional_complete_source_bindings": {
+      "/Users/yheng/.hermes/hermes-agent/tools/skill_usage.py": {
+        "bytes": 38880,
+        "sha256": "1985397006ca4418023a98281190c8fe6300226b10b288fcc777f9e07cf04f2a"
+      },
+      "/Users/yheng/.hermes/hermes-agent/hermes_cli/lifecycle.py": {
+        "bytes": 3211,
+        "sha256": "86fe6336a6c887bc874b9e801ad67fc3612422feb5996c6453cd75b18d7b5769"
+      }
+    },
+    "actual_enabled_hook_consumers_and_effects": "Unqualified; original native owner must classify them before a newly admitted invocation. Root did not read private usage/configuration stores or invoke hooks.",
+    "timeout": "Original native RPC default is30seconds; the failed caller selected7seconds. A supported local _timeout override or successful catalog read does not authorize replaying the old effectful request or prove its outcome.",
+    "existing_recipe_decision": "The complete installed convergence-engine already requires actual owner and effect admission, native contract inspection after refusal and preserved unknown handles. Apply that existing contract; no redundant Skill prose, new framework or vendor change is required.",
+    "authorized_owner_handoff": "One changed-fact correction delivered to the existing Hermes writer; no new dispatch, installation, configuration, service, model or foreground action requested"
+  },
+  "current_selected_metadata": {
+    "native_Manager_inventory_count": 270,
+    "selected_ID": "f13af336-95bf-4127-8916-5085b9a4e086",
+    "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+    "selected_consumers": ["claude_code", "codex", "hermes"],
+    "complete_entry_bytes": 19211,
+    "complete_entry_sha256": "79d7bd1bdb61af96e2cc662933f9c4d701451e6dfb7637819ce174936ca05e2b",
+    "three_literal_targets_and_complete_entry_bytes_equal": true,
+    "private_configuration_backup_and_usage_preservation": "Original-custodian qualification only; Root did not read or hash private state",
+    "all269_unselected_rows_comparison": "Not newly claimed"
+  },
+  "preserved_unknown_outcome": {
+    "prior_complete_receipt": {
+      "commit": "5cb28e4f1373be6f3e274e470393e39de9d417c0",
+      "path": "provenance/skill-stack-doctor/Hermes-original-session-terminal-20261104.json"
+    },
+    "old_dispatch_cancel_completion_or_native_usage_effects": "Unknown; no replay, cancellation or recovery asserted",
+    "full_original_session_directive_and_withdrawal_refusal_restoration": "Not accepted",
+    "Desktop_cache_UI_natural_use_and_crash_recovery": "Not accepted"
+  },
+  "complete_progress_predecessors": {
+    "commit": "5cb28e4f1373be6f3e274e470393e39de9d417c0",
+    "action2": {
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/2",
+      "raw_UTF8_SHA256": "729d87685e5168377e21f2b43b6c8833d64c8bc9d95380150f872a37b928a616"
+    },
+    "checkpoint": {
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "start_marker": "## Current checkpoint",
+      "end_marker": "\n## Facts",
+      "bytes": 3223,
+      "sha256": "3dac4c528cf6da671ddaa8db2a92509f0f750145bca8585be8d5523deeed4ff7"
+    }
+  },
+  "custody_and_housekeeping": {
+    "complete_originals": "The existing original Hermes custodian retains all three public receipts and the original failed request evidence with their existing bindings and release conditions; no offsite archive claim",
+    "review_date": "2026-11-05",
+    "Root_replayed_RPC_or_created_service_session_scratch": false,
+    "resources_deleted": [],
+    "publisher_Skills_models_credentials_history_and_foreign_state_changed": false,
+    "Root_source_publication_and_full_remote_byte_mode_readback": "Required before this batch closeout; evidence belongs to the existing ignored build/evidence owner"
+  },
+  "next_action": "Original Hermes writer qualifies existing on_skill_lifecycle consumers and exact effects before a genuinely newly admitted full directive route or an accepted actual original-client journey. Preserve the old unknown request and native backup; do not use catalog presence as full reading, invent a resolver, replay dispatch, reset caches or change user sessions. Finish all inherited consumer/recovery obligations through the existing action2 and immutable predecessor.",
+  "whole_goal_complete": false
+}

@@ -36,14 +36,26 @@ All preceding acceptance, failures and recovery duties remain bound to the
 complete signed `5aa36883dc617f72d4bcdf4ad9c001b5f04763c4` checkpoint and
 six unchanged actions, with exact preimage pointers/digests in the receipt.
 
+The [original-session catalog qualification](skill-stack-doctor/Hermes-original-session-catalog-20261104.json)
+accepts the original Hermes writer's terminal `commands.catalog`: **0.7823 seconds**
+under the native **30-second** default, with one selected `/skill-stack-doctor`
+entry and no quick/plugin/registry shadow. Current canonical and helper source
+bindings match. Root's earlier pure-read premise was wrong: canonical Skill
+dispatch builds a directive without automatic model submission, but native
+usage/reuse writes can emit first-party and plugin lifecycle hooks. No dispatch
+was replayed. The global catalog warning remains unqualified. This changed
+acceptance preserves the complete signed `5cb28e4f1373be6f3e274e470393e39de9d417c0`
+checkpoint and action2; the other seven actions are unchanged.
+
 ### Unproved scope and next actions
 
-- **Consumers:** the original Hermes writer first resolves its unknown
-  server-side directive outcome, then the supported original-session
-  catalog/invocation boundary. Retain the accepted CLI/Dashboard scope;
-  do not replay it as warm-session acceptance. The inherited five-consumer
-  full-use, natural-trigger, withdrawal/refusal/restoration and deferred
-  Humanizer workspace-upload duties remain open.
+- **Consumers:** the original Hermes writer qualifies existing native
+  lifecycle-hook consumers and effects before a newly admitted full directive
+  route or an accepted actual original-client journey. Keep the old request's
+  outcome unknown without replay; catalog success is not full reading,
+  withdrawal or Desktop acceptance. Retain accepted CLI/Dashboard scope and
+  all inherited five-consumer full-use, natural-trigger, withdrawal/refusal/
+  restoration, recovery and deferred Humanizer workspace-upload duties.
 - **MCP and memory:** original client/MEMORY/Semantica owners finish complete
   connected results, consent, canonical source-version withdrawal and crash
   recovery. API health or one complete note read is not whole-system recovery.
