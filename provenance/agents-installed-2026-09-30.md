@@ -8,47 +8,42 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes in this batch.
+is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`b03284f9c123daed44e476c21a41cb3e0e3e67bd`, bound by
-`native_20261105_context_mode_selected_source_identity/predecessor`.
+`b13b13d87b30059b20f031876c4c9bd25321f22f`, bound by
+`native_20261105_domain_package_independent_qualification/predecessor`.
 
 ### Facts and evidence
 
-[Selected context-mode source identity](capability-admission/context-mode20-Desktop-admission-20261105.json#installed_source_identity_20261105)
-is now qualified: all three modified installed **1.0.169** artifacts equal the
-canonical repair tree. The executable entry also equals the complete remote
-**670975-byte** Git blob from signed `ba468e130d03159c5299d21591dbb2482b454d1c`.
-Its fork PR **1** is open, non-draft and unmerged. The two `build/` artifacts are
-generated and untracked; equality does not prove a complete source rebuild,
-official release or maintainer acceptance. No package or runtime write occurred.
+[Four domain packages and native validation](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_Root_four_domain_package_source_and_native_validator_qualification)
+are independently qualified at signed DI Effect
+`0e0e43fb0786cd1c39d0273d766c09bc27a6c408`: all **20** complete selected files
+match source bytes and modes. The **17** changed paths add **324** and remove
+**778** lines. All **seven** original native package validators return `pass`,
+empty required gaps and matching declared digests. Source remained clean and at
+the same HEAD before and after this read-only validation; no foreign write occurred.
 
-The initial native parent candidate is a Bun eval wrapper. A bounded actual-call
-ancestry reaches the protected ChatGPT/Codex execution engine, but identifies no
-context-mode script in that chain. This does not locate the serving MCP process
-or fingerprint its in-memory program. Raw eval/other arguments were not recorded;
-no process, binding, trust, permission, session or foreground state was changed.
+The four procedures distinguish code/domain proof, coupled workspace/role-matrix,
+actual CI provider/runner and standalone MCP projection. They retain native ETHOS
+admission and unchanged domain proof as separate owners. The signed design calls
+for consumer migration before generic wrapper retirement, not repackaging by count.
 
 ### Unproved scope and next action
 
-The original repair owner closes full exception authority and minimal necessity,
-serving-process/loaded adoption, actual native recovery and official intake/removal.
-Reuse accepted source equality rather than repeat its probes. Latest official stable
-[**2.0.1**](capability-admission/context-mode20-Desktop-admission-20261105.json#official_stable_refresh_v201)
-fixes release packaging. Its versioned README lists Codex Desktop under **Gateway**,
-a separate hosted account/subscription product, not Engine support. Retain official
-**2.0.0** exclusion guidance; shared Desktop stays on **1.0.169** pending actual
-Engine compatibility and recovery qualification. No automatic migration, parallel
-installation, Gateway account or routing change.
+Original owners still complete native routing/registry and active-reader migration,
+then remove the redundant engine and wrappers. Manifest validation does not prove
+complete old-to-new procedure equivalence, actual command use, natural selection,
+model advantage, running-consumer recovery or hosted acceptance. All inherited
+quality, malformed-byte/config, whole-source95%, candidate, hosted, custody and
+Alphasim obligations remain open; Root does not repeat accepted source assays.
 
-Actions **0–5** and **7** retain their existing contracts. The consumed Manager
-confirmation trial and Nous PDF/OCR migration remain unfinished. The correlated
-Stop status reply is consumed, but its owner reports native disable/refusal/restore
-**not performed**; no repeated prompt or notifier operation is authorized.
-All inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and
-recovery duties remain open. Continue independent admitted owner work; review
-**2026-11-06** or materially changed evidence. Preserve original failure/archive
-custody and all protected resources; no new manager, controller or parallel ledger.
+Actions **0–3** and **5–7** retain their existing contracts. The accepted context-mode
+source identity and latest **2.0.1** product distinction remain in the predecessor;
+Engine Desktop adoption/recovery is unfinished and shared **1.0.169** is preserved.
+The Manager confirmation trial, Nous PDF/OCR migration and native Stop disable,
+refusal and restoration remain unfinished. No new prompt, waiter, hook/trust edit,
+foreground takeover or competing writer is implied. Review **2026-11-06** or
+materially changed owner evidence; preserve failures, source history and protected state.
 
 ## Facts
 
