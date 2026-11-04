@@ -60,11 +60,19 @@ sections remain unchanged across these two bounded increments.
 
 The [exact historical public-tree compaction](agents-installed-2026-09-30.json#native_20261104_exact_historical_public_tree_compaction)
 replaces only two old bulk values with complete signed Git/blob/JSON-pointer
-references. The working source set is **3,076,992 bytes smaller**; the original
+references. That historical receipt is **3,076,992 bytes smaller**; the original
 remote body and all **4,582** protected-source rows reconstruct exactly. Every
 other historical acceptance, failure and recovery value is unchanged. No Skill,
 consumer selection, runtime, private store or Git history changed. This is
 housekeeping, not completion of any remaining capability.
+
+The local cleanup commit is signed and the source tree is clean, but publishing
+is **not complete**: the configured SSH write was refused, and two original
+HTTPS writes returned GitHub `Internal Server Error`. The last native read
+finds remote main still at `c2352cace04744e22855ccccfe30004bfde6d780`.
+Further unchanged pushes are stopped; exact signed local commits and original
+remote custody are preserved. Resume publication only after the existing native
+write consumer recovers, then verify all affected remote bytes and modes.
 
 ### Unproved scope and next actions
 
