@@ -52,13 +52,24 @@ adopter and recovery duties through existing owners. Humanizer workspace upload
 remains deferred by foreground restriction; preserve pinned Mise **2026.10.25**.
 Source/package/backup acceptance is not whole-goal completion.
 
+The admitted `root-channel-production-20261104T1218` exchange now requests the
+original Claude consumer's full reads/use and readiness for bounded withdrawal.
+Its **2,224-byte / 0600** owned output is complete; delivery remains unproved.
+No waiter, notifier, runtime Hook or shared deployment was changed.
+
+Root also independently confirms both historical RepoWise container IDs are
+absent in current OrbStack, with zero matching names/images. The signed peer
+native-read record reports a stale index and omitted content; it does not prove
+this thread's connection or current launcher. The original runtime writer has
+the precise correction, not a request to recreate vanished containers.
+
 Complete preceding checkpoint and actions **0 / 7** remain at signed
 `2d45e33648eede58443ba271e720d830728a930c`, with exact paths/digests in the channel
-receipt. Actions **1 / 2 / 3 / 4 / 5 / 6** are unchanged. Three small public
-production captures have complete existing versioned custody; temporary copies
-release only after signed publication and equality/holder checks. Active ignored
-archives retain named consumers and review **2026-11-05**. Foreign work remains
-preserved.
+receipt. The latest actions **0 / 3 / 7** are preserved at signed `178d333f4512b489a142cb53609799742ac684ee`;
+actions **1 / 2 / 4 / 5 / 6** are unchanged. Three exact temporary public captures
+are absent after complete signed remote custody and equality/owner/holder checks.
+The active exchange and ignored archives retain named consumers and review
+**2026-11-05**. Foreign work remains preserved.
 
 ## Facts
 
