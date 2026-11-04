@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T09:25:23.466025+00:00",
+  "scope": "Independent original public MCP capture, caller outcome, scope metadata and source/dependency projection qualification; no new runtime call or full current-source acceptance",
+  "owner": "Original Hermes/RepoWise writer019f73f9; Root independent qualification",
+  "complete_original_acceptance": {
+    "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/acceptance-and-housekeeping.json",
+    "bytes": 15366,
+    "sha256": "31d4e3dd703e021bd65bfb4dce1abd1f7afc89d7cce430b2a4d7d7554b23eadc"
+  },
+  "selected_complete_public_assets": [
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/Hermes-original-cached-MCP-status.json",
+      "bytes": 2410,
+      "sha256": "bf1c36b6a6c3e9d36b2b4b8f23d9252dc8491c697e4738dd203cd83712d546fc"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/actual-container-and-UV-isolated-package-metadata.json",
+      "bytes": 11428,
+      "sha256": "262c8cf52d2b4195db9f12a67846314879a2019f799395088f08fd943a1f337c"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/complete-native-server-responses.json",
+      "bytes": 14671,
+      "sha256": "a15fecc62f6132f01763a2527ccfde1aa9093cfe2db48d2b3898b394d53a860f"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/native-original-default-scope-result.txt",
+      "bytes": 20550,
+      "sha256": "66fceef98dbffd692bc31fadc73b7660451c1917bbbba67c5237af7e0d8baef6"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/native-original-default-scope-terminal.json",
+      "bytes": 919,
+      "sha256": "770d704bb1ff53b594bd60c31c116365a5943b5b48988bdfaa89ed574d15c4dd"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/native-scope-metadata-derivation.json",
+      "bytes": 2998,
+      "sha256": "2622821a0990f5f13bf1d682202088c70de7bfb48b1b994cdeb61c93dfb3d7ee"
+    },
+    {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/RepoWise061-original-central-MCP-20261104/nine-runtime-files-corrected-comparison.json",
+      "bytes": 2115,
+      "sha256": "e16bbe9266435279e4f74a629803d79bb21eb967906012282abacab99efc81a1"
+    }
+  ],
+  "qualified_native_scope": {
+    "original_tool": "MCPorter0.16.1 repowise-hermes-readonly.get_overview(include=[scope])",
+    "elapsed_seconds": 57.626335124950856,
+    "native_default_ms": 60000,
+    "caller_deadline_seconds": 90,
+    "exit": 0,
+    "full_wire_capture_bytes": 20550,
+    "full_wire_capture_not_full_source_semantics": true,
+    "index_commit": "913589be2916",
+    "recorded_live_HEAD": "e38ffacc9a58",
+    "index_behind": true,
+    "native_state_truncated": true,
+    "omitted_tokens": 1130,
+    "native_completeness_capped_false_does_not_override_omission": true
+  },
+  "CJK_server_result_not_caller_success": {
+    "original_server_version": "0.60.1",
+    "first_and_ready_server_retry_caller_exit": 1,
+    "caller_timeout_ms": 30000,
+    "native_default_ms": 60000,
+    "error_label_offline_does_not_prove_outage": true,
+    "complete_text_and_structured_result_equal": true,
+    "body_bytes": 3823,
+    "body_sha256": "ce0633509ccd65437af845565369d2aed2083b82fd13586d573544ee18e49529",
+    "digest_bytes": 981,
+    "digest_sha256": "710d0cb409ed81bf8e0f288d699e4052ffe45f31297a73cf2097d83ff18f3138",
+    "freshness_status": "stale",
+    "exact_CJK_implementation_contract_complete": false,
+    "original_request_not_replayed_by_Root": true
+  },
+  "actual_runtime_projection_as_recorded": {
+    "package_version": "0.60.1",
+    "container_image": "sha256:840cb3429d20a8be3ecb62bb9ae45d83a16ae75a58c920150a56b96da1008f1e",
+    "nine_container_source_rows_equal_recorded_official_v0601": true,
+    "nine_UV_source_rows_current_bytes_equal_complete_recorded_official_sources": true,
+    "container_python": "3.12.15",
+    "UV_python": "3.12.16",
+    "container_distribution_count": 135,
+    "UV_distribution_count": 135,
+    "different_versions": 33,
+    "pyasn1": {
+      "container": "0.6.4",
+      "UV": "0.6.5"
+    },
+    "registry_latest_or_advisory_or_full_wheel_integrity": false,
+    "Mac_UV_graph_is_not_automatic_Linux_artifact_admission": true
+  },
+  "original_cached_Hermes_status_only": {
+    "instance_id": "8e9bb3bc1eca42fea72d3e06abce9fc5",
+    "authority_epoch": 25,
+    "selected_connected": true,
+    "selected_tools": 4,
+    "needs_auth": false,
+    "original_session_tool_call_accepted": false,
+    "private_configuration_preservation": "Original custodian only; Root did not read or hash private state"
+  },
+  "complete_progress_predecessors": {
+    "commit": "0157c1bd150fa7f5efd168b357a67b6597a12e38",
+    "action3": {
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/3",
+      "raw_UTF8_SHA256": "b060c598195f690eb46d2cf761078bad497f3df1a381caa7aa2f0d80b615bdcf"
+    },
+    "checkpoint": {
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "start_marker": "## Current checkpoint",
+      "end_marker": "\n## Facts",
+      "bytes": 4145,
+      "sha256": "e1eee74247f6ef8a54737205bb2a9ee41599fb447fa0c0bb4eefd125b6d68018"
+    }
+  },
+  "custody_and_housekeeping": {
+    "original_custodian": {
+      "consumer": "Existing RepoWise/MCP source, upgrade and recovery owner",
+      "binding": "Complete native responses, caller failures, current graph/version drift and exact pre-update progress originals",
+      "exit_condition": "Release only after source-qualified single-owner candidate, original current-store consumer acceptance and native exact obsolete-runtime release; retain uniquely required failed outcomes",
+      "review_date": "2026-11-05"
+    },
+    "preserved_containers": [
+      "c7d8c9b53e0b",
+      "40db2d678821",
+      "e433f4d0c3e1"
+    ],
+    "Root_private_store_RPC_model_service_index_or_foreground_mutation": false,
+    "Root_scratch_or_bulk_copy_created": false,
+    "resources_deleted": [],
+    "failed_requests_and_foreign_logs": "Preserved with original owner; native active runtime references are not disposable",
+    "Root_publication_and_full_remote_byte_mode_readback": "Required before this second batch closeout"
+  },
+  "next_action": "Existing RepoWise/MCP installation owner: qualify the maintained Linux container against current approved official UV-compatible graph and Python3.12 patch line, preserving offline/trust/mounts/data. Then one admitted selected-consumer cutover; current-source deferred-docs/CJK/history/recovery remain separately gated. Do not replay CJK/Skill requests, blindly regenerate, globally restart MCP or treat cached connection as semantic acceptance.",
+  "whole_goal_complete": false
+}

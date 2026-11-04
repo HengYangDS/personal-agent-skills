@@ -43,9 +43,20 @@ entry and no quick/plugin/registry shadow. Current canonical and helper source
 bindings match. Root's earlier pure-read premise was wrong: canonical Skill
 dispatch builds a directive without automatic model submission, but native
 usage/reuse writes can emit first-party and plugin lifecycle hooks. No dispatch
-was replayed. The global catalog warning remains unqualified. This changed
-acceptance preserves the complete signed `5cb28e4f1373be6f3e274e470393e39de9d417c0`
-checkpoint and action2; the other seven actions are unchanged.
+was replayed. The global catalog warning remains unqualified. Its receipt binds
+the complete preceding checkpoint and action2 at signed
+`5cb28e4f1373be6f3e274e470393e39de9d417c0`.
+
+The [RepoWise runtime/scope qualification](skill-stack-doctor/RepoWise061-native-scope-and-runtime-20261104.json)
+accepts one original scope call and its complete wire capture, not complete
+current-source semantics. Package **0.60.1** is present, but the actual container
+uses Python **3.12.15** versus UV **3.12.16**, and **33 of 135** distributions
+differ. The response explicitly reports a stale index and **1130 omitted tokens**.
+The original owner is qualifying the container candidate; Root did not repeat
+connectivity, rebuild, regenerate or dispose native runtimes. Its receipt binds
+the complete preceding checkpoint and action3 at signed
+`0157c1bd150fa7f5efd168b357a67b6597a12e38`. The six other actions and historical
+sections remain unchanged across these two bounded increments.
 
 ### Unproved scope and next actions
 
@@ -56,9 +67,12 @@ checkpoint and action2; the other seven actions are unchanged.
   withdrawal or Desktop acceptance. Retain accepted CLI/Dashboard scope and
   all inherited five-consumer full-use, natural-trigger, withdrawal/refusal/
   restoration, recovery and deferred Humanizer workspace-upload duties.
-- **MCP and memory:** original client/MEMORY/Semantica owners finish complete
-  connected results, consent, canonical source-version withdrawal and crash
-  recovery. API health or one complete note read is not whole-system recovery.
+- **MCP and memory:** the original RepoWise owner qualifies Linux runtime
+  artifacts, preserved-store cutover and rollback before its current-source
+  CJK/history/semantic acceptance. Other original client/MEMORY/Semantica owners
+  finish connected results, consent, canonical source-version withdrawal and
+  crash recovery. Version parity, a complete wire capture or one note read is
+  not whole-system recovery.
 - **Adopters and suppliers:** original DI Effect/Alphasim proof/forge owners
   finish their declared whole-source/hosted/protected-delivery gates. The
   original Hermes writer closes the reported Hindsight frontend version gap;
