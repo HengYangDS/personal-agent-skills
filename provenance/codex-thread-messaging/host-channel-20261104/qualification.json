@@ -1,8 +1,8 @@
 {
   "schema_version": "personal-agent-skill-qualification-v1",
-  "observed_at_utc": "2026-11-04T11:02:56.690900+00:00",
+  "observed_at_utc": "2026-11-04T11:43:52.066261+00:00",
   "package": "codex-thread-messaging",
-  "decision": "Qualify the optional-channel entry and one canonical sender source candidate; live publication and deployment remain pending.",
+  "decision": "Qualify complete four-file source candidate and original no-model native fixture; live package, warm use and native Stop acceptance remain unfinished.",
   "current_manager_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
   "preserved_selection": [
     "claude_code"
@@ -18,16 +18,9 @@
   "candidate_manifest": [
     {
       "path": "SKILL.md",
-      "bytes": 9932,
-      "sha256": "188a1e12e975a73b788db1eed3a9d059319b0db558d2aad40ee87d4ed9dc9077",
-      "git_blob": "5b0d2c04f26bcc79b5f5068c3e7bdcf228e5622d",
-      "mode": "0644"
-    },
-    {
-      "path": "scripts/read_codex_thread.py",
-      "bytes": 12336,
-      "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
-      "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+      "bytes": 10515,
+      "sha256": "c9b7b5ac122eada658fc63f94096ae696c89fa63df55d3c78478a4eb131cc101",
+      "git_blob": "d2733bf02dada4737d5136a5f27a5026579481cc",
       "mode": "0644"
     },
     {
@@ -36,6 +29,20 @@
       "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
       "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
       "mode": "0700"
+    },
+    {
+      "path": "scripts/agent-channel/codex-reply-inbox-hook.py",
+      "bytes": 3385,
+      "sha256": "7a6f1de205cd674cb1d6a868d16ebae5aaee2b15e29d8e0ed6b86e6c9d2759ff",
+      "git_blob": "020644456c6c1a2678d7b8f2e09a82ae6f8e3165",
+      "mode": "0700"
+    },
+    {
+      "path": "scripts/read_codex_thread.py",
+      "bytes": 12336,
+      "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+      "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+      "mode": "0644"
     }
   ],
   "source_tests": {
@@ -47,7 +54,8 @@
     "outbox_tests": 6,
     "passed_python312": true,
     "complete_original_results": "public-tool-results.json",
-    "red_scope": "Original v1 overwrites same-second messages and accepts a newline recipient. Authored v2 retains the invalid-name and publication-error boundary; independent review also reproduced unhandled input I/O. Saved RED output and complete originals retained."
+    "red_scope": "Original v1 overwrites same-second messages and accepts a newline recipient. Authored v2 retains the invalid-name and publication-error boundary; independent review also reproduced unhandled input I/O. Saved RED output and complete originals retained.",
+    "scope": "Earlier three-file candidate; complete source at signed3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0:provenance/codex-thread-messaging/host-channel-20261104/qualification.json#/source_tests"
   },
   "reference_check": {
     "scenario": "Explicitly authorized Codex sender to a known Claude session using the complete entry",
@@ -89,7 +97,8 @@
     "complete_result": "native-cycle.references.json",
     "complete_result_bytes": 158316,
     "complete_result_sha256": "b51938f34bc6040cc733c777a578f1a8104b12a07eb5649f225df3ab9578c78d",
-    "reconstruction": "Replace each exact {git_blob_base64,bytes,sha256} contents reference with base64 of its immutable complete Git blob, preserving object order; serialize with two-space indentation and one final newline. Independently reconstructed all158316bytes exactly before compaction."
+    "reconstruction": "Replace each exact {git_blob_base64,bytes,sha256} contents reference with base64 of its immutable complete Git blob, preserving object order; serialize with two-space indentation and one final newline. Independently reconstructed all158316bytes exactly before compaction.",
+    "scope": "Earlier three-file candidate; complete source at signed3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0:provenance/codex-thread-messaging/host-channel-20261104/qualification.json#/native_fixture"
   },
   "preserved_live_state": {
     "entry_sha256": "f25e0cd503c71b042b1cf5870380ff10d46828fd808d0f40fb031830b4f2b6bd",
@@ -98,10 +107,10 @@
     "source_binding": "Existing Git source and Claude-only selection unchanged; deployment-targets.json needs no candidate revision."
   },
   "unproved": [
-    "Signed remote publication and original same-ID live update",
-    "Warm Claude session full read/use/withdrawal/refusal/restoration",
-    "Author runtime sender cutover and complete hook/notifier/seed source qualification",
-    "Notification/delivery of the single source-ownership handoff",
+    "Signed remote publication and original same-ID live four-file package update",
+    "Warm Claude full read/use/withdrawal/refusal/restoration",
+    "Original-custodian validated-hook cutover and native Stop delivery/withdrawal/restoration",
+    "Notifier/seed necessity, finite lifecycle and actual-consumer source acceptance",
     "Natural triggering, model advantage, Windows and other hosts"
   ],
   "retained_bulk": {
@@ -120,15 +129,19 @@
     "unit_fixture_directories_absent": true,
     "temporary_native_stage": "Exact59-entry owned fixture stage removed after complete signed Git-blob reconstruction and empty native fixture/alias acceptance; no-follow metadata inventory found no links or lsof holders.",
     "fixture_namespace_absent": true,
-    "signed_source_custody": "554925a357aef7d09672c1f6075cb8452fe249ef"
+    "signed_source_custody": "554925a357aef7d09672c1f6075cb8452fe249ef",
+    "hook_native_stage": "Native client terminal0; final undeploy/remove accepted. Exact stage/namespace cleanup follows signed custody and no-follow owner/holder checks."
   },
   "publication_hold": {
     "official_endpoint": "https://www.githubstatus.com/api/v2/summary.json",
     "git_operations": "degraded_performance",
-    "api_requests": "operational",
+    "api_requests": "degraded_performance",
     "incident": "smtdswd1h2w4",
-    "incident_updated_at": "2026-11-04T10:38:49.827Z",
-    "unchanged_push_not_repeated": true
+    "incident_updated_at": "2026-11-04T11:17:52.025Z",
+    "unchanged_push_not_repeated": true,
+    "page_updated_at": "2026-11-04T11:17:52.053Z",
+    "api_component_updated_at": "2026-11-04T11:11:30.660Z",
+    "observation": "This turn original deadline-bounded curl sample; Git and API degraded. No unchanged publication/authentication retry."
   },
   "complete_predecessor": {
     "commit": "10bd8a9cb2a554fb9a0cfe733bc91844dcd4525a",
@@ -138,5 +151,111 @@
     "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
     "checkpoint_section": "Current checkpoint",
     "checkpoint_raw_utf8_sha256": "1387380ca9b86cd05d710122c1a3e53d61389457647361b9239ac52a8ef3dcf4"
+  },
+  "hook_source_increment": {
+    "original_v3": "original-codex-reply-inbox-hook.py",
+    "original_v3_sha256": "34715cf47503aca70c5f13831a9e5a4f9b4efd3719d809b2d37e221e45ed73ba",
+    "original_v4": "original-codex-reply-inbox-hook-v4.py",
+    "original_v4_sha256": "0426f01fedfc1e3bafd6e1b90d20ac4b3d832ddc67fe3e7b60809b006949543f",
+    "source_owner": "fbee0c confirms canonical package owns all four programs; ETHOS directory is staging only.",
+    "RED": "v3: six concurrent successful publishers retain one file; failure leaves owned partial. Author v4 fixes both, but adversarial non-UUID thread can escape through an existing matching directory.",
+    "repair": "Canonical numbered exclusive-hard-link publisher, owned-partial cleanup and original UUID parser admission before filesystem mutation. No evidence native Codex emitted the adversarial payload.",
+    "GREEN_command": "/opt/homebrew/bin/python3.12 -I -B tests/codex_thread_messaging_test.py",
+    "full_tests": 28,
+    "hook_tests": 7,
+    "all_passed": true,
+    "complete_original_outputs": "hook-public-tool-results.json",
+    "scope": "Public original CLI complete Unicode notification and empty decision; six real concurrent file publishers. Not installed native Stop, notification, crash or other-host acceptance."
+  },
+  "current_native_fixture": {
+    "manager_version": "1.43.3",
+    "fixture_id": "7dd9ef1a-148f-4990-b903-5c5510f8eef9",
+    "claude_cli": "2.1.318",
+    "sdk": "0.3.285",
+    "same_connection_phases": [
+      "candidate",
+      "rollback",
+      "restored",
+      "withdrawn",
+      "restored-final"
+    ],
+    "catalog_counts": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "all_four_complete_candidate_reads": true,
+    "withdrawal_all_four_alias_reads_refused": true,
+    "rollback_both_added_helpers_refused": true,
+    "source_library_mode_parity": true,
+    "normal_terminal_exit": 0,
+    "no_model_prompt": true,
+    "no_credential_helper_call": true,
+    "complete_result": "native-cycle-hook.references.json",
+    "complete_result_bytes": 175853,
+    "complete_result_sha256": "c23f083172659f599c93da73de548c9442cab957082d0d1c1626dcf01facf165",
+    "compact_result_bytes": 11377,
+    "compact_result_sha256": "1dc8914f6e111660863055fb7dd6f6f0e5bda6b10d016bf67678280babbaa869",
+    "reconstruction": "Expand exact {git_blob_base64,bytes,sha256} contents from immutable complete Git blobs; preserve order and serialize two-space indentation plus final newline. Full result reconstructs exactly.",
+    "unproved": "Warm user-session use, natural triggering, installed native Stop lifecycle and other hosts."
+  },
+  "host_program_readback": {
+    "observed_at_utc": "2026-11-04T11:43:52.066261+00:00",
+    "canonical_sender_runtime_equal_source": true,
+    "authored_v4_hook_runtime_equal_author_source": true,
+    "UUID_validated_hook_installed": false,
+    "source_sha256": {
+      "/Users/yheng/.local/state/agent-channel/bin/claude-outbox.py": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+      "/Users/yheng/.local/state/agent-channel/codex-reply-inbox-hook.py": "0426f01fedfc1e3bafd6e1b90d20ac4b3d832ddc67fe3e7b60809b006949543f"
+    },
+    "author_runtime_install_and24_controls": "Attributed report; Root independently verifies full public program bytes/modes only.",
+    "Root_changed_runtime_or_read_private_hook_configuration_trust": false
+  },
+  "hook_increment_bulk": {
+    "archive": "build/evidence/codex-thread-messaging/host-channel-20261104/hook-native-originals.tar.gz",
+    "archive_bytes": 49290,
+    "archive_sha256": "7f3e309d1c71662f36cfeb54260456ff51424d6df2d657f6c5fb42cf8e87d07a",
+    "archive_files": 13,
+    "full_hash_and_mode_readback": true,
+    "owner": "Root source publication and original host-channel custodian",
+    "exit_condition": "Release after complete signed remote source and original validated-hook acceptance; immutable originals, failed controls and reconstructible native result remain preserved.",
+    "review_date": "2026-11-05",
+    "policy": "Existing ignored build/evidence; no force-add or ignore bypass."
+  },
+  "complete_hook_increment_predecessor": {
+    "commit": "3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0",
+    "path": "provenance/codex-thread-messaging/host-channel-20261104/qualification.json",
+    "bytes": 7128,
+    "sha256": "b4078306d8070d5bfc7d4db15975acdb6ce6f72f1339a9be22e0147792f2ce23"
+  },
+  "complete_action_predecessors": {
+    "0": {
+      "commit": "3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "raw_utf8_sha256": "d37254a13032125baf03ebd5bebbfafed1fa3104178faf9058854870f33ef824"
+    },
+    "2": {
+      "commit": "3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/2",
+      "raw_utf8_sha256": "7c46e8ff9cbd980d1e0a96a4c343b9ba8b3a3992893543e787fb6f1d29e782d0"
+    },
+    "7": {
+      "commit": "3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/7",
+      "raw_utf8_sha256": "40e83d5e361b817ea37348f04155eb75a1c225c063669e28cda9c81ed17eea2f"
+    }
+  },
+  "complete_checkpoint_predecessor": {
+    "commit": "3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0",
+    "path": "provenance/agents-installed-2026-09-30.md",
+    "start": "## Current checkpoint",
+    "end": "\\n## Facts",
+    "bytes": 3327,
+    "sha256": "cb2e0e31b99848c3ec66c779eec824511112751087e93d4fa46fc3c763fac10b"
   }
 }

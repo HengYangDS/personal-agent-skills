@@ -7,57 +7,58 @@ separate acceptance.
 
 ## Current checkpoint
 
-All eight outcomes remain **open**. The JSON `next_actions/0` through
-`next_actions/7` is the sole executable progress owner. This checkpoint records
-changed acceptance, not another checklist.
+All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
+is the sole executable progress owner.
 
 ### Facts and evidence
 
-The [channel source qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
-converges on the original author's numbered no-overwrite sender. Complete name
-validation, owned-partial cleanup and controlled I/O failure now pass **21**
-native tests and **six** Python 3.12 controls. The extra UUID implementation and
-unit-test directories are gone. No existing hook, notifier or live sender changed.
+The [channel qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
+accepts a complete **four-file source candidate**. Seven Hook controls and the full
+**28-test Python 3.12** suite pass. Original v3 loses five of six concurrent
+successful deliveries; numbered exclusive-hard-link publication preserves all six
+complete files and cleans owned partials after failure. Author v4 fixes the race;
+Root additionally rejects reproduced adversarial non-UUID path escape. This is
+not evidence that Codex emitted such an event.
 
-Original Manager **1.43.3**, Claude CLI **2.1.318** and SDK **0.3.285** accept
-candidate, same-ID rollback, restoration, withdrawal refusal and final restoration
-on **one isolated no-model connection**. All three candidate files are completely
-read: **9,932 / 12,336 / 3,319 bytes**. All three alias reads refuse after withdrawal;
-the added helper also refuses after source rollback. The **158,316-byte** original
-result reconstructs exactly from compact metadata and immutable complete Git
-blobs. This is not warm-session use, natural triggering or channel delivery.
+One original Manager **1.43.3** / Claude **2.1.318** / SDK **0.3.285** no-model
+connection reads **10,515 / 12,336 / 3,319 / 3,385 bytes**, accepts same-ID rollback
+with both helpers refused, restoration, withdrawal with all four reads refused,
+and final restoration. The **175,853-byte** full original reconstructs exactly
+from **11,377-byte** references and immutable Git blobs. Native fixture release
+is complete; temporary cleanup follows signed custody. Failed controls and both
+authored originals are preserved.
 
-The actual Claude-only package, source binding, selection and two live files
-remain unchanged. Its pending candidate does not update the live lineage manifest
-or deployment map. New bulk evidence stays in the existing ignored `build`
-custody with an exact consumer, release condition and review date; no ignore
-rule is bypassed. The exact native stage and its isolated Manager state are now absent after
-signed source custody and complete Git-blob reconstruction.
+Installed sender equals canonical source; current Hook matches author v4. Root
+has **not** installed its UUID-validated Hook. Actual Claude-only Manager ID,
+Git binding, selection and two-file live package remain unchanged. Warm use,
+native Stop delivery, notification, triggering and notifier/seed are unproved.
 
-Prior accepted scopes retain their original receipts: [source/supply](capability-admission/frozen-source-supply-20261104.json),
-[Hermes catalog](skill-stack-doctor/Hermes-original-session-catalog-20261104.json),
-[current Hermes preimage](skill-stack-doctor/Hermes-native-preimage-qualification-20261104.json)
-and [RepoWise image](skill-stack-doctor/RepoWise061-full-image-qualification-20261104.json).
-A pinned source check is not latest-primary or runtime proof; current private
-preimage equality remains the original custodian's duty. The complete image is
-not original-client adoption. Preserve deliberately pinned Mise **2026.10.25**.
+[Hermes source admission](skill-stack-doctor/Hermes-original-session-catalog-20261104.json)
+establishes potential metrics-store consent reconciliation before collection gating
+and lazy plugin setup. Original `plugins list --json` can migrate installer metadata,
+so Root did not execute it as a pure read. The existing sole writer has the precise
+changed-effect handoff; enabled callbacks and current private preimage remain its
+duty. No old unknown request is replayed.
 
-Publishing is **unfinished**. Official Git status still reports degraded Git
-Operations and operational API Requests; incident `smtdswd1h2w4` is investigating.
-Do not retry unchanged pushes, infer a missing key or replace credentials.
+Last bounded official sample: **Git Operations and API Requests both degraded**,
+incident `smtdswd1h2w4` investigating, updated **11:17:52 UTC**. Publication is
+unfinished; no unchanged write, API substitute or authentication retry.
 
-### Unproved scope and next actions
+### Unproved scope and next action
 
-Finish the existing original writers' five-consumer useful-read/trigger/lifecycle,
-MCP consent/results/recovery, MEMORY canonical-source withdrawal, stable-supply
-recovery and adopter proof/publication duties. Humanizer workspace upload remains
-deferred by the current foreground restriction. Original channel/runtime and
-remote acceptance are separate from the qualified source fixture.
+Publish and update the qualified package through its original owner after Git
+recovery, then finish warm consumer and original-custodian Hook acceptance.
+Continue existing five-consumer useful-task/trigger/recovery, MCP/MEMORY,
+stable-supply and adopter duties without new managers or progress owners.
+Humanizer workspace upload is deferred by foreground restriction; preserve
+pinned Mise **2026.10.25**.
 
-The complete preceding checkpoint and all eight action commitments remain at
-signed `10bd8a9cb2a554fb9a0cfe733bc91844dcd4525a`, with exact paths, section and digest
-in the channel receipt. Review **2026-11-05** or a materially changed original
-owner/official outcome; preserve failures, recovery, foreign work and user sessions.
+Complete preceding checkpoint and actions **0 / 2 / 7** remain at signed
+`3a0d2fb7b1a94c12175cd6c809a1d6141a3f46e0`, with exact paths/digests in the channel
+receipt. Actions **1 / 3 / 4 / 5 / 6** are unchanged. Active ignored `build/evidence`
+custody names consumers, release conditions and review **2026-11-05**. Source
+fixtures are not live-session or whole-goal completion. Concurrent unrelated
+native Docs records and their original writer's dirty work remain preserved.
 
 ## Facts
 

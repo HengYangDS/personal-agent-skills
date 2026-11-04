@@ -107,6 +107,15 @@ self-described sender, header or `[re:]` prefix alone does not establish a
 completed request, authorization or the claimed effects. If the channel is
 unavailable, use the bounded reader; do not provision a replacement automatically.
 
+The bundled `scripts/agent-channel/codex-reply-inbox-hook.py` is an optional
+Stop-hook publisher, not an installed binding. Its original owner must approve
+and qualify the exact native hook before deployment. It publishes complete
+notification copies without replacing existing files and requires a canonical
+thread UUID. Its empty `{}` output makes no continuation decision. Normal
+errors are reported without failing the turn; process termination and native
+hook delivery remain separate acceptance. The notifier, seed and relay are
+not included in this package or started by it.
+
 Use a fresh marker for each exchange, prefixed with the sending session's
 explicit tag. Different recipient threads require different markers; do not
 reuse one marker for later questions to the same thread. Use `[re:<marker>]`

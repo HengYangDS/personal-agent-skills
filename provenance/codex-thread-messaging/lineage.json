@@ -192,16 +192,9 @@
     "manifest": [
       {
         "path": "SKILL.md",
-        "bytes": 9932,
-        "sha256": "188a1e12e975a73b788db1eed3a9d059319b0db558d2aad40ee87d4ed9dc9077",
-        "git_blob": "5b0d2c04f26bcc79b5f5068c3e7bdcf228e5622d",
-        "mode": "0644"
-      },
-      {
-        "path": "scripts/read_codex_thread.py",
-        "bytes": 12336,
-        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
-        "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+        "bytes": 10515,
+        "sha256": "c9b7b5ac122eada658fc63f94096ae696c89fa63df55d3c78478a4eb131cc101",
+        "git_blob": "d2733bf02dada4737d5136a5f27a5026579481cc",
         "mode": "0644"
       },
       {
@@ -210,11 +203,26 @@
         "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
         "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
         "mode": "0700"
+      },
+      {
+        "path": "scripts/agent-channel/codex-reply-inbox-hook.py",
+        "bytes": 3385,
+        "sha256": "7a6f1de205cd674cb1d6a868d16ebae5aaee2b15e29d8e0ed6b86e6c9d2759ff",
+        "git_blob": "020644456c6c1a2678d7b8f2e09a82ae6f8e3165",
+        "mode": "0700"
+      },
+      {
+        "path": "scripts/read_codex_thread.py",
+        "bytes": 12336,
+        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+        "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+        "mode": "0644"
       }
     ],
     "source_status": "Source/native-fixture-qualified; not live deployed or remotely published.",
     "canonical_sender": "scripts/agent-channel/claude-outbox.py",
     "current_maintenance_manifest_unchanged": true,
-    "remaining_programs": "Original hook/notifier/seed sources remain with their current runtime custodian and bounded evidence, not newly shipped or activated."
+    "remaining_programs": "Hook source/four-file no-model fixture qualified; validated-hook runtime/native Stop acceptance remains with original custodian. Notifier/seed remain staging originals pending necessity and complete lifecycle/consumer acceptance, not shipped or activated by Root.",
+    "source_ownership": "Canonical package owns the four proposed programs; ETHOS directory is staging custody, not proof all four ship."
   }
 }

@@ -36,6 +36,168 @@ OUTBOX_SPEC = importlib.util.spec_from_file_location("channel_outbox", OUTBOX_SC
 OUTBOX = importlib.util.module_from_spec(OUTBOX_SPEC)
 OUTBOX_SPEC.loader.exec_module(OUTBOX)
 
+HOOK_SCRIPT = SCRIPT.parent / "agent-channel/codex-reply-inbox-hook.py"
+HOOK_SPEC = importlib.util.spec_from_file_location("channel_hook", HOOK_SCRIPT)
+HOOK = importlib.util.module_from_spec(HOOK_SPEC)
+HOOK_SPEC.loader.exec_module(HOOK)
+
+
+class HookTests(unittest.TestCase):
+    def setUp(self) -> None:
+        parent = SCRIPT.parents[3] / "build/runtime/work"
+        parent.mkdir(parents=True, exist_ok=True)
+        fixture = tempfile.TemporaryDirectory(prefix="channel-hook-test-", dir=parent)
+        self.addCleanup(fixture.cleanup)
+        self.inbox = Path(fixture.name) / "codex-replies"
+
+    def event(self, text: str, *, thread: str = THREAD) -> dict:
+        return {
+            "hook_event_name": "Stop",
+            "session_id": thread,
+            "turn_id": "public-turn",
+            "last_assistant_message": f"[re:{MARKER}] {text}\n",
+        }
+
+    def test_concurrent_native_publishers_preserve_every_complete_reply(self) -> None:
+        self.inbox.mkdir()
+        child = "\n".join([
+            "import importlib.util, json, os, sys",
+            "spec = importlib.util.spec_from_file_location('hook', sys.argv[1])",
+            "hook = importlib.util.module_from_spec(spec); spec.loader.exec_module(hook)",
+            "hook.INBOX = __import__('pathlib').Path(sys.argv[2])",
+            "def gate(call):",
+            "    entered = False",
+            "    def held(*args, **kwargs):",
+            "        nonlocal entered",
+            "        if not entered:",
+            "            entered = True; print('ready', flush=True); sys.stdin.readline()",
+            "        return call(*args, **kwargs)",
+            "    return held",
+            "hook.os.replace = gate(hook.os.replace); hook.os.link = gate(hook.os.link)",
+            "hook.deliver(json.loads(sys.argv[3]))",
+        ])
+        bodies = [f"reply {i} 完整内容" for i in range(6)]
+        processes = []
+        try:
+            for text in bodies:
+                processes.append(subprocess.Popen(
+                    [
+                        sys.executable, "-I", "-B", "-c", child,
+                        str(HOOK_SCRIPT), str(self.inbox), json.dumps(self.event(text)),
+                    ],
+                    stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                ))
+            for process in processes:
+                self.assertTrue(
+                    select.select([process.stdout], [], [], 5)[0],
+                    "publisher did not reach its publication boundary",
+                )
+                self.assertEqual(process.stdout.readline(), b"ready\n")
+            for process in processes:
+                process.stdin.write(b"\n")
+                process.stdin.flush()
+            for process in processes:
+                output, errors = process.communicate(timeout=5)
+                self.assertEqual((process.returncode, output, errors), (0, b"", b""))
+            files = sorted(self.inbox.glob("*.md"))
+            self.assertEqual(
+                len(files), len(bodies), "successful concurrent hook deliveries lost a reply"
+            )
+            self.assertCountEqual(
+                [p.read_text().split("\n", 1)[1] for p in files],
+                [self.event(t)["last_assistant_message"] for t in bodies],
+            )
+            self.assertEqual([p.stat().st_mode & 0o777 for p in files], [0o600] * len(bodies))
+            self.assertEqual([p.stat().st_nlink for p in files], [1] * len(bodies))
+            self.assertEqual(list(self.inbox.glob("*.partial")), [])
+        finally:
+            for process in processes:
+                if process.poll() is None:
+                    process.kill()
+                process.wait(timeout=3)
+                for handle in (process.stdin, process.stdout, process.stderr):
+                    if handle is not None and not handle.closed:
+                        handle.close()
+
+    def test_existing_cross_thread_reply_and_foreign_partial_are_preserved(self) -> None:
+        other = "00000002-0000-4000-8000-000000000002"
+        with patch.object(HOOK, "INBOX", self.inbox):
+            HOOK.deliver(self.event("first"))
+            foreign = self.inbox / ".foreign.partial"
+            foreign.write_text("preserve foreign bytes\n")
+            HOOK.deliver(self.event("second", thread=other))
+            HOOK.deliver(self.event("third", thread=other))
+        self.assertEqual(foreign.read_text(), "preserve foreign bytes\n")
+        self.assertEqual(
+            sorted(p.name for p in self.inbox.glob("*.md")),
+            [f"{MARKER}.md", f"{MARKER}@00000002.2.md", f"{MARKER}@00000002.md"],
+        )
+        self.assertTrue(
+            (self.inbox / f"{MARKER}.md").read_text().endswith(
+                self.event("first")["last_assistant_message"]
+            )
+        )
+
+    def test_failed_publication_removes_only_the_owned_partial_and_keeps_hook_success(self) -> None:
+        self.inbox.mkdir()
+        foreign = self.inbox / ".foreign.partial"
+        foreign.write_text("preserve foreign bytes\n")
+        output, errors = io.StringIO(), io.StringIO()
+        failure = PermissionError(13, "denied")
+        with (
+            patch.object(HOOK, "INBOX", self.inbox),
+            patch.object(HOOK.sys, "stdin", io.StringIO(json.dumps(self.event("complete")))),
+            patch.object(HOOK.os, "replace", side_effect=failure),
+            patch.object(HOOK.os, "link", side_effect=failure),
+            contextlib.redirect_stdout(output), contextlib.redirect_stderr(errors),
+        ):
+            code = HOOK.main()
+        self.assertEqual((code, output.getvalue()), (0, "{}\n"))
+        self.assertIn("PermissionError", errors.getvalue())
+        self.assertEqual(list(self.inbox.iterdir()), [foreign])
+        self.assertEqual(foreign.read_text(), "preserve foreign bytes\n")
+
+    def test_invalid_thread_is_refused_without_creating_an_inbox(self) -> None:
+        with patch.object(HOOK, "INBOX", self.inbox):
+            HOOK.deliver(self.event("not publishable", thread="../outside"))
+        self.assertFalse(self.inbox.exists())
+
+    def test_invalid_thread_cannot_publish_outside_the_admitted_inbox(self) -> None:
+        with patch.object(HOOK, "INBOX", self.inbox):
+            HOOK.deliver(self.event("existing complete reply"))
+            (self.inbox / f"{MARKER}@").mkdir()
+            existing = (self.inbox / f"{MARKER}.md").read_bytes()
+            HOOK.deliver(self.event("must not escape", thread="/../../"))
+        self.assertFalse((self.inbox.parent / ".md").exists())
+        self.assertEqual((self.inbox / f"{MARKER}.md").read_bytes(), existing)
+
+    def test_original_hook_entry_returns_empty_decision_for_nonreply_and_bad_json(self) -> None:
+        for payload in (
+            "invalid-json", "[]", json.dumps({"hook_event_name": "PreToolUse"}),
+            json.dumps({"hook_event_name": "Stop", "last_assistant_message": "ordinary answer"}),
+        ):
+            with self.subTest(payload=payload):
+                result = subprocess.run(
+                    [sys.executable, "-I", "-B", str(HOOK_SCRIPT)], input=payload,
+                    text=True, capture_output=True, timeout=5,
+                    env={**os.environ, "CODEX_REPLY_INBOX": str(self.inbox)},
+                )
+                self.assertEqual((result.returncode, result.stdout), (0, "{}\n"))
+                self.assertFalse(self.inbox.exists())
+
+    def test_original_hook_entry_publishes_complete_stop_notification_without_decision(self) -> None:
+        event = self.event("complete notification 完整消息\n" * 200)
+        result = subprocess.run(
+            [sys.executable, "-I", "-B", str(HOOK_SCRIPT)], input=json.dumps(event),
+            text=True, capture_output=True, timeout=5,
+            env={**os.environ, "CODEX_REPLY_INBOX": str(self.inbox)},
+        )
+        self.assertEqual((result.returncode, result.stdout, result.stderr), (0, "{}\n", ""))
+        files = list(self.inbox.iterdir())
+        self.assertEqual([p.name for p in files], [f"{MARKER}.md"])
+        self.assertEqual(files[0].read_text().split("\n", 1)[1], event["last_assistant_message"])
+        self.assertEqual(files[0].stat().st_mode & 0o777, 0o600)
+
 
 class FrozenDateTime(datetime.datetime):
     @classmethod
