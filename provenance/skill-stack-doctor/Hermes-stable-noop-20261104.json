@@ -1,0 +1,121 @@
+{
+  "observed_at_utc": "2026-11-04T05:46:40.579642+00:00",
+  "owner": "Root source/Manager qualification; no native consumer mutation",
+  "official_release": {
+    "tag": "v0.22.7",
+    "tag_object": "592aa804d6ed135a18d6a01fb0824bfdbb0279d7",
+    "commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "ref_readback": "https://api.github.com/repos/NousResearch/hermes-agent/git/ref/tags/v0.22.7",
+    "tag_readback": "https://api.github.com/repos/NousResearch/hermes-agent/git/tags/592aa804d6ed135a18d6a01fb0824bfdbb0279d7",
+    "forge_tag_signature_verified": false,
+    "forge_tag_signature_reason": "unsigned; official origin and exact bytes are not a verified publisher signature"
+  },
+  "packages": [
+    {
+      "name": "hermes-agent",
+      "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+      "publisher_subpath": "skills/autonomous-ai-agents/hermes-agent",
+      "publisher_files": 23,
+      "complete_official_ls_tree_sha256": "1884936e37952b35fb72e89989c5d6ab8472442cd38aa16e97ad5f998c67b62c",
+      "destinations": [
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hermes-agent",
+          "all_full_publisher_blobs_and_Git_modes_equal": true,
+          "publisher_bytes": 140130,
+          "unknown_or_missing_paths": [],
+          "complete_notice": "LICENSE.Hermes"
+        },
+        {
+          "path": "/Users/yheng/projects/personal-agent-skills/skills/hermes-agent",
+          "all_full_publisher_blobs_and_Git_modes_equal": true,
+          "publisher_bytes": 140130,
+          "unknown_or_missing_paths": [],
+          "complete_notice": "LICENSE.Hermes"
+        }
+      ],
+      "v0226_to_v0227_payload_and_mode_changes": [],
+      "operation": "No update, source rebinding or deployment needed for unchanged complete content."
+    },
+    {
+      "name": "hermes-agent-skill-authoring",
+      "id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+      "publisher_subpath": "optional-skills/software-development/hermes-agent-skill-authoring",
+      "publisher_files": 1,
+      "complete_official_ls_tree_sha256": "7a6dd021dfbef27361daeabcf64db4c35b81284c31eddbbbb88f6c9217d69333",
+      "destinations": [
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/hermes-agent-skill-authoring",
+          "all_full_publisher_blobs_and_Git_modes_equal": true,
+          "publisher_bytes": 14650,
+          "unknown_or_missing_paths": [],
+          "complete_notice": "LICENSE.Hermes"
+        },
+        {
+          "path": "/Users/yheng/projects/personal-agent-skills/skills/hermes-agent-skill-authoring",
+          "all_full_publisher_blobs_and_Git_modes_equal": true,
+          "publisher_bytes": 14650,
+          "unknown_or_missing_paths": [],
+          "complete_notice": "LICENSE.Hermes"
+        }
+      ],
+      "v0226_to_v0227_payload_and_mode_changes": [],
+      "operation": "No update, source rebinding or deployment needed for unchanged complete content."
+    },
+    {
+      "name": "microsoft-office",
+      "id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+      "publisher_subpath": "skills/productivity/microsoft-office",
+      "publisher_files": 30,
+      "complete_official_ls_tree_sha256": "9be2fde207c62247c3214d8e3339bb8570baf03a85b89b4191224474bb9f78ef",
+      "destinations": [
+        {
+          "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/docx",
+          "all_full_publisher_blobs_and_Git_modes_equal": true,
+          "publisher_bytes": 250049,
+          "unknown_or_missing_paths": [],
+          "complete_notice": "LICENSE (official package-local notice)"
+        }
+      ],
+      "v0226_to_v0227_payload_and_mode_changes": [],
+      "operation": "No update, source rebinding or deployment needed for unchanged complete content."
+    }
+  ],
+  "complete_full_publisher_files": 54,
+  "cc_switch_source_only_boundary": {
+    "official_version": "4.0.25",
+    "commit": "a3eafa408ae679db2e3401fca767ed2b89d9a2b2",
+    "source_base": "https://github.com/farion1231/cc-switch/blob/a3eafa408ae679db2e3401fca767ed2b89d9a2b2/",
+    "native_HOME_override": "config.rs get_home_dir uses CC_SWITCH_TEST_HOME; get_app_config_dir first accepts app_store override",
+    "native_store": "app_store.rs read_override_from_store uses original app.store_builder(app_paths.json); TestHome alone does not qualify the Tauri store or existing overrides",
+    "native_second_instance": "lib.rs handle_second_instance unminimizes, shows and focuses the main window",
+    "decision": "Do not start a second instance, run guessed --help, import Skills or promote alternate-manager recovery. Existing original Manager remains the sole Skills writer. Actual isolated GUI, backup/return and MCP consumer acceptance remain unproved.",
+    "runtime_test_or_configuration_change": false
+  },
+  "caller_corrections": [
+    "The first scoped comparison guessed an obsolete bundled path for skill-authoring. Its zero files were a caller input failure, not missing publisher content; the recorded current optional-skills path supplies the complete original.",
+    "A uniform LICENSE filename/root-notice assertion was wrong. The two distributions carry exact LICENSE.Hermes; Office has its own complete official package-local LICENSE. No license was removed or rewritten.",
+    "One context-mode public API call timed out. It established no source conclusion; deadline-bounded original Git reads and official API ref/tag readbacks qualified the changed boundary without a tool, permission or service repair."
+  ],
+  "progress_preimages": {
+    "commit": "c2d2760426224d2e600df5f00aaacac65789bdeb",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "action0_pointer": "/next_actions/0",
+    "action0_raw_UTF8_sha256": "c6909a735452bed7c0869d6e603c4fa68208ecbd012f73a4f2bfdc5bb0655bf2",
+    "action3_pointer": "/next_actions/3",
+    "action3_raw_UTF8_sha256": "576cbecae77cbd1c7295416edc2a1b812742d07f4dfacdba92227892ccca93d5",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_start_marker": "## Current checkpoint",
+    "checkpoint_end_marker": "\n## Facts",
+    "checkpoint_raw_UTF8_sha256": "8e35654e16de6796210e2ea417c61b0df4a8b8467d495f4d54e69cc771b766c5",
+    "checkpoint_bytes": 2599
+  },
+  "preservation": "No publisher/central package, ID, source binding, pin, preset, explicit consumer, native setting, model, credential, user session, foreign writer, recovery original or runtime was changed. No download, fixture, controller, vendor patch or foreground operation was created.",
+  "reopen_when": "A materially changed official payload, supported isolated-manager boundary or original consumer acceptance arrives. Do not repeat this frozen source assay.",
+  "unproved": [
+    "Actual SkillTool use and natural triggering across the five consumers",
+    "Original warm-session withdrawal/refusal/restoration and durable private-config/crash recovery",
+    "CC Switch complete isolated startup, existing-store backup/return and GUI/MCP admission",
+    "All inherited obligations in the immutable progress preimages; whole goal remains open"
+  ],
+  "whole_goal_complete": false
+}

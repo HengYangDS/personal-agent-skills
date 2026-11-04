@@ -12,41 +12,47 @@ All eight outcomes remain **open**. The [native inventory](agents-installed-2026
 
 ### Facts and evidence
 
-The [current original Mise observation](capability-admission/mise2026110-native-20261104-closeout.json#/current_native_installation_20261104)
-confirms Homebrew and the CLI select **pinned 2026.10.25**, not 2026.11.0. The existing
-pin owner reports a safe+locked resolution regression and owns its three-project
-qualification and release condition. That cause and foreign release proof were not
-reproduced here. Preserve the pin; do not repeat the supplier upgrade.
+The [changed stable-source qualification](skill-stack-doctor/Hermes-stable-noop-20261104.json)
+confirms three complete Hermes-related packages equal official **v0.22.7** at
+`b200f5bc60e31588ba2cb60e288029c4a54ba5fa`: 54 publisher files, Git modes and
+complete applicable notices. The official annotated tag is unsigned; origin and
+byte parity do not prove a publisher signature. No payload update, source rebinding
+or deployment was needed. This is source acceptance, not native runtime cutover.
 
-The dated 2026.11.0 promotion and old/candidate/restored/installed Python 3.12 CSV task
-remain historical scoped evidence. They do not qualify current installation, private
-configuration recovery or the reported safe+locked boundary. The same source-lock
-advisory and complete-binary applicability limit remain recorded, not erased.
+The same receipt records original **CC Switch 4.0.25** source limits: a Tauri
+`app_paths.json` override precedes the TestHome default, and second-instance
+handling shows and focuses the existing window. TestHome alone is not qualified
+isolation. No second instance, guessed CLI call, import, GUI or live configuration
+transaction was attempted; existing Manager ownership is unchanged.
 
 ### Unproved scope and next actions
 
-Original owners retain all eight source, actual-use, natural-triggering, warm-session,
-withdrawal/refusal/restoration, complete-recovery, MCP, MEMORY and adopter duties.
-The complete preceding checkpoint is preserved at signed `d849c2ec6116ef65256736ec0ab0330e13a783c8`,
-`provenance/agents-installed-2026-09-30.md`, bytes 301:2995,
-SHA-256 `9fb230f7fc0a9e0b8ebaf62f068cf281221a4ea33e496273e3aefd7b06abac8f`.
-Humanizer workspace upload stays deferred; this batch does not change authentication,
-foreground, ChatGPT/Claude sessions, native service versions or another owner's task.
+The original Hermes writer is executing the separately authorized stable-runtime
+cutover and retains durable native configuration backup/exact recovery and actual
+consumer acceptance. Source parity does not close those duties. Original MCP,
+MEMORY and adopter writers retain their exact work; Root does not write their state.
+Humanizer workspace upload stays deferred. The existing Mise owner retains its
+**2026.10.25 pin**, safe+locked qualification and 2026-11-06 review boundary.
+
+The complete preceding checkpoint and action0/action3 remain at signed
+`c2d2760426224d2e600df5f00aaacac65789bdeb`, their original paths and precise
+markers/pointers/digests in the new receipt. All required outcomes, originals,
+failed evidence and recovery commitments remain; no capability is silently retired.
 
 ### Retrospective and custody
 
-The initial extraction changed two restrictive modes and failed before qualification;
-Root promoted prematurely. Post-cutover recovery success is not pre-cutover acceptance.
-Review each terminal positive prerequisite before another native promotion.
+Two initial assertions guessed the old authoring path and a uniform root-license
+filename. Those were caller errors, not missing publisher content. Read the current
+source owner before applying an assertion; the exact optional path and package-local
+Office notice passed. Do not repeat this frozen complete-source assay or revive
+failed manager probes without a relevant native change.
 
-All 29 complete public originals, including both original caller failures, are sealed
-at signed `d849c2ec6116ef65256736ec0ab0330e13a783c8`. The released Mise test stage and superseded 2026-11-02
-catalog output are absent; no repeated deletion is needed. Current HTML/PDF and their
-five evidence records remain, and the complete 0600 code predecessor is retained for
-the actual pinned-supplier transition. Original Manager IDs, complete sources and
-explicit selections are preserved. Signed publication, full changed-blob/mode readback
-and clean Git status remain the bounded batch's separate completion gates.
-Review 2026-11-06 or an original-owner release; no scheduler.
+No temporary download, test tree, controller or foreground operation was created.
+Publisher packages, Manager IDs and explicit choices, private state, user sessions
+and foreign writers were not changed. Previously released Mise/catalog residue is
+not deleted again. Signed publication, full changed-blob/mode readback and clean Git
+are this bounded record's gates, not completion of the whole goal.
+Review 2026-11-05 or an original-owner terminal result; no scheduler.
 
 ## Facts
 
