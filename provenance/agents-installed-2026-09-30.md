@@ -51,7 +51,15 @@ absence without replay. Live Homebrew rollback and complete binary security rema
 unproved; the named predecessor recovery consumer retains its archive. See the
 [scoped supply qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_Rsync352_current_native_test_and_exact_retirement).
 The complete checkpoint/action6 preimage is signed `5be186e3319dc68b13c38edca1f9f2a276901f50`,
-with exact markers and digests in that qualification. Other actions and duties are unchanged.
+with exact markers and digests in that qualification. That supply transaction preserved the other actions and duties.
+
+The original DI Effect writer fixed the nested **Prettier ignore-carrier binding**
+in signed `f620c866d5ea0f7380c19376ec7c623920d0c2d1`. Root qualified both current
+changed source files, 4,159 unchanged archive hashes, the saved 20 native pass
+markers/success manifest and full strict Prettier exit0 without replay. The original
+archive-rewrite RED remains retained. This is not full quality, 95-percent coverage
+or hosted delivery; the original writer owns those remaining gates and exact Vale
+disposition. See the [scoped qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_Prettier_ignore_carrier_source_and_archive_qualification).
 
 ### Unproved scope and next actions
 
