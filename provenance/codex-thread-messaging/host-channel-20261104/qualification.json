@@ -640,80 +640,140 @@
     "remaining": "Original Claude bounded background-task acceptance, final reader fallback, native binding recovery and exact runtime/donor retirement. Whole eight-action goal remains active."
   },
   "native_derived_cache_housekeeping_20261104": {
-    "observed_at_utc": "2026-11-04T15:12:43.507243+00:00",
-    "owner": "Root exact derived-library-cache housekeeping",
-    "scope": "Only public source-derived pyc; no source, database, model, credential, configuration, hook, session or consumer-choice write",
-    "exact_removed_cache": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging/scripts/__pycache__/read_codex_thread.cpython-314.pyc",
-    "bytes": 22032,
-    "sha256": "15246ed7f8f075894dd2297a748f956cb0b9ddefb912918f02d24dcc75646b5b",
-    "mode": "0644",
-    "uid": 501,
-    "native_python": "3.14",
-    "header_hex": "2b0e0d0a00000000c71ceb6a30300000",
-    "compiled_filename": "/Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
-    "bytecode_code_object_equals_current_published_source": true,
-    "lsof_exit": 1,
-    "lsof_output_empty": true,
-    "exact_cache_and_empty_parent_absent": true,
-    "all270_ID_deployment_selection_sets_unchanged": true,
-    "four_full_published_sources_bytes_modes_owners_unchanged": [
-      {
-        "path": "SKILL.md",
-        "bytes": 10515,
-        "sha256": "c9b7b5ac122eada658fc63f94096ae696c89fa63df55d3c78478a4eb131cc101",
-        "mode": 420,
-        "uid": 501
-      },
-      {
-        "path": "scripts/read_codex_thread.py",
-        "bytes": 12336,
-        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
-        "mode": 420,
-        "uid": 501
-      },
-      {
-        "path": "scripts/agent-channel/claude-outbox.py",
-        "bytes": 3319,
-        "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
-        "mode": 448,
-        "uid": 501
-      },
-      {
-        "path": "scripts/agent-channel/codex-reply-inbox-hook.py",
-        "bytes": 3385,
-        "sha256": "7a6f1de205cd674cb1d6a868d16ebae5aaee2b15e29d8e0ed6b86e6c9d2759ff",
-        "mode": 448,
-        "uid": 501
-      }
-    ],
-    "native_manager_package_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
-    "native_manager_selection": [
-      "claude_code"
-    ],
-    "native_manager_complete_file_list": [
-      "SKILL.md",
-      "scripts/agent-channel/claude-outbox.py",
-      "scripts/agent-channel/codex-reply-inbox-hook.py",
-      "scripts/read_codex_thread.py"
-    ],
-    "recurrence_and_original_creator": "unproved; no new controller or vendor change; original test task already uses explicit -I -B",
-    "not_a_local_mem0_memory_withdrawal_or_new_warm_session_test": true,
-    "whole_goal_complete": false,
-    "later_current_observation": {
-      "observed_at_utc": "2026-11-04T15:28:17.518720+00:00",
-      "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging/scripts/__pycache__/read_codex_thread.cpython-314.pyc",
+    "observed_at_utc": "2026-11-04T16:25:41.094884+00:00",
+    "owner": "Root channel qualification; original caller owner Claude fbee0c",
+    "complete_historical_observations": {
+      "commit": "e46f82fcebb64571703bca5afa6ba84c7ac87ca9",
+      "path": "provenance/codex-thread-messaging/host-channel-20261104/qualification.json",
+      "pointer": "/native_derived_cache_housekeeping_20261104",
+      "json_value_raw_utf8_bytes": 3448,
+      "json_value_raw_utf8_sha256": "fd075d91f9f2467bce0c51d701c226217fd44b4a96d79f2782f70a88f896ec75"
+    },
+    "current_caller": {
+      "path": "/Users/yheng/projects/ethos/build/runtime/work/fbee0c-session/tools/codex-find-text.py",
+      "bytes": 2544,
+      "sha256": "aa0b84b57f4329af568231c2bf5fdbf2b027853651f68a09b254d19fddba0bfc",
+      "original_owner_reply": "re:fbee0c-pyc-caller-20261105",
+      "repair": "Original owner sets sys.dont_write_bytecode=True before importlib exec_module; assignment line 18 precedes import line 25. Root changes no caller or publisher source."
+    },
+    "native_acceptance": {
+      "complete_results": "provenance/codex-thread-messaging/host-channel-20261104/importer-bytecode-control-20261105.references.json",
+      "compact_bytes": 9642,
+      "compact_sha256": "8e1e746d771ca61e000421dad83eda08ada82c5ccc52d91fd16926fe44376c55",
+      "complete_original_bytes": 22178,
+      "complete_original_sha256": "5b7dd9f91de64bdb430fee2ba8b4c5a1573ccb5b9dc2da0c018c5e6a0f54b6e8",
+      "reconstruction": "Replace only consumer_reader.complete_public_source_utf8.git_blob_utf8 with the complete UTF8 of its fixed Git blob, then serialize ensure_ascii=false, indent 2 and one final newline. All 22178 original bytes independently reconstruct exactly.",
+      "RED": "Exact fixed caller import prefix with only the new bytecode assignment removed: native -I produces one pyc.",
+      "GREEN": "Same public import prefix with original-owner repair: native -I produces no pyc.",
+      "actual_consumer": "Corrected exact import prefix succeeds with actual consumer source under deny-network and deny-all-file-writes; no AppServer construction or thread query.",
+      "all_native_exits": 0,
+      "all_stderr_empty": true,
+      "failed_preflight": "Default Python 3.15.2 does not match original 3.14 cache; refusal before stage creation or deletion is retained. Bound existing 3.14.9 interpreter, with no install/default/runtime/lock change.",
+      "independent_verifier": "Original peer 01a1a452-2429-7d80-b14e-2d258dba95df independently read full caller, prefix deltas, source, native saved results and absence without replay."
+    },
+    "exact_cleanup": {
+      "removed_path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging/scripts/__pycache__/read_codex_thread.cpython-314.pyc",
       "bytes": 22032,
-      "mode": "0644",
-      "uid": 501,
-      "gid": 20,
-      "mtime_ns": 1793805413692181423,
       "inode": 4381482571,
-      "current_extra_file_present": true,
-      "current_no_extra_file_acceptance": false,
-      "creator_or_recurrence_mechanism_attributed": false,
-      "original_cleanup_is_historical_not_current_absence": true,
-      "next": "Resolve an actual importing caller before changing an invocation; the native test:thread-messaging already uses -I -B and imports repository source, not the Claude alias. Neither channel script imports this reader. No speculative hook edit or repeat unlink.",
-      "review_date": "2026-11-05"
-    }
+      "mtime_ns": 1793805413692181423,
+      "native_lsof_empty_exit": 1,
+      "compiled_object_matches_exact_signed_public_source": true,
+      "cache_and_proved_empty_parent_absent": true,
+      "temporary_stage_absent": true,
+      "current_no_extra_file_acceptance": true,
+      "source_and_caller_unchanged": true
+    },
+    "retained_bulk": {
+      "path": "build/evidence/codex-thread-messaging/host-channel-20261104/importer-bytecode-control-20261105.tar.gz",
+      "bytes": 35592,
+      "sha256": "9f3a458d22ae482afdcd0824b078367bcbf6896385e1aba618cedde5b7af2bfa",
+      "ordinary_objects": 21,
+      "ordinary_regular_files": 9,
+      "ordinary_regular_bytes": 97589,
+      "appledouble_metadata_objects": 21,
+      "complete_manifest": [
+        {
+          "path": "channel-importer-bytecode-20261105-root/green-import-prefix.py",
+          "bytes": 1380,
+          "sha256": "ca31efb4bfcd6ddc0572a4e84221363ff915c5eb9885c32258a7940c55f04ca4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/red-import-prefix.py",
+          "bytes": 1281,
+          "sha256": "844b54147beee09342cea708ee73e55c9be000469f73c7e87ae388b893cd4c6c",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/native-public-results.json",
+          "bytes": 22178,
+          "sha256": "5b7dd9f91de64bdb430fee2ba8b4c5a1573ccb5b9dc2da0c018c5e6a0f54b6e8",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/consumer-public-cache-original.pyc",
+          "bytes": 22032,
+          "sha256": "15246ed7f8f075894dd2297a748f956cb0b9ddefb912918f02d24dcc75646b5b",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/current-caller.py",
+          "bytes": 2544,
+          "sha256": "aa0b84b57f4329af568231c2bf5fdbf2b027853651f68a09b254d19fddba0bfc",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/actual-consumer-import-prefix.py",
+          "bytes": 1380,
+          "sha256": "ca31efb4bfcd6ddc0572a4e84221363ff915c5eb9885c32258a7940c55f04ca4",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/red/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+          "bytes": 12336,
+          "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/red/.claude/skills/codex-thread-messaging/scripts/__pycache__/read_codex_thread.cpython-314.pyc",
+          "bytes": 22122,
+          "sha256": "7e6149f264f0b70350da33aa8e3d077dc15be350ce468b4ecd74bda9e3992a35",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        },
+        {
+          "path": "channel-importer-bytecode-20261105-root/green/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+          "bytes": 12336,
+          "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+          "mode": "0o644",
+          "uid": 501,
+          "gid": 20
+        }
+      ],
+      "owner": "Root channel source/housekeeping qualification and original independent verifier",
+      "exit_condition": "Retain complete public original-cache/prefix/control bodies until the exact qualification/recovery consumer releases; signed compact result preserves full caller/results/failures and fixed source reconstruction. Not stored in Trash and not remotely published as an archive.",
+      "review_date": "2026-11-06",
+      "policy": "Existing ignored build/evidence custody; no force-add or ignore bypass."
+    },
+    "unproved": [
+      "Full original query deliberately not replayed; other future importing callers and all future recurrence are unproved.",
+      "Native event/startup and separate Stop binding withdrawal/recovery remain open."
+    ],
+    "whole_goal_complete": false
   }
 }

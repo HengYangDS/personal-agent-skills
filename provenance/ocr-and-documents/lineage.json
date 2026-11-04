@@ -297,5 +297,22 @@
     "production_install_or_deploy_executed": false,
     "exact_fixture_stage_and_native_namespace_absent": true,
     "all270_production_ID_sources_selections_equal_during_cleanup": true
+  },
+  "native_reader_collision_20261105": {
+    "observed_at_utc": "2026-11-04T16:25:41.094884+00:00",
+    "official_commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "selected_runtime_source_head": "e38ffacc9a58b236944f8677a781ea8b4c1613da",
+    "complete_source_equal_current": {
+      "tools/skills_tool.py": "0b6fbd304a6fff74c3e1afee3e959985b2205dc1926c7474ca5cc7a8bd8ea107",
+      "agent/skill_utils.py": "9b643866caf9b0db3b568045e2b49bf2903f89197497c815a492afec89b33722"
+    },
+    "native_source_boundaries": [
+      "tools/skills_tool.py:_skill_catalog 229-274; find_all_skills 277-282; locate_skill 534-586; skill_view 613-715",
+      "agent/skill_utils.py:resolve_skill_catalog; _collect_skill_candidates 405-445; pick_skill_candidate 452-463"
+    ],
+    "finding": "Actual selected reader collects both directory aliases and frontmatter names. Storing official PDF under ocr-and-documents still contributes another pdf; distinct same-tier candidates are refused. Management-helper directory-name preference is not actual reader acceptance. Relative catalog paths may distinguish some categorized candidates, not necessarily a root-level pdf.",
+    "decision": "No supported selected-runtime topology is qualified. Original Hermes writer owns reference/config/actual-consumer qualification before any same-ID transition. Preserve both OCR/OpenAI-PDF IDs, complete unmodified sources and all explicit choices. No source rename, config write, install or new trial.",
+    "progress_owner": "provenance/agents-installed-2026-09-30.json#/next_actions/0",
+    "review_date": "2026-11-06"
   }
 }

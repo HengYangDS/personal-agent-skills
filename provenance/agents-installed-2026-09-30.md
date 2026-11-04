@@ -8,91 +8,73 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. The complete preceding actions and checkpoint
-remain fixed at signed `9562ec2`, with exact pointers and digests in
-`native_20261104_SQLite_temp_path_and_Mise_owner_scope/predecessor`; that
-predecessor retains the complete earlier `ac6d17c` commitments.
+is the sole executable progress owner. Complete predecessor actions and checkpoint
+remain at signed `e46f82f`, referenced by
+`native_20261105_channel_importer_and_OCR_reader_scope/predecessor`; the complete
+`9562ec2` and earlier `ac6d17c` commitments remain reconstructible.
 
 ### Facts and evidence
 
-The [original Manager name probe](ocr-and-documents/lineage.json#/native_name_probe_20261104)
-now has a terminal result: `--name ocr-and-documents` sets the storage directory,
-while the unmodified official frontmatter and native catalog still say `pdf`.
-All **21 files / 111,294 bytes** and modes match the reviewed official package.
-This does not qualify collision-free same-ID migration or Hermes discovery.
-The unexposed fixture was removed natively; its exact stage and fresh Manager
-namespace are absent. All 270 production ID/source/selection records remained
-equal across that cleanup. No production install or deployment was executed.
+The [channel caller/cache correction](codex-thread-messaging/host-channel-20261104/qualification.json#/native_derived_cache_housekeeping_20261104)
+now has an attributed cause: original Claude owner fbee0c's `codex-find-text.py`
+imported the deployed reader without suppressing bytecode. Its last run aligns
+with the **23:16:53.692** cache timestamp. The owner set
+`sys.dont_write_bytecode = True` before `exec_module`; Root changed no source.
 
-The [Hermes terminal recovery increment](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json#/old_code_recovery_terminal_increment)
-records original-custodian restoration of **7,696 regular bodies/modes** and
-native raw reading of **1,899 messages / 51,287 fields** with 46 preserved tables.
-The independent peer verified 114 public modules against the old source ref.
-The correct raw route does not enable compacted display deduplication; the
-previous caller error is not a source or archive defect.
+Saved native **RED / GREEN / actual-consumer-prefix** controls qualify that
+repair: removing only the new assignment creates one pyc; the corrected public
+prefix creates none; the exact corrected prefix succeeds against the actual
+consumer under denied network and all file writes. No AppServer construction or
+thread query ran. The complete original **22,178-byte** result reconstructs from
+the compact receipt and fixed signed source; an independent peer accepted the
+full caller/prefix deltas, saved results and absence without replay.
 
-The [native SQLite correction](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json#/native_SQLite_temp_path_recovery_increment)
-now qualifies the scoped retained-state **write/read/reopen**. The original
-custodian's typed failure was **6410 / SQLITE_IOERR_GETTEMPPATH**: the isolated
-caller had supplied no writable temporary directory. Root's separate wholly
-public RED/GREEN control reproduces the failure and native remedy. The custodian
-then changed only process-local `SQLITE_TMPDIR` within the same permitted target;
-two own messages commit, and all **45 original sessions / 1,899 original messages**
-remain equal after reopen. The complete diagnostic and kernel policy are unchanged.
+Only the qualified **22,032-byte** old cache and its proved-empty parent were
+removed. Both remain absent, as does the exact temporary stage. Complete public
+originals stay in named ignored `build/evidence` custody; no archive is force-added
+or put in Trash. The default Python **3.15.2** failed the cache-generation guard
+before effects; binding existing **3.14.9** corrected the invocation without an
+installation, default/runtime or lock change.
 
-Integrity, foreign keys and schema 32 pass. **Two genuine FTS metadata expectations
-remain unmet**; neither this scoped pass nor prior six-value public xattr recovery
-proves full 46-table, crash, private-xattr or original warm App recovery. Complete
-public native archives and the Root control are preserved. Both separately
-approved database-only operations and the earlier credential-bearing-copy action
-are **spent**; their exact private/public stages and Root control stage are absent.
-Root has not read, copied or hashed private contents.
-
-The [channel cache correction](codex-thread-messaging/host-channel-20261104/qualification.json#/native_derived_cache_housekeeping_20261104)
-preserves the earlier exact 22,032-byte derived-file cleanup as history. A later
-same-path bytecode file is currently present, so **current no-extra acceptance
-is false**. Its creator is unproved. The native test task already uses `-I -B`
-and imports repository source, not the Claude alias; neither channel program
-imports the reader. No speculative hook edit or repeated unlink was performed.
-
-The [original RepoWise image association](agents-installed-2026-09-30.json#/native_20261104_RepoWise_original_image_association_increment)
-is now independently qualified: the complete **19,384-byte** exposed MCP result
-matches one native container response and current image through the same broker.
-The complete public archive is preserved and its exact stage is absent.
-No additional reconnect is needed for this boundary. The response still declares
-truncation and partial/stale index `50142d450246`; current-source semantics,
-CJK/full-body and actual Hermes warm/recovery duties remain unproved.
+The [official OCR reader diagnosis](ocr-and-documents/lineage.json#/native_reader_collision_20261105)
+adds the actual owning boundary: the unchanged stable Hermes reader collects
+both directory aliases and frontmatter names, then refuses distinct same-tier
+`pdf` candidates. Management-helper directory-name preference and Manager
+`--name` do not qualify actual consumer resolution. No production install,
+source-text rename, config write or new probe was performed.
 
 ### Unproved scope and next action
 
-The original Hermes custodian closes remaining FTS/full/crash/warm obligations
-through its existing contract, without replaying the accepted diagnostic or
-spent private copies. The original consumer writer qualifies the supported
-categorized OCR route before migration. Root qualifies an actual importing
-caller before changing the bytecode boundary; no repeated unlink or speculative
-hook change. Publish this bounded receipt batch with complete remote readback.
+This changed batch requires the existing signed source and full remote
+blob/mode publication gate; reuse its terminal acceptance, not another control replay. Current no-extra acceptance covers only the corrected importer;
+the full query, other future callers and universal recurrence prevention remain
+**unproved**. Preserve the completed controls instead of replaying them.
 
-Reuse the accepted channel full-read/use, warm **141-second** withdrawal/refusal/
-restoration and correlated final delivery. Its one event trial timed out **124**;
-delivery came **93 seconds after** the deadline, so event/startup reliability
-remains unproved. No repeated trial, automatic rearm or notifier cutover.
-Native Stop disable/refuse/re-enable/delivery belongs to the custodian's human.
-The donor-disposition question is closed; signed originals remain preserved.
+The original Hermes writer qualifies supported OCR/PDF topology before same-ID
+migration, preserving both IDs, all choices and complete sources. The original
+custodian still owns genuine FTS/full/crash/private-xattr/warm recovery: scoped
+retained write/read/reopen does not prove them, and spent private-copy approvals
+are not renewed. RepoWise current-source/CJK/full-body and warm/recovery duties
+remain open through its original owner.
 
-Continue every inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
-adopter, rights and recovery duty through its original owner. Humanizer remains
-foreground-deferred. The [recovered Mise notice](capability-admission/mise2026110-native-20261104-closeout.json#/current_native_installation_20261104/recovered_owner_and_primary_source_correction)
-names pin owner **Claude fbee0c**, gate owner **ETHOS alpha.30 a225** or upstream
-repair, and three observed project roots: `web-ingestion-benchmark`, `aigw-cli`
-and `architecture-publisher`. Official PR 15235 is a merged lockfile-trust security
-fix included in 2026.11.0, not an open regression issue. The separately reported
-npm-sidecar regression, three-project safe+locked acceptance and pin-owner release
-remain **unproved**. Mise **2026.10.25** stays pinned; no project test or unpin.
+Reuse accepted channel full-read/use, warm **141-second** withdrawal/refusal/
+restoration and correlated final delivery. The one event trial's **124** timeout
+preceded delivery by **93 seconds**; event/startup reliability remains unproved.
+No repeat trial, auto-rearm or notifier cutover. Native Stop disable/refuse/
+re-enable/delivery belongs to the custodian's human. Donor disposition is closed
+only in its recorded scope; signed originals remain preserved.
 
-This batch changes only actions **2, 6 and 7**; actions **0, 1, 3, 4 and 5** are
-unchanged. Review **2026-11-05**, or the supply boundary on **2026-11-06**, or
-materially changed original evidence. No new manager, controller, ledger, vendor
-patch, protected restart or model/credential/foreground change is introduced.
+Continue all inherited five-consumer/useful-task, MCP/MEMORY, stable-supply,
+adopter, rights, PR and recovery duties through original owners. Humanizer remains
+foreground-deferred. Mise **2026.10.25** stays pinned: original fbee0c pin release
+still depends on the ETHOS alpha.30/upstream gate and the three observed projects;
+PR 15235 is a merged security fix, not an open regression issue. No unpin or
+project test is implied by this receipt.
+
+Only actions **0 and 7** change; actions **1 through 6** remain equal. Review
+**2026-11-06**, or materially changed original evidence. No new manager,
+controller, ledger, vendor patch, protected restart, private read/hash or
+model/credential/permission/foreground change is introduced.
 
 ## Facts
 

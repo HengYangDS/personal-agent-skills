@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T16:18:24.926845+00:00",
+  "owner": "Root scoped public import/caller correction qualification",
+  "original_caller_owner": "Claude fbee0c; direct reply re:fbee0c-pyc-caller-20261105",
+  "scope": "Only unchanged import prefix; not a full caller/thread query or general future recurrence claim",
+  "failed_before_effect_preflight": {
+    "default_python": "3.15.2",
+    "required_cache_generation_python": "3.14.9",
+    "magic_and_compiled_code_guard_refused": true,
+    "no_stage_or_cache_deletion_occurred": true,
+    "corrected_invocation": "Bind existing original3.14.9 interpreter; no install or runtime/lock change"
+  },
+  "caller": {
+    "path": "/Users/yheng/projects/ethos/build/runtime/work/fbee0c-session/tools/codex-find-text.py",
+    "bytes": 2544,
+    "sha256": "aa0b84b57f4329af568231c2bf5fdbf2b027853651f68a09b254d19fddba0bfc",
+    "full_utf8": "#!/usr/bin/env python3\n\"\"\"Read-only: find where a text occurs in a Codex thread's recent user and agent messages (Terminal panel).\n\nUsage: python3 -I codex-find-text.py <thread-uuid> <text> [max-pages]\nLoads the installed codex-thread-messaging reader's AppServer class and pages thread/items/list newest first, 200 items\nper page, up to max-pages (default 10). For each userMessage or agentMessage that contains the text it prints the\nturn, the role, the phase and the first 160 characters. It also prints how many items it scanned and the turns it\nsaw. It sends, resumes and starts nothing.\n\"\"\"\n\nimport importlib.util\nimport pathlib\nimport sys\nimport time\n\nthread, text = sys.argv[1], sys.argv[2]\npages = int(sys.argv[3]) if len(sys.argv) > 3 else 10\nsys.dont_write_bytecode = True  # never write __pycache__ into the deployed skill (consumer bytes)\nreader_path = pathlib.Path.home() / \".claude/skills/codex-thread-messaging/scripts/read_codex_thread.py\"\nspec = importlib.util.spec_from_file_location(\"read_codex_thread\", reader_path)\nif spec is None or spec.loader is None:\n    raise SystemExit(f\"cannot load the reader at {reader_path}\")\nreader = importlib.util.module_from_spec(spec)\nsys.modules[spec.name] = reader\nspec.loader.exec_module(reader)\n\nscanned, turns, hits = 0, [], []\nwith reader.AppServer(time.monotonic() + 180, 30.0) as server:\n    cursor = None\n    for _ in range(pages):\n        params = {\"threadId\": thread, \"limit\": 200, \"sortDirection\": \"desc\"}\n        if cursor is not None:\n            params[\"cursor\"] = cursor\n        result = server.call(\"thread/items/list\", params)\n        for entry in result.get(\"data\") or []:\n            scanned += 1\n            turn = entry.get(\"turnId\")\n            if turn not in turns:\n                turns.append(turn)\n            item = entry.get(\"item\") or {}\n            kind = item.get(\"type\")\n            if kind == \"userMessage\":\n                body = \" \".join(p.get(\"text\", \"\") for p in item.get(\"content\") or [] if isinstance(p, dict))\n            elif kind == \"agentMessage\":\n                body = item.get(\"text\") or \"\"\n            else:\n                continue\n            if text in body:\n                hits.append((turn, kind, item.get(\"phase\"), body[:160].replace(\"\\n\", \" \")))\n        cursor = result.get(\"nextCursor\")\n        if not cursor:\n            break\nprint(f\"scanned {scanned} items across {len(turns)} turns (newest first): {turns[:6]}\")\nfor hit in hits:\n    print(\"hit:\", hit)\nif not hits:\n    print(\"no message contains the text in the scanned window\")\n",
+    "fixed_dont_write_bytecode_precedes_exec_module": true,
+    "original_owner_report": "Last unguarded run23:16:5x aligns with original cache mtime; owner fixed flag about00:08 and did not replay"
+  },
+  "consumer_reader": {
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+    "complete_source_ref": "2d45e33:skills/codex-thread-messaging/scripts/read_codex_thread.py",
+    "bytes": 12336,
+    "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+    "complete_public_source_utf8": {
+      "git_blob_utf8": {
+        "commit": "2d45e33648eede58443ba271e720d830728a930c",
+        "path": "skills/codex-thread-messaging/scripts/read_codex_thread.py",
+        "blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+        "bytes": 12336,
+        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a"
+      }
+    }
+  },
+  "original_derived_cache": {
+    "path": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills/codex-thread-messaging/scripts/__pycache__/read_codex_thread.cpython-314.pyc",
+    "bytes": 22032,
+    "inode": 4381482571,
+    "mtime_ns": 1793805413692181423,
+    "public_code_object_equals_exact_signed_source": true,
+    "public_code_filename": "/Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py",
+    "sha256": "15246ed7f8f075894dd2297a748f956cb0b9ddefb912918f02d24dcc75646b5b"
+  },
+  "native_results": [
+    {
+      "phase": "red",
+      "argv": [
+        "/usr/bin/sandbox-exec",
+        "-p",
+        "(version 1) (allow default) (deny network*) (deny file-write*) (allow file-write* (subpath \"/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root\"))",
+        "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/c93a33d197fd42f4ba2058d08d7191e7/venv/bin/python",
+        "-I",
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/red-import-prefix.py",
+        "PUBLIC-THREAD",
+        "PUBLIC-QUERY"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root",
+      "HOME": "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/red",
+      "native_exit": 0,
+      "stdout": "IMPORT_CONTROL False /Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/red/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py True\n",
+      "stderr": "",
+      "native_pycs": [
+        "red/.claude/skills/codex-thread-messaging/scripts/__pycache__/read_codex_thread.cpython-314.pyc"
+      ],
+      "AppServer_constructor_or_private_thread_query_executed": false
+    },
+    {
+      "phase": "green",
+      "argv": [
+        "/usr/bin/sandbox-exec",
+        "-p",
+        "(version 1) (allow default) (deny network*) (deny file-write*) (allow file-write* (subpath \"/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root\"))",
+        "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/c93a33d197fd42f4ba2058d08d7191e7/venv/bin/python",
+        "-I",
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/green-import-prefix.py",
+        "PUBLIC-THREAD",
+        "PUBLIC-QUERY"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root",
+      "HOME": "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/green",
+      "native_exit": 0,
+      "stdout": "IMPORT_CONTROL True /Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/green/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py True\n",
+      "stderr": "",
+      "native_pycs": [],
+      "AppServer_constructor_or_private_thread_query_executed": false
+    },
+    {
+      "phase": "actual-consumer-corrected-prefix",
+      "argv": [
+        "/usr/bin/sandbox-exec",
+        "-p",
+        "(version 1) (allow default) (deny network*) (deny file-write*)",
+        "/Users/yheng/.hermes/installs/8c84f5f1cf781a76/environments/c93a33d197fd42f4ba2058d08d7191e7/venv/bin/python",
+        "-I",
+        "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root/actual-consumer-import-prefix.py",
+        "PUBLIC-THREAD",
+        "PUBLIC-QUERY"
+      ],
+      "cwd": "/Users/yheng/projects/personal-agent-skills/build/evidence/channel-importer-bytecode-20261105-root",
+      "HOME": "/Users/yheng",
+      "native_exit": 0,
+      "stdout": "IMPORT_CONTROL True /Users/yheng/.claude/skills/codex-thread-messaging/scripts/read_codex_thread.py True\n",
+      "stderr": "",
+      "native_cache_and_parent_absent": true,
+      "full_caller_or_AppServer_query_executed": false
+    }
+  ],
+  "exact_actual_cache_cleanup": {
+    "lsof_exit": 1,
+    "no_holders": true,
+    "identity_before_unlink_unchanged": true,
+    "exact_file_and_empty_cache_parent_absent": true,
+    "signed_consumer_source_and_owned_caller_unchanged": true
+  },
+  "preserved": {
+    "no_source_hook_model_credential_config_session_service_or_permission_change": true,
+    "no_private_contents_or_secret_hashes_read": true,
+    "kernel_network_and_outside_stage_writes_denied_for_fixture": true
+  },
+  "unproved": [
+    "Full original caller/thread query was deliberately not replayed",
+    "Other future callers and all future cache recurrence are not proved",
+    "Native notification/event and Stop-binding recovery remain separate"
+  ],
+  "retention": {
+    "consumer": "Existing channel source/read/housekeeping owner and independent verifier",
+    "release_condition": "Keep complete public caller/source/prefix/results and required failure-cache provenance until this exact consumer releases",
+    "review_date": "2026-11-05"
+  },
+  "whole_goal_complete": false
+}
