@@ -47,16 +47,24 @@ was replayed. The global catalog warning remains unqualified. Its receipt binds
 the complete preceding checkpoint and action2 at signed
 `5cb28e4f1373be6f3e274e470393e39de9d417c0`.
 
-The [RepoWise runtime/scope qualification](skill-stack-doctor/RepoWise061-native-scope-and-runtime-20261104.json)
-accepts one original scope call and its complete wire capture, not complete
-current-source semantics. Package **0.60.1** is present, but the actual container
-uses Python **3.12.15** versus UV **3.12.16**, and **33 of 135** distributions
-differ. The response explicitly reports a stale index and **1130 omitted tokens**.
-The original owner is qualifying the container candidate; Root did not repeat
-connectivity, rebuild, regenerate or dispose native runtimes. Its receipt binds
-the complete preceding checkpoint and action3 at signed
-`0157c1bd150fa7f5efd168b357a67b6597a12e38`. The six other actions and historical
-sections remain unchanged across these two bounded increments.
+The [RepoWise complete-image qualification](skill-stack-doctor/RepoWise061-full-image-qualification-20261104.json)
+now accepts the original owner's complete **135-package** image on Python
+**3.12.16**, with **33** dependency updates and no added or removed packages.
+All five public receipt digests and the complete **146-file** original archive
+match; its native result records **19,836** hashed RECORD entries and **2,469**
+complete publisher bodies. The recorded native build, publisher read, retained
+read-only fixture and fresh canonical CLI all exit zero. Root rederives the
+saved full-image scan: **298 to 292** matches, no new package/advisory pairs.
+That is not exploitability or zero-risk proof; filelock **3.20.3** remains under
+the official LiteLLM constraint with its named removal condition.
+
+Current exact Docker metadata verifies the content-addressed new image and
+both old/new running containers. This does not prove the original Codex bridge
+or Hermes warm consumer adopted it. The next operation is the supported exact
+client transition, not another image build, scan or connectivity replay.
+The archived loose stage is absent; original recovery and consumed images stay
+preserved. All inherited source/CJK/history/consent/recovery duties and the
+complete preceding action/checkpoint remain bound to signed `961d77d5739ed2146e0afc965fde1a2abfb0c121`.
 
 The [exact historical public-tree compaction](agents-installed-2026-09-30.json#native_20261104_exact_historical_public_tree_compaction)
 replaces only two old bulk values with complete signed Git/blob/JSON-pointer
