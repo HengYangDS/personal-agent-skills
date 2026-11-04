@@ -8,42 +8,47 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
+is the sole executable progress owner. Only action **2** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`554465d7b15e9a048f26d9659e5e867e46c9ef49`, bound by
-`native_20261105_Path_containment_signed_source_parity/predecessor`.
+`1f917d9376d111bb239cd484a1bf02fc488e3071`, bound by
+`native_20261105_Hermes_public_FTS_independent_qualification/predecessor`.
 
 ### Facts and evidence
 
-[The signed path-containment relocation](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_Path_containment_signed_source_parity)
-is independently accepted at DI Effect `49cd9608d8fc472b445bec7c8b30e0fa6928f427`.
-The complete moved function is text-identical. Five callers retain identical
-ASTs after import-module normalization, and both modules retain all other ASTs.
-The rule still rejects resolved parent and symlink escapes; no forwarding shell
-is added. This preserves the real refactor-report safety consumer while breaking
-its dependency on the retiring Skills governance module.
+[The original public Hermes FTS recovery](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json#native_public_FTS_recovery_independent_acceptance_20261105)
+is independently qualified from the complete retained reports, procedures and
+SQLite output bundle. Root read the existing source and recovered databases
+with the archived WAL/SHM, not the base file alone. All **250** original typed
+fields, including **4 BLOBs**, remain equal. Source **2 sessions / 4 messages**
+becomes **3 / 6** only through the original owned writer. Retained policy is equal.
+Both integrity/FK checks pass; the native schema table remains **32**. Fresh FTS
+storage version is **3**, transition markers are absent, and English/CJK MATCH
+queries return the two expected rows. Original native recovery and writer/reopen
+exit-zero results are attributed; Root did not replay either operation.
 
-The added source tests cover relative/absolute inputs and parent/symlink refusal.
-The writer's **21-pass** execution is attributed, not independently rerun. Review
-binds the fixed eight-file signed diff, not the concurrently changing portfolio.
-The prior complete domain-package/native-validator acceptance remains reusable.
+Root's first inspection incorrectly equated `PRAGMA user_version` with Hermes's
+`schema_version` table. The native value is **0** versus **32**, respectively;
+this caller assertion failure is preserved, not treated as recovery corruption.
+The original archive remains **0600**. Only its six public SQLite bundle members
+were extracted; no generated account/configuration store was opened. Exact
+Root-stage cleanup is verified before publication.
 
 ### Unproved scope and next action
 
-The original portfolio writer still completes native routing/registry and
-active-reader migration before retiring the redundant engine and wrappers.
-The source parity review does not prove natural selection, domain execution,
-running-consumer recovery, whole-source95%, Python matrix, hosted/protected-ref
-or Alphasim acceptance. No foreign write or unchanged test replay occurred.
+Five canonical fixture tables are empty. Public FTS success does not qualify
+the actual **45-session / 1,899-message** old backup, full **46-table** recovery,
+private permissions/xattrs, crash or original warm App/Skills/MCP recovery.
+The original Hermes owner finishes those contracts under valid authority;
+no spent private copy, accepted public recovery or native writer is replayed.
 
-Actions **0–3** and **5–7** retain their contracts. Original Manager/App/CLI and
-official latest stable remain **1.43.3**; Nous remains **v0.22.7**. No materially
-changed confirmation remedy appeared, so the terminal GUI trial is not repeated.
-Nous PDF/OCR update/rollback, native Stop disable/refusal/restoration and shared
-context-mode adoption/recovery remain unfinished. No new prompt, waiter, hook,
-trust, foreground or competing-writer action follows this checkpoint.
+Actions **0–1** and **3–7** retain their contracts. Reuse accepted DI Effect
+containment/domain-package parity; the original routing/registry migration is
+still in progress. Nous PDF/OCR confirmation/update/rollback, native Stop
+binding disable/refusal/restoration and context-mode adoption/recovery remain
+unfinished. No repeat GUI route, human prompt, waiter, hook/trust change,
+foreground takeover or competing writer follows this checkpoint.
 Review **2026-11-06** or changed owner evidence; preserve required failures,
-source history and protected state.
+original recovery material, source history and protected state.
 
 ## Facts
 
