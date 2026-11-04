@@ -269,7 +269,53 @@
       "review_date": "2026-11-06",
       "not_independently_reproduced_or_accepted": true
     },
-    "next_action": "Existing pin owner qualifies the reported safe+locked resolution boundary and releases its native pin; this closeout batch does not unpin, upgrade or reproduce foreign project proof."
+    "next_action": "Existing pin owner qualifies the reported safe+locked resolution boundary and releases its native pin; this closeout batch does not unpin, upgrade or reproduce foreign project proof.",
+      "recovered_owner_and_primary_source_correction": {
+        "observed_at_utc": "2026-11-04T15:59:57.654186+00:00",
+        "complete_existing_notice": {
+          "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Mise-native-owner-freeze-notice-20261104/native-owner-pin-preservation-acceptance.json",
+          "bytes": 2749,
+          "sha256": "d1e9e895a83d26ab880877c86bd7feecd6e41ef135b96e6c64c71452dc1428cc",
+          "mode": "0644",
+          "uid": 501,
+          "gid": 20
+        },
+        "attribution": "Pin owner Claude fbee0c; release gate ETHOS alpha.30 owner a225 or upstream repair, then original pin-owner release; not Root execution",
+        "current_project_roots": [
+          {
+            "path": "/Users/yheng/projects/web-ingestion-benchmark",
+            "HEAD": "99037610e3e2794494f2698929c6a0a40475025b"
+          },
+          {
+            "path": "/Users/yheng/projects/aigw-cli",
+            "HEAD": "55a658d4ee6e047f6c8a1c5067062479f6082c9c"
+          },
+          {
+            "path": "/Users/yheng/projects/architecture-publisher",
+            "HEAD": "70dff6cc900f703df369d20cb19493f0a48b31af"
+          }
+        ],
+        "all_three_roots_native_directories_not_links": true,
+        "official_PR_15235": {
+          "URL": "https://github.com/jdx/mise/pull/15235",
+          "title": "fix(lock): never trust a project lockfile in safe mode",
+          "state": "closed",
+          "merged": true,
+          "merged_at": "2026-11-01T13:46:14Z",
+          "merge_commit": "342d147e9d4a87f136c7f050e53b959e2e2372c2",
+          "official_compare": "https://api.github.com/repos/jdx/mise/compare/342d147e9d4a87f136c7f050e53b959e2e2372c2...v2026.11.0",
+          "status": "ahead",
+          "ahead_by": 41,
+          "behind_by": 0,
+          "latest_reviewed_stable_contains_security_repair": true,
+          "native_public_HTTPS_connection_total_deadlines_seconds": [10, 20]
+        },
+        "correction": "The original notice separately reports an npm-sidecar safe+locked consumer regression. PR15235 itself is a merged lockfile-trust security repair, not an open regression issue; its described checksum-only locked support is for github/aqua. Neither merge nor fixed-source inclusion proves the three-project npm consumer gate or releases the pin.",
+        "current_selected_version_and_pin_unchanged": "2026.10.25; no unpin/install/project test or config write",
+        "safe_locked_gate_and_pin_release_unproved": true,
+        "review_date": "2026-11-06",
+        "whole_goal_complete": false
+      }
   },
   "historical_predecessor_custody": {
     "signed_commit": "d849c2ec6116ef65256736ec0ab0330e13a783c8",

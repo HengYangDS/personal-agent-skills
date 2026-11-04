@@ -9,8 +9,9 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. The complete preceding actions and checkpoint
-remain fixed at signed `ac6d17c`, with exact pointers and digests in
-`native_20261104_OCR_name_and_recovery_terminal_scope/predecessor`.
+remain fixed at signed `9562ec2`, with exact pointers and digests in
+`native_20261104_SQLite_temp_path_and_Mise_owner_scope/predecessor`; that
+predecessor retains the complete earlier `ac6d17c` commitments.
 
 ### Facts and evidence
 
@@ -30,13 +31,21 @@ The independent peer verified 114 public modules against the old source ref.
 The correct raw route does not enable compacted display deduplication; the
 previous caller error is not a source or archive defect.
 
-Retained-state write/reopen still fails with `OperationalError`; its exact cause
-is unproved. The same old environment and bounded policy succeed on a fresh
-public database. Separate native OS recovery preserves all six public xattr
-values on three objects. Neither result proves retained write recovery, private
-xattrs, crash or warm App recovery. The complete public archives are preserved;
-the old private clone and both public stages are currently absent. The one
-credential-bearing-copy approval is **spent**, not another executable action.
+The [native SQLite correction](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json#/native_SQLite_temp_path_recovery_increment)
+now qualifies the scoped retained-state **write/read/reopen**. The original
+custodian's typed failure was **6410 / SQLITE_IOERR_GETTEMPPATH**: the isolated
+caller had supplied no writable temporary directory. Root's separate wholly
+public RED/GREEN control reproduces the failure and native remedy. The custodian
+then changed only process-local `SQLITE_TMPDIR` within the same permitted target;
+two own messages commit, and all **45 original sessions / 1,899 original messages**
+remain equal after reopen. The complete diagnostic and kernel policy are unchanged.
+
+Integrity, foreign keys and schema 32 pass. **Two genuine FTS metadata expectations
+remain unmet**; neither this scoped pass nor prior six-value public xattr recovery
+proves full 46-table, crash, private-xattr or original warm App recovery. Complete
+public native archives and the Root control are preserved. Both separately
+approved database-only operations and the earlier credential-bearing-copy action
+are **spent**; their exact private/public stages and Root control stage are absent.
 Root has not read, copied or hashed private contents.
 
 The [channel cache correction](codex-thread-messaging/host-channel-20261104/qualification.json#/native_derived_cache_housekeeping_20261104)
@@ -56,11 +65,12 @@ CJK/full-body and actual Hermes warm/recovery duties remain unproved.
 
 ### Unproved scope and next action
 
-The original Hermes custodian resolves its existing archived-state-only diagnostic
-request and retained-writer error. The original consumer writer qualifies the
-supported categorized OCR route before migration. Root qualifies an actual
-importing caller before changing the bytecode boundary, then publishes this
-bounded source/receipt batch with full remote readback.
+The original Hermes custodian closes remaining FTS/full/crash/warm obligations
+through its existing contract, without replaying the accepted diagnostic or
+spent private copies. The original consumer writer qualifies the supported
+categorized OCR route before migration. Root qualifies an actual importing
+caller before changing the bytecode boundary; no repeated unlink or speculative
+hook change. Publish this bounded receipt batch with complete remote readback.
 
 Reuse the accepted channel full-read/use, warm **141-second** withdrawal/refusal/
 restoration and correlated final delivery. Its one event trial timed out **124**;
@@ -71,10 +81,15 @@ The donor-disposition question is closed; signed originals remain preserved.
 
 Continue every inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
 adopter, rights and recovery duty through its original owner. Humanizer remains
-foreground-deferred. Mise **2026.10.25** stays pinned: the frozen record lacks the
-exact owner/project gate pointers, and Root will not invent them.
+foreground-deferred. The [recovered Mise notice](capability-admission/mise2026110-native-20261104-closeout.json#/current_native_installation_20261104/recovered_owner_and_primary_source_correction)
+names pin owner **Claude fbee0c**, gate owner **ETHOS alpha.30 a225** or upstream
+repair, and three observed project roots: `web-ingestion-benchmark`, `aigw-cli`
+and `architecture-publisher`. Official PR 15235 is a merged lockfile-trust security
+fix included in 2026.11.0, not an open regression issue. The separately reported
+npm-sidecar regression, three-project safe+locked acceptance and pin-owner release
+remain **unproved**. Mise **2026.10.25** stays pinned; no project test or unpin.
 
-This batch changes only actions **0, 2, 3, 6 and 7**; actions **1, 4 and 5** are
+This batch changes only actions **2, 6 and 7**; actions **0, 1, 3, 4 and 5** are
 unchanged. Review **2026-11-05**, or the supply boundary on **2026-11-06**, or
 materially changed original evidence. No new manager, controller, ledger, vendor
 patch, protected restart or model/credential/foreground change is introduced.
