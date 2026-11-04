@@ -44,6 +44,15 @@ prove 129 passing consumer cases without replay. The existing common Ruff
 comparison still has 30 unchanged findings, so full quality, coverage and hosted
 delivery remain open. See the [scoped qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_DI_Effect_public_authority_consumer_qualification).
 
+Rsync is now **3.5.2** through its original Homebrew owner. Root qualified the
+saved test and linkage bound to the current installed formula, the original local
+transfer/no-op results, all 20 predecessor archive members and exact old-keg/scratch
+absence without replay. Live Homebrew rollback and complete binary security remain
+unproved; the named predecessor recovery consumer retains its archive. See the
+[scoped supply qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_Rsync352_current_native_test_and_exact_retirement).
+The complete checkpoint/action6 preimage is signed `5be186e3319dc68b13c38edca1f9f2a276901f50`,
+with exact markers and digests in that qualification. Other actions and duties are unchanged.
+
 ### Unproved scope and next actions
 
 The original Hermes writer is executing the separately authorized stable-runtime
