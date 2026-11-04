@@ -86,6 +86,17 @@ The complete preceding checkpoint/actions0,2 remain at signed
 
 ### Unproved scope and next actions
 
+The [original Hermes session attempt](skill-stack-doctor/Hermes-original-session-terminal-20261104.json)
+is now closed **without acceptance**: the first native WS directive request
+exceeded its seven-second RPC limit, and no withdrawal step was reached. The
+server-side result/cancellation remains unknown. Root qualified complete public
+receipt bindings and the unchanged selected ID/three current link destinations,
+not private configuration or original-session completion. The original writer
+first resolves that outcome and the supported invocation boundary; do not replay
+the same RPC or treat this failure as a demonstrated product outage. Previously
+accepted CLI/Dashboard reads are not this session. Backup and failed-original
+custody remain with their existing owner; all inherited consumer duties stay open.
+
 The original Hermes writer completed the current native **configuration byte backup
 and changed-clone restoration**. Root read the complete public receipts, revalidated
 the unchanged official helper blobs and observed the original 0600 backup plus exact
