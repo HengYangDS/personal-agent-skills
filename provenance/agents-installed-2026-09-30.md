@@ -63,10 +63,15 @@ disposition. See the [scoped qualification](capability-admission/native-provider
 
 ### Unproved scope and next actions
 
-The original Hermes writer is executing the separately authorized stable-runtime
-cutover and retains durable native configuration backup/exact recovery and actual
-consumer acceptance. Source parity does not close those duties. Original MCP,
-MEMORY and adopter writers retain their exact work; Root does not write their state.
+The original Hermes writer completed the current native **configuration byte backup
+and changed-clone restoration**. Root read the complete public receipts, revalidated
+the unchanged official helper blobs and observed the original 0600 backup plus exact
+private scratch absence; private byte comparisons remain with that native custodian.
+This closes the declared backup prerequisite, not live surviving-list comments,
+configuration consumption, warm-session or crash recovery. See the [scoped qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_Hermes_native_current_config_backup_and_changed_clone_restore_qualification).
+The complete predecessor checkpoint/actions0,2,6 remain at signed
+`b4d1826f0c1e595b9445a37770b0c43f838e93fb` and the exact pointers/digests in that record.
+Original MCP, MEMORY and adopter writers retain their exact work; Root does not write their state.
 Humanizer workspace upload stays deferred. The existing Mise owner retains its
 **2026.10.25 pin**, safe+locked qualification and 2026-11-06 review boundary.
 
