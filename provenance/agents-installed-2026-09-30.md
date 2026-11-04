@@ -8,55 +8,45 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. The [native inventory](agents-installed-2026-09-30.json)
-`next_actions/0` through `next_actions/7` remains the sole executable progress owner.
+`next_actions/0` through `next_actions/7` is the sole executable progress owner.
 
 ### Facts and evidence
 
-[Office's original Claude name and complete-reader journey](agents-installed-2026-09-30.json#/native_20261104_Office_Claude_same_query_name_full_reader_and_reload)
-passes on the installed Claude 2.1.317 through its existing SDK. The native name is
-`microsoft-office`, with `docx` as its alias; the physical copied storage key stays `docx`.
-The same no-model query reads all 30 files and 250,049 bytes, including the complete license,
-before and after original reload-based withdrawal/restoration.
+[Mise's official native update](capability-admission/mise2026110-native-20261104-closeout.json)
+installs stable 2026.11.0 through Homebrew. The old, candidate, restored predecessor and
+installed original binaries all complete the same offline CSV task through Python 3.12.
+All 29 old code entries, the original Python link and installed runtime-directory metadata
+remain unchanged. Skills automatic synchronization stays disabled; no second Skill owner
+or project configuration is introduced. The same existing gix High advisory remains in both
+original source locks; complete binary applicability is unproved.
 
-Native catalogs change 49 to 48 to 49, preserving every other command. The withdrawn entry
-and missing public reference return null through the original sidebar reader. The restored
-catalog and every complete body equal their originals. The live central source's bytes,
-modes, owners, inodes and mtimes are unchanged; its same ID remains library-only.
-
-Three closed bare-mode variants and the successful normal-mode journey are retained.
-Bare mode omits this user Skill even after explicit reload; this is not proof that normal
-discovery or the publisher package is broken. Normal native discovery passes with the
-documented directory filter, invocation-only hook disable and stronger offline OS guards.
-
-The preceding post-cutover Root Semantica read, complete RepoWise annotation read, Office
-Codex/Hermes reads and Hindsight 0.8.5 supply remain accepted at their original scopes.
-No unchanged source, model, dependency, GUI or owner-test assay was replayed.
+The prior Office full-name/read/reload, Semantica post-cutover, RepoWise complete annotation
+and Hindsight 0.8.5 results retain their exact acceptance scopes. Office remains library-only
+under its original ID; the authorized PowerPoint/XLSX retirements are not replayed.
 
 ### Unproved scope and next actions
 
-The Claude journey uses an owned complete copy, not a selected production Manager symlink,
-SkillTool invocation or existing user conversation. Original native consumer writers still
-qualify selected references/permissions, actual task and natural use, original-session
-withdrawal/refusal/restoration and complete recovery. Remaining Office consumer routes and
-all 79 inherited source commitments stay open; library-only selection is not changed.
-
-Semantica source-version and unknown-outcome/crash recovery, RepoWise generated-prose,
-current-index and 85-page duties, adopter delivery and six MEMORY Repair2 obligations remain.
-Inherited Explorer backport necessity and retirement remain unqualified. Humanizer account
-upload stays deferred. All eight full outcomes are unchanged.
+Original consumer owners still qualify selected native references, actual use and natural
+triggering, existing-session withdrawal/refusal/restoration and full recovery. Semantica
+source-version/crash recovery, RepoWise generated prose/current index/exact 85 pages,
+adopter delivery and all six MEMORY Repair2 duties remain open. Reuse the complete previous
+checkpoint at signed `5e2e0233a0e9e7cd844e198c2aba299d1bc3ef3e`; its full obligations survive.
+Humanizer upload is deferred: no already authenticated Claude browser workspace was present
+in the one read-only inventory. Do not change workspace, login or take the foreground.
+Notion 7.42.1 still requires supplier qualification; ChatGPT and Claude sessions are preserved.
 
 ### Retrospective and custody
 
-This batch corrects a test-mode assumption and proves a new native consumer name/body boundary
-rather than replaying old tests or replacing official sources. Complete originals were signed
-into Git before exact retirement of 57 files and 13 directories. Six native generated-state
-files were removed by metadata only; no account-store values were read, hashed or exported.
-The exact fixture is absent and its native processes/holders are gone. No helper, profile,
-second installer/controller, vendor patch, model request or foreground operation remains.
+The initial recovery extraction changed two restrictive modes and failed before testing.
+Root incorrectly promoted before reviewing a positive prerequisite result. Corrected complete
+code restoration and the actual installed task pass afterward; this is not compliant
+pre-cutover acceptance or a vendor defect. Preserve the failure and review each positive
+terminal prerequisite before the next native promotion.
 
-All seven other actions and historical JSON values are preserved through exact signed predecessor
-references. Finish signed affected-source publication and complete remote readback before the
-next batch. Review2026-11-05; no scheduler.
+Complete public source, scan, task and failure originals are preserved together; the code
+predecessor remains in its exact named recovery archive and original Homebrew keg. Finish
+signed full remote readback, then retire only the released exact test stage after holder checks.
+Other seven actions and every historical JSON value stay unchanged. Review2026-11-05; no scheduler.
 
 ## Facts
 
