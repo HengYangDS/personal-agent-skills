@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T12:36:30Z",
+  "owner": "Root independent qualification; original Skills writer owns production and shared progress, Hermes writer owns runtime/configuration",
+  "purpose": "Resolve the six remaining imports against current official sources without mistaking historical fidelity for latest-stable maintenance or changing selected workflows by name.",
+  "baseline": {
+    "source_commit": "dcd2e30fc35cdf6e0953c437a09558735b910710",
+    "lineage_template": "provenance/<package>/lineage.json at this immutable commit",
+    "native_resolver": "HOME/.skills-manager/bin/skills-manager-cli",
+    "verified_physical_root": "HOME/.skills-manager/external/library-0e7f75ac1f/skills",
+    "native_inventory": { "packages": 270, "git": 260, "import": 6, "local": 4 },
+    "changed_package_source_ID_selection_or_config": false
+  },
+  "current_official": {
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "release_endpoint": "https://api.github.com/repos/NousResearch/hermes-agent/releases/latest",
+    "release": "v0.22.7",
+    "published_at": "2026-11-03T21:53:16Z",
+    "draft": false,
+    "prerelease": false,
+    "commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "complete_skills_tree_records": 307,
+    "method": "Original git ls-tree -rz on the release commit, plus complete fixed-commit public raw reads equal to local Git blobs. No source checkout mutation or effectful helper execution.",
+    "same_name_standalone_packages_found": [],
+    "absence_scope": "Only these six exact standalone names in this complete stable skills tree; not universal absence across history, registries or other publishers.",
+    "complete_remote_readbacks": [
+      {
+        "path": "skills/productivity/pdf/SKILL.md",
+        "bytes": 15308,
+        "sha256": "407a5c1afdf9b596e6835499483ac2f712774250c1367f459efafb1293f6ef45",
+        "git_blob": "f1e34dcb5139cde9b6149874f863893cc9f40b9c"
+      },
+      {
+        "path": "skills/productivity/pdf/references/nano-pdf-editing.md",
+        "bytes": 1342,
+        "sha256": "2f0b15bd1ebbd45cf37ed257723ad63aa70b623b97f5242c886c14f8968cd773",
+        "git_blob": "44ecde5d906e4b134503de9431a8f1f6bddfad8d"
+      },
+      {
+        "path": "skills/productivity/pdf/references/ocr-extraction.md",
+        "bytes": 8739,
+        "sha256": "070921cb4de98207f9bb05e9b29851ee9c080b6d88c556105fe7592bb221d222",
+        "git_blob": "780acf2a0c1a3f48dafca90fa5204d6e6f3b5119"
+      },
+      {
+        "path": "skills/productivity/pdf/scripts/extract_pymupdf.py",
+        "bytes": 3671,
+        "sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+        "git_blob": "0edc2bd51feccf51e0a27b23e18a0d36a106b3a0"
+      },
+      {
+        "path": "skills/productivity/pdf/scripts/extract_marker.py",
+        "bytes": 3458,
+        "sha256": "a115ee1da5b88f7ab61c480ef9efb2b371350bed8f1cface7668898ba80aae38",
+        "git_blob": "044eda22b07843888e2ad1a0692b1da7cf9e858b"
+      },
+      {
+        "path": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+        "bytes": 3244,
+        "sha256": "2254eabf40c360efb54e4df482f3b84820b54a15e6954c4a7e9e7fee4eb90f77",
+        "git_blob": "4fc564f240a31c3910a8dd4fb8ce88caa81b842e"
+      }
+    ],
+    "all_six_complete_remote_blobs_equal": true
+  },
+  "retained_imports": [
+    {
+      "name": "communication-preferences",
+      "id": "da3db68a-1a78-4b09-9fe6-45e4888bd7ec",
+      "source_class": "Archived user-preference entry, header declares Auto-generated from session; not independently proved original authorship",
+      "central_equals_complete_original_archive": true,
+      "mode": "0600",
+      "selected_agents": [],
+      "exported_private_body_or_digest": false,
+      "decision": "Preserve the complete undeployed user preference; no truncated official package established."
+    },
+    {
+      "name": "nano-pdf",
+      "id": "00d55470-9f68-4849-aa25-b3d67ab70441",
+      "source_class": "Complete official historical Hermes package",
+      "selected_agents": ["hermes"],
+      "central_regular_files": 2,
+      "native_Manager_complete_markdown_bytes": 1605,
+      "complete_historical_procedure_and_original_notice_equal": true,
+      "current_successor": "skills/productivity/pdf/references/nano-pdf-editing.md",
+      "current_reference_blob_unchanged_since_recorded_v0_22_2": true,
+      "decision": "Do not replace a selected standalone package with a non-standalone reference or blindly overwrite the existing OpenAI PDF selection. Paid model/document-upload and safe page-index/verification acceptance remain unproved."
+    },
+    {
+      "name": "ocr-and-documents",
+      "id": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+      "source_class": "Complete official historical Hermes package",
+      "selected_agents": ["hermes"],
+      "central_regular_files": 5,
+      "native_Manager_complete_markdown_bytes": 5784,
+      "complete_historical_procedure_helpers_and_original_notice_equal": true,
+      "current_successor": "skills/productivity/pdf/references/ocr-extraction.md",
+      "current_reference_and_both_helpers_changed": true,
+      "material_current_changes": [
+        "Use original hermes pm environment for separate OCR dependencies instead of pip installation into the Hermes interpreter; sandbox fallback is official publisher content, not executed here.",
+        "Route DOCX/PPTX to microsoft-office instead of removed docx/powerpoint entries.",
+        "Both current official helpers use argparse, with native required-argument errors instead of the historical handwritten argv parser."
+      ],
+      "decision": "Historical fidelity passes, latest-stable content does not. This changed official boundary must enter the original writer's existing source/consumer transaction; do not call it already updated or force-switch a reference directory lacking SKILL.md."
+    },
+    {
+      "name": "petdex",
+      "id": "8f997cee-edbe-4dd1-ae67-064bebd8822f",
+      "source_class": "Complete official historical Hermes package",
+      "selected_agents": ["hermes"],
+      "central_regular_files": 2,
+      "native_Manager_complete_markdown_bytes": 3534,
+      "complete_historical_procedure_and_original_notice_equal": true,
+      "current_successor": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md",
+      "current_reference_blob_unchanged_since_recorded_v0_22_2": true,
+      "decision": "Retain the selected Hermes interface; the independent Petdex catalog Skill is not equivalent by name."
+    },
+    {
+      "name": "plan",
+      "id": "41d0ff4e-b090-4d5c-bc72-155a1e8418a3",
+      "source_class": "Complete official historical Hermes package with declared superpowers ancestry",
+      "selected_agents": ["hermes"],
+      "central_regular_files": 3,
+      "native_Manager_complete_markdown_bytes": 8903,
+      "complete_historical_procedure_and_original_notice_equal": true,
+      "additional_original_superpowers_notice_retained": true,
+      "decision": "Preserve full planning craft and its notices; exact equivalence to the current built-in plan entry was not tested by this source-only review."
+    },
+    {
+      "name": "session-librarian",
+      "id": "6d195798-2fef-4187-8c6d-cd66733674dc",
+      "source_class": "Complete official historical Hermes package",
+      "selected_agents": ["hermes"],
+      "central_regular_files": 2,
+      "native_Manager_complete_markdown_bytes": 4827,
+      "complete_historical_procedure_and_original_notice_equal": true,
+      "publisher_retirement_custody": "provenance/session-librarian/lineage.json#/verified_publisher_retirement_20261025 at baseline.source_commit",
+      "decision": "Preserve complete selected source; source retirement alone does not prove equivalent native discovery, renaming, archive/export and refusal/recovery. No user sessions touched."
+    }
+  ],
+  "native_read_and_file_acceptance": {
+    "original_operations": "Resolved original CLI --json --skills-root <physical-root> repo status, agents list, skills list, then skills show <each of the five public historical packages>",
+    "all_five_returned_complete_markdown_equal_to_central_bytes": true,
+    "public_packages_regular_files": 14,
+    "public_packages_total_bytes": 37386,
+    "all_public_files_mode": "0644",
+    "all_public_files_uid": 501,
+    "unexpected_symbolic_or_special_resources": 0,
+    "original_full_file_manifests_reused_by_immutable_lineage_reference": true,
+    "warm_Hermes_read_task_trigger_or_withdrawal_acceptance": false
+  },
+  "relevant_upstream_PR_observation": [
+    { "url": "https://github.com/NousResearch/hermes-agent/pull/142786", "state": "open", "draft": false, "merged": false },
+    { "url": "https://github.com/NousResearch/hermes-agent/pull/147999", "state": "open", "draft": false, "merged": false }
+  ],
+  "next_owner_action": {
+    "owner": "Original Skills writer, coordinated with existing Hermes runtime/config writer",
+    "action": "Resolve the actual selected Hermes PDF/OCR entry and full latest official reference/helper availability before deciding the one bounded official-successor migration. Preserve OpenAI PDF selection, historical IDs/notices and complete rollback; use original Manager and complete Hermes native reference/catalog transaction for any admitted change.",
+    "acceptance": "Complete current procedure/helper reads and an actual bounded OCR task, required consumer withdrawal/refusal/restoration, then source/map publication and exact housekeeping. This receipt alone is not that migration.",
+    "review_date": "2026-11-05"
+  },
+  "housekeeping": {
+    "new_model_session_service_checkout_or_capture_stage_created": false,
+    "new_durable_artifact": "This compact source qualification consumed by the existing official-source outcome; complete public originals remain at immutable publisher and existing historical lineage owners.",
+    "protected_models_credentials_history_foreground_and_other_packages_changed": false
+  },
+  "whole_goal_complete": false
+}
