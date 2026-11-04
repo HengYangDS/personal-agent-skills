@@ -8,72 +8,63 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Complete predecessor actions and checkpoint
-remain at signed `c8baeca`, referenced by
-`native_20261105_RepoWise_public_deferred_and_Memory_source_read_boundary/predecessor`;
-the complete earlier `e46f82f`, `9562ec2` and `ac6d17c` commitments remain preserved.
+is the sole executable progress owner. The complete preceding action **0** and
+**4,517-byte** checkpoint remain at signed `1ee57c3`, referenced by
+`native_20261105_Nous_PDF_OCR_approved_source_and_guard/predecessor`.
+All earlier consumer, useful-task, MCP/MEMORY, supply, adopter, rights and recovery
+commitments remain preserved; only action **0** changes in this batch.
 
 ### Facts and evidence
 
-The [public RepoWise deferred-index control](agents-installed-2026-09-30.json#/native_20261105_RepoWise_public_deferred_and_Memory_source_read_boundary/RepoWise_public_deferred_scope)
-qualifies the original **0.60.1** no-model operation: new import/call facts persist;
-five complete page rows and one prior version retain their content, with only
-four freshness flags changing. Thirteen mock-vector files retain their bytes.
-The graph changes from **9 to 12 nodes / 9 to 13 edges**, while zero pages are
-regenerated and the original documentation commit remains unchanged.
+The human approved **Hermes using Nous PDF including OCR** after migration,
+actual reading and rollback qualification. Only OpenAI PDF's Hermes projection
+may then be withdrawn. Both central IDs, Claude's OpenAI PDF choice and full
+rollback remain protected.
 
-The independent original peer accepted the complete public projection; Root binds
-its **53,907-byte** archive, complete custody and selected complete results.
-Both exact stages are absent. Generated account/key/native-state material stays
-out of that projection, and the separately retained mixed archive is not opened,
-hashed, copied or shared by Root. The initial framing failure was a comparator
-error, not a product or archive defect; original failures remain preserved and
-no fixture was replayed. Native 67-table comparisons remain original-owner
-reports, not an independent public or real-user recovery claim.
+The [complete current source and native removal guard](ocr-and-documents/native-source-and-removal-guard-20261105.json)
+qualify Nous stable **v0.22.7 / b200f5bc**: **20** unmodified package files plus
+the original root notice, **21 files / 111,294 bytes**. Root completely read the
+**15,308-byte** entry and **8,739-byte** OCR reference. The authenticated native
+GitHub API returned the complete **1,070-byte** notice equal to the Git blob.
+The old name-probe notice digest disagrees; the failed assertion and corrected
+current digest are retained without rewriting that historical record.
 
-The [Memory Skill source-read boundary](agents-installed-2026-09-30.json#/native_20261105_RepoWise_public_deferred_and_Memory_source_read_boundary/Memory_selected_source_read_scope)
-now names the correct package: **`local-mem0-memory` / `aa7345b3`**. Original
-Manager `show`, the complete source, physical central file and selected Codex,
-Claude and Hermes files all match **3,804 bytes**, mode `0644` and owner.
-The current permitted Codex entry was loaded completely. Native single-Codex-pair
-preview is accepted; no deployment, config or backend memory operation ran.
-The observed local source commit is not a user-selected pin or remote claim.
+One original Manager fixture reported `update_available`, then
+`refreshed: false` with `held_back_removals: library: DESCRIPTION.md`.
+All five old files kept their full bytes and modes. Restoring the fixture source
+returned `up_to_date`; the native package removal ended at zero Skills.
+The exact fixture namespace, library and duplicate source are absent, after
+holder checks. Its generated key/database were never opened, hashed or archived.
+The complete source, both package/binding preimages and native streams remain in
+named ignored custody for the original migration owners.
 
-The signed `c8baeca` channel closure stands: the owning importer was repaired,
-its scoped controls and exact cache cleanup accepted, and five changed remote
-blobs/modes completely read back. Its warm four-file Claude withdrawal cycle
-belongs to **`codex-thread-messaging`**, not the Memory Skill.
+All **270** production ID/source/selection rows, both current packages' complete
+files/modes and the three literal Hermes/Claude links remain unchanged. Original
+Manager is stopped; Root did not start it, take foreground, force replacement or
+change Hermes configuration. The precise approval/source/guard handoff is queued
+to the existing **Hermes Agent** writer; recipient readiness is not yet verified.
+
+The signed `1ee57c3` public RepoWise deferred-index and correct
+`local-mem0-memory` complete-read qualifications stand. They do not qualify the
+actual retained corpus or Memory's live withdrawal. The accepted channel warm
+cycle belongs to `codex-thread-messaging`, not Memory; no prior trial is replayed.
 
 ### Unproved scope and next action
 
-The original RepoWise writer is updating the actual retained corpus. The existing
-independent reader qualifies changed exposed MCP output only after that owner
-finishes; no competing writer, repeated fixture or image reconnect is needed.
-Actual corpus/prose/CJK/current-source semantics, vector/full/crash recovery and
-original warm-client acceptance remain open. The label `061` is not a product
-version, and the public control is not blanket stable-supply or privacy proof.
+The original Hermes writer first qualifies the **Nous-only actual reader**,
+including native bundled candidates, exact profile-relative refs and preserved
+native extras. Root then qualifies the supported original same-ID
+confirmation/update/rollback operation; the terminal removal hold is not a
+successful migration. Coordinate the production cutover and actual same-consumer
+full reading, withdrawal, refusal and restoration without a second writer,
+cache reset, vendor patch, new model trial or protected-session restart.
 
-Original Memory/Hermes owners still qualify actual **local-mem0-memory** live
-invocation, withdrawal, refusal and restoration on the same consumer. Source
-reads, links, current catalog and dry-run do not prove that transition.
-Root has not yet established its supported original-session observation; that
-is not proof the consumer is unavailable. Preserve exact profile refs/native
-extras, comments and unknown directives; no session reset or replay.
-Continue canonical Semantica source-version, unknown-outcome and crash acceptance
-through its original owner, not the already accepted dependency/MCP read.
-
-OCR/PDF topology, native Stop binding recovery, original Hermes FTS/full/warm
-recovery and every inherited five-consumer/useful-task, stable-supply, adopter,
-rights/PR and housekeeping duty remain with original owners. Humanizer stays
-foreground-deferred. Mise **2026.10.25** stays pinned behind its original release
-gate; this batch performs no upgrade, unpin or project test.
-
-Only actions **3 and 5** change; actions **0, 1, 2, 4, 6 and 7** remain equal.
-Review **2026-11-06**, or materially changed original evidence. Publish only
-this changed bounded scope through the existing signed source and full native
-remote readback, without a recursive publication-only receipt. No new manager,
-controller, ledger, vendor patch, private read/hash, protected restart or
-model/credential/permission/foreground change is introduced.
+Every inherited five-consumer/useful-task, MCP/MEMORY, adopter, stable-supply,
+rights, PR and recovery duty remains open with its original owner. Humanizer
+stays foreground-deferred; Mise **2026.10.25** stays behind its original release
+gate. Review **2026-11-06**, or materially changed original evidence. Publish only
+this changed source/guard scope with full native remote readback, not a recursive
+publication-only receipt. No new manager, controller, ledger or expanded access.
 
 ## Facts
 
