@@ -376,5 +376,36 @@
     "actual_receiver_read_or_trial_unproved": true,
     "Root_started_or_rearmed_listener": false,
     "retention": "Active authorized notice: preserve pending recipient acknowledgement/release. Exact local message copy disposable only after full signed receipt readback."
+  },
+  "actual_original_trial_reply": {
+    "observed_at_utc": "2026-11-04T14:24:42.461937+00:00",
+    "request_marker": "fbee0c-native-event-20261104T141424Z",
+    "native_source": {
+      "thread": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "turn": "01a1a6ee-40f9-79d0-b0a0-72f057363d78",
+      "request_item": "01a1a6ee-428c-7662-b2ff-0bb72230b9f4",
+      "final_item": "msg_08cb4e41906ca2a3016aeb3f156c98819399941e27c11daf02",
+      "phase": "final_answer",
+      "final_text": "[re:fbee0c-native-event-20261104T141424Z] Native-event trial reply; verify notification and the correlated reader result before accepting delivery.",
+      "native_turn_status": "completed"
+    },
+    "original_consumer_request": "fbee0c reports its one original Bash gtimeout180 fswatch task was running, then queues exactly this question. Report does not itself prove current process liveness, filesystem-event output or native task completion.",
+    "notification_HOME_relative": ".local/state/agent-channel/codex-replies/fbee0c-native-event-20261104T141424Z.md",
+    "complete_notification": "<!-- codex reply: thread 019f746f-26be-7f11-965a-4f75e4a8e257, turn 01a1a6ee-40f9-79d0-b0a0-72f057363d78, marker fbee0c-native-event-20261104T141424Z, delivered 2026-11-04T22:20:06+08:00 by the Codex Stop hook -->\n[re:fbee0c-native-event-20261104T141424Z] Native-event trial reply; verify notification and the correlated reader result before accepting delivery.\n",
+    "bytes": 362,
+    "sha256": "2d6220ee2adfd4cd4fbc8a64e793dfb1569c6430cbb9526389c906b6dce0da64",
+    "mode": "0600",
+    "uid": 501,
+    "matching_partials": [],
+    "native_thread_turn_marker_and_complete_final_equal": true,
+    "Root_synthetic_publisher_replay_or_new_waiter": false,
+    "remaining": "Original Claude background-task event/timeout status, original correlated-reader result and exact owned-watcher cleanup. No repeat question or trial. Native Stop binding disable/re-enable still independent.",
+    "retention": "Active original trial notification; preserve pending original recipient acknowledgement/release.",
+    "complete_prior_action0": {
+      "commit": "c3566650f4e3c33abaaa8e70a95a19a501861254",
+      "path": "provenance/agents-installed-2026-09-30.json",
+      "pointer": "/next_actions/0",
+      "raw_UTF8_sha256": "01fcb71a9f656e8b3e7b0a67c901c6a14f3fba64f0fce96fcff1a4b8455cd6aa"
+    }
   }
 }

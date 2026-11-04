@@ -135,5 +135,194 @@
       "commit": "9175b9ed2bcc8c2a974927d63d1d366f76696424",
       "path": "provenance/skill-stack-doctor/Hermes-native-archive-method-review-20261104.json"
     }
+  },
+  "public_cold_file_mode_qualification_increment": {
+    "observed_at_utc": "2026-11-04T14:19:13Z",
+    "reviewer": "01a1a452 Root independent public verifier",
+    "original_custodian": "019f73f9 Hermes native recovery owner",
+    "scope": "Existing public regular-file import-versus-ditto fixture only; complete read-only source/archive/target comparison and attributed original tool execution, without replay",
+    "predecessor": {
+      "commit": "c3566650f4e3c33abaaa8e70a95a19a501861254",
+      "path": "provenance/skill-stack-doctor/Hermes-native-archive-method-review-20261104.json",
+      "bytes": 8820,
+      "sha256": "51737a097845da5aa072f52a6d985e90073afd3453015bea5841dba58a4c136c"
+    },
+    "complete_original_native_execution": {
+      "thread": "019f73f9-9810-7360-ae11-9a4068acf718",
+      "turn": "01a1a6df-6b87-7290-9c9a-1fa4dd72d543",
+      "item": "exec-a0a614a4-d73a-479b-ad06-b2f59838cb64",
+      "terminal_exit": 0,
+      "Root_read_complete_command_and_output": true,
+      "import_entry": "hermes_cli.backup.run_import with original accepted Facts interpreter; CLI bootstrap not exercised",
+      "import_HOME": "fixture_root/native-import",
+      "original_native_tool_use": {
+        "argv": [
+          "fixture_root/ditto-import/skills/recovery-fixture/fixture-tool"
+        ],
+        "exit": 0,
+        "stdout": "PUBLIC-RECOVERY-FIXTURE\n",
+        "stderr": ""
+      }
+    },
+    "fixture_root": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/full-mode-public-qualification-20261104",
+    "archive_CRC_complete_pass": true,
+    "complete_public_regular_files": [
+      {
+        "relative_path": "config.yaml",
+        "complete_body": "memory:\n  provider: none\n",
+        "bytes": 25,
+        "source_and_ZIP_mode": "0600",
+        "native_import_mode": "0644",
+        "ditto_import_mode": "0600",
+        "all_three_targets_and_ZIP_complete_bytes_equal": true,
+        "all_three_targets_UID_GID": "501:20"
+      },
+      {
+        "relative_path": "skills/recovery-fixture/fixture-tool",
+        "complete_body": "#!/usr/bin/env python3\nprint(\"PUBLIC-RECOVERY-FIXTURE\")\n",
+        "bytes": 56,
+        "source_and_ZIP_mode": "0755",
+        "native_import_mode": "0644",
+        "ditto_import_mode": "0755",
+        "all_three_targets_and_ZIP_complete_bytes_equal": true,
+        "all_three_targets_UID_GID": "501:20",
+        "original_import_tool_execution_refused": "PermissionError",
+        "original_ditto_tool_execution": "exit0 and exact PUBLIC-RECOVERY-FIXTURE newline"
+      }
+    ],
+    "complete_current_official_source": {
+      "repo": "/Users/yheng/.hermes/hermes-agent",
+      "official_v0227_commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+      "all_four_files_equal_current_bytes": true,
+      "files": [
+        [
+          "hermes_cli/backup.py",
+          93997,
+          "227efaa067813e0b0f8024665fd36c9781c8447a008be89fc75a289a80f20524"
+        ],
+        [
+          "hermes_cli/backup_restore.py",
+          31960,
+          "877830455b3a4c0f84268f339a8e3a73bd4371c386119cbdc62a041ec4edf340"
+        ],
+        [
+          "hermes_cli/subcommands/backup.py",
+          1643,
+          "9f9ec5ea34845c669147acaaed57706555c3f136fe0913a0d2558dc3a6c7562f"
+        ],
+        [
+          "hermes_cli/subcommands/import_cmd.py",
+          786,
+          "6f9693da4cb934938e68d193704e2c4e63c77bcf3617230975edf72d5373e31f"
+        ]
+      ],
+      "complete_required_function_read": "backup_restore.py:419-538",
+      "cause": "New members use the umask-derived creation mode rather than the ZIP member mode. Existing destination-mode protection and removal of setuid/setgid are intentional distinct import constraints; this observation does not authorize weakening either."
+    },
+    "complete_public_originals": {
+      "base": "fixture_root",
+      "files": [
+        [
+          "acceptance.json",
+          1264,
+          "62ad4d2b831308fcbd18c409495347c968dc981082e7f41abd4f16bdc4c5ef07"
+        ],
+        [
+          "native-OS-public-ZIP-create.json",
+          455,
+          "83deb6e28ed83a4850156dec1687f5457cee5be186db519c9a655a2e2940ef38"
+        ],
+        [
+          "native-OS-public-ZIP-extract.json",
+          461,
+          "5d90afa336c7538796c0c684f84cb016ae6083e0ef6c48f2a7b7874c9d40ea94"
+        ],
+        [
+          "native-OS-restored-public-tool-use.json",
+          304,
+          "61224729bb8a892d6a9cd0c78ccfd251f43f026b5f27cc0d19115cd63db88c18"
+        ],
+        [
+          "original-native-import-primitive.json",
+          1340,
+          "870f6865d7b363a437145a40f0726c9176087e20c909e1a4dbf3fd345a44db46"
+        ]
+      ],
+      "all_complete_reads_and_JSON_parse_pass": true,
+      "all_modes_UID_GID": "0644 501:20",
+      "custody": "Original Hermes owner retains these complete files and public fixture ZIP; exact stage release requires complete preservation and native holder/cleanup results. Digests alone are not custody."
+    },
+    "decision": "Original macOS ditto is a qualified candidate for this public ordinary-file cold-mode duty, not a complete Hermes importer replacement or an accepted private recovery. Do not patch the official importer to hide a different contract.",
+    "private_old_ZIP_credential_copy_approval": "Pending human decision for the exact isolated old-code restoration directory; Root cannot approve on the human's behalf",
+    "unproved": [
+      "Full old-code/native CLI, SQLite, external-path/auth-store and crash restoration",
+      "Private body equality, xattr-value equality and credential restoration",
+      "Original warm-session/application recovery"
+    ],
+    "Root_import_extract_model_service_or_private_store_actions": false,
+    "next_action": "Public ordinary-file cold-mode source/custody/cleanup is qualified; reuse it without replay. Original custodian alone owns the exact isolated old-code/credential-bearing ZIP restoration after its human approves that scope, then full native CLI/state/external-path/crash/warm-consumer acceptance. Preserve archive and private originals under their existing retention. No vendor importer patch, permission weakening or duplicate shared writer.",
+    "review_date": "2026-11-05",
+    "whole_goal_complete": false,
+    "root_source_owner_acceptance": {
+      "observed_at_utc": "2026-11-04T14:24:42.461937+00:00",
+      "incoming_full_receipt_bytes": 14715,
+      "incoming_full_receipt_sha256": "38e36d1f7cc48abcd17d61f95a830d59cdfb21e037c4254a6d90a24f4a21b26a",
+      "incoming_predecessor_all_fields_unchanged": true,
+      "current_four_complete_official_sources_equal": true,
+      "current_source_reference": "#/public_cold_file_mode_qualification_increment/complete_current_official_source",
+      "original_importer_contract": "The ordinary file permission mismatch is reproduced within its new-file umask contract; existing-target mode preservation and dropping setuid/setgid must not be weakened. This does not prove a malformed ZIP or justify a vendor patch.",
+      "actual_private_copy_or_recovery_approved": false,
+      "complete_prior_action2": {
+        "commit": "c3566650f4e3c33abaaa8e70a95a19a501861254",
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/next_actions/2",
+        "raw_UTF8_sha256": "d5d341777798171758af48ebdfc9524f88f17437f2d2a94434e3b735796f47e4"
+      },
+      "complete_prior_checkpoint": {
+        "commit": "c3566650f4e3c33abaaa8e70a95a19a501861254",
+        "path": "provenance/agents-installed-2026-09-30.md",
+        "start": "## Current checkpoint",
+        "end": "\\n## Facts",
+        "bytes": 3165,
+        "sha256": "940e3e9806dcbb2b408869eb61aa00136005ec8c001266ff2ba4ea3f35c0a563"
+      }
+    },
+    "public_archived_custody_and_cleanup": {
+      "observed_at_utc": "2026-11-04T14:24:42.461937+00:00",
+      "archive": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/full-mode-public-complete-qualification-20261104.tar.gz",
+      "bytes": 4669,
+      "sha256": "e4455097d36d983fb8b05fbb6507ea20d656ec212ae4ab08a7ce231786bd6e4d",
+      "mode": "0600",
+      "uid": 501,
+      "gid": 20,
+      "complete_metadata_members_verified": 37,
+      "all_five_complete_original_JSON_controls_reconstructed_and_equal": true,
+      "six_selected_public_source_and_import_target_bodies_and_modes_equal": true,
+      "public_ZIP_CRC_and_source_modes_equal": true,
+      "generated_state_store_bodies_not_read_by_this_Root": true,
+      "complete_all_regular_bodies_peer_readback": {
+        "actor": "Independent Root verifier01a1a452",
+        "marker": "Root-public-mode-custody-closed-20261104T1421",
+        "reported_complete_regular_bytes": 7363,
+        "evidence_grade": "Attributed additional independent peer readback; this Root directly verifies complete archive bytes, all member metadata and selected public controls/source/targets."
+      },
+      "complete_original_preservation_record": {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/full-mode-public-preservation-and-cleanup-20261104.json",
+        "bytes": 15881,
+        "sha256": "edf330b3f299f554609eb8b6e593060f2258199ee14673042744afbcdd4b938b",
+        "member_pointer": "/complete_members",
+        "cleanup_pointer": "/native_cleanup_argv",
+        "retention_pointer": "/retention"
+      },
+      "exact_public_source_stage_absent": true,
+      "native_cleanup_exit_reported": 0,
+      "Root_extracted_reran_tests_or_deleted_any_fixture": false,
+      "retention": {
+        "consumer": "Original public full-mode candidate and subsequent old-code cold-recovery qualification owner",
+        "review_date": "2026-11-05",
+        "exit_condition": "Keep complete fixture/source/ZIP/outcomes and failed native-import receipt until this consumer releases after full recovery acceptance"
+      },
+      "publication_boundary": "Published qualification record references complete retained original-owner public custody. This is not remote publication of the bulk archive or private recovery acceptance."
+    }
   }
 }

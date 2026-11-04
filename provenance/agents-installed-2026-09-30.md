@@ -37,11 +37,27 @@ three donor rollback copies against signed originals with no exact file holders.
 Root deleted none. Unpublished/private originals, active messages, source archives
 and the shared inbox remain preserved.
 
+The [Hermes public cold-mode qualification](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json)
+is now source-owner accepted. Four complete files equal official **v0.22.7**.
+In the preserved public fixture, ordinary import makes new **0600 / 0755** files
+**0644**; macOS `ditto` preserves their modes and the restored tool executes.
+This follows the importer's new-file umask contract, not a malformed archive.
+Do not weaken existing-target/setuid protections or patch the vendor to hide it.
+The complete **4,669-byte** public archive and its 37-member metadata are verified;
+five original controls and selected complete bodies/modes reconstruct. The exact
+public stage is absent. Retain that archive under the original custodian's exit condition.
+Actual credential-bearing old-code restoration still requires its human's approval.
+
+The original Claude queued the one event-trial question. Root answered once;
+the actual completed native final and **362-byte / 0600** notification agree.
+Original background-task event/timeout, correlated reader and watcher cleanup
+remain unproved until its result; do not repeat the exchange or infer liveness.
+
 ### Unproved scope and next action
 
-Next: one authorized original-Claude native background-task trial of the existing
-one-shot event command, with a fresh marker and original reader on event **or**
-timeout; no automatic rearm, seed/registry controller or live notifier replacement.
+Next: consume the existing original-Claude background-task/reader result and
+qualify its exact terminal cleanup; no second trial, automatic rearm,
+seed/registry controller or live notifier replacement.
 The original custodian handles native Stop disable/refusal/re-enable/delivery.
 The original Hermes writer still resolves the collision-free official OCR route
 before selected-ID migration; no second PDF or reference-folder install.
@@ -54,7 +70,9 @@ The addressed original-consumer trial notice remains active; no other cleanup oc
 
 The complete previous checkpoint and changed actions **0 / 7** remain at signed
 `14f76a28bbb8100aae10be7fe219f3b691617ed6`, with exact pointers and digests in
-the evaluation receipt. Actions **1–6** are unchanged. Review **2026-11-05** or
+the evaluation receipt. This increment changes only actions **0 / 2** from signed
+`c356665`; their complete predecessors and checkpoint are pinned in the two
+affected receipts. Actions **1 / 3–7** remain unchanged. Review **2026-11-05** or
 materially changed original-owner evidence. This batch does not complete the goal.
 
 ## Facts
