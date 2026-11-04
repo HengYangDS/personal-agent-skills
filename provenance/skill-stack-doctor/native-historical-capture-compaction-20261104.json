@@ -11,7 +11,7 @@
       "original_bytes": 6373380,
       "original_sha256": "5d9a9748b1c30c4f7ba36a4bede28d63e8e5299e2a03954da80b873e1e9fcd1f",
       "candidate_bytes": 123564,
-      "candidate_sha256": "7add500748dd990cb912b59c97dd91a57ec3383fa78dc4befd4f970a11077849",
+      "candidate_sha256": "c0e13af4228e223301b1b98325ae2d84d8cb1e02b7211f32fc62289ba21d4c16",
       "mode": "100644",
       "complete_capture_references": [
         {
@@ -87,7 +87,7 @@
       "original_bytes": 7165309,
       "original_sha256": "fa79517dfbfe10ae632c446a050617c01eaa2f4505feb23e2f67707ed4e6da1b",
       "candidate_bytes": 2054064,
-      "candidate_sha256": "d6a99251b0dc9955a8524b785e37ab20153fcc2ca12977b71dafe00023378ad8",
+      "candidate_sha256": "0e18513b8a2ed9ee5161603b1ef1179d3c661bfed251105dbf0984fc082eb987",
       "mode": "100644",
       "complete_capture_references": [
         {
@@ -191,5 +191,19 @@
     "review_date": "2026-11-06"
   },
   "publication": "Signed local commit and affected remote complete blob/mode readback required; official Git incident remains a publication-only hold.",
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "immutable_original_commit": "c2352cace04744e22855ccccfe30004bfde6d780",
+  "published_original_tree_and_blob_modes_equal": true,
+  "reference_correction": {
+    "previous_ref": "Signed but unpublished10bd8a9 ancestor qualified local reconstruction only; its human source URL had not been accepted.",
+    "changed_boundary": "Bind all28 references and human URLs to already-published c2352ca with identical complete blobs and100644 modes; independently verified through original gh full remote tree API. No original body/digest/count or outcome changes.",
+    "observed_at_utc": "2026-11-04T11:11:16.163382+00:00"
+  },
+  "native_validation": {
+    "deno_task_check": "PASS; unchanged declared operational inputs",
+    "complete_original_diff_and_new_receipt_gitleaks_redacted": "PASS",
+    "signed_first_compaction_commit": "1157216e424deac0d55da9db93b8833454e4538e",
+    "first_commit_signature": "G",
+    "current_three_file_signed_commit_and_readback": "Required after this exact reference-only correction"
+  }
 }
