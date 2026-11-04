@@ -46,7 +46,10 @@ Do not weaken existing-target/setuid protections or patch the vendor to hide it.
 The complete **4,669-byte** public archive and its 37-member metadata are verified;
 five original controls and selected complete bodies/modes reconstruct. The exact
 public stage is absent. Retain that archive under the original custodian's exit condition.
-Actual credential-bearing old-code restoration still requires its human's approval.
+The original native user item now approves **one exact isolated old-code recovery**.
+Hermes alone executes it offline in the named backup child, without Gateway/App,
+account use or current-history overwrite; actual recovery and exact cleanup remain unaccepted.
+Root reads no private store and will not repeat the approval question.
 
 The original Claude queued the one event-trial question. Root answered once;
 the actual completed native final and **362-byte / 0600** notification agree.
