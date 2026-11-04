@@ -47,6 +47,17 @@ was replayed. The global catalog warning remains unqualified. Its receipt binds
 the complete preceding checkpoint and action2 at signed
 `5cb28e4f1373be6f3e274e470393e39de9d417c0`.
 
+The [native Hermes preimage qualification](skill-stack-doctor/Hermes-native-preimage-qualification-20261104.json)
+accepts the original custodian's complete native file restore at its recorded
+**07:16 UTC** boundary. Current config metadata is later (**07:29 UTC**);
+equal size and permissions cannot prove either content equality or a difference.
+Root verifies both current public backup/backend files against official
+**v0.22.7** and the exact private scratch absence, without reading private
+configuration or backup bodies. One precise handoff asks the existing custodian
+to validate current full equality: reuse if equal, preserve a new native preimage
+only if changed. Current equality and live consumer recovery remain unproved;
+no old configuration is restored, new patch installed or service restarted.
+
 The [RepoWise complete-image qualification](skill-stack-doctor/RepoWise061-full-image-qualification-20261104.json)
 now accepts the original owner's complete **135-package** image on Python
 **3.12.16**, with **33** dependency updates and no added or removed packages.
