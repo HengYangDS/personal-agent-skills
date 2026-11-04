@@ -8,48 +8,47 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
+is the sole executable progress owner. Only action **6** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`f15a4e06c536a104510754a959cf21abafbd84ad`, bound by
-`native_20261105_Alphasim112_index_retirement_independent_acceptance/predecessor`.
+`fbe2e102a6abf6e2cdca1fb20f8efb6b97fb0316`, bound by
+`native_20261105_MLX_VLM0712_stable_and_recovery_independent_acceptance/predecessor`.
 
 ### Facts and evidence
 
-[The original Alphasim index retirement](agents-installed-2026-09-30.json#native_20261105_Alphasim112_index_retirement_independent_acceptance)
-is independently qualified for its exact effect: 109 Backlog entries and
-three old client projections are absent from the current index. All 112
-original Git modes, blob identities and complete bodies remain equal at
-signed `7584f146b5cc83a3e03d783f465f7bed0b42cd70`. The physical Backlog root
-and the one owned focused-test stage are absent.
+[The original MLX-VLM stable upgrade](agents-installed-2026-09-30.json#native_20261105_MLX_VLM0712_stable_and_recovery_independent_acceptance)
+is independently qualified: **0.7.11 → 0.7.12** retains its original UV owner.
+All 14,224 current RECORD-hashed files, 1,742 complete official wheel payload
+files and 72 unchanged dependency records pass full byte/mode comparison.
+All 17,804 old-code archive objects pass complete body/type/mode/owner/link
+comparison. Eight original entrypoints and the native UV receipt are preserved;
+only the root requirement and constraint change.
 
-The original receipts retain native admission and command results. Their
-Python 3.14 portable-source consumer passes; the earlier Python 3.12 attempt
-refused an outdated pytest. Root read those complete results without replay.
-Later 73-test progress is an owner report, outside this selected acceptance.
-Both native tasks remain unchecked. Other index, refs, worktree registrations
-and client preservation remain attributed: the selected receipts do not hold
-a complete before-image.
+Complete saved Fara recognition outputs remain equal at 130 bytes. Original
+native ASGI/data results preserve interoperation with 28 old and 31 new OpenAPI
+paths; no socket or model service was started. Original OSV evidence covers
+146 exact package/version tuples with no matches, not unknown vulnerabilities.
+Root reuses those original tests without inference or test replay.
 
-Root's native status identifies the original writer's foreign Lease; no
-actor impersonation, adopter mutation, client-store read or cleanup follows.
-One caller failure confused Git's two metadata carriers; the corrected
-verifier uses each native schema and retains the failed result.
+The exact candidate stage and 108 archived loose originals are absent.
+Complete archives and newly written owner receipts remain with their
+declared recovery/evidence consumers; Root removes nothing from that owner.
+Native and Root caller failures remain in the originals and native turns.
 
 ### Unproved scope and next action
 
-Original owners finish coherent-source, current Python 3.12 and native
-reader/portfolio cutover, then signed and hosted retirement. DI Effect's
-4,475-file preview remains beyond the authorized 4,466 boundary; only the
-human can decide it. Full gates, source coverage, useful tasks and recovery
-are not discharged by index absence.
+Live-host rollback, warm/private/crash recovery, every new API path and
+universal model coverage remain unproved. GLM-OCR still refuses `rope_parameters`; no repeated
+inference or vendor/model patch. The original supply writer next qualifies
+eligible Raycast/XMind updates. Context-mode 2.0.2 is a new official release,
+not installed adoption; the original fourteen-day waiting policy stays.
+The exact repair handoff is still awaiting its existing authorization.
 
-Actions **0–3** and **5–7** retain their full contracts. The accepted Act/Pixi
-stable-supply batch is signed and published at `f15a4e0`; its exact temporary
-review stage is absent. Context-mode loaded adoption/native recovery,
-Nous PDF/OCR confirmation/update/rollback, private/full/crash/warm Hermes
-and native Stop binding recovery remain open. No repeat prompt, competing
-writer, foreground operation or protected model/credential/session change.
-Review **2026-11-06** or changed original-owner evidence.
+Actions **0–5** and **7** retain their full contracts. Alphasim's 112 index
+removals remain accepted at signed `fbe2e102`, not full retirement.
+Nous PDF/OCR native confirmation/update/rollback, full consumer recovery,
+MEMORY closure and Stop binding disable/refusal/restoration remain open.
+No repeated prompt, competing writer, foreground operation or protected
+model/credential/session change. Review **2026-11-06** or changed owner evidence.
 
 ## Facts
 
