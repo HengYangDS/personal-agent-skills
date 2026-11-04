@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T18:58:05.881607+00:00",
+  "scope": "Read-only stable release and selected installed public-file integrity; no installation, restart, configuration or vendor-source write.",
+  "official_release": {
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.0.0",
+    "tag": "v2.0.0",
+    "published_at": "2026-11-04T17:08:00Z",
+    "draft": false,
+    "prerelease": false,
+    "tag_object": "ee59c81dfa9d7002e0c814a9cbb79982af8f6c61",
+    "peeled_commit": "053b457da872e282b08f8ba1d6d21a2997bf3582",
+    "npm_latest": "2.0.0",
+    "node_floor": ">=24.15.0",
+    "complete_relevant_original": "## Changes for 1.x users\n\n<details><summary>What changed and how to move</summary>\n\n- **Node 24.15.0 or later.** 1.x needed Node 22.5. 2.0 uses `node:sqlite`, and 24.15.0 is the first version with it unflagged. Bun and better-sqlite3 are gone.\n- **Data store.** Each project has one `context.db` under `~/.context-mode`. 2.0 starts a new index and does not copy 1.x data. `ctx_doctor` shows where the 1.x data is and its size, and nothing gets deleted without asking you.\n- **Setup.** The CLI has three commands: `context-mode setup`, `context-mode doctor` and `context-mode upgrade`. Setup shows a plan, saves your config, then applies the plan; it also replaces 1.x entries. The 1.x hook forms (`context-mode hook <platform> <event>` and `mcp`) still run, and doctor asks you to run setup to rewrite them.\n- **Tools.** Nine tools: `ctx_execute`, `ctx_batch`, `ctx_index`, `ctx_search`, `ctx_resume`, `ctx_stats`, `ctx_doctor`, `ctx_upgrade`, `ctx_purge`.\n  - `ctx_execute_file` is now `ctx_execute` with a `file` field.\n  - `ctx_batch_execute` is now `ctx_batch`.\n  - `ctx_fetch_and_index` is now `ctx_index` with a `url` field.\n  - `ctx_insight` and `context-mode insight` are gone.\n- **Removed in 2.0:** statusline, HTTP daemon mode, the CLI `index` and `search` commands, routing files in your project (`CLAUDE.md`, `AGENTS.md` templates). The routing now lives in the tool descriptions, so setup never writes your instruction files.\n- **Agents.** 2.0 supports 10 agents. Cursor, JetBrains Copilot, Kimi, Codex Desktop, OpenClaw, OMP (Oh My Pi), Antigravity (agy) and Zed are not in 2.0. To keep one of them, stay on 1.0.169.\n- **Your settings stay.** Setup and `/ctx-upgrade` keep your own hooks, hook timeouts, `permissions.deny` and MCP entries.\n\n**The step to move:** run your agent's command from the table above, restart the agent, run `/ctx-upgrade`, then `/ctx-doctor`. If you installed 1.x with npm, remove the old global package only after that: `npm uninstall -g context-mode` comes last, because 1.x hooks call the global command until `/ctx-upgrade` replaces them.\n\n</details>\n",
+    "full_release_capture": {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/context-mode-2.0-admission-20261105/official-release.json",
+      "bytes": 30988,
+      "mode": "0600",
+      "sha256": "d879701e78917b4e3cc04d6fe49cfa93e5353e99397acb2f430eb9759c2308d1",
+      "consumer": "Root and original context-mode repair owner compatibility/source-admission decision",
+      "exit_condition": "Retain until compatibility and source-exception disposition closes; fixed tag/source plus accepted successor must preserve required original before release."
+    }
+  },
+  "decision": "Do not upgrade the shared Codex Desktop 1.x installation to 2.0.0. The publisher explicitly excludes Codex Desktop and instructs its users to stay on 1.0.169; the banner is not migration authority. Retain the existing installation pending original-owner source/adoption qualification, not as a claim of unmodified official parity.",
+  "breaking_boundaries": [
+    "No automatic 1.x data migration; a new per-project context.db is created.",
+    "Bun and better-sqlite3 removed; node:sqlite required.",
+    "ctx_execute_file becomes ctx_execute with file; ctx_batch_execute becomes ctx_batch.",
+    "Native migration calls for agent restart and /ctx-upgrade; current protected session is not an upgrade target."
+  ],
+  "installed_selected_source": {
+    "version": "1.0.169",
+    "owner": "Existing global npm installation; no parallel installation",
+    "official_tar_integrity_passed": true,
+    "official_integrity": "sha512-94JIaFuLjF9SO2BsGTrbGtyT44K95+9OC8BdbaL/UT76xOkanJLfUR5CzmNw+GELXZQqH4nBrKg9wjBnSFkVnQ==",
+    "unchanged": ["package.json", "build/db-base.js", "build/store-directory.js"],
+    "modified": [
+      {
+        "path": "build/store.js",
+        "bytes": 72015,
+        "sha256": "86e000e60196b2ce8cf0815473153443f26f24ad7c8d447987f32abfbbc8db08"
+      },
+      {
+        "path": "build/server.js",
+        "bytes": 229268,
+        "sha256": "f42888f1bc9e80c48c81197a2c8a91f52bc70fd9a3cd7f5b7ab38cbc47cddc59"
+      },
+      {
+        "path": "server.bundle.mjs",
+        "bytes": 670975,
+        "sha256": "0a1592b16ad6d3ac32b8be6acbb22bd40df6e472554825c544c7361ef946efb2"
+      }
+    ],
+    "actual_current_connection": "Original ctx_execute_file succeeds on the named public receipts; it does not identify loaded bytes or qualify restart/recovery."
+  },
+  "original_owner_record": {
+    "thread": "修复问题",
+    "thread_id": "01a17a74-8fa5-7ec0-84eb-01a0b5b79ac6",
+    "carrier": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010/remaining-goal-official-and-ci-wait-20261102.json",
+    "pointer": "#/systematicPrPush/contextModeUpstreamReadback",
+    "scope": "Read-only original-owner report. Its 1.0.169-latest observation at 16:45Z predates the 17:08Z 2.0 release; do not present that report as current.",
+    "fork_PR": "https://github.com/HengYangDS/context-mode/pull/1",
+    "reported_head": "ba468e130d03159c5299d21591dbb2482b454d1c",
+    "fork_qualification_is_not_official_delivery": true
+  },
+  "upstream_intake": {
+    "current_original_owner_report": "Official repository accepts issues, not PRs; requires matching 2.0 doctor/reproduction. Original report and fixed rules belong to the repair owner, not a new Root submission.",
+    "existing_relevant_issues": [
+      "https://github.com/mksglu/context-mode/issues/1024",
+      "https://github.com/mksglu/context-mode/issues/880"
+    ],
+    "Root_new_submission": false
+  },
+  "unproved": [
+    "Exact installed patch writer/exception authority and equality with the signed fork source.",
+    "Current actual loaded adoption and complete original consumer recovery/rollback.",
+    "A 2.0 matching reproduction and official accepted repair; a 1.x fork is not that evidence."
+  ],
+  "next_action": "Original repair owner confirms exact installed patch source, approval, necessity, actual loaded adoption, native recovery and official intake/removal disposition. Qualify 2.0 only for an explicitly selected supported consumer, separately from the protected shared Desktop installation; no automatic side installation or restart.",
+  "owner": "Original context-mode repair/installation writer; Root independent source qualification",
+  "review_date": "2026-11-06 or materially changed original-owner evidence"
+}

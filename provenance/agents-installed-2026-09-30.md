@@ -8,48 +8,43 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-remains the sole executable progress owner. Only action **0** changes. Its complete
-predecessor and checkpoint remain at signed `8d780371`, bound by
-`native_20261105_original_GUI_single_update_and_optional_API_boundary/predecessor`.
+is the sole executable progress owner. Only actions **0** and **6** change. Their
+complete predecessors and checkpoint remain at signed `3c2c47156e3e5e37104b56ac001eaa4887a8dab7`,
+bound by `native_20261105_Manager_CLI_terminal_and_context_mode20_admission/predecessor`.
 
 ### Facts and evidence
 
-The [original Manager route and exact cleanup receipt](ocr-and-documents/Manager1433-app-visible-guard-20261105.json#native_optional_activation_boundary)
-distinguishes three original-source routes: single-card updates lead to deletion
-confirmation;
-bulk update only withholds removals; the detail component has no update callback.
-The unique unexposed fixture's update pill was visible. The next call failed before
-execution because the documented optional `cua.computer.launch_app` is absent in
-this runtime. Calling an unprovided optional method was a caller routing error,
-not a Manager defect. No foreground takeover or candidate upgrade occurred.
+The [approved original Cua Driver CLI trial](ocr-and-documents/Manager1433-app-visible-guard-20261105.json#original_cli_terminal)
+is terminal: one foreground HID click did not open Manager's deletion confirmation.
+No candidate update, same-ID rollback or production migration passed. The CLI
+session and own fixture are retired; all **270** complete native metadata rows,
+five source files/modes and three literal links remain equal. The App and shared
+daemon remain running. Exact prior-app restoration and foreground duration are
+**unverified**, not acceptance. Full failed controls retain verified **0600**
+archive custody; duplicate stages are absent. The pre-existing wrong-root
+namespace/database/key/lock remain preserved.
 
-The fixture was removed natively. GUI and native counts are **270**; all original
-ID/name/source/preset/selection rows, five production OCR files/modes and three
-protected literal links remain equal. Search and navigation were restored in the
-background. Complete required controls and the candidate remain in verified
-**0600** archive custody; the duplicate source stage is absent.
-
-Installed original **Cua Driver 0.38.0** advertises exact-window foreground input
-with prior-app restoration, and exposes the original frontmost identity. Its
-`launch_app` is a background/no-op launch, not activation. These are inspected
-native contracts, not actual GUI delivery, confirmation, rollback or restoration
-acceptance. The human's CLI-method choice is pending; no mode or permission changed.
+[Official context-mode 2.0.0](capability-admission/context-mode20-Desktop-admission-20261105.json)
+is stable, but the publisher explicitly excludes Codex Desktop and instructs its
+users to stay on **1.0.169**. A banner is not migration authority. The shared
+installation remains on that version; three selected runtime files differ from
+its verified original npm tar. No install, restart, config or source write was
+performed. Original-owner fork evidence does not qualify official delivery or
+loaded adoption.
 
 ### Unproved scope and next action
 
-If that method is approved, bind the original window and frontmost identity and
-use the same bounded single-package foreground journey. Qualify complete same-ID
-Nous PDF/OCR update and rollback before the original Hermes production reference,
-full-read, withdrawal/refusal/restoration transaction. Preserve both central IDs,
-Claude's OpenAI PDF choice, all other selections and complete recovery. Do not
-repeat the unavailable REPL method, `Raise`, bulk/detail routes or guessed APIs.
+Require a materially supported native confirmation-delivery remedy before the
+same-ID Nous PDF/OCR update/rollback and Hermes cutover. Reuse the accepted prepared
+reader and complete recovery; preserve both IDs and Claude's OpenAI PDF choice.
+Do not repeat the consumed foreground/CLI/fixture/approval loop or bypass the guard.
 
-The preceding [MEMORY signed-source review](skill-stack-doctor/Memory-native-candidates-source-review-20261105.json)
-remains scoped evidence, not runtime adoption or a renewed owner window. All
-inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and recovery
-duties remain open with their original owners. Review **2026-11-06** or the pending
-method decision. No vendor patch, new controller, private-store read, protected
-session restart or disposal of uniquely consumed recovery.
+The original context-mode repair owner must resolve exact installed patch source,
+exception authority, loaded adoption, recovery and official intake/removal. Do not
+blindly upgrade the protected shared Desktop consumer or overwrite foreign repair.
+All inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and recovery
+duties remain open with their original owners. Review **2026-11-06** or materially
+changed original evidence. No new manager, controller or parallel ledger.
 
 ## Facts
 
