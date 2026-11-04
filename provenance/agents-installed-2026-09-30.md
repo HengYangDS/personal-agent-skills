@@ -9,71 +9,70 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Complete predecessor actions and checkpoint
-remain at signed `e46f82f`, referenced by
-`native_20261105_channel_importer_and_OCR_reader_scope/predecessor`; the complete
-`9562ec2` and earlier `ac6d17c` commitments remain reconstructible.
+remain at signed `c8baeca`, referenced by
+`native_20261105_RepoWise_public_deferred_and_Memory_source_read_boundary/predecessor`;
+the complete earlier `e46f82f`, `9562ec2` and `ac6d17c` commitments remain preserved.
 
 ### Facts and evidence
 
-The [channel caller/cache correction](codex-thread-messaging/host-channel-20261104/qualification.json#/native_derived_cache_housekeeping_20261104)
-now has an attributed cause: original Claude owner fbee0c's `codex-find-text.py`
-imported the deployed reader without suppressing bytecode. Its last run aligns
-with the **23:16:53.692** cache timestamp. The owner set
-`sys.dont_write_bytecode = True` before `exec_module`; Root changed no source.
+The [public RepoWise deferred-index control](agents-installed-2026-09-30.json#/native_20261105_RepoWise_public_deferred_and_Memory_source_read_boundary/RepoWise_public_deferred_scope)
+qualifies the original **0.60.1** no-model operation: new import/call facts persist;
+five complete page rows and one prior version retain their content, with only
+four freshness flags changing. Thirteen mock-vector files retain their bytes.
+The graph changes from **9 to 12 nodes / 9 to 13 edges**, while zero pages are
+regenerated and the original documentation commit remains unchanged.
 
-Saved native **RED / GREEN / actual-consumer-prefix** controls qualify that
-repair: removing only the new assignment creates one pyc; the corrected public
-prefix creates none; the exact corrected prefix succeeds against the actual
-consumer under denied network and all file writes. No AppServer construction or
-thread query ran. The complete original **22,178-byte** result reconstructs from
-the compact receipt and fixed signed source; an independent peer accepted the
-full caller/prefix deltas, saved results and absence without replay.
+The independent original peer accepted the complete public projection; Root binds
+its **53,907-byte** archive, complete custody and selected complete results.
+Both exact stages are absent. Generated account/key/native-state material stays
+out of that projection, and the separately retained mixed archive is not opened,
+hashed, copied or shared by Root. The initial framing failure was a comparator
+error, not a product or archive defect; original failures remain preserved and
+no fixture was replayed. Native 67-table comparisons remain original-owner
+reports, not an independent public or real-user recovery claim.
 
-Only the qualified **22,032-byte** old cache and its proved-empty parent were
-removed. Both remain absent, as does the exact temporary stage. Complete public
-originals stay in named ignored `build/evidence` custody; no archive is force-added
-or put in Trash. The default Python **3.15.2** failed the cache-generation guard
-before effects; binding existing **3.14.9** corrected the invocation without an
-installation, default/runtime or lock change.
+The [Memory Skill source-read boundary](agents-installed-2026-09-30.json#/native_20261105_RepoWise_public_deferred_and_Memory_source_read_boundary/Memory_selected_source_read_scope)
+now names the correct package: **`local-mem0-memory` / `aa7345b3`**. Original
+Manager `show`, the complete source, physical central file and selected Codex,
+Claude and Hermes files all match **3,804 bytes**, mode `0644` and owner.
+The current permitted Codex entry was loaded completely. Native single-Codex-pair
+preview is accepted; no deployment, config or backend memory operation ran.
+The observed local source commit is not a user-selected pin or remote claim.
 
-The [official OCR reader diagnosis](ocr-and-documents/lineage.json#/native_reader_collision_20261105)
-adds the actual owning boundary: the unchanged stable Hermes reader collects
-both directory aliases and frontmatter names, then refuses distinct same-tier
-`pdf` candidates. Management-helper directory-name preference and Manager
-`--name` do not qualify actual consumer resolution. No production install,
-source-text rename, config write or new probe was performed.
+The signed `c8baeca` channel closure stands: the owning importer was repaired,
+its scoped controls and exact cache cleanup accepted, and five changed remote
+blobs/modes completely read back. Its warm four-file Claude withdrawal cycle
+belongs to **`codex-thread-messaging`**, not the Memory Skill.
 
 ### Unproved scope and next action
 
-This changed batch requires the existing signed source and full remote
-blob/mode publication gate; reuse its terminal acceptance, not another control replay. Current no-extra acceptance covers only the corrected importer;
-the full query, other future callers and universal recurrence prevention remain
-**unproved**. Preserve the completed controls instead of replaying them.
+The original RepoWise writer is updating the actual retained corpus. The existing
+independent reader qualifies changed exposed MCP output only after that owner
+finishes; no competing writer, repeated fixture or image reconnect is needed.
+Actual corpus/prose/CJK/current-source semantics, vector/full/crash recovery and
+original warm-client acceptance remain open. The label `061` is not a product
+version, and the public control is not blanket stable-supply or privacy proof.
 
-The original Hermes writer qualifies supported OCR/PDF topology before same-ID
-migration, preserving both IDs, all choices and complete sources. The original
-custodian still owns genuine FTS/full/crash/private-xattr/warm recovery: scoped
-retained write/read/reopen does not prove them, and spent private-copy approvals
-are not renewed. RepoWise current-source/CJK/full-body and warm/recovery duties
-remain open through its original owner.
+Original Memory/Hermes owners still qualify actual **local-mem0-memory** live
+invocation, withdrawal, refusal and restoration on the same consumer. Source
+reads, links, current catalog and dry-run do not prove that transition.
+Root has not yet established its supported original-session observation; that
+is not proof the consumer is unavailable. Preserve exact profile refs/native
+extras, comments and unknown directives; no session reset or replay.
+Continue canonical Semantica source-version, unknown-outcome and crash acceptance
+through its original owner, not the already accepted dependency/MCP read.
 
-Reuse accepted channel full-read/use, warm **141-second** withdrawal/refusal/
-restoration and correlated final delivery. The one event trial's **124** timeout
-preceded delivery by **93 seconds**; event/startup reliability remains unproved.
-No repeat trial, auto-rearm or notifier cutover. Native Stop disable/refuse/
-re-enable/delivery belongs to the custodian's human. Donor disposition is closed
-only in its recorded scope; signed originals remain preserved.
+OCR/PDF topology, native Stop binding recovery, original Hermes FTS/full/warm
+recovery and every inherited five-consumer/useful-task, stable-supply, adopter,
+rights/PR and housekeeping duty remain with original owners. Humanizer stays
+foreground-deferred. Mise **2026.10.25** stays pinned behind its original release
+gate; this batch performs no upgrade, unpin or project test.
 
-Continue all inherited five-consumer/useful-task, MCP/MEMORY, stable-supply,
-adopter, rights, PR and recovery duties through original owners. Humanizer remains
-foreground-deferred. Mise **2026.10.25** stays pinned: original fbee0c pin release
-still depends on the ETHOS alpha.30/upstream gate and the three observed projects;
-PR 15235 is a merged security fix, not an open regression issue. No unpin or
-project test is implied by this receipt.
-
-Only actions **0 and 7** change; actions **1 through 6** remain equal. Review
-**2026-11-06**, or materially changed original evidence. No new manager,
-controller, ledger, vendor patch, protected restart, private read/hash or
+Only actions **3 and 5** change; actions **0, 1, 2, 4, 6 and 7** remain equal.
+Review **2026-11-06**, or materially changed original evidence. Publish only
+this changed bounded scope through the existing signed source and full native
+remote readback, without a recursive publication-only receipt. No new manager,
+controller, ledger, vendor patch, private read/hash, protected restart or
 model/credential/permission/foreground change is introduced.
 
 ## Facts
