@@ -10,43 +10,46 @@ separate acceptance.
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`ee7e0a97c66b9c56758a431d128540ae25c5427e`, bound by
-`native_20261105_Inactive_style_autopilot_source_retirement/predecessor`.
+`b7babc08f6175c23fd24b26e45e9c191cc68d624`, bound by
+`native_20261105_CI_observation_owner_and_direct_consumers/predecessor`.
 
 ### Facts and evidence
 
-[The inactive style-autopilot source retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_Inactive_style_autopilot_source_retirement)
-is independently accepted at signed DI Effect `f6b921d6dcf35f2201fcc1a80d711ec6721489e5`.
-The original command only reported that its opportunity was inactive and returned
-zero. Its CLI entry, native registry/help row, two just recipes and execution
-boundary selections, generated inventory and runbook advertisements are removed.
-All other command-module ASTs, registry/help records and parsed boundary values
-remain equal. The fixed tree's only retired-spelling reference is the dedicated
-absence regression. All eight affected current files equal their signed blobs.
+[The generic CI-owner and direct-consumer migration](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_CI_observation_owner_and_direct_consumers)
+is independently accepted at signed DI Effect `ac6523656d11206ddd7d7a4236d1880755844c6e`.
+The parser now belongs to the existing CI evidence owner. Its real task-completion
+consumer and three other consumers import that owner directly, with no forwarding
+shell. All 59 remaining module AST nodes and four import-normalized consumer ASTs
+are equal. The one simplified function preserves runtime priority, scheduler
+short-circuiting, recovery and prior-state behavior: 128 abstract guard/prior
+combinations have equal results and predicate call order.
 
-Root read the complete fixed diff and inactive runner and audited references;
-no foreign source/index write, fixture, copied checkout or test replay occurred.
-The accepted Hermes public FTS recovery and DI Effect containment/domain-package
-controls remain reusable; no accepted operation becomes a repeated next action.
+All six present selected files equal the complete signed blobs; the old module
+is absent. Four old-path references survive only in immutable archived proposals,
+not active imports. The initial zero-reference assertion failed on those records;
+that caller failure and its corrected classification are preserved. Root reviewed
+the exact diff and relevant complete helpers and ran scope-local AST derivation,
+not the installed package or the writer's 59-test suite. Existing containment,
+inactive-style and public Hermes FTS acceptance remain reusable.
 
 ### Unproved scope and next action
 
-This proves source-surface retirement, not actual CLI refusal or installed
-runtime retirement. The original writer still finishes native portfolio
-routing/registry and active-reader migration. Its in-progress CI evidence
-relocation has a real completion-claim consumer that must survive; the current
-59-test report, source budget and mutable migration remain original-owner claims.
-Full useful task/triggering, recovery, whole-source95%, Python matrix,
-hosted/protected-ref and Alphasim requirements remain unfinished.
+Task **2.1** remains unchecked: original native portfolio routing/registry and
+all active-reader cutover, retained hook acceptance and whole-patch proof remain
+required. The writer's 59 tests, native Ruff/Prettier and eight strict OpenSpec
+checks are attributed, not Root-replayed. The writer's prior full-cutover preview
+reports 4,475 files against the authorized 4,466 ceiling; this remains an
+original-owner/human admission dependency, not a current completed effect.
+Whole-source95%, Python matrix, signed candidate, hosted/protected-ref/archive,
+actual useful tasks/triggering/recovery and inherited Alphasim duties stay open.
 
-Actions **0–3** and **5–7** retain their contracts. Context-mode's native directory
-override changes placement, not the reviewed unconditional startup cleanup;
-it is not accepted as a same-store fix. Actual loaded adoption and recovery,
-Nous PDF/OCR confirmation/update/rollback, private/full/crash/warm Hermes recovery
-and native Stop binding recovery remain unfinished. No repeat GUI, prompt,
-waiter, hook/trust change, foreground takeover or competing writer follows.
-Review **2026-11-06** or changed owner evidence; preserve required failures,
-complete originals and protected state.
+Actions **0–3** and **5–7** retain their full contracts. Context-mode actual
+loaded adoption/recovery, Nous PDF/OCR native confirmation/update/rollback,
+private/full/crash/warm Hermes recovery and native Stop binding recovery remain
+unfinished. fbee0c confirms the latter was not performed; no repeat prompt,
+GUI attempt, watcher, hook/trust edit, foreground takeover or competing writer
+follows. Review **2026-11-06** or changed owner evidence; preserve required
+failures, complete originals and protected state.
 
 ## Facts
 
