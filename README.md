@@ -92,6 +92,32 @@ For an owned package or justified adaptation, maintain changes here, retain publ
 
 For large public JSON evidence, use original `ctx_execute_file` with the exact absolute input and selected fields. Read Skills, required references and content to edit in full. Neither truncation nor a token score authorizes shortening a publisher package.
 
+The current inventory's `next_actions` is an array of strings. Qualify that shape
+before selecting a complete action; `Object.keys(action)` would enumerate its
+characters. For that exact input, pass the following code to `ctx_execute_file`:
+
+```javascript
+const inventory = JSON.parse(FILE_CONTENT);
+if (
+  !Array.isArray(inventory.next_actions) ||
+  !inventory.next_actions.every((action) => typeof action === "string")
+) {
+  throw new TypeError("Expected next_actions to be an array of strings");
+}
+console.log(
+  JSON.stringify(
+    { action_count: inventory.next_actions.length, selected_action: inventory.next_actions[6] },
+    null,
+    2,
+  ),
+);
+```
+
+An auto-index pointer for oversized stdout does not establish execution failure.
+Correct the derived output shape before diagnosing the service. This recipe's
+actual-input and invalid-shape acceptance is in the [caller correction](provenance/agents-installed-2026-09-30.json#native_20261105_context_mode_caller_shape_and_bounded_original_answer);
+serving identity, isolation, recovery and model benefit remain separate gates.
+
 ## Add, update or retire one package
 
 1. Name the real task, intended Agent and existing package owner. Check that a built-in tool or selected Skill does not already meet the need.

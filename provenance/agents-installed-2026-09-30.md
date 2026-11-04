@@ -8,42 +8,47 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
+is the sole executable progress owner. Only action **6** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`ccc4a4877f655a73eecf4181d5a998c30d45391f`, bound by
-`native_20261105_DI_Effect4451_native_path_scope_correction/predecessor`.
+`1ff31cde1e47907ca1a0219cc660220d0db98a2c`, bound by
+`native_20261105_Raycast_XMind_official_source_and_recovery_independent_acceptance/predecessor`.
 
 ### Facts and evidence
 
-[The DI Effect path-scope correction](agents-installed-2026-09-30.json#native_20261105_DI_Effect4451_native_path_scope_correction)
-removes an accidental budget prerequisite. The fixed baseline has 4,460
-changed paths; 24 leave the final difference and 15 enter it. The exact
-predicted set equals the current native Git paths: 4,450 tracked plus the one
-untracked `.agents/skills/activation.toml`, totaling **4,451**. The existing
-**4,466** ceiling is unchanged. Old 4,475 was an invalid union calculation,
-not a requirement for a larger allowance.
+[Raycast/XMind independent acceptance](agents-installed-2026-09-30.json#native_20261105_Raycast_XMind_official_source_and_recovery_independent_acceptance)
+verifies Raycast **2.11.1.0** and XMind **27.01.05087**, their 5,548 complete
+installed objects and all 5,548 old-code ZIP payload objects. Bytes, object types
+and link targets agree. Raycast modes agree; XMind retains the two native
+0755/publisher 0744 `.editorconfig` differences without vendor edits.
+All seven frozen official-DMG/advisory custody objects and their seven native
+AppleDouble carriers were read; complete public originals remain preserved.
+The original signature/Gatekeeper and isolated recovery reports are retained,
+not replayed. XMind's fourteen known advisory IDs remain; this is not exhaustive
+binary dependency or exploitability assurance.
 
-Complete original command/stdout/stderr reads retain the failed OpenSpec
-+4,910 gate and the subsequent passing +4,810 result under the same +4,840
-owner limit. Native consumer tests exit zero in their saved report; Root
-does not replay them. These are dated scope and original-result checks,
-not a clean current candidate, all-source acceptance or published retirement.
+[The context-mode caller correction](agents-installed-2026-09-30.json#native_20261105_context_mode_caller_shape_and_bounded_original_answer)
+establishes that the eight actions are strings, not objects. Character-key
+enumeration produced 174,959 bytes, above the native 102,400-byte auto-index
+threshold. Correct selection produced 1,583 bytes. Original `ctx_execute_file`
+returns the complete selected action; the README's guarded recipe succeeds on
+the actual input and refuses an object-valued action. No restart, vendor edit,
+installation, hook or permission change was needed for this caller defect.
 
 ### Unproved scope and next action
 
-The original writer finishes locked Ruff, coherent current Python 3.12
-source, native reader/portfolio acceptance, CI and signed/hosted retirement.
-Do not repeat a budget prompt, replay unchanged gates or add another writer.
-Its active evidence and worktree remain owned by that writer; Root removes
-nothing and reads no private client store.
+The original supply writer qualifies actual Raycast/XMind App use. ZIP UID/GID
+restoration, live/warm/private/crash recovery and universal model coverage remain
+unproved. Original context-mode serving/loaded adoption, necessary exception,
+native recovery and official intake/removal remain open; its exact handoff awaits
+authorization and is not dispatched or renewed. Preserve the fourteen-day stable
+waiting policy, Mise pin and all existing models, credentials and sessions.
 
-Actions **0–3** and **5–7** retain their complete contracts. MLX-VLM 0.7.12
-acceptance is signed and fully remote-verified at `ccc4a48`; all 7,701 tree
-entries and both complete changed blobs agree. Original test failures and
-software recovery remain preserved; no installation or inference is repeated.
-Context-mode loaded adoption/native recovery, Nous PDF/OCR confirmation,
-full warm/private/crash consumer recovery, MEMORY and native Stop binding
-recovery remain open. Review **2026-11-06** or changed owner evidence.
+Actions **0–5** and **7** retain their complete contracts, including DI Effect
+current-source/CI/retirement, Nous PDF/OCR confirmation, MEMORY and native Stop
+binding recovery. No unchanged failed GUI or accepted supply test is replayed.
+The original supply stage and old cask directories are independently absent;
+Root created no evidence stage or mount. Review **2026-11-06** or changed owner
+evidence.
 
 ## Facts
 
