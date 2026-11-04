@@ -10,46 +10,36 @@ separate acceptance.
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`fbe8934c4b8c418c5f7716d397ec7a6e3454978c`, bound by
-`native_20261105_DI_Effect_direct_CI_and_shared_Skill_authority_independent_qualification/predecessor`.
+`bf9a108f4d61f5df8eea0706b1b8495089f32ccc`, bound by
+`native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_whole_source_failure_independent_qualification/predecessor`.
 
 ### Facts and evidence
 
-[Current DI Effect source qualification](agents-installed-2026-09-30.json#native_20261105_DI_Effect_direct_CI_and_shared_Skill_authority_independent_qualification)
-verifies that full rollout uses the native CI-emulation registry with exactly
-one mode argument. The obsolete helper and its masking mock are gone; the
-focused test compares the complete native argv. The duplicate 197-line Serena
-Skill delta is absent from the worktree, while OpenSpec, ETHOS and domain
-portfolio ownership remains explicit. This is not index or hosted retirement.
+[Original full-source failure qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_whole_source_failure_independent_qualification)
+reads the complete original command, manifest, JUnit and coverage JSON. The
+original default native source run uses Python **3.12.15**, four workers and
+`--cov-fail-under 95`; it exits **1**, without timeout, after **165.831 seconds**.
+Root does not replay it or copy its bulk evidence.
 
-Complete saved original command/results and JUnit parsing establish **112**
-cases with no failures, errors or skips, plus Ruff and formatter checks on
-**28** inputs. Root reads source and original evidence, without replaying gates.
-The original volume result retains **4,451/4,466** paths and now reports
-OpenSpec **+4,608/+4,840**. Earlier +4,910 failure and +4,810 success remain.
-
-The saved native plan and host-Skill subset pass; **full readiness does not**.
-It is `block/gapped`, with 1,161 gap entries, not 1,161 independently diagnosed
-defects. The separate DocOS check reports stale `docs/_meta/fact_ledger.json`.
-Neither a subset pass nor a layout suggestion authorizes source relocation,
-policy weakening or a false completion state.
+The JUnit contains **9,727** cases: **8 failures**, no errors or skips. Combined
+line/branch coverage is **80.8592589%**, below **95%**; statement coverage is
+84.5532093% and branch coverage is 69.0030575%. Test failures and coverage are
+separate gaps. Earlier scoped CI/Skill-owner acceptance remains valid, but
+cannot qualify this complete run.
 
 ### Unproved scope and next action
 
-The original writer resolves full-readiness and generated DocOS coherence at
-their existing owners, then qualifies locked Python 3.12 all-source and actual
-CI/consumer cutover, signed publication and hosted retirement. Its source,
-index, refs, Lease and complete failed/preimage evidence remain untouched.
+The original writer diagnoses each failure against current native ownership,
+repairs required behavior or retires only qualified obsolete mechanisms, and
+addresses coverage without lowering the gate or excluding required code.
+Requalify a changed candidate, then finish DocOS/full-readiness, actual
+consumer/CI and signed/hosted retirement. Equal HEAD does not prove complete
+current dirty/index/runtime-input equality.
 
-MCPorter [PR 484](https://github.com/openclaw/mcporter/pull/484) is still open,
-unmerged. Its current CI and CodeQL runs are `completed/action_required`, not
-passing execution. Official Homebrew 0.16.1 and the shared daemon are unchanged;
-Root runs no daemon lifecycle/help command and installs no patch or shim.
-
-Actions **0–3** and **5–7** retain complete contracts and accepted supply/caller
-results. Manager/PDF-OCR, MEMORY, native Stop binding, warm/private/crash and
-five-consumer recovery remain open. No evidence stage, foreign cleanup or
-protected session/model/credential/foreground operation was created.
+Actions **0–3** and **5–7** retain their complete contracts. Native Stop binding,
+Manager/PDF-OCR, MEMORY and current-client/warm/private/crash recovery remain
+unfinished. Original failed evidence, source/index preimages, locks, recovery,
+models, credentials and user sessions stay with their existing owners.
 Review **2026-11-06** or materially changed owner evidence.
 
 ## Facts

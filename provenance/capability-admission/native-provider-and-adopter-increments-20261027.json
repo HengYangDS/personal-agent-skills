@@ -4052,5 +4052,120 @@
     "preservation": "No foreign source/index, package/library/deployment, runtime/session/model/credential, GUI/hook/trust/permission or watcher changes. Scope-local AST execution does not import or execute the original package.",
     "review_date": "2026-11-06 or changed original-owner evidence",
     "whole_goal_complete": false
+  },
+  "native_20261105_DI_Effect_whole_source_failure_independent_qualification": {
+    "scope": "Independent complete structured-report qualification of the original default native source-test run; not Root test execution, full proof, installed consumer or hosted acceptance.",
+    "original_owner": {
+      "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "evidence_directory": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/full-source",
+      "custody": "Complete original command, failed output, source/index preimage, JUnit, coverage and recovery remain with the original writer; Root copies no bulk material and performs no foreign cleanup."
+    },
+    "original_run": {
+      "git_sha": "08496375d06bf8056483578e8404af3d7de220eb",
+      "python": "3.12.15",
+      "platform": "macOS-27.0.1-arm64-arm-64bit",
+      "native_command": "./di-effect test run",
+      "workers": 4,
+      "coverage_threshold": 95,
+      "skip_registry_sync": true,
+      "started_at": "2026-11-04T23:24:32Z",
+      "finished_at": "2026-11-04T23:27:18Z",
+      "exit_code": 1,
+      "status": "failed",
+      "timed_out": false,
+      "elapsed_seconds": 165.831
+    },
+    "original_files": {
+      "command.json": {
+        "bytes": 1870,
+        "sha256": "e966c2655d7c22bc19b56d10162588bc14ab7f1e30686ee93f93acf1bba5a2e8"
+      },
+      "manifest.json": {
+        "bytes": 2256,
+        "sha256": "575e1bd732f0dcb5e4564f218751d754d3fd98a7ce9d3eb8700ceefcaf491955"
+      },
+      "owned-process.json": {
+        "bytes": 1842,
+        "sha256": "f2ae99a57b5d46a020337c96083ed16ed3afa4583e5be0485cfb38daacb93a59"
+      },
+      "reports/junit.xml": {
+        "bytes": 1653243,
+        "sha256": "065a5aca67a401bb53fb8f744f1663bade9a45692dca4928fdd8d90d6d6b2a87"
+      },
+      "reports/coverage.json": {
+        "bytes": 17396843,
+        "sha256": "03f31ec54b6a18d676d690c8a5c76b29eddd2055a5e2c3c8bcaf99eab4d4042a"
+      }
+    },
+    "independent_report_parsing": {
+      "junit_cases": 9727,
+      "failures": 8,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 9719,
+      "failed_case_bases": [
+        {
+          "class": "tests.unit.di_effect_tooling.docs.governance.integrity.test_contracts",
+          "name": "test_root_specific_entrypoint_docs_match_declared_contracts"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.runtime.test_command_plane_registry_scoped_surfaces",
+          "name": "test_scope_sensitive_command_plane_specs_publish_safe_examples"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.runtime.test_command_plane_registry_scoped_surfaces",
+          "name": "test_changed_scope_guidance_contracts_are_published_from_command_plane"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.runtime.test_command_plane_registry_scoped_surfaces",
+          "name": "test_changed_scope_guidance_contracts_render_canonical_missing_scope_messages"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.runtime.test_command_plane_registry_scoped_surfaces",
+          "name": "test_execution_changed_scope_contracts_publish_only_current_manifest_sources"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.test_agent_guide_contract_policy",
+          "name": "test_defaults_are_loaded"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.test_githooks_real_files",
+          "name": "test_tracked_githooks_satisfy_execution_boundary_markers"
+        },
+        {
+          "class": "tests.unit.di_effect_tooling.repo.test_governance_fact_access_policy",
+          "name": "test_defaults_are_loaded"
+        }
+      ],
+      "coverage": {
+        "covered_lines": 117162,
+        "num_statements": 138566,
+        "missing_lines": 21404,
+        "covered_branches": 29790,
+        "num_branches": 43172,
+        "missing_branches": 13382,
+        "percent_covered": 80.85925893318954,
+        "percent_statements_covered": 84.55320930098293,
+        "percent_branches_covered": 69.00305753729269
+      },
+      "coverage_files": 3033,
+      "two_distinct_failures": "Eight test failures and combined line/branch coverage below95 are independent admission gaps; fixing eight tests alone does not prove the coverage gate."
+    },
+    "limits": "HEAD equality with the source preflight is not complete dirty/index/runtime-input equality. Source bytes may change while the original writer repairs this candidate. The report qualifies one original default run, not current-source parity, full proof, actual CI, retained-state recovery or hosted retirement.",
+    "next_action": "Original writer diagnoses the eight failed contracts against current native authority, repairs required behavior or retires only qualified obsolete mechanisms, and addresses measured coverage without weakening95, excluding required code or adding blanket compatibility. Qualify a changed candidate through the existing locked3.12/native gates, then finish DocOS, full-readiness, actual consumer/CI and signed/hosted retirement. No unchanged run replay, competing source writer or authority-window renewal.",
+    "predecessor": {
+      "commit": "bf9a108f4d61f5df8eea0706b1b8495089f32ccc",
+      "inventory_path": "provenance/agents-installed-2026-09-30.json",
+      "inventory_sha256": "85db2facd6848e1c988710164b595be39eb54f1cfc56607ff282f1e6de5c3b7a",
+      "action_pointer": "#/next_actions/4",
+      "action_raw_UTF8_sha256": "cac5e6a5fa1ece3f209b854c5266afca5c705bb68e3e833bb50dccdcf307a2f6",
+      "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+      "Markdown_sha256": "ff5a88b030bbc9e7488b2855f1ce1a19a221f6f3830d711dc7b4010f1c50a05f",
+      "checkpoint_raw_UTF8_sha256": "b51c6f61464a75d2de4c009363eeb262ac6cd26180ca9617cf69300dbe892153",
+      "checkpoint_digest_scope": "Complete heading/body with one final newline; document-level separator excluded",
+      "receipt_path": "provenance/capability-admission/native-provider-and-adopter-increments-20261027.json",
+      "receipt_sha256": "97229661c5e044e3c822f258d0ec5fe039553912cce35dc8b76739efe60b6890"
+    }
   }
 }
