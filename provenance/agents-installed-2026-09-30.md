@@ -8,68 +8,54 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner.
+is the sole executable progress owner; the action references preserve all inherited duties.
 
 ### Facts and evidence
 
 The [channel qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
-now accepts signed source `2d45e33648eede58443ba271e720d830728a930c` and the original
-Manager's **same-ID production update to all four complete files**. The actual
-central package and Claude alias equal the source; both helpers retain **0700**.
-ID, Git URL/subpath/branch, Claude-only selection, tags and presets are unchanged.
+accepts signed source `2d45e33648eede58443ba271e720d830728a930c`, the original
+Manager's same-ID four-file update and signed library backup
+`59349c4b002d49ccff01d1a0514d4ec83dc5a2ba`. Current complete source, central package
+and Claude alias agree on every file, mode and owner. Installed sender and
+UUID-validated Hook now also equal canonical source; the earlier author-v4
+runtime observation is historical. Root changed no program, binding or trust.
+The accepted 28-test Python 3.12 and no-model recovery cycle were not replayed.
 
-Signed library backup `59349c4b002d49ccff01d1a0514d4ec83dc5a2ba` includes the exact
-native metadata and updated deployment/recovery map. Root completely read six
-immutable remote blobs and modes from each repository: **350,199 source bytes**
-and **744,632 backup bytes**. The map preserves the prior revision observation
-and separates verified content from external DB revision, which native backup
-does not export. No DB or native backup identity/history was rewritten. Earlier
-Git/API degradation is dated resolved history, not a current blocker.
-
-Previously accepted controls and original no-model recovery remain valid:
-**28 Python 3.12 tests**, one Manager **1.43.3** / Claude **2.1.318** / SDK
-**0.3.285** connection, four complete reads, rollback of both helpers, withdrawal
-refusal and restoration. The **175,853-byte** original is Git-reconstructible.
-Exact source fixture and isolated namespace are absent. Complete originals,
-failed controls and named active archives remain preserved.
-
-Installed sender equals canonical source; runtime Hook still matches author v4.
-Root has **not** installed its UUID-validated Hook or changed trust/bindings.
-[Hermes source admission](skill-stack-doctor/Hermes-original-session-catalog-20261104.json)
-still separates potentially effectful metrics/plugin discovery from pure reads;
-the original writer owns its current preimage and consumer qualification.
+The [retained-import qualification](skill-stack-doctor/retained-import-current-source-20261104.json)
+is signed and published at `3772acafd7cf2f65cbbab13d6df6c070448163f0`. All five
+public imports retain complete historical fidelity. **OCR is not current**:
+official stable `v0.22.7` changes its extraction reference and both helpers.
+Native Manager still selects the historical OCR ID only for Hermes, alongside
+the existing OpenAI PDF ID selected for Claude Code and Hermes. No package,
+source binding, consumer choice or Hermes configuration changed in this review.
 
 ### Unproved scope and next action
 
-The original Claude consumer must qualify complete native Skill loading, actual
-use and same-consumer withdrawal/refusal/restoration. Its source/runtime custodian
-must qualify the validated Hook's actual native Stop lifecycle. Notifier/seed
-necessity and finite lifecycle, triggering, model advantage and other hosts remain
-unproved. No unchanged fixture/model/GUI replay follows.
+Finish the already admitted original-Claude full-read/use and
+withdrawal/refusal/restoration exchange, then the original custodian's native
+Stop binding/delivery/recovery acceptance. Program equality is not that lifecycle.
+Notifier/seed remain unshipped pending necessity and finite consumer acceptance.
 
-Continue all inherited five-consumer, useful-task, MCP/MEMORY, stable-supply,
-adopter and recovery duties through existing owners. Humanizer workspace upload
-remains deferred by foreground restriction; preserve pinned Mise **2026.10.25**.
-Source/package/backup acceptance is not whole-goal completion.
+Resolve actual selected Hermes PDF/OCR availability and preview one complete
+official-successor migration under action **0**. Preserve both current IDs, the
+OpenAI PDF choice, complete historical originals, notices and rollback. A
+reference directory without `SKILL.md` is not a standalone installation target.
+Accept only after full current reads, a bounded OCR task, native
+withdrawal/refusal/restoration, source/map publication and exact cleanup.
 
-The admitted `root-channel-production-20261104T1218` exchange now requests the
-original Claude consumer's full reads/use and readiness for bounded withdrawal.
-Its **2,224-byte / 0600** owned output is complete; delivery remains unproved.
-No waiter, notifier, runtime Hook or shared deployment was changed.
+Continue unchanged five-consumer, useful-task, MCP/MEMORY, stable-supply,
+adopter, rights and recovery duties through their existing owners. Humanizer
+workspace upload remains deferred by foreground restriction; Mise **2026.10.25**
+remains pinned. Do not repeat unchanged fixture/model/GUI or authentication paths.
+The original consumer exchange and named active archives remain preserved until
+their consumers release them; foreign state is not a cleanup target.
 
-Root also independently confirms both historical RepoWise container IDs are
-absent in current OrbStack, with zero matching names/images. The signed peer
-native-read record reports a stale index and omitted content; it does not prove
-this thread's connection or current launcher. The original runtime writer has
-the precise correction, not a request to recreate vanished containers.
-
-Complete preceding checkpoint and actions **0 / 7** remain at signed
-`2d45e33648eede58443ba271e720d830728a930c`, with exact paths/digests in the channel
-receipt. The latest actions **0 / 3 / 7** are preserved at signed `178d333f4512b489a142cb53609799742ac684ee`;
-actions **1 / 2 / 4 / 5 / 6** are unchanged. Three exact temporary public captures
-are absent after complete signed remote custody and equality/owner/holder checks.
-The active exchange and ignored archives retain named consumers and review
-**2026-11-05**. Foreign work remains preserved.
+Complete preceding checkpoint and action **0** remain at signed
+`3772acafd7cf2f65cbbab13d6df6c070448163f0`, with exact paths, pointers and digests
+in the channel receipt's `current_runtime_source_reconciliation`.
+Actions **1** through **7** are unchanged. Review **2026-11-05** or materially
+changed owner evidence. Source, package, runtime-file and backup parity do not
+complete the whole goal.
 
 ## Facts
 
