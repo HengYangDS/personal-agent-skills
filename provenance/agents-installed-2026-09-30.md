@@ -8,54 +8,60 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner; the action references preserve all inherited duties.
+is the sole executable progress owner; fixed predecessors preserve inherited duties.
 
 ### Facts and evidence
 
 The [channel qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
-accepts signed source `2d45e33648eede58443ba271e720d830728a930c`, the original
-Manager's same-ID four-file update and signed library backup
-`59349c4b002d49ccff01d1a0514d4ec83dc5a2ba`. Current complete source, central package
-and Claude alias agree on every file, mode and owner. Installed sender and
-UUID-validated Hook now also equal canonical source; the earlier author-v4
-runtime observation is historical. Root changed no program, binding or trust.
-The accepted 28-test Python 3.12 and no-model recovery cycle were not replayed.
+includes the actual completed Codex turn and its complete **375-byte** notification.
+Thread, turn, marker and full final body agree; the regular file is **0600 / UID 501**,
+with no matching partial. Root did not invoke a synthetic publisher. This accepts
+that observed delivery, not binding withdrawal/recovery.
 
-The [retained-import qualification](skill-stack-doctor/retained-import-current-source-20261104.json)
-is signed and published at `3772acafd7cf2f65cbbab13d6df6c070448163f0`. All five
-public imports retain complete historical fidelity. **OCR is not current**:
-official stable `v0.22.7` changes its extraction reference and both helpers.
-Native Manager still selects the historical OCR ID only for Hermes, alongside
-the existing OpenAI PDF ID selected for Claude Code and Hermes. No package,
-source binding, consumer choice or Hermes configuration changed in this review.
+The original Claude consumer reports native Skill-tool loading, all four complete
+published-file reads and metadata-reader exit **0**. Its BEFORE readiness preceded
+the original Manager's one-pair withdrawal at **13:22:27 UTC**. The same running
+session reports **Unknown skill** and four alias-read refusals at **13:23:00 UTC**.
+Native restoration completed at **13:24:48 UTC**, within **141 seconds**; all 270
+native rows, the literal alias and four complete files/modes equal the preimage.
+The exit trap's second deploy changed zero pairs. The recipient's AFTER check is
+requested, not yet accepted. Historical context and host bindings remain separate.
+Canonical source/library/alias/sender/Hook and the cold fixture remain accepted
+without replay. Notifier/seed are still unshipped.
+
+Signed `2ad44bf4f03af141d40df2574c98d05db46848ae` accepts original-custodian
+complete preimage equality and the archive method's fail-closed enumeration repair.
+The original source, exact inverse and public RED/GREEN are independently qualified;
+Root does not replay them or read private archives. Actual private verification,
+holder checks and specimen cleanup still belong to the original Hermes writer.
+
+Root freshly discovered the configured readonly RepoWise server through original
+MCPorter CLI and completed one new OCR-document triage: **exit 0**, complete
+**1,537-byte** JSON, no stderr. It returns a preview, not the document body;
+provenance is withheld at zero coverage. This is CLI acceptance, not repair of the
+existing Codex MCP bridge or full-source/index/history acceptance. Native file
+read owns complete source. No old request or restart/configuration action followed.
 
 ### Unproved scope and next action
 
-Finish the already admitted original-Claude full-read/use and
-withdrawal/refusal/restoration exchange, then the original custodian's native
-Stop binding/delivery/recovery acceptance. Program equality is not that lifecycle.
-Notifier/seed remain unshipped pending necessity and finite consumer acceptance.
+Obtain the original Claude session's one AFTER load and complete-file checks;
+do not repeat withdrawal or the passing notification test. Finish the channel
+binding lifecycle through its original custodian. The Hermes writer has the exact OCR
+source/selection request: preserve both selected IDs and OpenAI PDF; resolve the
+supported native route before complete official migration and actual task.
+Manager's storage-name override does not prove frontmatter/reader compatibility.
 
-Resolve actual selected Hermes PDF/OCR availability and preview one complete
-official-successor migration under action **0**. Preserve both current IDs, the
-OpenAI PDF choice, complete historical originals, notices and rollback. A
-reference directory without `SKILL.md` is not a standalone installation target.
-Accept only after full current reads, a bounded OCR task, native
-withdrawal/refusal/restoration, source/map publication and exact cleanup.
+Continue unchanged five-consumer, useful-task, MCP/MEMORY, stable-supply, adopter,
+rights and recovery duties through original owners. Humanizer remains
+foreground-deferred; Mise **2026.10.25** stays pinned. Preserve active notices,
+backups, failed originals, native caches and foreign work. Do not repeat resolved
+backup comparisons, public repair controls, closed models or unchanged GUI routes.
 
-Continue unchanged five-consumer, useful-task, MCP/MEMORY, stable-supply,
-adopter, rights and recovery duties through their existing owners. Humanizer
-workspace upload remains deferred by foreground restriction; Mise **2026.10.25**
-remains pinned. Do not repeat unchanged fixture/model/GUI or authentication paths.
-The original consumer exchange and named active archives remain preserved until
-their consumers release them; foreign state is not a cleanup target.
-
-Complete preceding checkpoint and action **0** remain at signed
-`3772acafd7cf2f65cbbab13d6df6c070448163f0`, with exact paths, pointers and digests
-in the channel receipt's `current_runtime_source_reconciliation`.
-Actions **1** through **7** are unchanged. Review **2026-11-05** or materially
-changed owner evidence. Source, package, runtime-file and backup parity do not
-complete the whole goal.
+The complete preceding checkpoint and actions **0 / 2 / 3** remain at signed
+`2ad44bf4f03af141d40df2574c98d05db46848ae`, with exact pointers/digests in the
+channel receipt's `complete_native_increment_predecessor`.
+Actions **1 / 4 / 5 / 6 / 7** are unchanged. Review **2026-11-05** or materially
+changed owner evidence. These increments do not complete the whole goal.
 
 ## Facts
 
