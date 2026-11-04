@@ -33,10 +33,11 @@ hook in the original Hooks UI. No binding has changed; Root will not edit
 This native binding lifecycle is distinct from accepted Skill withdrawal.
 
 Root previously compared v4 and three donor rollback copies with signed originals.
-The original custodian now reports releasing the three duplicates to Trash, but
-that exact reported directory is currently **absent**. Moved custody and permanent
-deletion are unproved; Root neither deletes nor recreates them. Signed originals,
-unknown/private donor state, active messages and the shared inbox remain preserved.
+The original custodian has answered the disposition question. Both exact reported
+Trash folders are now **absent**, while all four complete public originals still
+equal signed `2d45e33`. Trash timestamps do not prove the deletion actor/process/time
+or exclusive custody. No reconstruction or further donor cleanup is needed;
+unpublished/private originals, active messages and runtime remain preserved.
 
 The [Hermes public cold-mode qualification](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json)
 is now source-owner accepted. Four complete files equal official **v0.22.7**.
@@ -62,9 +63,10 @@ The [complete result and predecessor](codex-thread-messaging/host-channel-202611
 
 ### Unproved scope and next action
 
-Next: the original custodian resolves the donor-disposition discrepancy without
-recreating copies or expanding cleanup. The event trial is closed in its tested
-scope; no second trial, automatic rearm, seed/registry controller or live cutover.
+Next: original owners finish the native Stop-binding lifecycle and Hermes
+old-code write/crash recovery with exact isolated cleanup. The donor-disposition
+question and event trial are closed in their tested scopes; no actor investigation,
+reconstruction, second trial, automatic rearm or live notifier cutover.
 The original custodian handles native Stop disable/refusal/re-enable/delivery.
 The original Hermes writer still resolves the collision-free official OCR route
 before selected-ID migration; no second PDF or reference-folder install.
@@ -75,12 +77,12 @@ foreground-deferred; Mise **2026.10.25** stays pinned. The isolated public stage
 source/result/fixture/message reconstruction and exact metadata/holder checks.
 The addressed original-consumer trial notice remains active; no other cleanup occurred.
 
-This increment changes only actions **0 / 7** from signed
-`9185b9f1234e3643b77140cd1af3d0709f2af35a`. Their complete predecessor values and
-checkpoint are pinned by path, pointer and digest in the complete trial-result
-receipt. Actions **1–6** remain byte-identical as values, including the original
-Hermes writer's recovery action. Review **2026-11-05** or materially changed owner
-evidence. All eight outcomes remain open; this batch does not complete the goal.
+This increment changes only action **7** from signed
+`cc81468cf07bfe9c793440bd393cb55ddfd1f9ef`. The complete predecessor action and checkpoint
+remain pinned by path, pointer and digest in the custodian-disposition closure.
+Actions **0–6** remain unchanged, including the original Hermes recovery writer's
+contract. Review **2026-11-05** or materially changed owner evidence. All eight
+outcomes remain open; this batch does not complete the goal.
 
 ## Facts
 
