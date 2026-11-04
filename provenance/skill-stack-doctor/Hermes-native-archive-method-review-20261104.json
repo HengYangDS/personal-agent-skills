@@ -57,7 +57,7 @@
   ],
   "next_action": {
     "owner": "019f73f9 original native writer",
-    "action": "Repair this single traversal contract at the existing method, run the focused public refusal, then return the exact source/output for independent acceptance before the already-admitted private verification.",
+    "action": "Original native custodian continues the already-admitted exact private archive/source verification with this qualified method; only complete preservation and holder/identity checks permit the exact specimen cleanup. Preserve original recovery, private data, source/controls and all unproved original-client lifecycle duties.",
     "review_date": "2026-11-05"
   },
   "private_contents_secret_hashes_or_vendor_mutations": false,
@@ -67,5 +67,73 @@
     "exact_stage_absent": true,
     "complete_public_failure_fixture_and_archive_preserved_in_this_receipt": true,
     "foreign_state_and_original_method_unchanged": true
+  },
+  "accepted_repair_increment": {
+    "accepted_by_Root_at_utc": "2026-11-04T13:12:42.665719+00:00",
+    "status": "The diagnosed silent directory-enumeration false acceptance is repaired and independently qualified on the changed public method. Private recovery and cleanup remain unaccepted.",
+    "complete_original_owner_sources": [
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/native-archive-enumeration-repair-20261104.json",
+        "bytes": 6967,
+        "sha256": "0168013de12333c42224234b0f110b98e31be3d22f4ad16899f48724706ae865",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/native-archive-enumeration-red-20261104.json",
+        "bytes": 974,
+        "sha256": "63d5f947b989f88b0b1701177fc08c09eb994dd596e4af68159c4ad23fe49706",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/native-archive-enumeration-green-20261104.json",
+        "bytes": 757,
+        "sha256": "2c38c031ffc62af9f9a9f5913d4a54cb610fbc7b2146b3d38fa832d227d0b237",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/test_native_archive_enumeration_20261104.py",
+        "bytes": 2991,
+        "sha256": "b492ce34f5be4fa84d4241ef66382094177d20e9d574e0bbab6e6820df07c55a",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "preimage_reconstruction": "The complete original method remains in native-archive-enumeration-repair-20261104.json#/complete_preimage_native_read/output; this exact complete unified diff reconstructs the changed method. Both full source digests verified before acceptance.",
+    "complete_unified_diff": "--- original-native-method\n+++ accepted-native-method\n@@ -10,11 +10,15 @@\n from pathlib import Path, PurePosixPath\n \n \n+def _raise_walk_error(error):\n+    raise error\n+\n+\n def verify_stream(archive, source_root):\n     source_root = Path(source_root)\n     parent = source_root.parent\n     expected = {source_root.name: source_root}\n-    for current, directories, files in os.walk(source_root, followlinks=False):\n+    for current, directories, files in os.walk(source_root, followlinks=False, onerror=_raise_walk_error):\n         for name in directories + files:\n             target = Path(current) / name\n             expected[str(target.relative_to(parent))] = target\n@@ -70,7 +74,7 @@\n     if seen != set(expected):\n         issues.append(\"ordinary_membership\")\n     after = {source_root.name}\n-    for current, directories, files in os.walk(source_root, followlinks=False):\n+    for current, directories, files in os.walk(source_root, followlinks=False, onerror=_raise_walk_error):\n         after.update(str((Path(current) / name).relative_to(parent)) for name in directories + files)\n     if after != set(expected):\n         issues.append(\"source_membership_changed\")\n",
+    "changed_method_sha256": "1a003aa4f905b14a4a23fbc22128b98dca212587e6e2b65036933da6a4f4bec7",
+    "complete_original_native_green_receipt": {
+      "scope": "Public native directory-enumeration denial only",
+      "method_sha256": "1a003aa4f905b14a4a23fbc22128b98dca212587e6e2b65036933da6a4f4bec7",
+      "private_inputs_opened": false,
+      "actual_native_permission_denial": true,
+      "complete_public_archive_gzip_base64": "H4sICM8t62oC/2luY29tcGxldGUudGFyAO3UTQrCMBCG4aw9hSdoM0nT0YXg0qVXCDT+gBXRCnp7KwoiouiiLvR9NhmyGUj4vizP8vE0HiYpVmlrOmEvnp3Wen+bz/dinYjpH8wX7HdN3LbrzX9y2q+bZZ1GokOvQw0Dn1kvRSE9g9+3i/VmlfJOd5xDrde8axkuWXfFXeYlOHWlK1W0zb8Uts1/+Gb+j4u0nr96qCbOZr/3/xn9T/8/9n8QR///Uf9Xab1MVd59/t/r/3Zy9D8AAAAAAAAAAAAAfOIEjCZHzAAoAAA=",
+      "complete_public_payload": "public nested witness\n",
+      "refused_errno": 13,
+      "refused_directory_is_exact_denied_source": true,
+      "exact_owned_fixture_stage_absent": true
+    },
+    "complete_terminal_native_control": {
+      "chunk_id": "91355d",
+      "wall_time_seconds": 0.012795083,
+      "exit_code": 0,
+      "original_token_count": 29,
+      "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nOK\n?? semantica.log"
+    },
+    "all_other_method_bytes_exactly_unchanged": true,
+    "one_shared_error_owner_for_both_existing_traversals": true,
+    "Root_replayed_public_suite_or_read_private_inputs": false,
+    "original_public_fixture_stages_absent_as_native_receipts_record": true,
+    "whole_recovery_or_private_deletion_approved": false,
+    "historical_Root_finding_custody": {
+      "commit": "9175b9ed2bcc8c2a974927d63d1d366f76696424",
+      "path": "provenance/skill-stack-doctor/Hermes-native-archive-method-review-20261104.json"
+    }
   }
 }
