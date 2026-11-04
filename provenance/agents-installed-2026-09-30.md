@@ -32,10 +32,11 @@ hook in the original Hooks UI. No binding has changed; Root will not edit
 `hooks.json`, bypass protected GUI policy, or duplicate that human request.
 This native binding lifecycle is distinct from accepted Skill withdrawal.
 
-Root independently read back the preserved v4 copy in Trash, and byte-compared
-three donor rollback copies against signed originals with no exact file holders.
-Root deleted none. Unpublished/private originals, active messages, source archives
-and the shared inbox remain preserved.
+Root previously compared v4 and three donor rollback copies with signed originals.
+The original custodian now reports releasing the three duplicates to Trash, but
+that exact reported directory is currently **absent**. Moved custody and permanent
+deletion are unproved; Root neither deletes nor recreates them. Signed originals,
+unknown/private donor state, active messages and the shared inbox remain preserved.
 
 The [Hermes public cold-mode qualification](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json)
 is now source-owner accepted. Four complete files equal official **v0.22.7**.
@@ -53,14 +54,17 @@ Root reads no private store and will not repeat the approval question.
 
 The original Claude queued the one event-trial question. Root answered once;
 the actual completed native final and **362-byte / 0600** notification agree.
-Original background-task event/timeout, correlated reader and watcher cleanup
-remain unproved until its result; do not repeat the exchange or infer liveness.
+The original background task is now terminal **124** with no reported event.
+Hook delivery occurred **93 seconds after** its deadline: native event/startup
+reliability remains unproved, not failed. The later original reader returned **0**
+with equal final text, and current native process inventory has no fswatch/gtimeout.
+The [complete result and predecessor](codex-thread-messaging/host-channel-20261104/native-notification-evaluation-20261104.json) preserve the timeout and all qualifications.
 
 ### Unproved scope and next action
 
-Next: consume the existing original-Claude background-task/reader result and
-qualify its exact terminal cleanup; no second trial, automatic rearm,
-seed/registry controller or live notifier replacement.
+Next: the original custodian resolves the donor-disposition discrepancy without
+recreating copies or expanding cleanup. The event trial is closed in its tested
+scope; no second trial, automatic rearm, seed/registry controller or live cutover.
 The original custodian handles native Stop disable/refusal/re-enable/delivery.
 The original Hermes writer still resolves the collision-free official OCR route
 before selected-ID migration; no second PDF or reference-folder install.
@@ -71,12 +75,12 @@ foreground-deferred; Mise **2026.10.25** stays pinned. The isolated public stage
 source/result/fixture/message reconstruction and exact metadata/holder checks.
 The addressed original-consumer trial notice remains active; no other cleanup occurred.
 
-The complete previous checkpoint and changed actions **0 / 7** remain at signed
-`14f76a28bbb8100aae10be7fe219f3b691617ed6`, with exact pointers and digests in
-the evaluation receipt. This increment changes only actions **0 / 2** from signed
-`c356665`; their complete predecessors and checkpoint are pinned in the two
-affected receipts. Actions **1 / 3–7** remain unchanged. Review **2026-11-05** or
-materially changed original-owner evidence. This batch does not complete the goal.
+This increment changes only actions **0 / 7** from signed
+`9185b9f1234e3643b77140cd1af3d0709f2af35a`. Their complete predecessor values and
+checkpoint are pinned by path, pointer and digest in the complete trial-result
+receipt. Actions **1–6** remain byte-identical as values, including the original
+Hermes writer's recovery action. Review **2026-11-05** or materially changed owner
+evidence. All eight outcomes remain open; this batch does not complete the goal.
 
 ## Facts
 
