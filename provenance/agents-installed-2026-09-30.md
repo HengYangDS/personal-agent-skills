@@ -24,9 +24,9 @@ One original Manager **1.43.3** / Claude **2.1.318** / SDK **0.3.285** no-model
 connection reads **10,515 / 12,336 / 3,319 / 3,385 bytes**, accepts same-ID rollback
 with both helpers refused, restoration, withdrawal with all four reads refused,
 and final restoration. The **175,853-byte** full original reconstructs exactly
-from **11,377-byte** references and immutable Git blobs. Native fixture release
-is complete; temporary cleanup follows signed custody. Failed controls and both
-authored originals are preserved.
+from **11,377-byte** references and immutable Git blobs. Native release and exact source-stage/isolated-namespace cleanup are complete
+after signed custody and no-follow owner/holder checks. Failed controls, both
+authored originals and active evidence archives remain preserved.
 
 Installed sender equals canonical source; current Hook matches author v4. Root
 has **not** installed its UUID-validated Hook. Actual Claude-only Manager ID,
