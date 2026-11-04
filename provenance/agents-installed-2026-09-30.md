@@ -8,48 +8,55 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
+is the sole executable progress owner. Only action **6** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`b7babc08f6175c23fd24b26e45e9c191cc68d624`, bound by
-`native_20261105_CI_observation_owner_and_direct_consumers/predecessor`.
+`f4064c9fa3fad166fdf291c4e560eb21e75d4717`, bound by
+`native_20261105_Act_Pixi_stable_current_and_recovery_independent_acceptance/predecessor`.
 
 ### Facts and evidence
 
-[The generic CI-owner and direct-consumer migration](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_CI_observation_owner_and_direct_consumers)
-is independently accepted at signed DI Effect `ac6523656d11206ddd7d7a4236d1880755844c6e`.
-The parser now belongs to the existing CI evidence owner. Its real task-completion
-consumer and three other consumers import that owner directly, with no forwarding
-shell. All 59 remaining module AST nodes and four import-normalized consumer ASTs
-are equal. The one simplified function preserves runtime priority, scheduler
-short-circuiting, recovery and prior-state behavior: 128 abstract guard/prior
-combinations have equal results and predicate call order.
+[The original Act/Pixi stable upgrades](agents-installed-2026-09-30.json#native_20261105_Act_Pixi_stable_current_and_recovery_independent_acceptance)
+are independently accepted: Act **0.2.97**, Pixi **0.84.1**, exact native Brew
+bottle hashes and current links, all 38 complete publisher descendants and both
+version roots. All 44 old/recovered software objects preserve full bodies,
+types, modes, ownership and literal links. Native SBOM metadata preserves every
+original entry; only the original Brew writer's creation fields and supplement
+appends differ. The generated install receipt is not publisher payload.
 
-All six present selected files equal the complete signed blobs; the old module
-is absent. Four old-path references survive only in immutable archived proposals,
-not active imports. The initial zero-reference assertion failed on those records;
-that caller failure and its corrected classification are preserved. Root reviewed
-the exact diff and relevant complete helpers and ran scope-local AST derivation,
-not the installed package or the writer's 59-test suite. Existing containment,
-inactive-style and public Hermes FTS acceptance remain reusable.
+The original native formula tests exit zero. Complete saved Pixi current/old
+ECB task stdout and stderr are equal: 29 rows, 29 currencies, source date
+2026-10-08. Root read these streams, not replayed the tasks. Both exact old kegs
+and the original stage are absent; complete recovery and staging archives stay
+with their named owner. The complete staging archive digest is verified, but
+Root's body acceptance covers only the selected software/public data, not all
+15,477 original stage objects. Mise **2026.10.25** remains actually Brew-pinned.
+
+Caller failures are retained: generated-versus-publisher metadata, root-versus-
+descendant counts, an AppleDouble suffix match, Brew's `--installed` selection
+and release-versus-Git-describe versions. An original no-tools Claude review
+confirmed the positive path-set correction before final verification. Its full
+public output is preserved here; no publisher patch, new controller, source
+copy, protected service/model/credential change or user-session restart occurred.
 
 ### Unproved scope and next action
 
-Task **2.1** remains unchecked: original native portfolio routing/registry and
-all active-reader cutover, retained hook acceptance and whole-patch proof remain
-required. The writer's 59 tests, native Ruff/Prettier and eight strict OpenSpec
-checks are attributed, not Root-replayed. The writer's prior full-cutover preview
-reports 4,475 files against the authorized 4,466 ceiling; this remains an
-original-owner/human admission dependency, not a current completed effect.
-Whole-source95%, Python matrix, signed candidate, hosted/protected-ref/archive,
-actual useful tasks/triggering/recovery and inherited Alphasim duties stay open.
+Act new/old both reject the current Hermes workflow's `cache-mode`; no schema
+bypass or current-workflow execution is accepted. This is bounded code recovery,
+not live host rollback, general CI or private/warm Agent recovery. Original
+supply work continues on eligible UV/App updates without unpinning Mise.
 
-Actions **0–3** and **5–7** retain their full contracts. Context-mode actual
-loaded adoption/recovery, Nous PDF/OCR native confirmation/update/rollback,
-private/full/crash/warm Hermes recovery and native Stop binding recovery remain
-unfinished. fbee0c confirms the latter was not performed; no repeat prompt,
-GUI attempt, watcher, hook/trust edit, foreground takeover or competing writer
-follows. Review **2026-11-06** or changed owner evidence; preserve required
-failures, complete originals and protected state.
+Context-mode's actual serving/loaded identity, necessary source exception,
+native recovery and official intake/removal remain open. Official **2.0.1** is
+inside the original 14-day waiting policy. Its reviewed native plugin flow
+carries hooks/Skills and human trust/restart gaps; it does not qualify this
+Desktop migration. The original repair handoff is awaiting one authorization
+answer, not yet dispatched; no repeated prompt or alternate writer follows.
+
+Actions **0–5** and **7** retain their full contracts. Native portfolio cutover,
+Nous PDF/OCR confirmation/update/rollback, full/private/crash/warm Hermes and
+native Stop binding recovery remain unfinished. Reuse accepted CI-owner,
+containment, inactive-style and public FTS increments. Review **2026-11-06** or
+changed original-owner evidence; preserve all eight commitments and failures.
 
 ## Facts
 
