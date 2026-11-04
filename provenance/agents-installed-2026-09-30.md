@@ -58,6 +58,14 @@ the complete preceding checkpoint and action3 at signed
 `0157c1bd150fa7f5efd168b357a67b6597a12e38`. The six other actions and historical
 sections remain unchanged across these two bounded increments.
 
+The [exact historical public-tree compaction](agents-installed-2026-09-30.json#native_20261104_exact_historical_public_tree_compaction)
+replaces only two old bulk values with complete signed Git/blob/JSON-pointer
+references. The working source set is **3,076,992 bytes smaller**; the original
+remote body and all **4,582** protected-source rows reconstruct exactly. Every
+other historical acceptance, failure and recovery value is unchanged. No Skill,
+consumer selection, runtime, private store or Git history changed. This is
+housekeeping, not completion of any remaining capability.
+
 ### Unproved scope and next actions
 
 - **Consumers:** the original Hermes writer qualifies existing native
