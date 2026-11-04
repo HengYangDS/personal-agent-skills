@@ -36,6 +36,14 @@ handling shows and focuses the existing window. TestHome alone is not qualified
 isolation. No second instance, guessed CLI call, import, GUI or live configuration
 transaction was attempted; existing Manager ownership is unchanged.
 
+The original DI Effect writer's signed `c4e1eb4b0` replaces nine authority-module
+dependencies with their existing public callables. Root independently verified
+all nine current source bodies, ten direct call sites and otherwise equal
+executable AST; the authority provider is unchanged. Complete saved originals
+prove 129 passing consumer cases without replay. The existing common Ruff
+comparison still has 30 unchanged findings, so full quality, coverage and hosted
+delivery remain open. See the [scoped qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261104_Root_DI_Effect_public_authority_consumer_qualification).
+
 ### Unproved scope and next actions
 
 The original Hermes writer is executing the separately authorized stable-runtime
@@ -51,6 +59,10 @@ The immediate preceding checkpoint and action0 remain at signed
 `c2d2760426224d2e600df5f00aaacac65789bdeb`, their original paths and precise
 markers/pointers/digests in the new receipt. All required outcomes, originals,
 failed evidence and recovery commitments remain; no capability is silently retired.
+
+The complete immediate predecessor for this added DI Effect qualification and
+action4 is signed `73a97eb5e424a7f51751d0d836c416e728eca2c4`; its exact checkpoint
+markers and action pointer/digests remain in that scoped receipt.
 
 ### Retrospective and custody
 
