@@ -42,6 +42,16 @@ provenance is withheld at zero coverage. This is CLI acceptance, not repair of t
 existing Codex MCP bridge or full-source/index/history acceptance. Native file
 read owns complete source. No old request or restart/configuration action followed.
 
+Signed `6f0848d77cb00b6463334cb90a79503905aa4ec1` is published and freshly fetched;
+all four changed blobs and Git modes agree. The complete invocation, stdout and
+stderr reconstruct from that source. Their three exact temporary files and empty
+stage are now absent after byte, ownership and holder checks; native state is kept.
+
+The independent original Codex bridge peer reports a newer two-file request
+refused with **-32603 / changed daemon generation**, without replay. Its native
+registration handoff is with the existing Hermes writer. This attributed report
+does not turn the earlier CLI success into current bridge recovery.
+
 ### Unproved scope and next action
 
 Obtain the original Claude session's one AFTER load and complete-file checks;
@@ -60,7 +70,9 @@ backup comparisons, public repair controls, closed models or unchanged GUI route
 The complete preceding checkpoint and actions **0 / 2 / 3** remain at signed
 `2ad44bf4f03af141d40df2574c98d05db46848ae`, with exact pointers/digests in the
 channel receipt's `complete_native_increment_predecessor`.
-Actions **1 / 4 / 5 / 6 / 7** are unchanged. Review **2026-11-05** or materially
+Actions **1 / 4 / 5 / 6** are unchanged; actions **3 / 7** record the changed bridge
+boundary and exact stage release, with their complete `6f0848d` predecessors.
+Review **2026-11-05** or materially
 changed owner evidence. These increments do not complete the whole goal.
 
 ## Facts
