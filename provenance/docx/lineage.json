@@ -2,7 +2,7 @@
   "schema_version": 1,
   "package_name": "docx",
   "recorded_at_utc": "2026-10-15T02:28:33.092452+00:00",
-  "source_qualification": "Complete unchanged Hermes publisher package, directly bound to its official default branch and verified byte/mode-equal to stable v0.22.1; source-owner correction, not new procedure functionality or proof of exclusive first authorship.",
+  "source_qualification": "The docx distribution, import and maintenance fields below preserve historical predecessor qualifications. Current same-ID microsoft-office uses the complete unchanged official v0.22.7 package at skills/productivity/microsoft-office; see native_20261104_Office_source_only_recovery. This is source-maintenance acceptance, not proof of exclusive first authorship or actual five-consumer use.",
   "distribution": {
     "repository": "NousResearch/hermes-agent",
     "stable_tag": "v0.22.1",
@@ -393,6 +393,31 @@
       "Actual consumer routing/use/trigger/withdrawal and crash recovery",
       "Rendered layout and real formula recalculation"
     ],
+    "whole_goal_complete": false
+  },
+  "native_20261104_Office_source_only_recovery": {
+    "owner": "Original publisher and Skills Manager; Root source qualification",
+    "manager_id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+    "name": "microsoft-office",
+    "physical_storage_key": "docx",
+    "official_release": "v0.22.7",
+    "official_commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "source_ref": "git@github.com:NousResearch/hermes-agent.git",
+    "source_subpath": "skills/productivity/microsoft-office",
+    "original_native_transition": ["v0.22.6", "v0.22.7", "v0.22.6", "v0.22.7"],
+    "all_no_force_previews_content_changed": false,
+    "complete_30_file_bytes_modes_ownership_and_inodes_unchanged": true,
+    "rollback_metadata_full_bytes_equal_preimage": true,
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "evidence": "../skill-stack-doctor/Hermes-stable-noop-20261104.json#native_Office_source_only_recovery",
+    "predecessor": {
+      "source_commit": "338f9eee65d3533cfc95cf75e9aa355b6ec878bf",
+      "source_path": "provenance/docx/lineage.json",
+      "library_commit": "593591b73882e267c678dfe9f69af894a67b268d",
+      "metadata_path": ".skills-manager/skills/049c7813-ea32-47f5-9d54-ba5a78df8c77.json"
+    },
+    "qualification": "Source-only upgrade and exact source rollback through the original Manager; not private configuration, warm-session or crash recovery. Official tag is unsigned. Existing complete content and every consumer choice remain unchanged.",
     "whole_goal_complete": false
   }
 }

@@ -16,8 +16,19 @@ The [changed stable-source qualification](skill-stack-doctor/Hermes-stable-noop-
 confirms three complete Hermes-related packages equal official **v0.22.7** at
 `b200f5bc60e31588ba2cb60e288029c4a54ba5fa`: 54 publisher files, Git modes and
 complete applicable notices. The official annotated tag is unsigned; origin and
-byte parity do not prove a publisher signature. No payload update, source rebinding
-or deployment was needed. This is source acceptance, not native runtime cutover.
+byte parity do not prove a publisher signature. No payload update or deployment
+was needed. This is source acceptance, not native runtime cutover.
+
+Office's same-ID official source branch was subsequently advanced through original
+Manager from **v0.22.6 to v0.22.7**, restored to v0.22.6 and returned to v0.22.7.
+Every no-force preview reported unchanged content. All 30 full files, Git modes,
+ownership and inodes stayed unchanged; rollback restored complete metadata bytes.
+Zero deployments and presets remain selected. The original Library snapshot
+`sm-v-20261104-060417-a97b20d` and signed maintenance commit
+`973c59929f333ffdc6047827d46961c91cab9c78` are published; remote main, tag and both
+changed complete blobs/modes were read back equal. This closes source-only recovery,
+not private-config, warm-session or crash recovery. See the receipt's
+`native_Office_source_only_recovery` and [current lineage](docx/lineage.json).
 
 The same receipt records original **CC Switch 4.0.25** source limits: a Tauri
 `app_paths.json` override precedes the TestHome default, and second-instance
@@ -34,7 +45,9 @@ MEMORY and adopter writers retain their exact work; Root does not write their st
 Humanizer workspace upload stays deferred. The existing Mise owner retains its
 **2026.10.25 pin**, safe+locked qualification and 2026-11-06 review boundary.
 
-The complete preceding checkpoint and action0/action3 remain at signed
+The immediate preceding checkpoint and action0 remain at signed
+`338f9eee65d3533cfc95cf75e9aa355b6ec878bf` with exact markers/pointers/digests in
+`source_only_progress_preimages`. Earlier complete checkpoint and action0/action3 remain at signed
 `c2d2760426224d2e600df5f00aaacac65789bdeb`, their original paths and precise
 markers/pointers/digests in the new receipt. All required outcomes, originals,
 failed evidence and recovery commitments remain; no capability is silently retired.
@@ -48,8 +61,9 @@ Office notice passed. Do not repeat this frozen complete-source assay or revive
 failed manager probes without a relevant native change.
 
 No temporary download, test tree, controller or foreground operation was created.
-Publisher packages, Manager IDs and explicit choices, private state, user sessions
-and foreign writers were not changed. Previously released Mise/catalog residue is
+Publisher payloads, Manager IDs and explicit choices, private state, user sessions
+and foreign writers were not changed; only Office's selected source branch and its
+native backup records changed. Previously released Mise/catalog residue is
 not deleted again. Signed publication, full changed-blob/mode readback and clean Git
 are this bounded record's gates, not completion of the whole goal.
 Review 2026-11-05 or an original-owner terminal result; no scheduler.

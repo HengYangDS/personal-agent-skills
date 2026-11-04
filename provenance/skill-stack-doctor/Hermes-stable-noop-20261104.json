@@ -77,7 +77,7 @@
         }
       ],
       "v0226_to_v0227_payload_and_mode_changes": [],
-      "operation": "No update, source rebinding or deployment needed for unchanged complete content."
+      "operation": "Complete content remains unchanged. Original same-ID source-only set-source moved the selected official branch from v0.22.6 to v0.22.7, restored v0.22.6 exactly, then returned to v0.22.7. No force, payload replacement or deployment."
     }
   ],
   "complete_full_publisher_files": 54,
@@ -96,6 +96,64 @@
     "A uniform LICENSE filename/root-notice assertion was wrong. The two distributions carry exact LICENSE.Hermes; Office has its own complete official package-local LICENSE. No license was removed or rewritten.",
     "One context-mode public API call timed out. It established no source conclusion; deadline-bounded original Git reads and official API ref/tag readbacks qualified the changed boundary without a tool, permission or service repair."
   ],
+  "native_Office_source_only_recovery": {
+    "manager_version": "1.43.3",
+    "manager_id": "049c7813-ea32-47f5-9d54-ba5a78df8c77",
+    "canonical_name": "microsoft-office",
+    "physical_storage_key": "docx",
+    "original_operation": "skills set-source with exact official git URL, productivity subpath and selected branch; dry-run before each no-force apply",
+    "selected_branch_sequence": ["v0.22.6", "v0.22.7", "v0.22.6", "v0.22.7"],
+    "all_previews_content_changed": false,
+    "all_30_file_bytes_Git_modes_UID_GID_and_inodes_preserved": true,
+    "rollback_metadata_bytes_equal_complete_native_preimage": true,
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "other_library_rows_and_controls_canonical_sha256": "2798d649dc863e9c70255007cb67d2a00b858377830654450aea28a7dec7410b",
+    "preimage": {
+      "library_commit": "593591b73882e267c678dfe9f69af894a67b268d",
+      "metadata_path": ".skills-manager/skills/049c7813-ea32-47f5-9d54-ba5a78df8c77.json",
+      "map_path": "deployment-targets.json"
+    },
+    "published_library": {
+      "repository": "HengYangDS/personal-agent-skills-library",
+      "native_snapshot_tag": "sm-v-20261104-060417-a97b20d",
+      "native_snapshot_commit": "a97b20dd5f8f9e86e6ebb5e48beeecffffe01e66",
+      "native_snapshot_signature_verified": false,
+      "native_snapshot_identity_preserved": true,
+      "signed_maintenance_commit": "973c59929f333ffdc6047827d46961c91cab9c78",
+      "forge_maintenance_signature_valid": true,
+      "remote_main_and_native_tag_readback_equal": true,
+      "complete_changed_remote_blobs_and_modes": [
+        {
+          "path": ".skills-manager/skills/049c7813-ea32-47f5-9d54-ba5a78df8c77.json",
+          "bytes": 351,
+          "sha256": "9dc06bc67241546edd17a4bd2c93d5ac992501696a395b336e6163f9f2ccc6dd",
+          "mode": "100644",
+          "equal": true
+        },
+        {
+          "path": "deployment-targets.json",
+          "bytes": 712430,
+          "sha256": "d399b90e8bfaf311d82a097f29203d5e9b51fc987bf321813d5d8f83fcad6abe",
+          "mode": "100644",
+          "equal": true
+        }
+      ]
+    },
+    "scope": "Actual source-only recovery, not durable private-config, warm-session, deployment or crash recovery; no new consumer or payload claim.",
+    "whole_goal_complete": false
+  },
+  "source_only_progress_preimages": {
+    "commit": "338f9eee65d3533cfc95cf75e9aa355b6ec878bf",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "action0_pointer": "/next_actions/0",
+    "action0_raw_UTF8_sha256": "f9abe231fb113652b52cdfab3ddb94975c3b741106184e7b206ce5cc5f49947c",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_start_marker": "## Current checkpoint",
+    "checkpoint_end_marker": "\n## Facts",
+    "checkpoint_raw_UTF8_sha256": "d217ea5c1ebbf781dd5eb29474f1da957ef2be990de88fd88904a7ff7328f9b0",
+    "checkpoint_bytes": 2831
+  },
   "progress_preimages": {
     "commit": "c2d2760426224d2e600df5f00aaacac65789bdeb",
     "inventory_path": "provenance/agents-installed-2026-09-30.json",
@@ -109,7 +167,7 @@
     "checkpoint_raw_UTF8_sha256": "8e35654e16de6796210e2ea417c61b0df4a8b8467d495f4d54e69cc771b766c5",
     "checkpoint_bytes": 2599
   },
-  "preservation": "No publisher/central package, ID, source binding, pin, preset, explicit consumer, native setting, model, credential, user session, foreign writer, recovery original or runtime was changed. No download, fixture, controller, vendor patch or foreground operation was created.",
+  "preservation": "Office's existing official source branch alone changed to v0.22.7 after exact original source-only rollback; the two maintained Hermes distributions did not change. No publisher/central payload, ID, preset, explicit consumer, native setting, model, credential, user session, foreign writer, recovery original or runtime changed. Native Library backup and its signed maintenance record were published. No download, fixture, controller, vendor patch or foreground operation was created.",
   "reopen_when": "A materially changed official payload, supported isolated-manager boundary or original consumer acceptance arrives. Do not repeat this frozen source assay.",
   "unproved": [
     "Actual SkillTool use and natural triggering across the five consumers",
