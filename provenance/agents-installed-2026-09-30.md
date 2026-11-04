@@ -8,47 +8,45 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **2** changes in this batch.
+is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`1f917d9376d111bb239cd484a1bf02fc488e3071`, bound by
-`native_20261105_Hermes_public_FTS_independent_qualification/predecessor`.
+`ee7e0a97c66b9c56758a431d128540ae25c5427e`, bound by
+`native_20261105_Inactive_style_autopilot_source_retirement/predecessor`.
 
 ### Facts and evidence
 
-[The original public Hermes FTS recovery](skill-stack-doctor/Hermes-native-archive-method-review-20261104.json#native_public_FTS_recovery_independent_acceptance_20261105)
-is independently qualified from the complete retained reports, procedures and
-SQLite output bundle. Root read the existing source and recovered databases
-with the archived WAL/SHM, not the base file alone. All **250** original typed
-fields, including **4 BLOBs**, remain equal. Source **2 sessions / 4 messages**
-becomes **3 / 6** only through the original owned writer. Retained policy is equal.
-Both integrity/FK checks pass; the native schema table remains **32**. Fresh FTS
-storage version is **3**, transition markers are absent, and English/CJK MATCH
-queries return the two expected rows. Original native recovery and writer/reopen
-exit-zero results are attributed; Root did not replay either operation.
+[The inactive style-autopilot source retirement](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_Inactive_style_autopilot_source_retirement)
+is independently accepted at signed DI Effect `f6b921d6dcf35f2201fcc1a80d711ec6721489e5`.
+The original command only reported that its opportunity was inactive and returned
+zero. Its CLI entry, native registry/help row, two just recipes and execution
+boundary selections, generated inventory and runbook advertisements are removed.
+All other command-module ASTs, registry/help records and parsed boundary values
+remain equal. The fixed tree's only retired-spelling reference is the dedicated
+absence regression. All eight affected current files equal their signed blobs.
 
-Root's first inspection incorrectly equated `PRAGMA user_version` with Hermes's
-`schema_version` table. The native value is **0** versus **32**, respectively;
-this caller assertion failure is preserved, not treated as recovery corruption.
-The original archive remains **0600**. Only its six public SQLite bundle members
-were extracted; no generated account/configuration store was opened. Exact
-Root-stage cleanup is verified before publication.
+Root read the complete fixed diff and inactive runner and audited references;
+no foreign source/index write, fixture, copied checkout or test replay occurred.
+The accepted Hermes public FTS recovery and DI Effect containment/domain-package
+controls remain reusable; no accepted operation becomes a repeated next action.
 
 ### Unproved scope and next action
 
-Five canonical fixture tables are empty. Public FTS success does not qualify
-the actual **45-session / 1,899-message** old backup, full **46-table** recovery,
-private permissions/xattrs, crash or original warm App/Skills/MCP recovery.
-The original Hermes owner finishes those contracts under valid authority;
-no spent private copy, accepted public recovery or native writer is replayed.
+This proves source-surface retirement, not actual CLI refusal or installed
+runtime retirement. The original writer still finishes native portfolio
+routing/registry and active-reader migration. Its in-progress CI evidence
+relocation has a real completion-claim consumer that must survive; the current
+59-test report, source budget and mutable migration remain original-owner claims.
+Full useful task/triggering, recovery, whole-source95%, Python matrix,
+hosted/protected-ref and Alphasim requirements remain unfinished.
 
-Actions **0–1** and **3–7** retain their contracts. Reuse accepted DI Effect
-containment/domain-package parity; the original routing/registry migration is
-still in progress. Nous PDF/OCR confirmation/update/rollback, native Stop
-binding disable/refusal/restoration and context-mode adoption/recovery remain
-unfinished. No repeat GUI route, human prompt, waiter, hook/trust change,
-foreground takeover or competing writer follows this checkpoint.
+Actions **0–3** and **5–7** retain their contracts. Context-mode's native directory
+override changes placement, not the reviewed unconditional startup cleanup;
+it is not accepted as a same-store fix. Actual loaded adoption and recovery,
+Nous PDF/OCR confirmation/update/rollback, private/full/crash/warm Hermes recovery
+and native Stop binding recovery remain unfinished. No repeat GUI, prompt,
+waiter, hook/trust change, foreground takeover or competing writer follows.
 Review **2026-11-06** or changed owner evidence; preserve required failures,
-original recovery material, source history and protected state.
+complete originals and protected state.
 
 ## Facts
 
