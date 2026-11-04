@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T13:03:30.536841+00:00",
+  "reviewer": "01a1a452 Root independent verifier",
+  "original_writer": "019f73f9 Hermes native owner",
+  "scope": "One focused public filesystem-denial counterexample for private-recovery archive admission; no private archive/config body read, source edit, service or model action",
+  "method_source": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/native-archive-stream-method-20261104.py",
+  "method_source_sha256": "37373facc3c8c157462d8248261d84db151d4e9ecca4dce28851d5cce30c0814",
+  "actual_native_PermissionError": true,
+  "complete_public_fixture": [
+    {
+      "path": "sample",
+      "type": "directory",
+      "mode": "0700",
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "sample/denied",
+      "type": "directory",
+      "mode": "0000",
+      "uid": 501,
+      "gid": 20
+    },
+    {
+      "path": "sample/denied/payload.txt",
+      "type": "regular",
+      "mode": "0600",
+      "uid": 501,
+      "gid": 20,
+      "complete_public_body": "public nested witness\n"
+    }
+  ],
+  "complete_failed_archive_gzip_base64": "H4sICCIt62oC/2luY29tcGxldGUudGFyAO3UvQrCMBSG4cxeRa+gzUmapA6Co6O3EGj8AStiK+jdqyiIoKJDHfR9loSzHEj4vrzIi/E07icp1mmreqEvnp1a2/J2P89FGzEq26sv2LVd3J7Wq/9kqqzplk0aSRjaMAyl6NxZK+KrgcLPa2OzWaWi1x3nUIdr3oN3l6yb+8yLM8F448vSnvIvNjiVuW/m/7BI6/mrh+ribPZ7/5/T//T/g/73Ff3/R/1fp/Uy1UX/+X+v/40XT/8DAAAAAAAAAAAAwCeOsUbt2AAoAAA=",
+  "native_verifier_result": {
+    "ordinary_members": 2,
+    "appledouble_members": 0,
+    "complete_regular_bytes": 0,
+    "issues": [],
+    "source_unchanged_during_verification": true,
+    "extended_attribute_value_equality_not_claimed": true,
+    "stream_mode": "r|gz"
+  },
+  "blocking_finding": {
+    "priority": "P1",
+    "source_lines": [
+      17,
+      73
+    ],
+    "cause": "Both source inventories use os.walk with its default onerror=None. A directory enumeration failure is silently ignored twice, making an incomplete archive appear complete.",
+    "observed_effect": "The source has a nested file; the deliberately incomplete archive has only two directory members. With that source directory unreadable, verify_stream returns issues=[] and source_unchanged_during_verification=true.",
+    "required_repair": "Make the two existing traversals fail closed on os.walk enumeration errors through one reused error handler; keep current sequential tar/native comparison. Reuse unchanged accepted public controls and add only this diagnosed refusal. Do not read/replay private inputs until the original writer qualifies this changed method."
+  },
+  "limitations": [
+    "Review does not approve private cleanup, xattr-value equality or actual restore.",
+    "Ordinary body/type/mode/owner/link controls are not invalidated; full source-membership acceptance is invalidated by this counterexample."
+  ],
+  "next_action": {
+    "owner": "019f73f9 original native writer",
+    "action": "Repair this single traversal contract at the existing method, run the focused public refusal, then return the exact source/output for independent acceptance before the already-admitted private verification.",
+    "review_date": "2026-11-05"
+  },
+  "private_contents_secret_hashes_or_vendor_mutations": false,
+  "whole_goal_complete": false,
+  "housekeeping": {
+    "exact_owned_objects_removed": 5,
+    "exact_stage_absent": true,
+    "complete_public_failure_fixture_and_archive_preserved_in_this_receipt": true,
+    "foreign_state_and_original_method_unchanged": true
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "observed_at_utc": "2026-11-04T10:55:55.926482+00:00",
-  "scope": "Current native config-source and metadata qualification; original-custodian byte restore accepted only at its recorded time, current byte equality not inferred",
+  "scope": "Native config-source, metadata and original-custodian complete-byte reuse qualification at their recorded times; Root does not read private contents or infer continuing byte equality",
   "original_owner": "019f73f9 original Hermes config custodian",
   "complete_public_originals": [
     {
@@ -52,13 +52,13 @@
   "changed_observation_boundary": {
     "current_config_mtime_after_last_byte_equality_receipt": true,
     "mtime_or_equal_size_is_not_content_difference_or_equality_proof": true,
-    "current_complete_preimage_equality": "unproved; existing custodian must compare before next already-authorized selected Skills transaction"
+    "current_complete_preimage_equality": "Original custodian independently returned complete equality at 2026-11-04T12:47:50.121018+00:00. The existing preimage is reusable at that boundary; no repeated read or new backup is required without a material configuration change."
   },
   "native_owner_handoff": {
     "thread": "019f73f9-9810-7360-ae11-9a4068acf718",
     "accepted_original_send_message": true,
     "request": "One complete-equality boolean via existing config custodian. Equal: reuse without a new backup. Different: original backup_config retains the actual new preimage. Never log source or backup contents/secret hashes, replay old unknown requests, restore old config, restart or promote PR147999.",
-    "reply_or_current_byte_acceptance": "not yet received"
+    "reply_or_current_byte_acceptance": "Received through original thread native command exec-c66a7cb0-fa17-4729-951b-cf2c603d3840 and final msg_0073b19ec62d1016016aeb2b1d24e08196aaf33f4d0aadb398: complete equality true, both mode 0600 / UID 501 / GID 20. Root accepts that dated native result, not a private Root byte comparison."
   },
   "complete_progress_predecessors": {
     "commit": "10bef7018a6fcf9d4fd254577ffa41d2cad7391b",
@@ -77,7 +77,7 @@
   },
   "next_action": {
     "owner": "Original Hermes config/native consumer writer019f73f9",
-    "operation": "Validate current native preimage using the conditional original operation above; then continue existing hook/directive and same-client withdrawal/refusal/restoration acceptance.",
+    "operation": "Reuse the accepted unchanged native preimage. Finish the existing enabled-callback/source-effect admission and same-client directive/withdrawal/refusal/restoration. For private specimen housekeeping, first repair the original archive method's two silently failing source traversals and qualify the focused public refusal documented in Hermes-native-archive-method-review-20261104.json; Root's independent public review does not read or approve private cleanup.",
     "review_date": "2026-11-05"
   },
   "preservation": {
@@ -88,5 +88,67 @@
     "no_native_Agent_session_service_model_credential_config_or_Skill_mutation": true,
     "named_Cua_observation_lifecycle": "Root-Manager1433-body-1104 ended through original end_session; active=false; exact off-Space Manager window returned no AX body, so no input or foreground attempt followed"
   },
-  "whole_goal_complete": false
+  "whole_goal_complete": false,
+  "original_custodian_reuse_increment": {
+    "qualified_by_Root_at_utc": "2026-11-04T13:04:56.271680+00:00",
+    "complete_public_original": {
+      "path": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/v0227-current-skills-preimage-reuse-20261104T1255Z.json",
+      "bytes": 962,
+      "sha256": "3d41e7af296a9892aee55cf5b9a948fa781b545ef5231f5f723fff93712125e7",
+      "body": {
+        "owner": "019f73f9",
+        "at_utc": "2026-11-04T12:47:50.121018+00:00",
+        "bound_source_receipt": "/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Hermes0226-native-closeout-20261103/selected-runtime-20261104/native-current-config-byte-recovery-20261104.json",
+        "complete_current_config_equal_retained_native_preimage": true,
+        "current_config": {
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20
+        },
+        "retained_native_backup": {
+          "mode": "0o600",
+          "uid": 501,
+          "gid": 20
+        },
+        "original_native_preimage_reused": true,
+        "no_contents_or_secret_hashes_emitted": true,
+        "no_backup_generation_config_restore_or_lifecycle_action": true,
+        "caller_binding_correction": "The first request incorrectly inferred the backup under ~/.hermes; the existing native receipt resolves backups/config exactly. No second guessed path or restore was used.",
+        "independent_callback_directive_withdrawal_acceptance": false,
+        "whole_goal_complete": false
+      }
+    },
+    "binding": "Original native receipt resolves config.yaml and backups/config/config.yaml.skills-recovery-20261104.20261104-151149; first incorrect inferred backup path failed without effects and was corrected from that receipt.",
+    "Root_private_configuration_or_backup_body_read": false,
+    "Root_read_only_metadata": {
+      "config": {
+        "bytes": 21875,
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "mtime_seconds": 1793777359
+      },
+      "native_backup": {
+        "bytes": 21875,
+        "mode": "0600",
+        "uid": 501,
+        "gid": 20,
+        "mtime_seconds": 1793775681
+      }
+    },
+    "no_metadata_change_observed_from_prior_Root_metadata": true,
+    "metadata_is_not_a_substitute_for_the_original_complete_equality_boolean": true,
+    "superseded_local_qualification": {
+      "git_commit": "72ea6e3fbe7314f3fd6c8fd84a90dab8f856d3ba",
+      "path": "provenance/skill-stack-doctor/Hermes-native-preimage-qualification-20261104.json"
+    },
+    "callback_directive_and_same_client_withdrawal_acceptance": false,
+    "native_archive_review": {
+      "path": "provenance/skill-stack-doctor/Hermes-native-archive-method-review-20261104.json",
+      "finding": "P1: silently skipped unreadable directory permits false complete-membership acceptance",
+      "original_owner_message": "Root-native-archive-review-20261104",
+      "send_accepted": true,
+      "private_input_or_cleanup_acceptance": false
+    }
+  }
 }
