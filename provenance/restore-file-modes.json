@@ -1,5 +1,5 @@
 {
-  "purpose": "Restore non-executable file modes that Git does not encode after an exact source checkout.",
+  "purpose": "Restore permission bits that Git does not encode after an exact source checkout.",
   "entries": [
     {
       "path": "provenance/agent-workstation-status/active-at-2026-09-27/SKILL.md",
@@ -924,6 +924,18 @@
       "git_blob": "32d61d8891bf668072b8eaf56419475fbf428918",
       "sha256": "0dfb7b493ac59695276ff9431f116d80a88688e1f84bd60b8643baf8e1a33ec7",
       "mode": "0600"
+    },
+    {
+      "path": "skills/codex-thread-messaging/scripts/agent-channel/claude-outbox.py",
+      "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
+      "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+      "mode": "0700"
+    },
+    {
+      "path": "provenance/codex-thread-messaging/host-channel-20261104/original-claude-outbox-v2.py",
+      "git_blob": "54ebb9463250061f5a752fc3499e8db4e08f60fb",
+      "sha256": "21a934abb31b102c57b468a80ec43794cf014f37df30c80a8c8e6f8575448798",
+      "mode": "0700"
     }
   ]
 }

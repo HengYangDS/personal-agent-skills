@@ -186,5 +186,35 @@
     "reader": "Starts one original app-server over stdio; reads one specified local thread; no resume, turn start, model call, credential extraction or queue mutation.",
     "queue": "Separate human-authorized codex queue command triggers recipient work. Queue acceptance is not completion.",
     "consumer": "Only exact native Claude deployment and owned no-model read/reload fixture; unrelated choices retained."
+  },
+  "pending_host_channel_candidate": {
+    "qualification": "host-channel-20261104/qualification.json",
+    "manifest": [
+      {
+        "path": "SKILL.md",
+        "bytes": 9932,
+        "sha256": "188a1e12e975a73b788db1eed3a9d059319b0db558d2aad40ee87d4ed9dc9077",
+        "git_blob": "5b0d2c04f26bcc79b5f5068c3e7bdcf228e5622d",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/read_codex_thread.py",
+        "bytes": 12336,
+        "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+        "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/agent-channel/claude-outbox.py",
+        "bytes": 3319,
+        "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+        "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
+        "mode": "0700"
+      }
+    ],
+    "source_status": "Source/native-fixture-qualified; not live deployed or remotely published.",
+    "canonical_sender": "scripts/agent-channel/claude-outbox.py",
+    "current_maintenance_manifest_unchanged": true,
+    "remaining_programs": "Original hook/notifier/seed sources remain with their current runtime custodian and bounded evidence, not newly shipped or activated."
   }
 }

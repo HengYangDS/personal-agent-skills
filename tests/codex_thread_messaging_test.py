@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import contextlib
+import datetime
 import importlib.util
 import io
 import json
@@ -12,6 +13,7 @@ import select
 import signal
 import subprocess
 import sys
+import tempfile
 import time
 import unittest
 from unittest.mock import patch
@@ -28,6 +30,112 @@ SPEC.loader.exec_module(READER)
 THREAD = "00000000-0000-4000-8000-000000000001"
 MARKER = "public-fixture-1"
 ORIGINAL_POPEN = subprocess.Popen
+
+OUTBOX_SCRIPT = SCRIPT.parent / "agent-channel/claude-outbox.py"
+OUTBOX_SPEC = importlib.util.spec_from_file_location("channel_outbox", OUTBOX_SCRIPT)
+OUTBOX = importlib.util.module_from_spec(OUTBOX_SPEC)
+OUTBOX_SPEC.loader.exec_module(OUTBOX)
+
+
+class FrozenDateTime(datetime.datetime):
+    @classmethod
+    def now(cls, tz=None):
+        return cls(2026, 11, 4, 10, 30, 0, tzinfo=tz)
+
+
+class OutboxTests(unittest.TestCase):
+    def setUp(self) -> None:
+        parent = SCRIPT.parents[3] / "build/runtime/work"
+        parent.mkdir(parents=True, exist_ok=True)
+        fixture = tempfile.TemporaryDirectory(prefix="channel-outbox-test-", dir=parent)
+        self.addCleanup(fixture.cleanup)
+        self.inbox = Path(fixture.name) / "codex-replies"
+
+    def send(self, text: str, *, tag: str = "fixture", source: str = "-") -> tuple[int, str, str]:
+        output, errors = io.StringIO(), io.StringIO()
+        with (
+            patch.object(OUTBOX, "INBOX", self.inbox),
+            patch.object(OUTBOX.datetime, "datetime", FrozenDateTime),
+            patch.object(OUTBOX.sys, "argv", [str(OUTBOX_SCRIPT), tag, "root", source]),
+            patch.object(OUTBOX.sys, "stdin", io.StringIO(text)),
+            contextlib.redirect_stdout(output),
+            contextlib.redirect_stderr(errors),
+        ):
+            code = OUTBOX.main()
+        return code, output.getvalue(), errors.getvalue()
+
+    def test_two_same_second_messages_preserve_full_content(self) -> None:
+        first = "first complete message 第一条\n"
+        second = "second complete message 第二条\n"
+        a = self.send(first)
+        b = self.send(second)
+        self.assertEqual((a[0], a[2], b[0], b[2]), (0, "", 0, ""))
+        self.assertNotEqual(a[1], b[1], "two successful sends must not share a destination")
+        files = sorted(self.inbox.glob("*.md"))
+        self.assertEqual(len(files), 2)
+        bodies = [p.read_text().split("\n", 1)[1] for p in files]
+        self.assertCountEqual(bodies, [first, second])
+        self.assertEqual([p.stat().st_mode & 0o777 for p in files], [0o600, 0o600])
+        self.assertEqual(list(self.inbox.glob("*.partial")), [])
+
+    def test_existing_destination_is_preserved_and_next_name_is_used(self) -> None:
+        self.inbox.mkdir(parents=True)
+        destination = self.inbox / "fixture-from-root-20261104T103000Z.md"
+        destination.write_text("foreign complete message\n")
+        result = self.send("new complete message\n")
+        self.assertEqual((result[0], result[2]), (0, ""))
+        self.assertEqual(destination.read_text(), "foreign complete message\n")
+        published = Path(result[1].strip())
+        self.assertEqual(published.name, "fixture-from-root-20261104T103000Z.2.md")
+        self.assertTrue(published.read_text().endswith("new complete message\n"))
+        self.assertEqual(published.stat().st_mode & 0o777, 0o600)
+        self.assertEqual(published.stat().st_nlink, 1)
+        self.assertCountEqual(list(self.inbox.iterdir()), [destination, published])
+
+    def test_publication_error_returns_failure_and_removes_only_owned_partial(self) -> None:
+        self.inbox.mkdir(parents=True)
+        foreign = self.inbox / ".foreign.partial"
+        foreign.write_text("preserve foreign bytes\n")
+        with patch.object(OUTBOX.os, "link", side_effect=PermissionError(13, "denied")):
+            code, output, errors = self.send("complete message\n")
+        self.assertEqual((code, output), (1, ""))
+        self.assertIn("message not delivered", errors)
+        self.assertEqual(foreign.read_text(), "preserve foreign bytes\n")
+        self.assertEqual(list(self.inbox.iterdir()), [foreign])
+
+    def test_original_cli_complete_unicode_message_and_bounded_cleanup(self) -> None:
+        text = "complete CLI message 完整消息\n" * 100
+        result = subprocess.run(
+            [sys.executable, "-I", "-B", str(OUTBOX_SCRIPT), "fixture", "root", "-"],
+            input=text,
+            text=True,
+            capture_output=True,
+            timeout=5,
+            env={**os.environ, "AGENT_CHANNEL_STATE": str(self.inbox.parent)},
+        )
+        self.assertEqual((result.returncode, result.stderr), (0, ""))
+        destination = Path(result.stdout.strip())
+        self.assertEqual(destination.parent, self.inbox)
+        self.assertEqual(destination.read_text().split("\n", 1)[1], text)
+        self.assertEqual(destination.stat().st_mode & 0o777, 0o600)
+        self.assertEqual(list(self.inbox.iterdir()), [destination])
+
+    def test_input_and_directory_io_failures_report_without_publication(self) -> None:
+        code, output, errors = self.send("", source=str(self.inbox.parent / "absent.txt"))
+        self.assertEqual((code, output), (1, ""))
+        self.assertIn("cannot read message", errors)
+        self.assertFalse(self.inbox.exists())
+        with patch.object(OUTBOX.Path, "mkdir", side_effect=PermissionError(13, "denied")):
+            code, output, errors = self.send("complete message\n")
+        self.assertEqual((code, output), (1, ""))
+        self.assertIn("message not delivered", errors)
+        self.assertFalse(self.inbox.exists())
+
+    def test_invalid_recipient_name_is_refused_before_inbox_creation(self) -> None:
+        code, output, errors = self.send("must not be sent\n", tag="fixture\n")
+        self.assertEqual((code, output), (2, ""))
+        self.assertIn("tag and sender", errors)
+        self.assertFalse(self.inbox.exists())
 
 
 def entry(role: str, text: str, phase: str | None = None, turn: str = "turn-1") -> dict:

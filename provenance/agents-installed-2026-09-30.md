@@ -7,130 +7,57 @@ separate acceptance.
 
 ## Current checkpoint
 
-All eight outcomes remain **open**. The native inventory's `next_actions/0`
-through `next_actions/7` is the sole executable progress owner; historical
-results below do not create new work or current acceptance.
+All eight outcomes remain **open**. The JSON `next_actions/0` through
+`next_actions/7` is the sole executable progress owner. This checkpoint records
+changed acceptance, not another checklist.
 
 ### Facts and evidence
 
-The [frozen source/supply qualification](capability-admission/frozen-source-supply-20261104.json)
-resolved the failed full-force check through one original cached check: all
-**270** selected bindings reported `up_to_date`, with every native ID, source,
-preset, tag and explicit consumer choice unchanged. Separate original checks
-of Humanizer, Hallmark and Archify passed. The official latest Release metadata
-is **Humanizer v3.1.0 / Archify v3.2.0**. A bound revision or downstream
-source check is not proof that every primary publisher is latest or every
-running consumer has loaded the source. No package was replaced or installed.
+The [channel source qualification](codex-thread-messaging/host-channel-20261104/qualification.json)
+converges on the original author's numbered no-overwrite sender. Complete name
+validation, owned-partial cleanup and controlled I/O failure now pass **21**
+native tests and **six** Python 3.12 controls. The extra UUID implementation and
+unit-test directories are gone. No existing hook, notifier or live sender changed.
 
-The default native Homebrew inventory reports only the deliberately pinned
-**Mise 2026.10.25** behind formula **2026.11.0**, and no outdated casks.
-The existing Mise owner must qualify its three named safe+locked project
-consumers before releasing the pin. This does not qualify non-Homebrew software,
-auto-update channels, binary security or runtime recovery.
+Original Manager **1.43.3**, Claude CLI **2.1.318** and SDK **0.3.285** accept
+candidate, same-ID rollback, restoration, withdrawal refusal and final restoration
+on **one isolated no-model connection**. All three candidate files are completely
+read: **9,932 / 12,336 / 3,319 bytes**. All three alias reads refuse after withdrawal;
+the added helper also refuses after source rollback. The **158,316-byte** original
+result reconstructs exactly from compact metadata and immutable complete Git
+blobs. This is not warm-session use, natural triggering or channel delivery.
 
-The complete failed check, successful native results and public release inputs
-are retained in one independently read-back ZIP under the existing artifact
-owner. Only its exact redundant raw input files are retired; credentials,
-package contents, consumer configuration and foreign state are untouched.
-All preceding acceptance, failures and recovery duties remain bound to the
-complete signed `5aa36883dc617f72d4bcdf4ad9c001b5f04763c4` checkpoint and
-six unchanged actions, with exact preimage pointers/digests in the receipt.
+The actual Claude-only package, source binding, selection and two live files
+remain unchanged. Its pending candidate does not update the live lineage manifest
+or deployment map. New bulk evidence stays in the existing ignored `build`
+custody with an exact consumer, release condition and review date; no ignore
+rule is bypassed. The temporary native stage still requires exact release after
+signed source custody.
 
-The [original-session catalog qualification](skill-stack-doctor/Hermes-original-session-catalog-20261104.json)
-accepts the original Hermes writer's terminal `commands.catalog`: **0.7823 seconds**
-under the native **30-second** default, with one selected `/skill-stack-doctor`
-entry and no quick/plugin/registry shadow. Current canonical and helper source
-bindings match. Root's earlier pure-read premise was wrong: canonical Skill
-dispatch builds a directive without automatic model submission, but native
-usage/reuse writes can emit first-party and plugin lifecycle hooks. No dispatch
-was replayed. The global catalog warning remains unqualified. Its receipt binds
-the complete preceding checkpoint and action2 at signed
-`5cb28e4f1373be6f3e274e470393e39de9d417c0`.
+Prior accepted scopes retain their original receipts: [source/supply](capability-admission/frozen-source-supply-20261104.json),
+[Hermes catalog](skill-stack-doctor/Hermes-original-session-catalog-20261104.json),
+[current Hermes preimage](skill-stack-doctor/Hermes-native-preimage-qualification-20261104.json)
+and [RepoWise image](skill-stack-doctor/RepoWise061-full-image-qualification-20261104.json).
+A pinned source check is not latest-primary or runtime proof; current private
+preimage equality remains the original custodian's duty. The complete image is
+not original-client adoption. Preserve deliberately pinned Mise **2026.10.25**.
 
-The [native Hermes preimage qualification](skill-stack-doctor/Hermes-native-preimage-qualification-20261104.json)
-accepts the original custodian's complete native file restore at its recorded
-**07:16 UTC** boundary. Current config metadata is later (**07:29 UTC**);
-equal size and permissions cannot prove either content equality or a difference.
-Root verifies both current public backup/backend files against official
-**v0.22.7** and the exact private scratch absence, without reading private
-configuration or backup bodies. One precise handoff asks the existing custodian
-to validate current full equality: reuse if equal, preserve a new native preimage
-only if changed. Current equality and live consumer recovery remain unproved;
-no old configuration is restored, new patch installed or service restarted.
-
-The [RepoWise complete-image qualification](skill-stack-doctor/RepoWise061-full-image-qualification-20261104.json)
-now accepts the original owner's complete **135-package** image on Python
-**3.12.16**, with **33** dependency updates and no added or removed packages.
-All five public receipt digests and the complete **146-file** original archive
-match; its native result records **19,836** hashed RECORD entries and **2,469**
-complete publisher bodies. The recorded native build, publisher read, retained
-read-only fixture and fresh canonical CLI all exit zero. Root rederives the
-saved full-image scan: **298 to 292** matches, no new package/advisory pairs.
-That is not exploitability or zero-risk proof; filelock **3.20.3** remains under
-the official LiteLLM constraint with its named removal condition.
-
-Current exact Docker metadata verifies the content-addressed new image and
-both old/new running containers. This does not prove the original Codex bridge
-or Hermes warm consumer adopted it. The next operation is the supported exact
-client transition, not another image build, scan or connectivity replay.
-The archived loose stage is absent; original recovery and consumed images stay
-preserved. All inherited source/CJK/history/consent/recovery duties and the
-complete preceding action/checkpoint remain bound to signed `961d77d5739ed2146e0afc965fde1a2abfb0c121`.
-
-The [exact historical public-tree compaction](agents-installed-2026-09-30.json#native_20261104_exact_historical_public_tree_compaction)
-replaces only two old bulk values with complete signed Git/blob/JSON-pointer
-references. That historical receipt is **3,076,992 bytes smaller**; the original
-remote body and all **4,582** protected-source rows reconstruct exactly. Every
-other historical acceptance, failure and recovery value is unchanged. No Skill,
-consumer selection, runtime, private store or Git history changed. This is
-housekeeping, not completion of any remaining capability.
-
-The local cleanup commit is signed and the source tree is clean, but publishing
-is **not complete**: the configured SSH write was refused, and two original
-HTTPS writes returned GitHub `Internal Server Error`. The last native read
-finds remote main still at `c2352cace04744e22855ccccfe30004bfde6d780`.
-Further unchanged pushes are stopped; exact signed local commits and original
-remote custody are preserved. Resume publication only after the existing native
-write consumer recovers, then verify all affected remote bytes and modes.
-
-The [original Git write/status qualification](agents-installed-2026-09-30.json#native_20261104_original_Git_write_controls_and_official_status)
-passes exact native ref reads, local graph connectivity and complete-pack
-dry-run; actual complete-pack publication still returns a remote error. The
-complete official status captured at **10:16 UTC** reports **Git Operations
-degraded / API Requests operational**, with incident `smtdswd1h2w4` investigating.
-The configured public key remains registered; public API identity and push
-metadata do not prove Git authentication or publication. No missing key or
-need for a password, trust, scope or source change is established. Wait for
-materially changed official Git status before one rechecked native publication;
-do not substitute another publisher or repeated authentication attempts. The
-official incident does not prove every preceding failure has that same cause.
+Publishing is **unfinished**. Official Git status still reports degraded Git
+Operations and operational API Requests; incident `smtdswd1h2w4` is investigating.
+Do not retry unchanged pushes, infer a missing key or replace credentials.
 
 ### Unproved scope and next actions
 
-- **Consumers:** the original Hermes writer qualifies existing native
-  lifecycle-hook consumers and effects before a newly admitted full directive
-  route or an accepted actual original-client journey. Keep the old request's
-  outcome unknown without replay; catalog success is not full reading,
-  withdrawal or Desktop acceptance. Retain accepted CLI/Dashboard scope and
-  all inherited five-consumer full-use, natural-trigger, withdrawal/refusal/
-  restoration, recovery and deferred Humanizer workspace-upload duties.
-- **MCP and memory:** the original RepoWise owner qualifies Linux runtime
-  artifacts, preserved-store cutover and rollback before its current-source
-  CJK/history/semantic acceptance. Other original client/MEMORY/Semantica owners
-  finish connected results, consent, canonical source-version withdrawal and
-  crash recovery. Version parity, a complete wire capture or one note read is
-  not whole-system recovery.
-- **Adopters and suppliers:** original DI Effect/Alphasim proof/forge owners
-  finish their declared whole-source/hosted/protected-delivery gates. The
-  original Hermes writer closes the reported Hindsight frontend version gap;
-  Root does not compete for its installation or configuration.
-- **Closeout:** qualify only materially new owner evidence, publish changed
-  owned records, and remove only released exact residue. Preserve the completed
-  Diagram Design retirement and all named recovery/failed-original custody.
+Finish the existing original writers' five-consumer useful-read/trigger/lifecycle,
+MCP consent/results/recovery, MEMORY canonical-source withdrawal, stable-supply
+recovery and adopter proof/publication duties. Humanizer workspace upload remains
+deferred by the current foreground restriction. Original channel/runtime and
+remote acceptance are separate from the qualified source fixture.
 
-Review at the next safe changed-evidence boundary or **2026-11-06**. No further
-unchanged version polling, new manager/controller, vendor formatting, user-model
-or credential change, protected session restart, or foreground takeover.
+The complete preceding checkpoint and all eight action commitments remain at
+signed `10bd8a9cb2a554fb9a0cfe733bc91844dcd4525a`, with exact paths, section and digest
+in the channel receipt. Review **2026-11-05** or a materially changed original
+owner/official outcome; preserve failures, recovery, foreign work and user sessions.
 
 ## Facts
 

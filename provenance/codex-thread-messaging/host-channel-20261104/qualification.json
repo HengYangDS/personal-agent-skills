@@ -1,0 +1,140 @@
+{
+  "schema_version": "personal-agent-skill-qualification-v1",
+  "observed_at_utc": "2026-11-04T11:02:56.690900+00:00",
+  "package": "codex-thread-messaging",
+  "decision": "Qualify the optional-channel entry and one canonical sender source candidate; live publication and deployment remain pending.",
+  "current_manager_id": "94e457b1-186e-4059-a6c5-6876ad1891d7",
+  "preserved_selection": [
+    "claude_code"
+  ],
+  "authored_sender": {
+    "original_v1": "original-claude-outbox.py",
+    "original_v1_sha256": "83265b4cb3276829c0dc60452135cb962cedaa624f9a07284a839fd00f46a835",
+    "original_v2": "original-claude-outbox-v2.py",
+    "original_v2_sha256": "21a934abb31b102c57b468a80ec43794cf014f37df30c80a8c8e6f8575448798",
+    "owner": "Claude session fbee0c; local integration, not vendor Skill or proven exclusive originality",
+    "convergence": "Keep authored numbered hard-link publication; remove unexposed UUID candidate. Add complete name validation, owned-partial failure cleanup and controlled input/directory I/O failure."
+  },
+  "candidate_manifest": [
+    {
+      "path": "SKILL.md",
+      "bytes": 9932,
+      "sha256": "188a1e12e975a73b788db1eed3a9d059319b0db558d2aad40ee87d4ed9dc9077",
+      "git_blob": "5b0d2c04f26bcc79b5f5068c3e7bdcf228e5622d",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/read_codex_thread.py",
+      "bytes": 12336,
+      "sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+      "git_blob": "1898a6fd86e08301901a7fe84d6ee86734d70a41",
+      "mode": "0644"
+    },
+    {
+      "path": "scripts/agent-channel/claude-outbox.py",
+      "bytes": 3319,
+      "sha256": "2166c494833383747d1bfddb22d6b953bbc69874d827c5efd6ea43e5f38c2e6a",
+      "git_blob": "f96a51c9e487d236fb0a10ef6057cec42e294c11",
+      "mode": "0700"
+    }
+  ],
+  "source_tests": {
+    "native_command": "deno task test:thread-messaging",
+    "tests": 21,
+    "passed": true,
+    "python312_command": "/opt/homebrew/bin/python3.12 -I -B tests/codex_thread_messaging_test.py OutboxTests",
+    "python312_version": "3.12.16",
+    "outbox_tests": 6,
+    "passed_python312": true,
+    "complete_original_results": "public-tool-results.json",
+    "red_scope": "Original v1 overwrites same-second messages and accepts a newline recipient. Authored v2 retains the invalid-name and publication-error boundary; independent review also reproduced unhandled input I/O. Saved RED output and complete originals retained."
+  },
+  "reference_check": {
+    "scenario": "Explicitly authorized Codex sender to a known Claude session using the complete entry",
+    "baseline": "Original entry had no sender reference.",
+    "candidate": "Returns the canonical package-relative command and distinct sender/receiver authorization, bounded notifier and correlated-final boundaries.",
+    "scope": "One reference retrieval and independent source review, not natural triggering or model benefit."
+  },
+  "native_fixture": {
+    "manager_version": "1.43.3",
+    "fixture_id": "939249dc-2383-44ae-bd25-4f4ef5c15b41",
+    "claude_cli": "2.1.318",
+    "sdk": "0.3.285",
+    "same_connection_phases": [
+      "candidate",
+      "rollback",
+      "restored",
+      "withdrawn",
+      "restored-final"
+    ],
+    "catalog_counts": [
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "complete_candidate_read_bytes": [
+      9932,
+      12336,
+      3319
+    ],
+    "withdrawal_all_three_alias_reads_refused": true,
+    "rollback_added_helper_refused": true,
+    "source_file_and_mode_parity": true,
+    "normal_terminal_exit": 0,
+    "no_model_prompt": true,
+    "no_credential_helper_call": true,
+    "caller_correction": "settingSources=[] excluded user Skill discovery. Retained failed fixture result, then used the original user setting source in the isolated CLAUDE_CONFIG_DIR; did not alter a live permission or repeat a model call.",
+    "complete_result": "native-cycle.references.json",
+    "complete_result_bytes": 158316,
+    "complete_result_sha256": "b51938f34bc6040cc733c777a578f1a8104b12a07eb5649f225df3ab9578c78d",
+    "reconstruction": "Replace each exact {git_blob_base64,bytes,sha256} contents reference with base64 of its immutable complete Git blob, preserving object order; serialize with two-space indentation and one final newline. Independently reconstructed all158316bytes exactly before compaction."
+  },
+  "preserved_live_state": {
+    "entry_sha256": "f25e0cd503c71b042b1cf5870380ff10d46828fd808d0f40fb031830b4f2b6bd",
+    "reader_sha256": "0c0e641d2fcd343ab2e9ea947cc0b99e21e77e058910ec9b97dcc66b9d53d50a",
+    "sender_deployed": false,
+    "source_binding": "Existing Git source and Claude-only selection unchanged; deployment-targets.json needs no candidate revision."
+  },
+  "unproved": [
+    "Signed remote publication and original same-ID live update",
+    "Warm Claude session full read/use/withdrawal/refusal/restoration",
+    "Author runtime sender cutover and complete hook/notifier/seed source qualification",
+    "Notification/delivery of the single source-ownership handoff",
+    "Natural triggering, model advantage, Windows and other hosts"
+  ],
+  "retained_bulk": {
+    "path": "build/evidence/codex-thread-messaging/host-channel-20261104/native-and-originals.tar.gz",
+    "bytes": 57093,
+    "sha256": "53f45b735cd3c96ff9db7161036affedcaded8b87cb78ac75b8bdfee63b057d1",
+    "files": 31,
+    "full_hash_and_mode_readback": true,
+    "owner": "Root channel source admission and original runtime source custodian",
+    "exit_condition": "Release only after canonical source/runtime acceptance and original-owner release of unqualified donor-program evidence; failed controls and complete Git-reconstructible originals remain preserved.",
+    "review_date": "2026-11-05",
+    "policy": "New bulk archives remain in ignored build custody; no ignore bypass or source-tree archive exception."
+  },
+  "cleanup": {
+    "superseded_uuid_candidate_removed": true,
+    "unit_fixture_directories_absent": true,
+    "temporary_native_stage": "Pending exact release after signed source/blob custody; no user state cleanup."
+  },
+  "publication_hold": {
+    "official_endpoint": "https://www.githubstatus.com/api/v2/summary.json",
+    "git_operations": "degraded_performance",
+    "api_requests": "operational",
+    "incident": "smtdswd1h2w4",
+    "incident_updated_at": "2026-11-04T10:38:49.827Z",
+    "unchanged_push_not_repeated": true
+  },
+  "complete_predecessor": {
+    "commit": "10bd8a9cb2a554fb9a0cfe733bc91844dcd4525a",
+    "ledger_path": "provenance/agents-installed-2026-09-30.json",
+    "action_pointer": "/next_actions/0",
+    "action_raw_utf8_sha256": "ebf48f590d16751b5a49d72b433c8abefdd2c90834597368c74a771c28f8f6e2",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_section": "Current checkpoint",
+    "checkpoint_raw_utf8_sha256": "1387380ca9b86cd05d710122c1a3e53d61389457647361b9239ac52a8ef3dcf4"
+  }
+}
