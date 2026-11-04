@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T08:24:28.079125+00:00",
+  "scope": "Frozen source/supply check and forward-only operational checkpoint compaction, not package installation or consumer capability delivery",
+  "predecessor": {
+    "commit": "5aa36883dc617f72d4bcdf4ad9c001b5f04763c4",
+    "signature": "Previously verified signed maintainer commit; current HEAD unchanged at prewrite",
+    "actions": {
+      "0": {
+        "commit": "5aa36883dc617f72d4bcdf4ad9c001b5f04763c4",
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/next_actions/0",
+        "raw_utf8_sha256": "9a16364db4096e80cafc4c921c4568cf580fff41b8024a754598cd21ea585c97"
+      },
+      "6": {
+        "commit": "5aa36883dc617f72d4bcdf4ad9c001b5f04763c4",
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "/next_actions/6",
+        "raw_utf8_sha256": "480dafec27d27ce27f50dee54b50be52dd76fe7baf342aacc8ef29ef4610c4d9"
+      }
+    },
+    "checkpoint": {
+      "path": "provenance/agents-installed-2026-09-30.md",
+      "start_marker": "## Current checkpoint",
+      "end_marker": "\\n## Facts",
+      "bytes": 9587,
+      "sha256": "1ffc64870b5f3cd67b8f99a05115ffbfe2468d4b716a6d9f3bae0fdb9a9d1d5d"
+    }
+  },
+  "source_check": {
+    "physical_root": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "native_executable": "/Users/yheng/.skills-manager/bin/skills-manager-cli",
+    "version": "1.43.3",
+    "full_force_attempt": {
+      "exit_code": 124,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0,
+      "deadline_seconds": 120,
+      "kill_grace_seconds": 2,
+      "acceptance": false,
+      "caller_assertion": "The preliminary caller rejected legitimate SCP-style git@github.com:HengYangDS/personal-agent-skills.git; shell continued into native check. This is a caller defect, not source invalidity or a native resolver error."
+    },
+    "changed_strategy": "One original cached check --all after the forced check populated the native cache; no unchanged full-force retry",
+    "cached_native_check": {
+      "exit_code": 0,
+      "rows": 270,
+      "up_to_date": 270,
+      "errors": 0,
+      "skipped": 0,
+      "exact_ID_set_equal": true,
+      "claim": "No update reported for the selected bindings; pinned refs and downstream distributions do not establish every primary publisher latest release."
+    },
+    "independent_targeted_force_checks": {
+      "humanizer": "up_to_date, exit0",
+      "hallmark": "up_to_date, exit0",
+      "archify": "up_to_date, exit0"
+    },
+    "complete_native_inventory_preserved": {
+      "rows": 270,
+      "fields": "Every native row, keyed by ID, equal before/after: paths, descriptions, sources, presets, tags and explicit selections",
+      "source_types": {
+        "git": 260,
+        "import": 6,
+        "local": 4
+      }
+    },
+    "official_latest_release_metadata": {
+      "archify": {
+        "repository": "https://github.com/tt-a1i/archify",
+        "tag": "v3.2.0",
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2026-10-19T00:43:00Z"
+      },
+      "humanizer": {
+        "repository": "https://github.com/blader/humanizer",
+        "tag": "v3.1.0",
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2026-09-28T05:55:12Z"
+      },
+      "hallmark": {
+        "latest_release_endpoint": "https://api.github.com/repos/Nutlope/hallmark/releases/latest",
+        "observed_http_status": 404,
+        "qualification": "No latest Release record returned at this endpoint. The bound native source check passed; this does not prove repository/package absence or a stable-version defect."
+      }
+    }
+  },
+  "brew": {
+    "command": "HOMEBREW_NO_AUTO_UPDATE=1 brew outdated --json=v2",
+    "exit_code": 0,
+    "outdated_formulae": 1,
+    "outdated_casks": 0,
+    "retained_pin": {
+      "name": "mise",
+      "installed": "2026.10.25",
+      "current_formula": "2026.11.0",
+      "pinned": true,
+      "owner": "Existing Mise repair task",
+      "next_action": "Qualify safe+locked resolution on the three already named projects and release the pin before promotion"
+    },
+    "qualification": "Default native outdated inventory only; no auto-update/greedy refresh or non-Homebrew/current binary security/runtime recovery acceptance.",
+    "frontend_boundary": "Original Hermes writer reports API1.2.0/Web1.1.0; report is not Root runtime acceptance and the writer remains sole mutator."
+  },
+  "custody": {
+    "archive": "/Users/yheng/projects/personal-agent-skills/build/artifacts/frozen-source-supply-20261104.zip",
+    "bytes": 95998,
+    "sha256": "c1f9218257da2ab11434b6b004e6622646e0292764b59727e032654dc3879625",
+    "complete_member_manifest": [
+      {
+        "path": "frozen-270-native-inventory-20261104.json",
+        "bytes": 158463,
+        "sha256": "23a7c14e2a11e57dcbd79faae14aa7cdfe480e0b476b6e9a0b0f5c7cc74ae337",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-270-preserved-inventory-20261104.json",
+        "bytes": 158463,
+        "sha256": "23a7c14e2a11e57dcbd79faae14aa7cdfe480e0b476b6e9a0b0f5c7cc74ae337",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-270-source-check-20261104.json",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600"
+      },
+      {
+        "path": "frozen-270-source-check-20261104.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0600"
+      },
+      {
+        "path": "frozen-270-source-check-20261104.exit",
+        "bytes": 4,
+        "sha256": "ca2ebdf97d7469496b1f4b78958f9dc8447efdcb623953fee7b6996b762f6fff",
+        "mode": "0600"
+      },
+      {
+        "path": "frozen-270-cached-check-20261104.json",
+        "bytes": 45093,
+        "sha256": "1255f020105e2226bf2373aa8c17e7c4eefd63d6db259aaefbda2302294f580b",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-270-cached-check-20261104.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-270-cached-check-20261104.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-humanizer-check-20261104.json",
+        "bytes": 162,
+        "sha256": "fc2e5afc486761a0c90b1ce9aa75fd03188f2e9b5ac08e9bf0bddb6f2c9b23fc",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-humanizer-check-20261104.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-humanizer-check-20261104.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-hallmark-check-20261104.json",
+        "bytes": 161,
+        "sha256": "e392dd29dd5675751d68548ed38b983c2c6cc7d001d05e40a9a6593c6fc2d954",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-hallmark-check-20261104.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-hallmark-check-20261104.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-archify-check-20261104.json",
+        "bytes": 160,
+        "sha256": "4eb0d3625f143765045ec63514d9846c9db77fc24af2bfde2cd2737232595944",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-archify-check-20261104.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-archify-check-20261104.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-brew-outdated-20261104.json",
+        "bytes": 230,
+        "sha256": "3310e05684bcddbb74d1db6bf8892fbc75734e5289c654af847308e5e66f38b8",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-brew-outdated-20261104.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-brew-outdated-20261104.exit",
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-archify-release-20261104.json",
+        "bytes": 8204,
+        "sha256": "1df689876a7c124b778a70b2eefee1ebde1dd1ad2baf6c517736f67143c7e9c5",
+        "mode": "0644"
+      },
+      {
+        "path": "frozen-humanizer-release-20261104.json",
+        "bytes": 3632,
+        "sha256": "e42a530bc12b0de7598b546d51dd8214eb0bf791f59a83117c41cbdca7c911c9",
+        "mode": "0644"
+      }
+    ],
+    "archive_integrity_and_complete_original_byte_readback": true,
+    "consumer": "Root frozen source/supply decision and reproducible failed-attempt evidence",
+    "release_condition": "Keep the immutable archive until the Root accepts an explicitly superseding source/supply snapshot and releases these originals; no automatic disposal",
+    "review_date": "2026-11-06",
+    "offsite_archive_acceptance": false
+  },
+  "housekeeping": {
+    "source_inputs_to_retire": 22,
+    "removal": "Exact no-follow regular files, rechecked hash/mode before unlink; native failure retained as complete archive members",
+    "outside_batch_paths_removed": false,
+    "exact_raw_input_absence_verified": true,
+    "logical_bytes_retired": 374582
+  },
+  "unproved": [
+    "Actual five-consumer invocation/natural triggering and warm-session withdrawal/refusal/restoration",
+    "Hermes unknown server-side result and original-session directive/catalog acceptance",
+    "MCP/Memory consent, source-version, same-connection and crash recovery",
+    "Adopter whole-source coverage, hosted/protected publication and remaining custody",
+    "All pinned/non-Homebrew suppliers and complete binary-security/runtime recovery",
+    "Whole eight-part goal completion"
+  ]
+}
