@@ -8,54 +8,47 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-remains the sole executable progress owner. Only actions **0** and **2** change.
-Their complete preceding text and checkpoint remain at signed `06b7ccd`, bound
-by `native_20261105_Manager_GUI_Hallmark_and_Hermes_reader_increment/predecessor`.
+remains the sole executable progress owner. Only actions **0** and **5** change.
+Their complete predecessor and checkpoint remain at signed `0247b920`, bound by
+`native_20261105_Manager_fixture_terminal_and_MEMORY_source_review/predecessor`.
 
 ### Facts and evidence
 
-The [current Manager GUI, Hallmark source and original Hermes reader receipt](skill-stack-doctor/Manager1433-Hindsight-GUI-Hallmark-source-20261105.json)
-closes a real GUI observation gap. Original **Manager 1.43.3** opened Hindsight
-through its supported command palette, in the background. All **27** source
-headings and the complete final paragraph appeared; the unavailable-content
-message did not. Complete central/source bytes still match at **83,037 bytes**.
-Per-node accessibility clipping is separate from source loss: every rendered
-character and whole-library GUI acceptance remain unproved. The detail, search
-and two navigation-group changes were restored; Manager stays running. No
-foreground, permissions, source patch or protected-session action occurred.
+The [original Manager fixture receipt](ocr-and-documents/Manager1433-app-visible-guard-20261105.json)
+qualifies exact cleanup, not an upgrade. Both library-only fixtures were removed
+natively; all **270** identity/source/preset/selection rows, five production OCR
+files/modes and three protected literal links remain equal. The current GUI
+shows **270**, with search/filter restored and detail closed. The authorized
+pixel action returned `noWindowsAvailable` before confirmation. `Raise` returning
+is not proof of App activation; exact foreground duration and original foreground
+restoration remain unverified. No candidate upgrade, same-ID rollback or
+production migration occurred. Full failed controls and recovery remain retained.
 
-The newly observed Hallmark update is exact original **2.0.0** default-branch
-maintenance, **de4999e0**: all **187** package blobs and modes match the official
-nontruncated tree. Its three changed files and license were completely read back
-from the original GitHub API; **1,309** reads through seven existing aliases match.
-All **270** identity/source/selection rows remain equal. Native automatic backup
-**d3f8ede** and its complete three changed remote blobs are verified. Its unsigned
-automatic history is preserved; who caused the update is unproved. Root did not
-update or undo it. No helper/model trial or warm-consumer acceptance is inferred.
-
-The original Hermes writer's existing prepared-reader fixture was independently
-checked: both names return the **15,308-byte** Nous PDF entry; its OCR reference
-returns **8,739 bytes**. Withdrawal refuses all three reads and empties the PDF
-catalog; restoration returns every byte in the same process. The original
-complete-state writer was used, without cache resets. The fixture is absent;
-this is not production topology, a running App or successful Manager rollback.
+The [MEMORY signed-source review](skill-stack-doctor/Memory-native-candidates-source-review-20261105.json)
+verifies both complete patch bytes against signed **f9b1a257** and the current
+original plan's **54** checkboxes and **six** unchecked Repair2 composites.
+Its Hindsight **17** and Semantica **43/11** test results remain original-owner
+reports, not Root-replayed tests or production acceptance. The owner repository
+has no configured remote. Its implementation window ended at **18:00 UTC** on
+November 4; this review does not renew it or admit a runtime cutover.
 
 ### Unproved scope and next action
 
-The [native same-ID removal guard](ocr-and-documents/native-source-and-removal-guard-20261105.json)
-remains: `library: DESCRIPTION.md`. Root must qualify the original supported
-confirmation/update/rollback before coordinated production cutover. The existing
-Hermes writer then reconciles exact profile-relative references and native extras
-and verifies actual full reading, withdrawal refusal and restoration. Only the
-OpenAI PDF Hermes projection may be withdrawn; both central IDs, Claude's OpenAI
-PDF choice and complete old-package recovery remain protected. No bypass, force,
-second writer, new controller, model trial, cache reset or session restart.
+Resolve the supported original Cua activation/window/input contract before a
+newly admitted bounded confirmation; do not replay the failed click or ask the
+same unchanged approval again. Qualify native same-ID Nous PDF/OCR update and
+rollback, then coordinate the original Hermes reference/full-read/refusal/restore
+transaction. Preserve both central IDs, Claude's OpenAI PDF choice, all other
+selections and complete old-package recovery. Only OpenAI PDF's Hermes projection
+may be withdrawn after acceptance.
 
-All inherited useful-task, MCP/MEMORY, adopter, stable-supply, rights, PR and
-recovery obligations remain with their original owners. Humanizer remains
-foreground-deferred; Mise **2026.10.25** remains behind its original release gate.
-Review **2026-11-06**, or changed original evidence. Preserve earlier complete
-failed receipts and recovery custody; no publication-proof-only follow-up commit.
+Original MEMORY owners retain source-semantic, frozen-budget, failed-history,
+all-entry/crash and original-consumer obligations. All inherited useful-task,
+MCP, adopter, stable-supply, rights, PR and recovery duties remain open with their
+original owners. Humanizer remains foreground-deferred; Mise **2026.10.25**
+retains its original release gate. Review **2026-11-06** or materially changed
+evidence. No vendor patch, new controller, private-store read, session restart
+or disposal of uniquely consumed recovery; no proof-only follow-up commit.
 
 ## Facts
 

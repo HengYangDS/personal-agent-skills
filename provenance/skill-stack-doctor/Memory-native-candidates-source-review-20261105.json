@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T18:05:11.973871+00:00",
+  "scope": "Root independent complete-source identity/review and current public original-owner plan reconciliation only; no replay of owner tests or production acceptance.",
+  "source_owner": {
+    "repository": "/Users/yheng/projects/agent-memory",
+    "HEAD": "f9b1a257734abd0c6179616abb17ee48e8bbd5ce",
+    "signature": "G",
+    "working_tree_clean": true,
+    "configured_git_remotes": [],
+    "remote_publication_qualified": false
+  },
+  "patches": [
+    {
+      "path": "integrations/hindsight/native-final-candidate-admission.patch",
+      "bytes": 10582,
+      "sha256": "8b1a46b025a3d8e2c626a681b6ab40c9bf9fe676b3cebd49af67e7a8f103f95b",
+      "signed_HEAD_blob_equal": true,
+      "complete_source_read": "Earlier in this same continued task at signed 7e09ffba; current patch bytes remain identical at f9b1a257.",
+      "mechanism_scope": "Built-in strict candidate-policy admission before publication; invalid stored policy is validated before the no-new-facts early return. Exact source-ID equality and word bounds do not prove source-semantic use.",
+      "owner_reported_tests_not_replayed_by_Root": {
+        "native_source_method_cases": 17,
+        "imported_typed_schema_and_disposable_PostgreSQL_worker": "owner-reported pass"
+      }
+    },
+    {
+      "path": "integrations/semantica/patches/native-restoration-admission.patch",
+      "bytes": 36699,
+      "sha256": "3c991ccc953f9940bbc015c5dfd5e0dc48f14b38ccd732dc6c671b537f4c3dfe",
+      "signed_HEAD_blob_equal": true,
+      "complete_source_read": "Earlier in this same continued task at signed 7e09ffba; current patch bytes remain identical at f9b1a257.",
+      "mechanism_scope": "Current native provenance binds declared source versions and explicit aliases; frozen metadata and audit-predecessor exclusions prevent archived-alias fallback bypass. Tuples do not prove current prose/source authenticity.",
+      "owner_reported_tests_not_replayed_by_Root": {
+        "imported_native_cases": 43,
+        "native_source_method_cases": 11,
+        "installed070_temporary_copy_cases": 43
+      }
+    }
+  ],
+  "read_public_acceptance_sections": [
+    "docs/acceptance.md#native-candidate-policy-enforcement-2026-11-04",
+    "docs/acceptance.md#native-source-version-restoration-admission-2026-11-04",
+    "docs/acceptance.md#post-publication-owned-housekeeping-2026-11-04"
+  ],
+  "current_plan": {
+    "path": "docs/superpowers/plans/2026-10-01-mem0-runtime.md",
+    "sha256": "8e962c26b9e2d245173c24c82fcc9f657c6192db74355424c1c83d2fc450fe78",
+    "checkboxes": 54,
+    "unchecked_Repair2_composites": 6,
+    "complete_task_statements_sha256": "7fa95b012f82c6e60093b45687158909150219ae5f9595a292e9ead5d568e54b",
+    "original_owner_execution_window_ended_at": "2026-11-04T18:00:00Z",
+    "window_renewed_by_this_review": false
+  },
+  "unverified": [
+    "Actual complete-source semantic use and useful automatic synthesis/citations",
+    "Frozen aggregate identity/request/output/deadline enforcement and failed-member historical recovery",
+    "Production mappings/unmatched history, all-entry/crash and continuous post-withdrawal policy",
+    "Original browser/client invocation and source withdrawal/refusal/restoration",
+    "Current persisted/effective state of the owner-reported missing native heartbeat",
+    "Upstream maintainer adoption and production runtime cutover"
+  ],
+  "protected_boundary": {
+    "private_receipts_or_stores_read": false,
+    "tests_replayed": false,
+    "source_config_model_credential_session_data_or_service_changed": false,
+    "foreign_recovery_or_guard_retired": false
+  },
+  "next_action": "Original MEMORY/Hermes owners retain complete source-semantic and actual-consumer prerequisites under independently valid authority. Root qualifies materially changed source/consumer evidence only; no repeated source fixtures, implicit window renewal or partial-pass cutover. Review 2026-11-06 or changed original-owner evidence."
+}

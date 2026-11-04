@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T17:51:05.747880+00:00",
+  "scope": "Original installed Manager1.43.3 App-visible library-only fixture binding and terminal cleanup; no successful candidate update, rollback or production migration.",
+  "human_approval_ref": "Current human approval: Hermes Nous PDF/OCR after migration/read/rollback qualification; OpenAI PDF Hermes projection only; both central IDs and Claude choice retained.",
+  "supported_original_sources": [
+    {
+      "repository": "https://github.com/xingkongliang/skills-manager",
+      "ref": "v1.43.3",
+      "path": "src-tauri/src/bin/skills-manager-cli.rs",
+      "blob": "0d6883cf15a28d653d0dfc538786a27b30cc248f",
+      "lines": [712, 726],
+      "finding": "repo set-path moves repository; never executed as a fixture selector."
+    },
+    {
+      "path": "src-tauri/src/core/installer.rs",
+      "blob": "015cda6893ba759e5242b1c3994f8b13a4740d4d",
+      "lines": [82, 100],
+      "finding": "Original --name provides a distinct physical unexposed fixture without editing SKILL.md."
+    },
+    {
+      "path": "src/views/MySkills.tsx",
+      "blob": "e1ec916e67fd4f0ee70a1f228807b2fb1d1a1557",
+      "lines": [888, 927],
+      "finding": "Original local update asks approval for pending removals; no CLI bypass used."
+    }
+  ],
+  "fixture": {
+    "observed_at_utc": "2026-11-04T17:47:52.156931+00:00",
+    "fixture_id": "00e49ec5-5eea-4a1b-92c7-30697da2d8d7",
+    "fixture_removed_natively": true,
+    "native_skill_count": 270,
+    "original270_ID_name_source_selection_rows_equal": true,
+    "baseline_production_OCR_bytes_modes_equal": true,
+    "same_ID_candidate_update_attempted": false,
+    "rollback_from_candidate_accepted": false,
+    "source_candidate_bytes_modes_equal": true,
+    "GUI_confirmation_dependency": "Background sortable AX suppresses child action controls; one60-second foreground request is pending, no foreground taken",
+    "preceding_failed_name_assertion": "Native list reindex derives row name from SKILL.md, not physical --name storage key",
+    "GUI_library_count": 270,
+    "GUI_library_search_empty": true,
+    "GUI_filters_cleared": true,
+    "GUI_global_and_lobster_navigation_restored": true,
+    "GUI_detail_closed": true,
+    "App_remains_running_in_background": true,
+    "foreground_taken": false,
+    "protected_models_credentials_sessions_config_changed": false
+  },
+  "caller_correction": "Native list reindex derives row name from complete SKILL.md; storage key and installed ID stay distinct. Failed assertion retained, not treated as vendor failure.",
+  "current_official_release": {
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "tag": "v0.22.7",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-11-03T21:53:16Z"
+  },
+  "remaining_dependency": "The authorized pixel-window action failed with noWindowsAvailable before confirmation. Cua documents app-level launch separately from AX Raise; Raise returned but actual activation/window delivery was not established. Resolve the supported original activation/window/input contract before any newly admitted bounded confirmation. Do not replay unchanged clicks, repeat the same approval request, bypass the guard or infer a Manager defect. Same-ID update/rollback, exact prior foreground restoration and production migration remain unverified.",
+  "full_original_custody": {
+    "archive_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-to-nous-pdf-20261105/app-visible-qualification-20261105.tar.gz",
+    "bytes": 75670,
+    "sha256": "0fec689fe6a074774110406692c54f38cfbe500980bbb56e7124eb974537723a",
+    "mode": "0o600",
+    "full_ordinary_bodies_and_modes_readback_equal": true,
+    "duplicate21_file_source_removed_after_no_holder_and_exact_manifest_checks": true,
+    "prior_archive_preserved": "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-to-nous-pdf-20261105/qualification-and-preimages.tar.gz",
+    "consumer": "Root original Manager Nous PDF/OCR migration and rollback acceptance",
+    "exit_condition": "Keep unique failed controls and complete old recovery until exact same-ID migration/rollback and original Hermes consumer qualification releases them."
+  },
+  "same_ID_upgrade_and_production_acceptance": false,
+  "no_Root_live_session_or_watcher": true,
+  "authorized_foreground": {
+    "observed_at_utc": "2026-11-04T17:58:55.457826+00:00",
+    "fixture_id": "b6b745ec-bd95-404d-a8a3-8dfb07d3986f",
+    "human_foreground_authorization": "One60-second original Manager fixture qualification, no production/config changes",
+    "foreground_start_utc": "2026-11-04T17:55:18.548Z",
+    "original_AX_Raise_returned": true,
+    "pixel_click_error": "Computer Use server error -10005: noWindowsAvailable",
+    "native_confirmation_opened": false,
+    "candidate_upgrade_applied": false,
+    "same_ID_rollback_from_candidate_qualified": false,
+    "baseline5_complete_bytes_modes_equal": true,
+    "fixture_removed_natively": true,
+    "native_skill_count": 270,
+    "original270_ID_name_source_selection_rows_equal": true,
+    "GUI_search_and_filter_restored": true,
+    "native_super_Tab_returned": true,
+    "exact_original_foreground_return_unverified": true,
+    "no_production_Skill_config_model_credential_session_or_permission_change": true,
+    "native_super_Tab_call_ms": 30010,
+    "foreground_duration_unverified": true,
+    "authorization_consumed": true
+  },
+  "authorized_foreground_archive": {
+    "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-to-nous-pdf-20261105/authorized-foreground-qualification-20261105.tar.gz",
+    "bytes": 33314,
+    "sha256": "4b58aac1e51e0b299c21e775ead37385148ea5f18678f6f4e9efd4c187a32850",
+    "mode": "0o600",
+    "full_ordinary_bodies_modes_equal": true,
+    "duplicate21_file_source_no_holder_then_removed": true
+  },
+  "current_post_removal_read": {
+    "observed_at_utc": "2026-11-04T18:04:03.988448+00:00",
+    "native_GUI_url": "tauri://localhost/my-skills",
+    "GUI_heading": "技能库 270",
+    "GUI_search_empty": true,
+    "GUI_source_grouping_off": true,
+    "GUI_multi_select_off": true,
+    "GUI_detail_closed": true,
+    "native_skill_count": 270,
+    "original270_ID_name_source_preset_selection_rows_equal": true,
+    "production_OCR_baseline5_files_bytes_modes_equal": true,
+    "three_protected_literal_links_equal": true,
+    "fixture_and_two_duplicate_source_stages_absent": true,
+    "two_retained_archives_bytes_digests_modes_equal": true,
+    "no_input_or_foreground_action_in_this_read": true,
+    "current_foreground_owner_unverified": true
+  }
+}
