@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-11-04T13:52:05Z",
+  "owner": "Root independent qualification; original Hermes owns backend/source/index; original Skills writer owns shared checkpoint/publication",
+  "consumer": {
+    "thread_id": "01a1a452-2429-7d80-b14e-2d258dba95df",
+    "kind": "Original Codex MCP tool in the existing Root conversation",
+    "tool": "repowise-hermes-readonly__get_context"
+  },
+  "prior_refusal": {
+    "source_commit": "77f31f35448d61498c3cd5152d3b194118967a65",
+    "path": "provenance/agents-installed-2026-09-30.json",
+    "pointer": "/next_actions/3",
+    "native_error": "MCP -32603: Daemon generation changed; register before a new operation. The request was not replayed."
+  },
+  "changed_boundary": "The native tooling host generation changed and reset the original task observation cursors. A new target request succeeded through this conversation's currently exposed original MCP tool. This is not replay of the rejected two-document request or proof of the same backend/container identity.",
+  "request": {
+    "targets": [
+      "skills/productivity/pdf/scripts/extract_pymupdf.py"
+    ],
+    "include": [
+      "skeleton",
+      "provenance",
+      "ownership"
+    ],
+    "repo": "/Users/yheng/.hermes/hermes-agent",
+    "compact": true
+  },
+  "native_result": {
+    "is_error": false,
+    "complete_content_UTF8_bytes": 3891,
+    "complete_content_UTF8_sha256": "2c5e248cbc5f82b2953a1500cc14e038e3c876e5b95a6e5c692031389b34593a",
+    "complete_original_content": "{\"targets\":{\"skills/productivity/pdf/scripts/extract_pymupdf.py\":{\"type\":\"file\",\"path\":\"skills/productivity/pdf/scripts/extract_pymupdf.py\",\"parent_page\":{\"title\":\"Bundled Office and Media Skills\",\"target_path\":\"skills/autonomous-ai-agents/hermes-agent/templates\"},\"docs\":{\"summary\":\"Extract text from documents using pymupdf. Lightweight (~25MB), no models.\"},\"hotspot\":false,\"ownership\":{\"primary_owner\":\"Teknium\",\"owner_pct\":0.6667,\"owner_line_pct\":1.0,\"contributor_count\":2,\"bus_factor\":2},\"provenance\":{\"unknown_commits\":4,\"coverage\":0.0,\"suppressed_reason\":\"coverage_below_floor\",\"summary\":\"withheld: coverage 0% is below 30%\"},\"freshness\":{\"confidence_score\":1.0,\"freshness_status\":\"stale\",\"is_stale\":true},\"architectural_layer\":{\"name\":\"平台适配与机器人插件\",\"description\":\"主要由 Telegram、Discord、Slack 等消息平台适配器和桌面端机器人插件组成，并附带性能测试脚本等工具文件。\",\"role\":\"entry_point\"},\"skeleton\":{\"mode\":\"smart\",\"tokens\":559,\"full_tokens\":917,\"pct_of_full\":61.0,\"bodies_kept\":[\"extract_text\",\"extract_tables\",\"extract_images\",\"show_metadata\"],\"text\":\"#!/usr/bin/env python3\\n\\\"\\\"\\\"Extract text from documents using pymupdf. Lightweight (~25MB), no models.\\n\\nUsage:\\n    python extract_pymupdf.py document.pdf\\n    python extract_pymupdf.py document.pdf --markdown\\n    python extract_pymupdf.py document.pdf --pages 0-4\\n    python extract_pymupdf.py document.pdf --images output_dir/\\n    python extract_pymupdf.py document.pdf --tables\\n    python extract_pymupdf.py document.pdf --metadata\\n\\\"\\\"\\\"\\nimport sys\\nimport json\\n\\ndef extract_text(path, pages=None):\\n    import pymupdf\\n    doc = pymupdf.open(path)\\n    page_range = range(len(doc)) if pages is None else pages\\n    for i in page_range:\\n        if i < len(doc):\\n            print(f\\\"\\\\n--- Page {i+1}/{len(doc)} ---\\\\n\\\")\\n            print(doc[i].get_text())\\n\\ndef extract_markdown(path, pages=None):\\n    ... 3 lines (25-27)\\n\\ndef extract_tables(path):\\n    import pymupdf\\n    doc = pymupdf.open(path)\\n    for i, page in enumerate(doc):\\n        tables = page.find_tables()\\n        for j, table in enumerate(tables.tables):\\n            print(f\\\"\\\\n--- Page {i+1}, Table {j+1} ---\\\\n\\\")\\n            df = table.to_pandas()\\n            print(df.to_markdown(index=False))\\n\\ndef extract_images(path, output_dir):\\n    import pymupdf\\n    from pathlib import Path\\n    Path(output_dir).mkdir(parents=True, exist_ok=True)\\n    doc = pymupdf.open(path)\\n    count = 0\\n    for i, page in enumerate(doc):\\n        for img_idx, img in enumerate(page.get_images(full=True)):\\n            xref = img[0]\\n            pix = pymupdf.Pixmap(doc, xref)\\n            if pix.n >= 5:\\n                pix = pymupdf.Pixmap(pymupdf.csRGB, pix)\\n            out_path = f\\\"{output_dir}/page{i+1}_img{img_idx+1}.png\\\"\\n            pix.save(out_path)\\n            count += 1\\n    print(f\\\"Extracted {count} images to {output_dir}/\\\")\\n\\ndef show_metadata(path):\\n    import pymupdf\\n    doc = pymupdf.open(path)\\n    print(json.dumps({\\n        \\\"pages\\\": len(doc),\\n        \\\"title\\\": doc.metadata.get(\\\"title\\\", \\\"\\\"),\\n        \\\"author\\\": doc.metadata.get(\\\"author\\\", \\\"\\\"),\\n        \\\"subject\\\": doc.metadata.get(\\\"subject\\\", \\\"\\\"),\\n        \\\"creator\\\": doc.metadata.get(\\\"creator\\\", \\\"\\\"),\\n        \\\"producer\\\": doc.metadata.get(\\\"producer\\\", \\\"\\\"),\\n        \\\"format\\\": doc.metadata.get(\\\"format\\\", \\\"\\\"),\\n    }, indent=2))\\n... 34 lines (68-101)\\n\",\"verified\":true,\"mostly_full\":true,\"note\":\"Skeleton is 61.0% of the full file.\",\"fold_hint\":\"get_symbol('skills/productivity/pdf/scripts/extract_pymupdf.py:25-27') returns the '(25-27)' fold; every fold reads the same way.\"}}},\"_meta\":{\"index_scope\":{\"version\":1,\"projection\":\"compact\",\"run_mode\":\"standard\",\"content_provenance\":\"mixed\",\"git_tier\":\"full\",\"status\":\"partial\",\"fingerprint\":\"50142d450246\"}}}"
+  },
+  "independent_source_check": {
+    "git_commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "git_path": "skills/productivity/pdf/scripts/extract_pymupdf.py",
+    "complete_source_bytes": 3671,
+    "complete_source_lines": 101,
+    "complete_source_sha256": "784d233ee9849ce78cddc8253c87172c06a0b62c41aff7215fd97b77766babc8",
+    "native_skeleton_UTF8_bytes": 2238,
+    "declared_omitted_ranges": [
+      [
+        25,
+        27
+      ],
+      [
+        68,
+        101
+      ]
+    ],
+    "all_visible_skeleton_bytes_equal_current_source_with_exact_declared_folds": true,
+    "scope": "Complete immutable source was read. Native visible skeleton exactly reconstructs from it with the two declared folds; hidden bodies and complete index/provenance were not independently compared."
+  },
+  "qualifications": [
+    "Native tool callability is accepted on the existing Root conversation after the actual host-generation transition.",
+    "The native result itself marks stale freshness, partial mixed index scope and zero source-provenance coverage. These are recorded diagnostics, not proof that every hidden source byte is old or that the returned semantic classification is correct.",
+    "Full source semantics, complete hidden-body parity, exact backend/container identity, same-connection withdrawal/refusal/restoration, consent and GUI acceptance remain unproved."
+  ],
+  "protected_UI_boundary": {
+    "tool": "cua.getApp(\"Codex\")",
+    "native_refusal": "Computer Use is not allowed to use the app 'com.openai.codex' for safety reasons.",
+    "state_or_screenshot_read": false,
+    "click": false,
+    "completion_summary_sent": true,
+    "scope": "No evidence that a Restart button is present or absent; no lock-screen diagnosis. No CLI, AppleScript or private-RPC UI bypass."
+  },
+  "effects": {
+    "root_app_or_service_restart": false,
+    "root_config_or_model_or_credential_change": false,
+    "root_new_model_session": false,
+    "root_foreground_takeover": false,
+    "root_repeated_rejected_request": false,
+    "root_new_controller_or_scheduler": false
+  },
+  "next_action": "Original index/backend owner qualifies the exact selected backend and current source/index/provenance plus remaining native lifecycle. Reuse this accepted call and excerpt check. Keep the protected GUI hold separate; do not repeat shared-service/App restarts or ask for a Root service restart merely to regain already-observed tool callability.",
+  "housekeeping": "This one public receipt is the only new owned file. No temporary capture, service, model process or GUI session remains owned by this operation; original writer's three pending files and all foreign state are preserved.",
+  "whole_goal_complete": false
+}

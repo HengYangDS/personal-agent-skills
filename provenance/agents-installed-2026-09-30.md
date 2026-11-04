@@ -24,8 +24,10 @@ the original Manager's one-pair withdrawal at **13:22:27 UTC**. The same running
 session reports **Unknown skill** and four alias-read refusals at **13:23:00 UTC**.
 Native restoration completed at **13:24:48 UTC**, within **141 seconds**; all 270
 native rows, the literal alias and four complete files/modes equal the preimage.
-The exit trap's second deploy changed zero pairs. The recipient's AFTER check is
-requested, not yet accepted. Historical context and host bindings remain separate.
+The exit trap's second deploy changed zero pairs. The same original session's
+**21:27:14–21:27:27 CST AFTER** load is accepted and re-presents the full body;
+all four files, modes, link and tree equal BEFORE. The original consumer reports
+all three phases without a restart. Historical context and host bindings remain separate.
 Canonical source/library/alias/sender/Hook and the cold fixture remain accepted
 without replay. Notifier/seed are still unshipped.
 
@@ -47,16 +49,25 @@ all four changed blobs and Git modes agree. The complete invocation, stdout and
 stderr reconstruct from that source. Their three exact temporary files and empty
 stage are now absent after byte, ownership and holder checks; native state is kept.
 
-The independent original Codex bridge peer reports a newer two-file request
-refused with **-32603 / changed daemon generation**, without replay. Its native
-registration handoff is with the existing Hermes writer. This attributed report
-does not turn the earlier CLI success into current bridge recovery.
+The peer's **-32603 / changed daemon generation** refusal remains attributed
+history. After native tools were re-added, this Root completed a different direct
+MCP query for the two PDF helpers. Its complete **7,660-byte** result is retained:
+both skeletons are body-elided, index status is partial, provenance is withheld
+at zero coverage, and freshness says stale. This accepts the current direct
+operation, not complete source bytes, current-index semantics or same-connection
+recovery. Official argparse code is in the folded main sections; these metadata
+alone do not prove that the helper bytes are old. The existing Hermes writer has
+this precise update; do not repeat registration because of the older peer refusal.
+The [independent native resumption receipt](skill-stack-doctor/Root-native-RepoWise-resumption-20261104.json)
+accepts a separate new call and exact declared-fold/source equality, without
+replaying it. Its protected GUI policy refusal is not a lock-screen diagnosis.
 
 ### Unproved scope and next action
 
-Obtain the original Claude session's one AFTER load and complete-file checks;
+Reuse the accepted original Claude read/use and three-phase transaction;
 do not repeat withdrawal or the passing notification test. Finish the channel
-binding lifecycle through its original custodian. The Hermes writer has the exact OCR
+binding lifecycle through its original custodian's one readiness handoff, without
+assuming new trust or foreground authority. The Hermes writer has the exact OCR
 source/selection request: preserve both selected IDs and OpenAI PDF; resolve the
 supported native route before complete official migration and actual task.
 Manager's storage-name override does not prove frontmatter/reader compatibility.
@@ -70,8 +81,9 @@ backup comparisons, public repair controls, closed models or unchanged GUI route
 The complete preceding checkpoint and actions **0 / 2 / 3** remain at signed
 `2ad44bf4f03af141d40df2574c98d05db46848ae`, with exact pointers/digests in the
 channel receipt's `complete_native_increment_predecessor`.
-Actions **1 / 4 / 5 / 6** are unchanged; actions **3 / 7** record the changed bridge
-boundary and exact stage release, with their complete `6f0848d` predecessors.
+Actions **1 / 2 / 4 / 5 / 6 / 7** are unchanged from signed `77f31f3`; the new
+action **0 / 3** predecessors are fixed in their source receipts. Current increments
+accept original Claude restoration and one direct MCP operation, not the whole goal.
 Review **2026-11-05** or materially
 changed owner evidence. These increments do not complete the whole goal.
 
