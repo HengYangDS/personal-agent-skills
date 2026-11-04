@@ -10,37 +10,37 @@ separate acceptance.
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`bf9a108f4d61f5df8eea0706b1b8495089f32ccc`, bound by
-`native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_whole_source_failure_independent_qualification/predecessor`.
+`f2194990775ab0f4def45996c59b20623e472cc5`, bound by
+`native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_passed_tests_and_coverage_owner_audit/predecessor`.
 
 ### Facts and evidence
 
-[Original full-source failure qualification](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_whole_source_failure_independent_qualification)
-reads the complete original command, manifest, JUnit and coverage JSON. The
-original default native source run uses Python **3.12.15**, four workers and
-`--cov-fail-under 95`; it exits **1**, without timeout, after **165.831 seconds**.
-Root does not replay it or copy its bulk evidence.
+[Passed tests and coverage-owner audit](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_passed_tests_and_coverage_owner_audit)
+qualifies the complete original after-retirement JUnit, coverage JSON/XML and
+native terminal result. **9,727** cases pass with no failures, errors or skips.
+The command still exits **1**: combined coverage **80.85705796%** fails the
+existing **95%** post-pytest gate. Root runs no duplicate suite and copies no
+bulk reports.
 
-The JUnit contains **9,727** cases: **8 failures**, no errors or skips. Combined
-line/branch coverage is **80.8592589%**, below **95%**; statement coverage is
-84.5532093% and branch coverage is 69.0030575%. Test failures and coverage are
-separate gaps. Earlier scoped CI/Skill-owner acceptance remains valid, but
-cannot qualify this complete run.
+Only **32** measured files have no executed statements, accounting for **1,143**
+of **34,790** missing line/branch obligations. Tooling and CLI own **91.92%**
+of the deficit. The configuration enables subprocess patching; actual child
+measurement remains unproved. The original policy also reports `var/tmp`
+residue; its writer, not Root, owns classification and cleanup.
 
 ### Unproved scope and next action
 
-The original writer diagnoses each failure against current native ownership,
-repairs required behavior or retires only qualified obsolete mechanisms, and
-addresses coverage without lowering the gate or excluding required code.
-Requalify a changed candidate, then finish DocOS/full-readiness, actual
-consumer/CI and signed/hosted retirement. Equal HEAD does not prove complete
-current dirty/index/runtime-input equality.
+Resolve native measurement or a demonstrated shared-governance replacement in
+one bounded operation. Retire only qualified duplication and test required
+behavior; do not lower the gate, exclude required code or replay unchanged
+full suites. Then qualify changed frozen sources and complete native policy,
+DocOS/full-readiness, actual consumer/CI and signed/hosted retirement.
+Equal HEAD or scoped snapshot parity does not prove complete current inputs.
 
-Actions **0–3** and **5–7** retain their complete contracts. Native Stop binding,
+Actions **0–3** and **5–7** retain their full contracts. Native Stop binding,
 Manager/PDF-OCR, MEMORY and current-client/warm/private/crash recovery remain
-unfinished. Original failed evidence, source/index preimages, locks, recovery,
-models, credentials and user sessions stay with their existing owners.
-Review **2026-11-06** or materially changed owner evidence.
+unfinished. Preserve original failures, recovery, locks, models, credentials,
+foreign work and user sessions. Review **2026-11-06** or changed owner evidence.
 
 ## Facts
 

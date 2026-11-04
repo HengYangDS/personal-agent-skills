@@ -4167,5 +4167,97 @@
       "receipt_path": "provenance/capability-admission/native-provider-and-adopter-increments-20261027.json",
       "receipt_sha256": "97229661c5e044e3c822f258d0ec5fe039553912cce35dc8b76739efe60b6890"
     }
+  },
+  "native_20261105_DI_Effect_passed_tests_and_coverage_owner_audit": {
+    "scope": "Independent complete recorded-run report qualification and scoped native coverage-owner audit; no Root test execution, foreign source/index write, new service or full-proof acceptance.",
+    "original_owner": {
+      "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "evidence_directory": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/full-source-after-retirement",
+      "custody": "Original writer retains complete reports, source snapshot and prior failed evidence for remaining native source/proof/CI qualification; preserve or promote required originals before its own exact cleanup."
+    },
+    "original_run": {
+      "git_sha": "08496375d06bf8056483578e8404af3d7de220eb",
+      "python": "3.12.15",
+      "started_at": "2026-11-04T23:36:27Z",
+      "finished_at": "2026-11-04T23:38:50Z",
+      "workers": 4,
+      "cov_fail_under": 95,
+      "observed_cov_epsilon": 0.01,
+      "exit_code": 1,
+      "elapsed_seconds": 142.979
+    },
+    "original_files": {
+      "command.json": {
+        "bytes": 2161,
+        "sha256": "45168c79d7adb86d3b0714ba12bd1a84ee4e0a6490e14f1c0158a7969e4ae6d5"
+      },
+      "manifest.json": {
+        "bytes": 2382,
+        "sha256": "487351ed0a0e9b8688cffd2f492777f26740f7a41c87e7e2aebcf0e1392f0055"
+      },
+      "source-before.json": {
+        "bytes": 2091447,
+        "sha256": "92e39d7954cf572b5849d503e795c17db04cc881e931b02c821fe43a2f794550"
+      },
+      "reports/junit.xml": {
+        "bytes": 1630813,
+        "sha256": "63d5aa625bb7c5a826531341cc5950a097c1680d7fe2a0ec937ac63a2fde452e"
+      },
+      "reports/coverage.json": {
+        "bytes": 17396848,
+        "sha256": "580cf1061ea49448ba5a55b61709fa09d944b8358c3c9032dad01b46c2fdf793"
+      },
+      "reports/coverage.xml": {
+        "bytes": 6711728,
+        "sha256": "255527a79d2d1ee8feffebb3740b58ac0e9c54623502657b37422c4f2d5202ab"
+      },
+      "run-tests.log": {
+        "bytes": 455258,
+        "sha256": "d1c5c35118f862f33f6eae2f3c82914fddde59e05f4ecacedd9ecb318db4983c"
+      }
+    },
+    "observed": {
+      "junit_cases": 9727,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "combined_percent": 80.85705796256148,
+      "statement_percent": 84.55176594547002,
+      "branch_percent": 68.99842490503104,
+      "missing_line_branch_obligations": 34790,
+      "additional_covered_for_mathematical95_with_fixed_denominator": 25704,
+      "zero_execution_files": 32,
+      "zero_execution_obligations": 1143,
+      "tooling_cli_missing_share_percent": 91.92009198045416,
+      "XML_JSON_combined_parity": true,
+      "native_threshold_refusal_observed": true
+    },
+    "owner_audit": {
+      "coverage_configuration": "Unchanged root pyproject: branch=true, patch=[subprocess], fail_under95. Configuration is not actual child-process measurement proof.",
+      "native_threshold_owner": "tests/cli/run.py deliberately delegates pytest with internal --cov-fail-under0, then _enforce_coverage_threshold reads combined XML line/branch totals; recorded native exit1 and explicit95 refusal confirm the postcondition. Preserve observed epsilon0.01, not a new waiver.",
+      "scope_priority": "Tooling repo/policy has5244 missing obligations, repo/package1751 and mcp/runtime1610 in the predecessor report; all reported paths remain present. Numbers prioritize inspection only, not source deletion or omission.",
+      "scoped_snapshot_parity": {
+        "pyproject.toml": "7daaf8e57dc19a505b50b9938000d71b8849a9cad0b8d06770b5bad392efd525",
+        "packages/di-effect-tooling/src/di_effect_tooling/tests/cli/run.py": "832c76b70d8eb9372891ca4ea347bb1fada4a0364b79feb0d4d70688fc190416",
+        "packages/di-effect-tooling/src/di_effect_tooling/tests/suite/artifacts/reporting.py": "87d01f1ac67ba8d7ebe6cc9cb6b7a7838ee442fb0d15a97bd21f7fcb62e93595"
+      }
+    },
+    "limits": "This qualifies one recorded dirty-source run, not complete current source/index/runtime-input parity or the entire goal. General collection loss is not established; actual subprocess measurement remains unproved. The original policy-after-artifact-sync output separately refuses var/tmp residue; Root neither inventories nor removes foreign runtime state. Stop binding disable/enable remains unperformed according to the consumer reply.",
+    "next_action": "Original writer selects one bounded necessary subprocess-measurement check or demonstrated shared-governance replacement, then retires only qualified duplication and tests necessary behaviors without95 weakening or required-code exclusion. Qualify changed frozen sources, close native policy residue through its owner, then complete DocOS/full-readiness, actual consumer/CI and signed/hosted retirement. No unchanged full replay or competing writer.",
+    "predecessor": {
+      "commit": "f2194990775ab0f4def45996c59b20623e472cc5",
+      "inventory_path": "provenance/agents-installed-2026-09-30.json",
+      "inventory_sha256": "1d6c9eccc0fc5916b61142f0fbbd6d825909834162a687e330c4fd0f4b4ac254",
+      "action_pointer": "#/next_actions/4",
+      "action_raw_UTF8_sha256": "69228edae28c38b865b39394289a1fad8688fe9089ba6bcbee6dd4bea0ba340b",
+      "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+      "Markdown_sha256": "59adf351341cc5a38642069f7d414b12cbc41f570df9e3b84bab3dfb0d348a88",
+      "checkpoint_raw_UTF8_sha256": "0182e85dd67ac21464ae1f00907e39b978d27ea976cf88ef154a3ff237b1e739",
+      "checkpoint_digest_scope": "Complete heading/body with one final newline; document-level separator excluded",
+      "receipt_path": "provenance/capability-admission/native-provider-and-adopter-increments-20261027.json",
+      "receipt_sha256": "d7a0758217888a68b3fa23f048703c26c164eb57bd2994327c30f319f26815a9",
+      "prior_report_pointer": "#/native_20261105_DI_Effect_whole_source_failure_independent_qualification"
+    }
   }
 }
