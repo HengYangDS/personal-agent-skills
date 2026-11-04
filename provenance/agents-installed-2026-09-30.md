@@ -8,47 +8,42 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes in this batch.
+is the sole executable progress owner. Only action **4** changes in this batch.
 Its complete predecessor and checkpoint remain at signed
-`fbe2e102a6abf6e2cdca1fb20f8efb6b97fb0316`, bound by
-`native_20261105_MLX_VLM0712_stable_and_recovery_independent_acceptance/predecessor`.
+`ccc4a4877f655a73eecf4181d5a998c30d45391f`, bound by
+`native_20261105_DI_Effect4451_native_path_scope_correction/predecessor`.
 
 ### Facts and evidence
 
-[The original MLX-VLM stable upgrade](agents-installed-2026-09-30.json#native_20261105_MLX_VLM0712_stable_and_recovery_independent_acceptance)
-is independently qualified: **0.7.11 → 0.7.12** retains its original UV owner.
-All 14,224 current RECORD-hashed files, 1,742 complete official wheel payload
-files and 72 unchanged dependency records pass full byte/mode comparison.
-All 17,804 old-code archive objects pass complete body/type/mode/owner/link
-comparison. Eight original entrypoints and the native UV receipt are preserved;
-only the root requirement and constraint change.
+[The DI Effect path-scope correction](agents-installed-2026-09-30.json#native_20261105_DI_Effect4451_native_path_scope_correction)
+removes an accidental budget prerequisite. The fixed baseline has 4,460
+changed paths; 24 leave the final difference and 15 enter it. The exact
+predicted set equals the current native Git paths: 4,450 tracked plus the one
+untracked `.agents/skills/activation.toml`, totaling **4,451**. The existing
+**4,466** ceiling is unchanged. Old 4,475 was an invalid union calculation,
+not a requirement for a larger allowance.
 
-Complete saved Fara recognition outputs remain equal at 130 bytes. Original
-native ASGI/data results preserve interoperation with 28 old and 31 new OpenAPI
-paths; no socket or model service was started. Original OSV evidence covers
-146 exact package/version tuples with no matches, not unknown vulnerabilities.
-Root reuses those original tests without inference or test replay.
-
-The exact candidate stage and 108 archived loose originals are absent.
-Complete archives and newly written owner receipts remain with their
-declared recovery/evidence consumers; Root removes nothing from that owner.
-Native and Root caller failures remain in the originals and native turns.
+Complete original command/stdout/stderr reads retain the failed OpenSpec
++4,910 gate and the subsequent passing +4,810 result under the same +4,840
+owner limit. Native consumer tests exit zero in their saved report; Root
+does not replay them. These are dated scope and original-result checks,
+not a clean current candidate, all-source acceptance or published retirement.
 
 ### Unproved scope and next action
 
-Live-host rollback, warm/private/crash recovery, every new API path and
-universal model coverage remain unproved. GLM-OCR still refuses `rope_parameters`; no repeated
-inference or vendor/model patch. The original supply writer next qualifies
-eligible Raycast/XMind updates. Context-mode 2.0.2 is a new official release,
-not installed adoption; the original fourteen-day waiting policy stays.
-The exact repair handoff is still awaiting its existing authorization.
+The original writer finishes locked Ruff, coherent current Python 3.12
+source, native reader/portfolio acceptance, CI and signed/hosted retirement.
+Do not repeat a budget prompt, replay unchanged gates or add another writer.
+Its active evidence and worktree remain owned by that writer; Root removes
+nothing and reads no private client store.
 
-Actions **0–5** and **7** retain their full contracts. Alphasim's 112 index
-removals remain accepted at signed `fbe2e102`, not full retirement.
-Nous PDF/OCR native confirmation/update/rollback, full consumer recovery,
-MEMORY closure and Stop binding disable/refusal/restoration remain open.
-No repeated prompt, competing writer, foreground operation or protected
-model/credential/session change. Review **2026-11-06** or changed owner evidence.
+Actions **0–3** and **5–7** retain their complete contracts. MLX-VLM 0.7.12
+acceptance is signed and fully remote-verified at `ccc4a48`; all 7,701 tree
+entries and both complete changed blobs agree. Original test failures and
+software recovery remain preserved; no installation or inference is repeated.
+Context-mode loaded adoption/native recovery, Nous PDF/OCR confirmation,
+full warm/private/crash consumer recovery, MEMORY and native Stop binding
+recovery remain open. Review **2026-11-06** or changed owner evidence.
 
 ## Facts
 
