@@ -8,47 +8,44 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes. Its complete
-predecessor and single-source reconstruction remain at signed
-`7e995e0623e9652a6a2fc20012bf17de88f925de`, bound by the
-[historical answer retrieval](capability-admission/context-mode21-current-consumer-20261105.json#/native_historical_answer_retrieval_20261105).
+is the sole executable progress owner. Only action **4** changes. Its complete
+predecessor and historical-answer retrieval checkpoint remain at signed
+`989d23470f47889ce57c874d8e2c40e5b28ba7f6`, bound by the
+[source retirement qualification](capability-admission/di-effect-policy-inputs-20261105.json#/native_task_mutation_retirement_qualification_20261105).
 
 ### Facts and evidence
 
-The existing SKILLS **2.1.0** connection now retrieves the complete requested
-historical answer facts from the one restored public source: **three module names**,
-**ten complete original Docs URLs** and both original tool names, arguments and
-order. All values match the unchanged complete public control; every adjacent
-URL-order pair has an actual native-fragment witness.
+Root independently verifies signed DI Effect `fef35118c`: all **52 complete
+postimages** match the original precommit manifest; **15 retired source paths**
+are absent; the old bootstrap blob and committed reference anchors retain history.
+This qualifies local task-mutation source retirement, not every installed consumer.
 
-Native continuation and distinct source-bound queries recover the data without
-re-indexing the source or replaying its saved commands or Air/model task.
-The original source card reports **three chunks / 8,281 content bytes**, separately
-from the **8,283-byte** submitted derivation; it is not a byte-body export.
+The complete original **148-test** result and **167-step** native policy pass
+(**152 executed / 15 cached**). The native volume record reports **4,456** files
+within the unchanged **4,475** ceiling. Four exact released cache paths are absent,
+and preserved success/failure receipt digests match. No foreign test is replayed.
 
 ### Unproved scope and next action
 
-Complete indexed-body or serialized final-answer byte export, all other old/private
-sources, same-connection tool withdrawal/refusal/restoration, crash/rollback and
-other-client/model acceptance remain unfinished. Do not replay the accepted
-reconstruction or historical answer retrieval.
+The original gate reports its precommit parent; recorded postimages match the
+signed subject, but exact-final-HEAD/full runtime binding remains unfinished.
+The writer's next dirty batch is preserved and is not covered by this acceptance.
+Native lifecycle readiness is not permission to bypass product qualification.
 
-The native resources probe refuses with **-32601 / Method not found**. The original
-search contract returns fragments, not a body export. Current official Codex docs
-name `config/mcpServer/reload`, but the installed CLI lacks that subcommand and this
-consumer exposes no active-App reload operation. A documented or queued refresh
-does not prove executed recovery; no disabled/internal route or substitute server
-is used.
+Tasks **2.1 / 2.2 / 2.3** remain unchecked. The prior `74231e446` result
+(**9,702 tests / 80.87055051956666% coverage**) remains historical evidence,
+not current coverage of `fef35118c` or its successor. The **95%** requirement,
+Python **3.12** floor and **4,475** file ceiling are unchanged.
 
-Root and the original recovery owners next qualify the version-matched, actually
-available original-client transaction. The original repair task alone owns service
-and configuration. Preserve the full public input/receipt and the unchanged
-**2026-11-19** recovery review.
+The original owner next closes remaining task/workspace/environment duplication,
+then qualifies source/runtime bindings, current whole-source coverage, full native
+proof, hosted delivery and native landing/recovery/retirement. Root reads the exact
+new originals without competing writes or replaying accepted policy/test cases.
 
-Agent Desktop **1.2.0**, Manager **1.43.3**, the Mise pin and all seven other actions
-retain their predecessor boundaries. All inherited source/consumer/rights/coverage/
-CI/MEMORY/recovery/retirement commitments remain open where unproved.
-Review **2026-11-06** or materially changed evidence.
+All seven other actions, Context Mode's accepted historical-answer retrieval,
+and all inherited source/consumer/rights/measurement/DocOS/CI/MEMORY/budget/recovery/
+retirement commitments retain their existing boundaries.
+Review **2026-11-06** or materially changed original evidence.
 
 ## Facts
 

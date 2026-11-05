@@ -453,5 +453,242 @@
       "receipt_sha256": "26511e2609f6636dda8476c3d0ac2b343f5a338a1faae1c8d1a848e3343ed9de",
       "retained": "Complete predecessor actions/checkpoint/receipt plus every inherited requirement, failure, source, consumer, rights, coverage, CI and recovery commitment"
     }
+  },
+  "native_task_mutation_retirement_qualification_20261105": {
+    "recorded_at_utc": "2026-11-05T09:16:12Z",
+    "scope": "Independent exact-commit source retirement and original terminal-gate qualification; not current dirty worktree, full-source95percent coverage, hosted delivery, installed or warm runtime acceptance",
+    "original_owner": {
+      "thread_id": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+      "thread_title": "[专题] 规范驱动",
+      "checkout": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "git_common_dir": "/Users/yheng/projects/di-effect/.git",
+      "subject_commit": "fef35118c69d763d7dc97433b899d8e7f2c08de0",
+      "parent": "87070d8bdb0535fc7c10d31a873d097b3f2de2a2",
+      "signature": "G",
+      "author": "Yang HENG <heng.yang.ds@hotmail.com>",
+      "identity_not_normalized": true
+    },
+    "complete_original_evidence_refs": [
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/commit-closure.json",
+        "bytes": 408,
+        "sha256": "28b65e5a8519897093b28e81742dff005db29acfad9cd98e59c69d082a60e781"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/precommit-reviewed-inputs.json",
+        "bytes": 10805,
+        "sha256": "fa6a5b5114c101bd50af180c0a3279c4d3830e65cf7fa490289461183c809e27"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/retained-policy5/manifest.json",
+        "bytes": 1408,
+        "sha256": "df2d00801e1339f205f6ed160238dec09d33ca5ac0f4936bd42d981de69f6396"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/retained-policy5/policy-gates.log",
+        "bytes": 34141,
+        "sha256": "9f8c084ec2df1398453a2814380d91e6a43b5ce1909a021a9e00a254ba0c6875"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/green-closure.log",
+        "bytes": 279,
+        "sha256": "48246a85a81f29b13e5366c6ff36770eb4f2bc24f1c7e25f5eca95f1fc433302"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/historical-ledger-preservation.json",
+        "bytes": 456,
+        "sha256": "18f49743c653d7c3c41943963d617c9e42d9044204819268140c984a1349d419"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/historical-source-binding.json",
+        "bytes": 638,
+        "sha256": "c0407a43e52cba13e37a1ec20cf0999d6510cbda8334846264585730e1bc046c"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/owned-test-cache-cleanup.json",
+        "bytes": 2147,
+        "sha256": "cd5c863a23305e06f74d967619c995bfa6a853edc9347d929918b2a1dc80f740"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/postcommit-native-status.json",
+        "bytes": 8332,
+        "sha256": "fd33c50927f7fe430532599e1819a42c9d57d2fe71a26486e0e9933d7aaed8a5"
+      },
+      {
+        "path": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/task-mutation-retirement-87070d8bd/openspec-current-strict.json",
+        "bytes": 531,
+        "sha256": "0863a6ee55e41ec0771ad2073b965f2781c40bd67f37f45562ee4a84b7a7d96f"
+      }
+    ],
+    "commit_and_source_qualification": {
+      "paths": 52,
+      "inserted_lines": 1620,
+      "deleted_lines": 4446,
+      "net_lines": -2826,
+      "all52_complete_postimage_blobs_match_original_manifest": true,
+      "all15_removed_paths_absent_from_subject_commit": true,
+      "manifest_pointer": "precommit-reviewed-inputs.json#/postimages",
+      "manifest_bytes": 10805,
+      "manifest_sha256": "fa6a5b5114c101bd50af180c0a3279c4d3830e65cf7fa490289461183c809e27",
+      "complete_old_bootstrap_source_blob_verified": {
+        "subject": "packages/di-effect-tooling/src/di_effect_tooling/repo/task_worktree/post_create/control_plane.py",
+        "git_commit": "87070d8bdb0535fc7c10d31a873d097b3f2de2a2",
+        "blob_sha256": "cf231025ac390336f890193556bd97d32d8a8703331c6c2157b749289f5f6099",
+        "retired_in_worktree": true,
+        "references": [
+          "docs/decisions/dr-0046-worktree-first-local-collaboration-and-gitlab-projection.md#historical-bootstrap-evidence",
+          "docs/decisions/dr-0048-single-command-plane-and-directive-driven-convergence.md"
+        ],
+        "contract": "Existing specific body-anchor evidence; no ruling/version/date changes and no new reference parser."
+      },
+      "preserved_historical_reference_anchors_checked": true,
+      "no_source_or_foreign_tree_write": true
+    },
+    "original_native_gate_qualification": {
+      "exit": 0,
+      "steps": 167,
+      "executed": 152,
+      "cached": 15,
+      "python": "3.12.15",
+      "source_parent": "87070d8bdb0535fc7c10d31a873d097b3f2de2a2",
+      "frozen_postimages_match_subject_head": true,
+      "qualification": "Original native record reports its precommit parent87070d8bd; all52 recorded changed postimages match signed fef35118c. This is not an exact-final-HEAD full proof or all runtime-input/consumer binding.",
+      "full_scope_volume_line": "Convergence volume passed: base dev; files4456; added194399; removed251769; net-57370.",
+      "native_observed_scope_count": 4456,
+      "unchanged_human_approved_ceiling": 4475,
+      "not_current_dirty_worktree_count": true,
+      "focused_tests": {
+        "passed": 148,
+        "wall_seconds": 17.62,
+        "scope": "Complete original terminal log; no Root replay"
+      },
+      "OpenSpec_original_strict_validation": {
+        "items": 1,
+        "passed": 1,
+        "failed": 0,
+        "change": "tooling-core-runtime-convergence"
+      },
+      "native_postcommit_status": {
+        "verdict": "pass",
+        "reported_dirty": false,
+        "required_gaps": [],
+        "next_action": "ethos land --json",
+        "qualification": "Original lifecycle/readiness record only; it does not authorize landing or override product95percent/full proof/hosted acceptance"
+      }
+    },
+    "history_and_housekeeping": {
+      "historical_ledger_preservation_original_report": [
+        {
+          "decision": "DR-0046",
+          "rows": 6
+        },
+        {
+          "decision": "DR-0048",
+          "rows": 3
+        }
+      ],
+      "qualification": "Original source-native regressions/report retain decision identities, dates, versions, classes, deltas and visible evidence; Root independently verifies the old source blob and current committed reference anchors, not private historical state.",
+      "four_exact_original_removed_cache_paths_absent": true,
+      "all_recorded_preserved_receipt_hashes_match": true,
+      "failed_policy_receipts_preserved": true,
+      "remaining_owned_or_unknown_evidence_dirs_not_cleanup_targets": true,
+      "foreign_new_batch_dirty_paths_observed_and_untouched": [
+        " M docs/_generated/quality_tooling_inventory.md",
+        " M docs/_meta/catalog.json",
+        " M docs/_meta/fact_ledger.json",
+        " M justfile",
+        " M openspec/changes/tooling-core-runtime-convergence/design.md",
+        " M openspec/changes/tooling-core-runtime-convergence/specs/kernel/spec.md",
+        " M openspec/changes/tooling-core-runtime-convergence/tasks.md",
+        " M packages/di-effect-cli/src/di_effect_cli/doctor/commands/bootstrap.py",
+        " M packages/di-effect-cli/src/di_effect_cli/pkgdata/command_plane/registry/extensions/env_runtime.json",
+        " M packages/di-effect-tooling/src/di_effect_tooling/repo/host_env/__main__.py",
+        " M packages/di-effect-tooling/src/di_effect_tooling/repo/host_env/control.py",
+        " D packages/di-effect-tooling/src/di_effect_tooling/repo/workspace/bootstrap.py",
+        " M rules/agents/agents.md",
+        " M tests/unit/di_effect_cli/test_doctor_commands.py",
+        " M tests/unit/di_effect_tooling/repo/host_env/test_cli.py",
+        " M tests/unit/di_effect_tooling/repo/test_env_command_surfaces.py"
+      ],
+      "Root_new_fixture_process_model_replay_or_foreign_tests": false
+    },
+    "current_native_tasks_at_subject_commit": {
+      "path": "openspec/changes/tooling-core-runtime-convergence/tasks.md",
+      "unchecked": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "source_native_gate_binding_still_open": true,
+      "prior_whole_source_coverage": {
+        "source": "74231e446",
+        "passed_tests": 9702,
+        "combined_percent": 80.87055051956666,
+        "required_percent": 95,
+        "qualification": "Prior source result preserved; not refreshed coverage of fef35118c or the next dirty batch"
+      }
+    },
+    "acceptance": {
+      "one_local_task_mutation_source_retirement_qualified": true,
+      "complete_original_148_test_and_167_step_records_qualified": true,
+      "subject_postimages_history_and_exact_cache_cleanup_qualified": true,
+      "whole_current_source95percent_coverage": false,
+      "exact_head_full_native_proof": false,
+      "hosted_CI_or_protected_landing_or_retirement": false,
+      "installed_MCP_or_warm_user_consumer": false,
+      "all_eight_outcomes_complete": false
+    },
+    "remaining_action": {
+      "owner": "Original source/proof/CI writer; Root exact-original independent qualification",
+      "next": "Finish the remaining task/workspace/environment duplicate mechanism closure through the existing owner, then qualify source/runtime gate bindings and current whole-source>=95percent coverage, full native proof, hosted delivery and native landing/recovery/retirement. Do not replay accepted fef35118c policy/focused cases, erase current dirty work, reuse old coverage as current or substitute native readiness for product acceptance.",
+      "review": "2026-11-06 or changed original evidence",
+      "original_file_ceiling": 4475,
+      "Python_floor": "3.12",
+      "no_budget_renewal": true
+    },
+    "record_gates": {
+      "exact_three_file_scope": true,
+      "all_other_inventory_JSON_bytes_and_seven_actions_unchanged": true,
+      "Markdown_intro_and_historical_document_level_Facts_onward_unchanged": true,
+      "complete_receipt_predecessor_fields_and_bytes_preserved": true,
+      "subject_postimages_original_native_records_and_history_refs_qualified": true,
+      "original_148_tests_and167_steps_only_no_foreign_test_replay": true,
+      "original_file_ceiling_Python_floor_and_95percent_coverage_unweakened": true,
+      "foreign_dirty_tree_preserved_and_not_promoted": true,
+      "four_exact_released_foreign_cache_paths_absent_and_preserved_receipt_hashes_match": true,
+      "declared_native_formatter": "deno task fmt; passed; all other declared inputs unchanged",
+      "declared_native_check": "deno task check; passed; repeated after gate insertion",
+      "git_diff_check": "Passed; repeated after gate insertion",
+      "unchanged_PAS_test_input_evidence": {
+        "commit": "7e995e0623e9652a6a2fc20012bf17de88f925de",
+        "path": "provenance/capability-admission/context-mode21-current-consumer-20261105.json",
+        "pointer": "#/native_public_source_reconstruction_20261105/record_gates/fresh_tests",
+        "passed": 20,
+        "failed": 0,
+        "terminal_exit_code": 0,
+        "unchanged_inputs": [
+          "AGENTS.md",
+          "README.md",
+          "deno.jsonc",
+          "tests/markdown-spacing_test.ts"
+        ],
+        "scope": "Complete unchanged original PAS test evidence; no product/test/command changes or full test replay"
+      },
+      "files_regular_mode0644_owner_yheng_staff": true,
+      "PAS_markdown_spacing_test_residue": [],
+      "record_publication_gate_only_not_product_or_goal_completion": true
+    },
+    "predecessor": {
+      "signed_commit": "989d23470f47889ce57c874d8e2c40e5b28ba7f6",
+      "action_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "#/next_actions/4",
+      "action_utf8_sha256": "cc39f38358a6b40b413e97e54fb69c6bbf5584eba5d0c0613fe794195bee4745",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_utf8_sha256": "777b766500b4d3fd502dfebc961d5f8c8b5b41705c3be39e0ec0b511f5479fac",
+      "checkpoint_scope": "Exact heading/body plus separator before document-level ## Facts",
+      "receipt_path": "provenance/capability-admission/di-effect-policy-inputs-20261105.json",
+      "receipt_sha256": "30e7a065784b1762ae753d55cad48569570731c61b0f677cbc3a237002692ac7",
+      "preserved": "Full predecessor, original coverage refusal, every existing receipt field, all seven other actions and inherited source/consumer/coverage/measurement/DocOS/Python/CI/rights/budget/recovery/retirement commitments"
+    }
   }
 }
