@@ -9,42 +9,46 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **6** changes. Its complete
-predecessor and failed continuity witness remain at signed
-`75e9fbdbe97fb4b640d47f1878e0b3e3e1a7d05e`, bound by the
-[actual public-source reconstruction](capability-admission/context-mode21-current-consumer-20261105.json#/native_public_source_reconstruction_20261105).
+predecessor and single-source reconstruction remain at signed
+`7e995e0623e9652a6a2fc20012bf17de88f925de`, bound by the
+[historical answer retrieval](capability-admission/context-mode21-current-consumer-20261105.json#/native_historical_answer_retrieval_20261105).
 
 ### Facts and evidence
 
-Root reconstructs the original **8,283-byte** historical public output from the
-unchanged source and complete original Node derivation. Its full body is read
-before an admitted native `ctx_index` stores it on the existing SKILLS **2.1.0**
-connection under its exact legacy source label: **one source, three chunks**.
-The prewrite source-only inventory had no matching source.
+The existing SKILLS **2.1.0** connection now retrieves the complete requested
+historical answer facts from the one restored public source: **three module names**,
+**ten complete original Docs URLs** and both original tool names, arguments and
+order. All values match the unchanged complete public control; every adjacent
+URL-order pair has an actual native-fragment witness.
 
-The two original source-bound queries now return the original module names,
-task ID and source digest. This is a real explicit reconstruction, not a new
-fixture, model replay, automatic old-database import or current Air acceptance.
-No private snapshot, service/configuration, hook/trust, credential/model/session
-or foreground operation occurs. The original failed continuity result is retained.
+Native continuation and distinct source-bound queries recover the data without
+re-indexing the source or replaying its saved commands or Air/model task.
+The original source card reports **three chunks / 8,281 content bytes**, separately
+from the **8,283-byte** submitted derivation; it is not a byte-body export.
 
 ### Unproved scope and next action
 
-The native query returns fragments from all three chunk indices, not complete
-chunk bodies or a full byte export. The old-database raw bytes are not compared.
-Full native retrieval, all other old/private sources, same-connection tool
-withdrawal/refusal/restoration, crash/rollback and other-client/model acceptance
-remain unfinished. Do not replay this now-successful public-source reconstruction.
+Complete indexed-body or serialized final-answer byte export, all other old/private
+sources, same-connection tool withdrawal/refusal/restoration, crash/rollback and
+other-client/model acceptance remain unfinished. Do not replay the accepted
+reconstruction or historical answer retrieval.
 
-Root and original source/recovery owners next qualify the supported remaining
-consumer transaction and bind other retained sources before any recovery write.
-The original repair task alone owns service/configuration. Preserve the complete
-original public input/receipt and existing **2026-11-19** recovery review.
+The native resources probe refuses with **-32601 / Method not found**. The original
+search contract returns fragments, not a body export. Current official Codex docs
+name `config/mcpServer/reload`, but the installed CLI lacks that subcommand and this
+consumer exposes no active-App reload operation. A documented or queued refresh
+does not prove executed recovery; no disabled/internal route or substitute server
+is used.
 
-Agent Desktop **1.2.0** source/supply acceptance, the current Brew option, Manager
-**1.43.3** confirmation gap and Mise pin remain at the predecessor. Fresh GUI/private
-recovery, same-ID Nous PDF/OCR update/rollback and all inherited duties are still open.
-All seven other actions and historical source/consumer/rights/coverage/CI/recovery
-commitments remain unchanged. Review **2026-11-06** or materially changed evidence.
+Root and the original recovery owners next qualify the version-matched, actually
+available original-client transaction. The original repair task alone owns service
+and configuration. Preserve the full public input/receipt and the unchanged
+**2026-11-19** recovery review.
+
+Agent Desktop **1.2.0**, Manager **1.43.3**, the Mise pin and all seven other actions
+retain their predecessor boundaries. All inherited source/consumer/rights/coverage/
+CI/MEMORY/recovery/retirement commitments remain open where unproved.
+Review **2026-11-06** or materially changed evidence.
 
 ## Facts
 

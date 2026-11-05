@@ -461,5 +461,409 @@
       "receipt_sha256": "81322c160d37db2f34c168c52d7164458226aadd25825809dc0d63f6d9a9c006",
       "retained": "All complete predecessors, failures and inherited source/consumer/service/supply/coverage/CI/rights/MEMORY/recovery/retirement commitments; all seven other actions and historical fields unchanged"
     }
+  },
+  "native_historical_answer_retrieval_20261105": {
+    "recorded_at_utc": "2026-11-05T09:01:41Z",
+    "scope": "Complete requested answer facts from the one restored historical public source through the existing SKILLS native Context Mode2.1.0 connection; not a complete indexed byte-body export or fresh Air/model task",
+    "reconstruction_ref": {
+      "commit": "7e995e0623e9652a6a2fc20012bf17de88f925de",
+      "path": "provenance/capability-admission/context-mode21-current-consumer-20261105.json",
+      "pointer": "#/native_public_source_reconstruction_20261105"
+    },
+    "original_expected_control": {
+      "tool": "mcp__context_mode__ctx_execute",
+      "input_ref": "#/retained_old_index_source_search_20261105/public_source",
+      "cwd": "/Users/yheng/projects/personal-agent-skills",
+      "pointer": "#/consumer_results/air/renewed_native_acceptance",
+      "complete_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"source_sha256\": \"39c261b0ff24508f5849863f854d09d9c11ca83573694bc0243f561a56fa0be7\", \"source_bytes\": 223272, \"module_names\": [\"ethos\", \"quality-sample\", \"gyp-next\"], \"docs_urls\": [\"https://developers.openai.com/api/docs/guides/migrate-to-responses#additional-differences\", \"https://developers.openai.com/api/docs/guides/conversation-state#previous_response_id-in-websocket-mode\", \"https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations#responses-api-requirements\", \"https://developers.openai.com/cookbook/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals#the-function-calling-loop\", \"https://developers.openai.com/api/docs/guides/your-data#v1responses\", \"https://developers.openai.com/api/reference/resources/responses/methods/create#(resource)%20responses%20%3E%20(method)%20create\", \"https://developers.openai.com/api/reference/resources/beta/subresources/responses/methods/create#(resource)%20beta.responses%20%3E%20(method)%20create\", \"https://developers.openai.com/api/reference/resources/responses/websocket-events#response.create\", \"https://developers.openai.com/api/reference/resources/beta/subresources/responses/websocket-events#response.create\", \"https://developers.openai.com/cookbook/examples/partners/aws/openai_models_with_amazon_bedrock#61-continue-with-previous_response_id\"], \"exact_two_native_calls_in_order\": true, \"native_task_id\": \"01a14364-ed49-7c01-a1ce-fcafd0c071f6\"}\n"
+          }
+        ],
+        "isError": false
+      },
+      "original_file_unchanged": true,
+      "source_data_not_commands_executed": true
+    },
+    "native_source_identity": {
+      "source_id": "s1p",
+      "source_label": "file:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json",
+      "scope": "project",
+      "existing_connection": true,
+      "index_not_reconstructed_or_rewritten_again": true
+    },
+    "native_calls": [
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "Returned official Docs URLs",
+            "mcp__openaiDeveloperDocs__search_openai_docs"
+          ],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"Returned official Docs URLs\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #2: module names: `[\\\"ethos\\\",\\\"quality-sample\\\",\\\"gyp-next\\\"]`\\n\\n2. `mcp__openaiDeveloperDocs__search_openai_docs`\\n   - Arguments: `{\\\"query\\\":\\\"Responses API conversation state store false\\\"}`\\n   - Returned official Docs URLs, in result order:\\n\\n     - [Migrate to Responses](https://developers.openai.com/api/docs/guides/migrate-to-responses#additional-differences)\\n     - [Conversation state](https://developers.openai.com/api/docs/guides/conversation-state#previous_response_id-in-websocket-mode)\\n     - [Preview limitations](https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations#responses-api-requirements)\\n     - [Harness-aware plugin\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #0:   \"source_sha256\": \"39c261b0ff24508f5849863f854d09d9c11ca83573694bc0243f561a56fa0be7\",\n  \"accepted\": true,\n  \"task_id\": \"01a14364-ed49-7c01-a1ce-fcafd0c071f6\",\n  \"project\": \"/Users/yheng/projects/ethos\",\n  \"exact_two_native_calls_in_order\": true,\n  \"native_readonly_record_evidence\": {\n    \"working_directory\": \"/Users/yheng\",\n    \"complete_call_inputs\": [\n      {\n        \"timestamp\": \"2026-10-16T06:27:37.442Z\",\n        \"call_id\": \"call_PuXbuvDBnGeIgaQHbiVMxDIE\",\n        \"input\": \"const matches = ALL_TOOLS.filter(t => /get_project_modules/.test(t.name));\\ntext(matches);\\nstore(\\\"mcp_native_air_modules_candidates\\\", matches);\\ntext(ALL_TOOLS.filter(t => /search/i.test(t.name) && /openai|documentation|docs/i.test(t.name + \\\" \\\" + t.description)));\\n\"\nQuery \"mcp__openaiDeveloperDocs__search_openai_docs\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #1:       },\n      {\n        \"timestamp\": \"2026-10-16T06:27:49.341Z\",\n        \"call_id\": \"call_ZCEDGwYU4m6xVXeD0HFDwpOz\",\n        \"input\": \"const args = { query: \\\"Responses API conversation state store false\\\" };\\nconst result = await tools.mcp__openaiDeveloperDocs__search_openai_docs(args);\\nstore(\\\"mcp_native_air_docs_result\\\", result);\\ntext({tool: \\\"mcp__openaiDeveloperDocs__search_openai_docs\\\", arguments: args, result});\\n\"\n      },\n      {\n        \"timestamp\": \"2026-10-16T06:28:07.682Z\",\n        \"call_id\": \"call_9jSGVv6qNjEFDd8xgqnTuCeI\",\nSame as above: file:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json (chunk 2)\nMore: ctx_search({queries:[\"Returned official Docs URLs\"], scope:\"project\", source:\"s1p\", offset:2})"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "Returned official Docs URLs"
+          ],
+          "source": "s1p",
+          "scope": "project",
+          "offset": 2
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"Returned official Docs URLs\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #1:         \"input\": \"const result = load(\\\"mcp_native_air_docs_result\\\");\\ntext({isError: result.isError ?? false});\\nfor (const item of result.content ?? []) {\\n  if (item.type === \\\"text\\\") {\\n    const payload = JSON.parse(item.text);\\n    text({nbHits: payload.nbHits, urls: (payload.hits ?? []).map(hit => ({url: hit.url, title: hit.hierarchy?.lvl1 ?? null}))});\\n  }\\n}\\n\"\n      }\n    ],\n    \"module_and_native_summary_results\": [\n      {\n        \"timestamp\": \"2026-10-16T06:27:45.615Z\",\n        \"call_id\": \"call_72BwPgsim4KJ7gk9UILjjtBg\",\n        \"parsed_output\": [\n          {\n            \"tool\": \"mcp__pycharm__get_project_modules\",\n            \"arguments\": {\n              \"projectPath\": \"/Users/yheng/projects/ethos\"\n            },\n            \"result\": {\n              \"content\": ["
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "Harness-aware plugin"
+          ],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"Harness-aware plugin\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #1:                 \"title\": \"Preview limitations\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/cookbook/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals#the-function-calling-loop\",\n                \"title\": \"Harness-aware evaluation of plugins\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/docs/guides/your-data#v1responses\",\n                \"title\": \"Data controls in the OpenAI platform\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/responses/methods/create#(resource)%20responses%20%3E%20(method)%20create\",\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #2:     - [Preview limitations](https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations#responses-api-requirements)\\n     - [Harness-aware plugin evaluation](https://developers.openai.com/cookbook/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals#the-function-calling-loop)\\n     - [Data controls](https://developers.openai.com/api/docs/guides/your-data#v1responses)\\n     - [Create response](https://developers.openai.com/api/reference/resources/responses/methods/create#(resource)%20responses%20%3E%20(method)%20create)\\n     - [Create response—beta](https://developers.openai.com/api/reference/resources/beta/subresources/responses/methods/create#(resource)%20beta.responses%20%3E%20(method)%20create)\\n     - [WebSocket"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "WebSocket events"
+          ],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"WebSocket events\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #2:               },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/responses/websocket-events#response.create\",\n                \"title\": \"WebSocket events\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/beta/subresources/responses/websocket-events#response.create\",\n                \"title\": \"WebSocket events\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/cookbook/examples/partners/aws/openai_models_with_amazon_bedrock#61-continue-with-previous_response_id\",\n                \"title\": \"Getting Started with OpenAI Models on Amazon Bedrock\"\n              }\n            ]\n          }\n        ]\n      }\n    ],\n    \"native_completion\": [\n      {\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #1:               {\n                \"url\": \"https://developers.openai.com/api/docs/guides/conversation-state#previous_response_id-in-websocket-mode\",\n                \"title\": \"Conversation state\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations#responses-api-requirements\",\n                \"title\": \"Preview limitations\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/cookbook/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals#the-function-calling-loop\",\n                \"title\": \"Harness-aware evaluation of plugins\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/docs/guides/your-data#v1responses\","
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "Amazon Bedrock"
+          ],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"Amazon Bedrock\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #2:                 \"title\": \"WebSocket events\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/beta/subresources/responses/websocket-events#response.create\",\n                \"title\": \"WebSocket events\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/cookbook/examples/partners/aws/openai_models_with_amazon_bedrock#61-continue-with-previous_response_id\",\n                \"title\": \"Getting Started with OpenAI Models on Amazon Bedrock\"\n              }\n            ]\n          }\n        ]\n      }\n    ],\n    \"native_completion\": [\n      {\n        \"timestamp\": \"2026-10-16T06:28:28.601Z\",\n        \"turn_id\": \"01a14364-f122-7a03-99e0-149181aa74ed\","
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "projectPath"
+          ],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"projectPath\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #1:         \"input\": \"const args = { projectPath: \\\"/Users/yheng/projects/ethos\\\" };\\nconst result = await tools.mcp__pycharm__get_project_modules(args);\\nstore(\\\"mcp_native_air_modules_result\\\", result);\\ntext({tool: \\\"mcp__pycharm__get_project_modules\\\", arguments: args, result});\\n\"\n      },\n      {\n        \"timestamp\": \"2026-10-16T06:27:49.341Z\",\n        \"call_id\": \"call_ZCEDGwYU4m6xVXeD0HFDwpOz\",\n        \"input\": \"const args = { query: \\\"Responses API conversation state store false\\\" };\\nconst result = await tools.mcp__openaiDeveloperDocs__search_openai_docs(args);\\nstore(\\\"mcp_native_air_docs_result\\\", result);\\ntext({tool: \\\"mcp__openaiDeveloperDocs__search_openai_docs\\\", arguments: args, result});\\n\"\n      },\n      {\n        \"timestamp\": \"2026-10-16T06:28:07.682Z\",\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #2:         \"last_agent_message\": \"Both native calls succeeded, exactly once each, in order.\\n\\n1. `mcp__pycharm__get_project_modules`\\n   - Argument: `projectPath` = [ethos](air-file://k3i7im6lebdffh9aev7v/Users/yheng/projects/ethos?type=file&root=%252F)\\n   - Raw module names: `[\\\"ethos\\\",\\\"quality-sample\\\",\\\"gyp-next\\\"]`\\n\\n2. `mcp__openaiDeveloperDocs__search_openai_docs`\\n   - Arguments: `{\\\"query\\\":\\\"Responses API conversation state store false\\\"}`\\n   - Returned official Docs URLs, in result order:\\n\\n     - [Migrate to Responses](https://developers.openai.com/api/docs/guides/migrate-to-responses#additional-differences)\\n     - [Conversation state](https://developers.openai.com/api/docs/guides/conversation-state#previous_response_id-in-websocket-mode)\\n     - [Preview"
+            }
+          ],
+          "isError": false
+        }
+      },
+      {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [
+            "beta/subresources/responses/methods/create"
+          ],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "complete_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Query \"beta/subresources/responses/methods/create\":\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json #2: \"title\": \"Create a model response\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/beta/subresources/responses/methods/create#(resource)%20beta.responses%20%3E%20(method)%20create\",\n                \"title\": \"Create a model response\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/responses/websocket-events#response.create\",\n                \"title\": \"WebSocket events\"\n              },\n              {\n                \"url\": \"https://developers.openai.com/api/reference/resources/beta/subresources/responses/websocket-events#response.create\",\n                \"title\": \"WebSocket events\"\n              },\n              {"
+            }
+          ],
+          "isError": false
+        }
+      }
+    ],
+    "independent_answer_verification": {
+      "complete_historical_docs_url_count": 10,
+      "all_complete_urls_found": true,
+      "complete_url_call_witnesses": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "all_nine_adjacent_order_witnesses": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "module_names": [
+        "ethos",
+        "quality-sample",
+        "gyp-next"
+      ],
+      "native_task_id": "01a14364-ed49-7c01-a1ce-fcafd0c071f6",
+      "two_tool_names_and_order": true,
+      "exact_module_project_argument_and_docs_query": true,
+      "scope": "Complete requested historical answer facts, not the complete indexed byte body, current Air execution or model advantage"
+    },
+    "qualification": "All ten complete original URLs are present, and every one of their nine adjacent ordering edges has an actual native-fragment witness. Complete module names, both original tool names/arguments and their order match the unchanged original control. This is recovery of the requested historical answer data, not reconstruction of every helper-call body, all title bytes or the full serialized final answer.",
+    "retrieval_and_lifecycle_boundaries": {
+      "source_card": {
+        "tool": "mcp__context_mode__ctx_search",
+        "args": {
+          "queries": [],
+          "source": "s1p",
+          "scope": "project"
+        },
+        "observed_in_preceding_continuation": true,
+        "text": "Source s1p: label 189 B, 3 chunk(s), 8,281 B of content.\nLabel:\nfile:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json",
+        "qualification": "Native card reports8281 content bytes, separately from the8283-byte submitted derivation. No full native-body export or byte-parity claim is made."
+      },
+      "complete_original_public_contract_read": {
+        "package_root": "/opt/homebrew/lib/node_modules/context-mode",
+        "version": "2.1.0",
+        "server_mjs_sha256": "e96708b4dd546e43b830de4012d0b6e6844f5c2acee987fe04697b66c4a819ae",
+        "source_ranges": [
+          "server.mjs:44250-44588 strict search schema, source card, paging and handler",
+          "server.mjs:31966-32051 search/list-source snippet generation",
+          "README.md:470-540 native indexing/search/tool contracts"
+        ],
+        "snippet_max_bytes": 800,
+        "source_card_is_label_and_metadata_not_body_export": true,
+        "unknown_schema_fields_not_tried": true,
+        "original_source_unmodified": true
+      },
+      "original_resource_probe": {
+        "tool": "functions.list_mcp_resources",
+        "args": {
+          "server": "context-mode"
+        },
+        "complete_error": "resources/list failed: resources/list failed for `context-mode`: Mcp error: -32601: Method not found",
+        "resource_or_template_not_read": true,
+        "no_equivalent_retry_or_internal_database_access": true
+      },
+      "native_codex_cli": {
+        "version": "0.166.0",
+        "observed_mcp_commands": [
+          "list",
+          "get",
+          "add",
+          "remove",
+          "login",
+          "logout",
+          "help"
+        ],
+        "reload_subcommand_not_exposed": true,
+        "selected_context_mode": {
+          "enabled": true,
+          "transport": "stdio",
+          "command": "/opt/homebrew/bin/node",
+          "args": [
+            "/opt/homebrew/lib/node_modules/context-mode/server.mjs",
+            "--agent",
+            "codex"
+          ],
+          "env_names": []
+        },
+        "other_config_or_secret_values_not_recorded": true
+      },
+      "official_documentation": {
+        "url": "https://learn.chatgpt.com/docs/app-server#api-overview",
+        "fetch_tool": "mcp__openaiDeveloperDocs__openaiDeveloperDocs__fetch_openai_doc",
+        "fetched": true,
+        "quoted_contract": "config/mcpServer/reload - reload MCP server configuration from disk and queue a refresh for loaded threads.",
+        "thread_connection_contract": "With threadId, mcpServerStatus/list reuses that thread's MCP connection.",
+        "qualification": "Current official documentation, not independently matched installed-App protocol or evidence that refresh has executed. No active-App reload tool is exposed here; no new app-server was started to impersonate the existing connection."
+      }
+    },
+    "acceptance": {
+      "complete_requested_historical_answer_facts_recovered": true,
+      "ten_complete_URLs_and_actual_order_qualified": true,
+      "complete_module_names_and_two_tool_arguments_order_qualified": true,
+      "full_indexed_body_byte_export": false,
+      "full_serialized_original_final_answer_bytes": false,
+      "all_old_or_private_sources_migrated": false,
+      "same_connection_tool_withdrawal_refusal_restoration": false,
+      "executed_crash_or_rollback": false,
+      "current_Air_or_PyCharm_task": false,
+      "measured_model_advantage": false,
+      "all_eight_outcomes_complete": false
+    },
+    "remaining_action": {
+      "owner": "Root current-consumer verifier and original recovery/indexed-source owners; original repair task remains sole installation/service/configuration writer",
+      "next": "Qualify the version-matched, actually available original-client withdrawal/refusal/restoration and retained-index crash/rollback transaction. Complete historical answer facts no longer require replay; full indexed-byte export remains unproved and must not be inferred from snippets or attempted through disabled/internal tools. Bind other retained sources and authority before any recovery write.",
+      "review": "2026-11-06 or materially changed original evidence",
+      "recovery_review": "2026-11-19; unchanged"
+    },
+    "housekeeping": {
+      "new_fixture_index_controller_or_service": false,
+      "legacy_native_source_not_purged_or_rewritten": true,
+      "original_public_input_and_complete_receipt_preserved": true,
+      "service_config_hook_trust_permission_model_credential_session_foreground_change": false,
+      "duplicate_handoff_or_auth_prompt": false,
+      "private_store_read_or_hash": false,
+      "owned_native_inventory_command_terminal": true,
+      "required_failed_or_partial_results_retained": true,
+      "root_did_not_modify_original_source_or_selections": true
+    },
+    "record_gates": {
+      "exact_three_file_scope": true,
+      "all_other_inventory_JSON_bytes_and_seven_actions_unchanged": true,
+      "Markdown_intro_and_historical_document_level_Facts_onward_unchanged": true,
+      "complete_receipt_predecessor_fields_and_bytes_preserved": true,
+      "native_expected_control_and_all_ten_complete_URLs_qualified": true,
+      "all_nine_actual_adjacent_order_edges_qualified": true,
+      "complete_original_public_input_and_receipt_digests_match": true,
+      "declared_native_formatter": "deno task fmt; passed; all other declared inputs unchanged",
+      "declared_native_check": "deno task check; passed; repeated after gate insertion",
+      "git_diff_check": "Passed; repeated after gate insertion",
+      "unchanged_test_input_evidence": {
+        "commit": "7e995e0623e9652a6a2fc20012bf17de88f925de",
+        "path": "provenance/capability-admission/context-mode21-current-consumer-20261105.json",
+        "pointer": "#/native_public_source_reconstruction_20261105/record_gates/fresh_tests",
+        "passed": 20,
+        "failed": 0,
+        "terminal_exit_code": 0,
+        "unchanged_inputs": [
+          "AGENTS.md",
+          "README.md",
+          "deno.jsonc",
+          "tests/markdown-spacing_test.ts"
+        ],
+        "scope": "Reuse complete immediately preceding original test evidence; no product/test/command changes or unchanged full test replay"
+      },
+      "files_regular_mode0644_owner_yheng_staff": true,
+      "markdown_spacing_test_residue": [],
+      "publication_gate_only_not_whole_goal_completion": true
+    },
+    "predecessor": {
+      "signed_commit": "7e995e0623e9652a6a2fc20012bf17de88f925de",
+      "action_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "#/next_actions/6",
+      "action_utf8_sha256": "2ac6c9e299915c2dadf5092885851004753ce03b525678203e960aad8b15b9a1",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_utf8_sha256": "9283ef7d623b77dbf58a221d08b98d382c4793f3bfa1d4d6aa7d5dbd31c8786e",
+      "checkpoint_scope": "Exact heading/body plus separator before document-level ## Facts",
+      "receipt_path": "provenance/capability-admission/context-mode21-current-consumer-20261105.json",
+      "receipt_sha256": "41a954336e49315afbfe7041f38485f10dd7ee91b1eee41de965985779174e67",
+      "retained": "Full predecessor actions/checkpoint/receipt, failed and partial source retrieval, all seven other actions, and all inherited source/consumer/service/supply/coverage/CI/rights/MEMORY/recovery/retirement requirements"
+    }
   }
 }
