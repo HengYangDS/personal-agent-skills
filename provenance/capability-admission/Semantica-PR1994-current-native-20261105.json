@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-05T10:46:45Z",
+  "scope": "Independent current-base source/publication and original native regression qualification for Semantica PR #1994, not a stable release, installed-client or MEMORY adoption",
+  "source_owner": {
+    "root": "/Users/yheng/projects/semantica-worktrees/20261029-pr1994-followup",
+    "common_git_dir": "/Users/yheng/projects/semantica/.git",
+    "head": "9b99f52c49762e585ccdb67beb12cefe4ab91761",
+    "base": "ef368ded3273af230cc0f2384c0c1bf4800a2423",
+    "tree": "431bbf7e161875fbc0b013b1a53e03df91ba47b4",
+    "signature": "N",
+    "author": "HengYang <hengyang.2003@tsinghua.org.cn>",
+    "worktree_clean": true
+  },
+  "patch_parity": {
+    "original_base": "c5a86e70d3b51edf64f3e40f115e545df3939daf",
+    "original_head": "23d563bc91c7113c72cc81e8f3ce8312a16852a1",
+    "native_range_diff": [
+      "fc18dc4d = b4c190ee",
+      "23d563bc = 9b99f52c"
+    ],
+    "both_authored_patches_unchanged": true,
+    "diff_check_exit": 0,
+    "changed_paths": 7
+  },
+  "complete_postimages": [
+    {
+      "path": "docs/reference/mcp_server.md",
+      "bytes": 19747,
+      "sha256": "5e860eb839be9e79ebde66b1ef0fb93d7206af73f777114ea803c995efbb2c2c",
+      "git_blob": "5041d78b0b1fdfbdc1f39e4e9aa858441b9dc9d3",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    },
+    {
+      "path": "semantica/context/_graph_cache.py",
+      "bytes": 18359,
+      "sha256": "08215f58e9709be9c8076f26040a63da9875abea41c8052a45aafa1e0d26b733",
+      "git_blob": "bd4426ae2d71a4b5bc38d4d26f9dab512de8e4dc",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    },
+    {
+      "path": "semantica/mcp_server/__init__.py",
+      "bytes": 45858,
+      "sha256": "a0fbceccd46edbced07dd6cc16440576579795ed58a43054eb40e5878ebc88cd",
+      "git_blob": "769c9d05c124d8910da6e51689c5a162f78fe1c2",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    },
+    {
+      "path": "semantica_mcp/mcp/session.py",
+      "bytes": 9335,
+      "sha256": "4d37af18a88804ee051f255a174b3f81250c7634b9726bfca736a8d9d805529d",
+      "git_blob": "6aa15f82dcf142fcf20b6724ca7db1956f39ead8",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    },
+    {
+      "path": "semantica_mcp/mcp/tools/decisions.py",
+      "bytes": 14689,
+      "sha256": "c40820b820906269d01f8e393862d39e15a1ec621523fd2c0a4128f73de1cfee",
+      "git_blob": "3b3305c49f779483f3060c11dd8a1816734c6e19",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    },
+    {
+      "path": "semantica_mcp/mcp/tools/graph.py",
+      "bytes": 9491,
+      "sha256": "df39603cd89df3f5a1e19fee2d611eccf62f399dc6a577b41ffc84c28c5c228a",
+      "git_blob": "88261b5184a8a626207f70e1c33d8bd69cc5ab37",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    },
+    {
+      "path": "tests/test_mcp_graph_source_freshness.py",
+      "bytes": 44462,
+      "sha256": "080fa8701a799be7414b4748674e7a36774afc273cd4c93b1c961fda4c62640d",
+      "git_blob": "35d8362500866434b34edfb92afd4dc31e5ed45d",
+      "mode": "100644",
+      "full_worktree_commit_remote_blob_equal": true
+    }
+  ],
+  "original_evidence": {
+    "root": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010",
+    "files": [
+      {
+        "path": "semantica1994-substantive-local-acceptance-20261105.json",
+        "bytes": 867,
+        "sha256": "c18b94041f8ec3303c7bf383c1f75518579055971750340c64a240e95f9b1bc2"
+      },
+      {
+        "path": "semantica1994-final-base-native-tests-20261105.log",
+        "bytes": 61012,
+        "sha256": "690418839a4368e1739830ba37e3df2d83728613ef68d67eafec73a4fea8cd28"
+      }
+    ],
+    "command_source": {
+      "thread": "01a17a74-8fa5-7ec0-84eb-01a0b5b79ac6",
+      "turn": "01a1ab1b-7721-7350-ab50-41c9f0970aca",
+      "cwd": "/Users/yheng/projects/semantica-worktrees/20261029-pr1994-followup",
+      "executable": "/Users/yheng/Library/Application Support/uv/tools/semantica/bin/python",
+      "caller_deadline_seconds": 60,
+      "argv": [
+        "-m",
+        "unittest",
+        "tests.test_mcp_graph_source_freshness",
+        "tests.test_mcp_package_persistence",
+        "tests.test_mcp_decisions_link",
+        "tests.test_mcp_server_causal_chain",
+        "tests.test_mcp_decisions_causal_chain",
+        "tests.test_mcp_stdio_roundtrip"
+      ],
+      "exit_code": 0
+    }
+  },
+  "native_tests": {
+    "python": "3.13.18",
+    "ran": 139,
+    "passed": 137,
+    "skipped": 2,
+    "seconds": 2.974,
+    "Root_replay": false,
+    "skip_scope": "Two package-entry callback cases require update_node, exposed only by the console entry point; complete skip branches independently read from the exact source"
+  },
+  "same_process_regression": {
+    "source": "tests/test_mcp_graph_source_freshness.py",
+    "method": "_GraphSourceFreshness.test_native_stdio_mutation_replacement_refusal_and_recovery",
+    "line": 887,
+    "complete_method_read": true,
+    "entrypoints": [
+      "semantica-mcp",
+      "python -m semantica_mcp.mcp"
+    ],
+    "journey": "One real stdio process: complete initial export, persisted mutation, independent file replacement, invalid-source read/write/resource refusal with unchanged bytes, native repair, source absence refusal and final restoration without restart; bounded reader/process cleanup asserted",
+    "qualification": "Both inherited classes run this method in the original 139-test result; fresh isolated regression state, not retained production graph, warm user session, model use, crash recovery or independent writer synchronization"
+  },
+  "upstream": {
+    "url": "https://github.com/semantica-agi/semantica/pull/1994",
+    "state": "open",
+    "draft": false,
+    "merged": false,
+    "head": "9b99f52c49762e585ccdb67beb12cefe4ab91761",
+    "base": "ef368ded3273af230cc0f2384c0c1bf4800a2423",
+    "mergeable": true,
+    "merge_state_label": "behind",
+    "native_comparison": {
+      "status": "ahead",
+      "ahead_by": 2,
+      "behind_by": 0,
+      "merge_base": "ef368ded3273af230cc0f2384c0c1bf4800a2423"
+    },
+    "state_discrepancy_unresolved": true,
+    "current_head_runs": [
+      {
+        "id": 42007303083,
+        "conclusion": "action_required",
+        "url": "https://github.com/semantica-agi/semantica/actions/runs/42007303083"
+      },
+      {
+        "id": 42007302988,
+        "conclusion": "action_required",
+        "url": "https://github.com/semantica-agi/semantica/actions/runs/42007302988"
+      },
+      {
+        "id": 42007302969,
+        "conclusion": "action_required",
+        "url": "https://github.com/semantica-agi/semantica/actions/runs/42007302969"
+      },
+      {
+        "id": 42007302794,
+        "conclusion": "action_required",
+        "url": "https://github.com/semantica-agi/semantica/actions/runs/42007302794"
+      },
+      {
+        "id": 42007302812,
+        "conclusion": "action_required",
+        "url": "https://github.com/semantica-agi/semantica/actions/runs/42007302812"
+      }
+    ],
+    "qualification": "Five current-head workflows need maintainer approval; terminal action_required is not an executed test failure or hosted acceptance"
+  },
+  "recovery": {
+    "local_ref": "refs/heads/codex/recovery-sem1994-20261105",
+    "remote": "HengYangDS/semantica",
+    "remote_ref": "refs/heads/codex/recovery-sem1994-20261105",
+    "preimage": "fa3f757e6db5f42899c78727f0276b88e7f8419e",
+    "both_current_refs_verified": true,
+    "review_date": "2026-11-09",
+    "consumer": "Original PR rebase/publication writer",
+    "exit_condition": "Containing merge/adoption accepted or explicit consumer release; no date-only retirement",
+    "rollback_executed": false
+  },
+  "caller_refusal_preserved": {
+    "exit_code": 1,
+    "operation": "Initial commit-ish tree selector failed the exact tree-identity assertion",
+    "accepted_resolution": "Original GitHub trees API with immutable tree object ID qualified all seven complete raw blobs/modes",
+    "qualification": "Verifier caller refusal, not evidence of an upstream tree or runtime defect"
+  },
+  "unproved": [
+    "Current-head full-suite, wheel, Python 3.12 and hosted CI",
+    "Maintainer merge, official stable release and installed consumer cutover",
+    "Canonical source-version/Library.base withdrawal, unknown-outcome correlation, retained graph/history/vector/privacy and crash recovery",
+    "Explorer backport necessity/upstream/removal and all six MEMORY Repair2 composites",
+    "Every other inherited complete-source, consent, provider, GUI, lifecycle and recovery outcome"
+  ],
+  "protected_boundaries": {
+    "source_service_config_model_credentials_sessions_foreground_changed": false,
+    "foreign_cleanup": false,
+    "Root_bulk_stage": false,
+    "expired_MEMORY_window_renewed": false,
+    "all_eight_outcomes_open": true
+  },
+  "next_action": "Original contribution owner obtains maintainer workflow approval/review, qualifies the actual current-head release/compatibility boundaries and rechecks the native target at integration. Original Hermes/MEMORY owners still own installed canonical-source/unknown-outcome/crash recovery. Root consumes only changed evidence; no promotion or unchanged test replay.",
+  "complete_progress_predecessor": {
+    "signed_commit": "0354a919b4ef6e9549dc85500c2497a80e0bc707",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "action_pointer": "/next_actions/3",
+    "action_utf8_sha256": "8ceab4ce0c5d708a85ffa0f6b93f13caf7e20c50d50b936e942c146db7df2692",
+    "Markdown_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_selector": "From ## Current checkpoint through the byte before the document-level newline introducing ## Facts",
+    "checkpoint_sha256": "575575b2f6e5e1f42d82e44e06881eeabe379e5343ebe3ba38da196ff5c3f547",
+    "all_seven_other_actions_and_historical_values_preserved": true
+  },
+  "custody": {
+    "consumer": "Original contribution/lifecycle writers and Root independent reviewer",
+    "source_binding": "Immutable PR head/tree and seven listed Git blobs; original log/record remain with their listed native evidence owner",
+    "review_date": "2026-11-06",
+    "exit_condition": "Preserve required native results, failures and separately bound recovery until original qualification/delivery owners release them"
+  }
+}

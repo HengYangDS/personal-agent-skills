@@ -8,42 +8,44 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes. Its complete
-predecessor, original receipt and environment-owner checkpoint remain at signed
-`e2b4eceaf113bea38e79e8b98d02840aca327297`, bound by the
-[current-source coverage qualification](capability-admission/di-effect-policy-inputs-20261105.json#/native_current_d79_whole_source_coverage_qualification_20261105).
+is the sole executable progress owner. Only action **3** changes. Complete
+predecessor action, checkpoint and original coverage qualification remain at signed
+`0354a919b4ef6e9549dc85500c2497a80e0bc707`, bound by the
+[Semantica current-head qualification](capability-admission/Semantica-PR1994-current-native-20261105.json).
 
 ### Facts and evidence
 
-The original full native test run names signed DI Effect `d79a6ef0b`; it passes
-**9,684 tests**, with **0 failures, errors or skips**, and **2 warnings**.
-It exits **1** because combined coverage is **81.23220107559841%**, below the
-unchanged **95%** requirement. Statement coverage is **84.90422631967435%**;
-branch coverage is **69.43805455142952%**. All **3,014 observed coverage paths**
-are tracked at that signed subject. Complete command, manifest, log, JUnit and
-coverage originals are digest-bound; Root reruns no foreign test.
+Semantica PR **#1994** names `9b99f52c` on selected base `ef368ded`.
+Native range-diff preserves both authored patches. All **seven complete postimages**
+equal the current worktree, commit and remote blobs/modes. Its original six-module
+native run reports **137 passed / 2 skipped** on Python **3.13.18**.
+The exact regression source exercises both real stdio entry points through source
+replacement, refusal and restoration without restarting the process. Root reruns
+no foreign test and changes no source, service or consumer.
+
+The PR is open and not draft. All **five exact-head workflows** report
+`action_required`, not executed test failure or hosted acceptance. GitHub's
+`behind` label contradicts its exact comparison (**2 ahead / 0 behind**);
+the original owner must recheck that discrepancy at integration. Local and
+fork-native recovery refs still preserve the exact old head.
 
 ### Unproved scope and next action
 
-The largest uncovered domains are tooling/repo, CLI/control_plane, tooling/docs
-and tooling/mcp. The original writer next addresses their semantic source/test
-gaps and the multithreaded-fork warning, then binds final source/gates through its
-native evidence owner. Do not add exclusions, lower the threshold, game the
-metric or repeat an unchanged full run.
+The original contribution owner obtains maintainer workflow approval/review, then
+qualifies current-head full-suite, wheel and Python 3.12 boundaries before release
+and installed adoption. The isolated native stdio regression does not prove retained
+production source-version/Library.base, private/history/vector preservation,
+unknown-outcome correlation, crash recovery or warm user-session behavior.
+All six MEMORY Repair2 composites remain open; its expired window is not renewed.
 
-Observed path membership and passing tests do not establish exhaustive
-source/coverage-universe/runtime/gate binding. Three stale design/tasks/CLI-help
-postimage records remain unresolved. Signed task-only successor `45bfd303d` is
-preserved; the d79 run is not exact-successor proof.
-Whole-source **95% coverage**, native full proof, hosted delivery and native
-landing/recovery/retirement remain unfinished. Tasks **2.1 / 2.2 / 2.3** stay open.
-The original run also reports `var/reports/tests/htmlcov`; warnings and exact
-generated-state cleanup are not independently qualified.
+The authorized CP1252 feedback is already sent once. Original Hermes source
+correction and the affected RepoWise retained-corpus refresh remain unqualified.
+The original DI Effect d79 run remains **9,684 passed**, with **81.23% coverage**
+below the unchanged **95%** requirement; action **4** retains that exact qualification.
 
-All seven other actions, signed environment-owner retirement, CP1252 official-source
-attribution, Context Mode historical answer retrieval and inherited source/consumer/
-CI/measurement/DocOS/MEMORY/supply/rights/budget/recovery/retirement commitments retain
-their original boundaries. Review **2026-11-06** or materially changed original evidence.
+All seven other actions and inherited source/consumer/CI/measurement/DocOS/MEMORY/
+supply/rights/budget/recovery/retirement obligations remain unchanged.
+Review **2026-11-06** or materially changed original evidence.
 
 ## Facts
 
