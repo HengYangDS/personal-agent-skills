@@ -8,41 +8,42 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes here. Its complete
-predecessor and the preceding DI-Effect checkpoint remain at signed
-`f909fb0bd324267f3aaecfb65c487457798c8ade`, bound by
-[Context Mode admission](capability-admission/context-mode20-Desktop-admission-20261105.json).
+is the sole executable progress owner. Only action **6** changes. Its complete
+predecessor and checkpoint remain at signed
+`e9d11045ab4c5bd7e2bcb7e443dabce29b892430`, bound by the
+[current Context Mode consumer receipt](capability-admission/context-mode21-current-consumer-20261105.json).
 
 ### Facts and evidence
 
-Context Mode's original writer installed official **2.1.0** through the existing
-npm owner. Root independently binds the original tar to current registry SHA-512
-and SHA-1, verifies all **40** publisher files, **6,274,150** bytes and modes against
-the installed package, and finds no extra non-dependency files. All three formerly
-modified artifacts are absent from the installation. Dependencies and private
-stores are outside this publisher-file claim.
+The existing repair task records its same-chat refresh to official **2.1.0**.
+Root now independently calls the new file, batch and search tools in this existing
+SKILLS connection. The actual subprocess ancestry matches original Node
+`server.mjs --agent codex`, whose installed bytes equal the already-qualified
+publisher source. The current public inventory yields eight actions and the exact
+complete action **6**; native batch returns **2.1.0** and Node **v26.13.0**. Search
+retrieves its indexed public-output excerpt. These operations retire the stale
+"waiting for refresh" prerequisite, not the remaining recovery duties.
 
-The original public native records show three records, ten files and seven healthy
-files; corrected path-label search succeeds, and source purge makes that fixture
-unsearchable. The initial wrong-label no-hit result is preserved. These are separate
-public fixture operations, not the existing-client lifecycle or model advantage.
+A project-outside file is refused without widening access. An oversized caller
+selection is indexed normally; narrowing to the exact string action resolves it.
+README now uses the exposed `ctx_execute` / `CTX_FILE` contract instead of its old
+1.x recipe. No package install, restart, duplicate handoff, private-state read,
+permission/trust change or user-session mutation is performed.
 
 ### Unproved scope and next action
 
-The original same-chat record still warns **1.0.169**. Native `config/batchWrite`
-updated configuration without reloading that consumer; neither configuration nor
-installed bytes prove in-memory adoption. The original task has asked once for the
-precise client MCP refresh. No Root duplicate prompt, protected App restart, trust
-change or competing writer is introduced.
+Root selects a supported original-client lifecycle transaction before any mutation;
+the original repair task remains the sole service/configuration writer. Same-connection
+withdrawal/refusal/restoration, other original clients, retained old-index migration
+and search continuity, executed crash/rollback and model benefit remain unproved.
+Keep original recovery and failed evidence with their current consumers and unchanged
+**2026-11-19** retention review. The original writer's bundled Zod risk remains.
 
-After that native observation, the original writer and Root qualify the existing
-connection, useful task, withdrawal/refusal/restoration, retained data and exception
-retirement. Old data, recovery and required failed evidence remain with their owners.
-DI-Effect's signed source/reference retirement is accepted only in its declared
-scope; native gate binding/import, unchanged **95%** full coverage and hosted delivery
-remain open. All seven other action and waiting/budget contracts stay unchanged.
-Preserve owners, full sources/notices, IDs/choices/locks/Python 3.12/models/credentials,
-sessions, trust and foreground restrictions. Review **2026-11-06** or changed evidence.
+All seven other actions and inherited source/consumer/rights/coverage/CI/recovery
+commitments stay unchanged and available through the signed predecessor. Preserve
+full sources/notices, IDs/choices/locks/Python 3.12/models/credentials, sessions, trust
+and foreground restrictions. No new manager, controller or renewed waiting budget.
+Review **2026-11-06** or changed original evidence.
 
 ## Facts
 

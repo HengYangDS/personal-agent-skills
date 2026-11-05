@@ -90,33 +90,42 @@ Keep licenses and notices from shared parent directories. An update with `held_b
 
 For an owned package or justified adaptation, maintain changes here, retain publisher originals, publish the complete source, then update the same Manager ID. Hindsight, OpenMontage, REA and Agent Memory retain their native source owners. Do not edit central publisher content in place: an update can silently overwrite surviving paths.
 
-For large public JSON evidence, use original `ctx_execute_file` with the exact absolute input and selected fields. Read Skills, required references and content to edit in full. Neither truncation nor a token score authorizes shortening a publisher package.
+For large public JSON evidence, use the current original Context Mode file contract:
+`ctx_execute` with `language: "python"` and `file` set to the exact absolute input.
+The subprocess receives that path as `CTX_FILE`; bind the repository working directory
+explicitly and print only the selected answer. Earlier `ctx_execute_file` and
+`FILE_CONTENT` instructions describe the 1.x contract, not the current 2.x tools.
+Read Skills, required references and content to edit in full. Neither truncation nor
+a token score authorizes shortening a publisher package.
 
 The current inventory's `next_actions` is an array of strings. Qualify that shape
 before selecting a complete action; `Object.keys(action)` would enumerate its
-characters. For that exact input, pass the following code to `ctx_execute_file`:
+characters. For `provenance/agents-installed-2026-09-30.json`, pass this code to
+`ctx_execute` with its exact absolute `file` path:
 
-```javascript
-const inventory = JSON.parse(FILE_CONTENT);
-if (
-  !Array.isArray(inventory.next_actions) ||
-  !inventory.next_actions.every((action) => typeof action === "string")
-) {
-  throw new TypeError("Expected next_actions to be an array of strings");
-}
-console.log(
-  JSON.stringify(
-    { action_count: inventory.next_actions.length, selected_action: inventory.next_actions[6] },
-    null,
-    2,
-  ),
-);
+```python
+import json
+import os
+from pathlib import Path
+
+path = Path(os.environ["CTX_FILE"])
+os.chdir(path.parent.parent)
+inventory = json.loads(path.read_text())
+actions = inventory["next_actions"]
+if not isinstance(actions, list) or not all(isinstance(action, str) for action in actions):
+    raise TypeError("Expected next_actions to be an array of strings")
+print(json.dumps({"action_count": len(actions), "selected_action": actions[6]}, indent=2))
 ```
 
 An auto-index pointer for oversized stdout does not establish execution failure.
 Correct the derived output shape before diagnosing the service. This recipe's
-actual-input and invalid-shape acceptance is in the [caller correction](provenance/agents-installed-2026-09-30.json#native_20261105_context_mode_caller_shape_and_bounded_original_answer);
-serving identity, isolation, recovery and model benefit remain separate gates.
+actual-input and invalid-shape acceptance is in the [caller correction](provenance/agents-installed-2026-09-30.json#native_20261105_context_mode_caller_shape_and_bounded_original_answer).
+
+The [current 2.x consumer receipt](provenance/capability-admission/context-mode21-current-consumer-20261105.json)
+qualifies this file route, native ancestry, batch execution and indexed-output retrieval.
+A project-outside-path refusal is an isolation boundary, not permission to broaden
+access; use an already-permitted bounded native read when necessary. Retained-index
+continuity, same-connection withdrawal/recovery and model benefit remain separate gates.
 
 ## Add, update or retire one package
 

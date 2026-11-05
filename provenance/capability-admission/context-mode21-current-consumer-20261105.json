@@ -1,0 +1,171 @@
+{
+  "observed_at_utc": "2026-11-05T07:04:14.836357+00:00",
+  "scope": "Current SKILLS connection after refresh: original Context Mode 2.x file/batch/search operations and source-bound native ancestry; no source, service, configuration or session mutation",
+  "consumer": {
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "thread_title": "[专题] SKILLS",
+    "cwd": "/Users/yheng",
+    "uid": 501,
+    "exposed_tools": [
+      "ctx_execute",
+      "ctx_batch",
+      "ctx_index",
+      "ctx_search"
+    ],
+    "invoked_tools": [
+      "ctx_execute",
+      "ctx_batch",
+      "ctx_search"
+    ]
+  },
+  "original_source": {
+    "version": "2.1.0",
+    "installation_owner": "Existing global npm",
+    "package_root": "/opt/homebrew/lib/node_modules/context-mode",
+    "server_mjs_sha256": "e96708b4dd546e43b830de4012d0b6e6844f5c2acee987fe04697b66c4a819ae",
+    "complete_publisher_acceptance_ref": {
+      "commit": "e9d11045ab4c5bd7e2bcb7e443dabce29b892430",
+      "path": "provenance/capability-admission/context-mode20-Desktop-admission-20261105.json",
+      "pointer": "#/native_official_v210_installation_independent_acceptance_20261105"
+    },
+    "npm_ls_global_version": "2.1.0",
+    "node_version": "v26.13.0",
+    "process_memory_not_dumped": true
+  },
+  "actual_native_call": {
+    "python_subprocess": 34976,
+    "server_pid": 48386,
+    "server_parent_pid": 39478,
+    "exact_server_argv": "/opt/homebrew/bin/node /opt/homebrew/lib/node_modules/context-mode/server.mjs --agent codex",
+    "argv_matched_in_actual_tool_ancestry": true,
+    "parent_executable": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "app_parent_pid": 38537,
+    "app_parent_executable": "/Applications/ChatGPT.app/Contents/MacOS/ChatGPT",
+    "qualification": "This is the current exposed Codex-thread tool path; it does not prove general ChatGPT account Skills or every client",
+    "python_runtime": "Existing Homebrew Python 3.14 sandbox; project Python 3.12 constraints unchanged"
+  },
+  "useful_file_task": {
+    "tool": "ctx_execute",
+    "contract": "file -> CTX_FILE",
+    "input": "/Users/yheng/projects/personal-agent-skills/provenance/agents-installed-2026-09-30.json",
+    "bound_cwd": "/Users/yheng/projects/personal-agent-skills",
+    "action_count": 8,
+    "selected_index": 6,
+    "source_commit": "e9d11045ab4c5bd7e2bcb7e443dabce29b892430",
+    "selected_utf8_bytes": 2024,
+    "selected_utf8_sha256": "52ca8fe1446f82d5b4149d433cac8b6aac5b9a01dba3d70a346b48334fbb542a",
+    "native_result_complete_and_equal_to_independent_selected_source": true,
+    "result": "The pending action still required a human refresh despite the newly working consumer; this checkpoint retires that obsolete prerequisite without releasing remaining recovery duties"
+  },
+  "batch": {
+    "tool": "ctx_batch",
+    "commands": [
+      "cd /Users/yheng && /opt/homebrew/bin/node --version",
+      "cd /Users/yheng && /opt/homebrew/bin/npm ls --global --depth=0 context-mode --json"
+    ],
+    "isError": false,
+    "version_results": [
+      "v26.13.0",
+      "context-mode 2.1.0"
+    ],
+    "no_new_root_section_from_second_query": "Native response reported No new section; not interpreted as execution failure"
+  },
+  "indexed_output_retrieval": {
+    "tool": "ctx_search",
+    "source": "ctx_execute:import json,os",
+    "scope": "session",
+    "query": "Latest-stable native supply and recovery Context Mode existing protected connection loading2.1.0",
+    "selected_action_match": true,
+    "qualification": "Matched an auto-indexed public-output excerpt; not complete old-index migration or model advantage"
+  },
+  "preserved_failed_or_refused_calls": [
+    {
+      "operation": "ctx_execute file outside current project",
+      "file": "/opt/homebrew/lib/node_modules/context-mode/package.json",
+      "isError": true,
+      "result": "Path /opt/homebrew/lib/node_modules/context-mode/package.json is outside the project. Fix: use a path inside /Users/yheng.",
+      "classification": "Expected project boundary; no permission relaxation or unchanged retry; bounded ordinary metadata read used separately"
+    },
+    {
+      "operation": "Earlier same-turn selected-actions output",
+      "result": "53701-byte native output was indexed; no nonzero execution exit",
+      "classification": "Caller selected every historically referenced action. Narrowed to exact string at index6; no service repair or repeated dump",
+      "full_output_owner": "Native session index, source ctx_execute:import json,os; no duplicate bulk capture committed"
+    }
+  ],
+  "original_writer_records": [
+    {
+      "path": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010/context-mode21-original-qualification-20261105/post-refresh-same-chat-acceptance.json",
+      "bytes": 1136,
+      "sha256": "3c4192a8e204b11e272a1b2fb7d0658748b55de3643e87f09054242305d19d92",
+      "custody": "Original writer retains for unfinished index/client/recovery acceptance; review 2026-11-19, not released here"
+    },
+    {
+      "path": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010/context-mode21-original-qualification-20261105/closeout-readonly-verification.json",
+      "bytes": 2500,
+      "sha256": "5797846d6cce629f40e62260dd3268accabe3bd1e2bfd24e8becd1f6a14c7847",
+      "custody": "Original writer retains for unfinished index/client/recovery acceptance; review 2026-11-19, not released here"
+    },
+    {
+      "path": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010/context-mode21-original-qualification-20261105/closeout-acceptance.json",
+      "bytes": 742,
+      "sha256": "8c10bcefe03d443a33b58998effb1dd60d54ce4eaf8cbdf43f599454f48452ef",
+      "custody": "Original writer retains for unfinished index/client/recovery acceptance; review 2026-11-19, not released here"
+    },
+    {
+      "path": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010/context-mode21-original-qualification-20261105/closeout-report.md",
+      "bytes": 5225,
+      "sha256": "fc55eb1d2acc507591efe783ad677a7dd9da734a20aac255265a34bc1158c57c",
+      "custody": "Original writer retains for unfinished index/client/recovery acceptance; review 2026-11-19, not released here"
+    }
+  ],
+  "acceptance": {
+    "current_SKILLS_file_batch_search_path": true,
+    "repair_chat_refresh_record_read": true,
+    "other_clients_all_qualified": false,
+    "same_connection_withdrawal_refusal_restoration": false,
+    "retained_old_index_migration_search_continuity": false,
+    "executed_crash_or_rollback": false,
+    "measured_model_advantage": false,
+    "broader_goal_complete": false
+  },
+  "remaining_action": {
+    "owner": "Root selects the supported original-client transaction; existing repair task remains sole installation/service/configuration writer",
+    "next": "Inspect the existing version-matched native connector lifecycle contract, then qualify same-connection withdrawal/refusal/restoration and retained-index/crash recovery without protected App/session restart or parallel writer",
+    "review": "2026-11-06 or changed original evidence",
+    "retained_recovery_review": "2026-11-19; unchanged"
+  },
+  "known_risk": "Official bundled Zod advisory GHSA-mrhx-c7xc-m3w5 remains recorded by original writer; this consumer test does not remediate it",
+  "housekeeping": {
+    "new_temporary_workspace_or_controller": false,
+    "duplicate_handoff_or_authentication_prompt": false,
+    "installs_restarts_config_trust_permission_credential_model_session_foreground_changes": false,
+    "native_current_session_public_index": "Active consumed tool state, not declared disposable; no live index or private recovery purge",
+    "publisher_packages_edited": false,
+    "original_markdown_test_residue_absent": true,
+    "test_residue_scope": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/markdown-spacing-test-*",
+    "foreign_build_artifacts_untouched": true
+  },
+  "predecessor": {
+    "signed_commit": "e9d11045ab4c5bd7e2bcb7e443dabce29b892430",
+    "action_path": "provenance/agents-installed-2026-09-30.json",
+    "action_pointer": "#/next_actions/6",
+    "action_utf8_sha256": "52ca8fe1446f82d5b4149d433cac8b6aac5b9a01dba3d70a346b48334fbb542a",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_utf8_sha256": "c0d7339e75c81523b8c3ca0963afac62af3bc5365ad566262a3e10254c13da14",
+    "checkpoint_scope": "Complete Current checkpoint heading/body and document separator before ## Facts",
+    "preserved": "All seven other actions, every earlier receipt/root value, full historical sources/failures, outstanding supply/service/consumer/rights/Mise/OMH/Hindsight/App/RepoWise/upstream/removal obligations"
+  },
+  "documented_native_recipe_acceptance": {
+    "source": "README.md#check-complete-maintenance-sources",
+    "code_sha256": "adc7ebe281e2df9aa2f35fb410d4001cc07787e066eec4fa5965439e5f35c12b",
+    "exact_code_run_through_current_ctx_execute": true,
+    "action_count": 8,
+    "complete_selected_action_equal_to_independent_current_file": true,
+    "selected_action_utf8_sha256": "670fa1d8a8807db0259fa8e68574b300769d36209bb9c6210ebd4d07b9b53fe6",
+    "fresh_original_markdown_test_command": "gtimeout --signal=TERM --kill-after=2s 120s deno task test",
+    "tests_passed": 20,
+    "tests_failed": 0,
+    "test_process_terminal_exit": 0
+  }
+}
