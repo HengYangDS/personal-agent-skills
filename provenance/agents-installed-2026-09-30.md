@@ -8,43 +8,39 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes. Its complete
-predecessor and historical-answer retrieval checkpoint remain at signed
-`989d23470f47889ce57c874d8e2c40e5b28ba7f6`, bound by the
-[source retirement qualification](capability-admission/di-effect-policy-inputs-20261105.json#/native_task_mutation_retirement_qualification_20261105).
+is the sole executable progress owner. Only action **3** changes. Its complete
+predecessor, original receipt and source-retirement checkpoint remain at signed
+`c797e639fb3d4dc297803c3d926164c3a77cd75c`, bound by the
+[primary-source qualification](capability-admission/RepoWise-current-source-semantic-20261105.json#/native_primary_docstring_qualification_20261105).
 
 ### Facts and evidence
 
-Root independently verifies signed DI Effect `fef35118c`: all **52 complete
-postimages** match the original precommit manifest; **15 retired source paths**
-are absent; the old bootstrap blob and committed reference anchors retain history.
-This qualifies local task-mutation source retirement, not every installed consumer.
+Root proves the inaccurate CP1252/`café` example comes from official Hermes
+commit `857b43ef`, not RepoWise invention. The complete **5,306-byte** public
+file equals the original immutable Git blob.
 
-The complete original **148-test** result and **167-step** native policy pass
-(**152 executed / 15 cached**). The native volume record reports **4,456** files
-within the unchanged **4,475** ceiling. Four exact released cache paths are absent,
-and preserved success/failure receipt digests match. No foreign test is replayed.
+The current official stable release is **v0.22.7**, at `b200f5bc`. Its complete
+**29,373-byte** bootstrap file still contains the same error and equals the
+current source file at `e38ffacc`. That local successor has three changed paths;
+source ancestry does not qualify an unmodified stable tree or running-runtime cutover.
+
+An independent original Python **3.12.16** codec control encodes and round-trips
+`café` as `636166e9`; unrepresentable `你好` refuses with `UnicodeEncodeError`.
+This establishes the documentation error, not a Windows console defect.
 
 ### Unproved scope and next action
 
-The original gate reports its precommit parent; recorded postimages match the
-signed subject, but exact-final-HEAD/full runtime binding remains unfinished.
-The writer's next dirty batch is preserved and is not covered by this acceptance.
-Native lifecycle readiness is not permission to bypass product qualification.
+The existing one-off feedback was sent once; owner execution, source correction,
+upstream submission and affected retained-corpus refresh remain unqualified.
+The original Hermes source owner handles the factual correction through its
+existing workflow, followed by the original RepoWise writer's native refresh.
+Root then verifies the corrected complete output on the admitted original reader.
+No second feedback, model call, source/runtime/configuration write or new stage occurs.
 
-Tasks **2.1 / 2.2 / 2.3** remain unchecked. The prior `74231e446` result
-(**9,702 tests / 80.87055051956666% coverage**) remains historical evidence,
-not current coverage of `fef35118c` or its successor. The **95%** requirement,
-Python **3.12** floor and **4,475** file ceiling are unchanged.
-
-The original owner next closes remaining task/workspace/environment duplication,
-then qualifies source/runtime bindings, current whole-source coverage, full native
-proof, hosted delivery and native landing/recovery/retirement. Root reads the exact
-new originals without competing writes or replaying accepted policy/test cases.
-
-All seven other actions, Context Mode's accepted historical-answer retrieval,
-and all inherited source/consumer/rights/measurement/DocOS/CI/MEMORY/budget/recovery/
-retirement commitments retain their existing boundaries.
+All seven other actions and their accepted subsets remain unchanged. Complete
+source/consumer/prose/CJK/history/vector/provider/privacy/consent/lifecycle/MEMORY/
+ETHOS/CI/supply/rights/measurement/budget/recovery/retirement duties remain open
+under their original owners. Existing thresholds, pins and protected choices are unchanged.
 Review **2026-11-06** or materially changed original evidence.
 
 ## Facts
