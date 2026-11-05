@@ -9,44 +9,42 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **6** changes. Its complete
-predecessor and Agent Desktop source checkpoint remain at signed
-`9366b43bd1530499d513728a1bdd310bbebab358`, bound by the
-[retained-index continuity receipt](capability-admission/context-mode21-current-consumer-20261105.json#/retained_old_index_source_search_20261105).
+predecessor and failed continuity witness remain at signed
+`75e9fbdbe97fb4b640d47f1878e0b3e3e1a7d05e`, bound by the
+[actual public-source reconstruction](capability-admission/context-mode21-current-consumer-20261105.json#/native_public_source_reconstruction_20261105).
 
 ### Facts and evidence
 
-The current original Context Mode **2.1.0** consumer runs one exact public-source
-continuity trial. Both queries succeeded in the original **1.0.169** record;
-the current `ctx_search`, with that same source filter and project scope, returns
-**no hits across 0 matched sources**. This is not a claim that the whole database
-is empty. The complete prior query/response, public input and current installed
-server digest are verified; their original bytes and modes are preserved.
+Root reconstructs the original **8,283-byte** historical public output from the
+unchanged source and complete original Node derivation. Its full body is read
+before an admitted native `ctx_index` stores it on the existing SKILLS **2.1.0**
+connection under its exact legacy source label: **one source, three chunks**.
+The prewrite source-only inventory had no matching source.
 
-The original installation owner reports that four backup-time snapshots preserve
-227 sources and 3,202 chunks, but old data was not imported into the 2.x schema.
-Root reads the complete public report, not private snapshots. This is attributed
-recovery custody, not independently qualified migration or permanent data loss.
-Accepted current file/batch/search operations do not close this continuity gap.
+The two original source-bound queries now return the original module names,
+task ID and source digest. This is a real explicit reconstruction, not a new
+fixture, model replay, automatic old-database import or current Air acceptance.
+No private snapshot, service/configuration, hook/trust, credential/model/session
+or foreground operation occurs. The original failed continuity result is retained.
 
 ### Unproved scope and next action
 
-The original recovery and indexed-source owners must bind retained source provenance
-and a supported native migration/reconstruction or explicit original-source disposition
-before a recovery write. Root then verifies that same consumer/source. No unchanged
-query replay, new fixture index, private-store read or protected App/session restart
-is performed. Retained-index/crash/rollback, same-connection tool withdrawal/refusal/
-restoration and other-client/model acceptance remain unfinished. Preserve the existing
-**2026-11-19** recovery review; do not renew budgets or permissions.
+The native query returns fragments from all three chunk indices, not complete
+chunk bodies or a full byte export. The old-database raw bytes are not compared.
+Full native retrieval, all other old/private sources, same-connection tool
+withdrawal/refusal/restoration, crash/rollback and other-client/model acceptance
+remain unfinished. Do not replay this now-successful public-source reconstruction.
 
-Agent Desktop **1.2.0** source/supply acceptance and the now-current Brew option remain
-at the predecessor; fresh GUI/private recovery and Brew cutover equivalence are still
-unproved. Preserve its sole owner and original evidence. Manager **1.43.3** confirmation,
-same-ID Nous PDF/OCR update/rollback, Mise pin and all inherited duties remain open.
+Root and original source/recovery owners next qualify the supported remaining
+consumer transaction and bind other retained sources before any recovery write.
+The original repair task alone owns service/configuration. Preserve the complete
+original public input/receipt and existing **2026-11-19** recovery review.
 
+Agent Desktop **1.2.0** source/supply acceptance, the current Brew option, Manager
+**1.43.3** confirmation gap and Mise pin remain at the predecessor. Fresh GUI/private
+recovery, same-ID Nous PDF/OCR update/rollback and all inherited duties are still open.
 All seven other actions and historical source/consumer/rights/coverage/CI/recovery
-commitments stay unchanged. No installation, service, index, config, hook, trust,
-credential/model/session/foreground, message or scheduler mutation occurs.
-Review **2026-11-06** or materially changed original evidence.
+commitments remain unchanged. Review **2026-11-06** or materially changed evidence.
 
 ## Facts
 
