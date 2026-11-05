@@ -8,39 +8,41 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **3** changes. Its complete
-predecessor, original receipt and source-retirement checkpoint remain at signed
-`c797e639fb3d4dc297803c3d926164c3a77cd75c`, bound by the
-[primary-source qualification](capability-admission/RepoWise-current-source-semantic-20261105.json#/native_primary_docstring_qualification_20261105).
+is the sole executable progress owner. Only action **4** changes. Its complete
+predecessor, original receipt and primary-source checkpoint remain at signed
+`3d434ad2cfefac13575e73db8ddcd8cd7813a5ab`, bound by the
+[environment-owner qualification](capability-admission/di-effect-policy-inputs-20261105.json#/native_environment_owner_retirement_qualification_20261105).
 
 ### Facts and evidence
 
-Root proves the inaccurate CP1252/`café` example comes from official Hermes
-commit `857b43ef`, not RepoWise invention. The complete **5,306-byte** public
-file equals the original immutable Git blob.
+Signed DI Effect `d79a6ef0b` removes the coupled workspace bootstrap and two just
+recipes. Prepared environment apply/doctor/python reuse the original host-env
+control. All **16 complete current postimages** equal signed blobs; the retired
+source path is absent. The commit removes a net **406 lines** without a new controller.
 
-The current official stable release is **v0.22.7**, at `b200f5bc`. Its complete
-**29,373-byte** bootstrap file still contains the same error and equals the
-current source file at `e38ffacc`. That local successor has three changed paths;
-source ancestry does not qualify an unmodified stable tree or running-runtime cutover.
-
-An independent original Python **3.12.16** codec control encodes and round-trips
-`café` as `636166e9`; unrepresentable `你好` refuses with `UnicodeEncodeError`.
-This establishes the documentation error, not a Windows console defect.
+The original **60-test** result passes. The complete original **167-step** policy
+passes (**146 executed / 21 cached**, **134.25 seconds**); its volume record reports
+**4,457** files within the unchanged **4,475** ceiling. The old bootstrap and original
+CLI-help failure remain preserved. Root replays no foreign test or policy command.
 
 ### Unproved scope and next action
 
-The existing one-off feedback was sent once; owner execution, source correction,
-upstream submission and affected retained-corpus refresh remain unqualified.
-The original Hermes source owner handles the factual correction through its
-existing workflow, followed by the original RepoWise writer's native refresh.
-Root then verifies the corrected complete output on the admitted original reader.
-No second feedback, model call, source/runtime/configuration write or new stage occurs.
+The recorded map matches **13 postimages plus deletion**, but its design, tasks and
+CLI-help hashes differ from the signed subject. The successful policy records the
+precommit parent. Current source parity therefore does not prove exact-final-HEAD
+or exhaustive runtime/gate binding. The three mismatches remain explicit, not hidden
+behind a green summary.
 
-All seven other actions and their accepted subsets remain unchanged. Complete
-source/consumer/prose/CJK/history/vector/provider/privacy/consent/lifecycle/MEMORY/
-ETHOS/CI/supply/rights/measurement/budget/recovery/retirement duties remain open
-under their original owners. Existing thresholds, pins and protected choices are unchanged.
+The original writer next binds the final candidate through its native evidence
+owner, then completes unchanged whole-source **95% coverage**, native full proof,
+hosted acceptance and native landing/recovery/retirement. Tasks **2.1 / 2.2 / 2.3**
+remain unchecked; **9,702 tests / 80.87055051956666%** belongs only to historical
+`74231e446`, not this subject. Original prepared macOS preview/doctor results are
+not cold-install, full-platform, private-client, warm-session or cleanup acceptance.
+
+All seven other actions, CP1252 official-source attribution, Context Mode historical
+answer retrieval and inherited source/consumer/CI/measurement/DocOS/MEMORY/supply/
+rights/budget/recovery/retirement commitments retain their original boundaries.
 Review **2026-11-06** or materially changed original evidence.
 
 ## Facts
