@@ -8,36 +8,38 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes. Its complete
-predecessor and the accepted RepoWise checkpoint remain at signed
-`ea989485c00b60cd5e29045fa92fb2b2df613846`, bound by the
-[current native policy/coverage receipt](capability-admission/di-effect-policy-inputs-20261105.json).
+is the sole executable progress owner. Only action **6** changes. Its complete
+predecessor and the native policy/coverage checkpoint remain at signed
+`afb45d22bde4d3037facdcfa0d9092b478982d7d`, bound by the
+[current Agent Desktop source receipt](capability-admission/AgentDesktop120-current-source-20261105.json).
 
 ### Facts and evidence
 
-The original source writer completed a native retained-policy run at signed
-`74231e446db0dc55b03bf893887564abf8000d70`. Root reads its complete manifest
-and derives the terminal result from the complete original log: exit **0**, **167**
-steps, **164** executed and **3** cached. The **127** close-first tests and public
-import contract pass; the earlier concrete-import refusal is no longer pending.
+The original Agent Desktop writer upgraded its sole npm installation to official
+stable **1.2.0**. Root independently verifies the complete archived public package's
+SRI, **25** unchanged publisher files/modes, the native entry/helper and all checksum
+sidecars. The differing Node launcher is the official installer's documented hard-link
+transformation, not a local vendor patch. Complete installer and README reads confirm
+that boundary; no new install or native lifecycle command is run by Root.
 
-The native full-source run at that same product head exits **1**. All **9,702**
-selected tests pass, but combined coverage is **80.87%**, below the unchanged
-**95%** requirement. The complete native summary and **17 MB** structured coverage
-JSON agree: **3,029** source files under `packages`, with statement and branch
-coverage kept distinct. Passing tests do not qualify the failed coverage gate.
+Homebrew now also supplies **1.2.0**. The original writer's earlier **1.1.0** gap is
+therefore obsolete, not a permanent npm exception. Preserve one installation owner;
+any future native Brew cutover needs permission, entrypoint and recovery qualification.
 
-Signed task checkpoint `87070d8bdb0535fc7c10d31a873d097b3f2de2a2` differs from
-that product head only in `tasks.md`. Its three qualification/delivery tasks remain
-unchecked. Root replays no policy/test command and changes no foreign source.
+Manager remains installed/latest stable **1.43.3**, with its native App-published CLI
+and actual physical library resolved. No new confirmation-delivery remedy is proved,
+so the failed GUI route is not repeated. No package or Agent selection changes.
 
 ### Unproved scope and next action
 
-The original writer resolves native gate source/verifier bindings and the measured
-coverage gap through its existing source and test owners without reducing admission.
-Full readiness, actual consumers/hosted CI, protected landing, recovery and retirement
-remain unproved. Keep original reports and required failed receipts with their named
-consumers; do not copy bulk evidence or retire foreign work from this review.
+Agent Desktop **1.2.0** GUI/private-state recovery and Brew cutover equivalence remain
+unproved. The original owner retains its cold-code, failed-operation and global-object
+evidence; Root verifies exact candidate/cold-stage absence without retiring foreign
+custody. Manager confirmation and same-ID Nous PDF/OCR update/rollback remain open.
+
+The original Context Mode writer and Root still owe admitted same-connection recovery,
+old-index continuity/crash and other-client/model acceptance. Preserve its existing
+**2026-11-19** recovery review and Mise pin; no waiting budget or permission is renewed.
 
 All seven other actions and inherited source/consumer/rights/coverage/CI/recovery
 commitments remain unchanged at the signed predecessor. No new task, controller,
