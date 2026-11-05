@@ -167,5 +167,129 @@
     "tests_passed": 20,
     "tests_failed": 0,
     "test_process_terminal_exit": 0
+  },
+  "retained_old_index_source_search_20261105": {
+    "observed_at_utc": "2026-11-05T08:10:16Z",
+    "scope": "One current SKILLS original ctx_search over the exact previously accepted public1.x source; no live database or private snapshot read and no new source indexing",
+    "old_success": {
+      "signed_record": {
+        "commit": "9366b43bd1530499d513728a1bdd310bbebab358",
+        "path": "provenance/agents-installed-2026-09-30.json",
+        "pointer": "#/native_20261020_context_mode_original_post_manual_restart_functional_acceptance"
+      },
+      "complete_original_receipt": {
+        "path": "/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/original-context-mode-post-manual-restart-20261020T1600Z.json",
+        "bytes": 356852,
+        "mode": "0600",
+        "sha256": "bfde4b7ab9a901bda73133944efa0b573e52e6cad3ef979d0ab1a3f5d8661e5c",
+        "fresh_digest_matches": true,
+        "selected_call_pointer": "#/original_three_native_calls/2"
+      },
+      "tool": "mcp__context_mode__ctx_search",
+      "at_utc": "2026-10-20T16:10:14.614Z",
+      "project": "/Users/yheng",
+      "queries": [
+        "quality-sample gyp-next",
+        "01a14364-ed49-7c01-a1ce-fcafd0c071f6"
+      ],
+      "source": "file:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json",
+      "result": "Both exact queries returned current-session excerpts from this source; the complete original call/response was read",
+      "version_record": "1.0.169 original-consumer acceptance; historical, not current loaded source"
+    },
+    "public_source": {
+      "path": "/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json",
+      "bytes": 223272,
+      "mode": "0600",
+      "sha256": "39c261b0ff24508f5849863f854d09d9c11ca83573694bc0243f561a56fa0be7",
+      "fresh_digest_matches": true,
+      "ordinary_native_digest_read_only": true
+    },
+    "current_call": {
+      "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+      "tool": "mcp__context_mode__ctx_search",
+      "args": {
+        "queries": [
+          "quality-sample gyp-next",
+          "01a14364-ed49-7c01-a1ce-fcafd0c071f6"
+        ],
+        "source": "file:/Users/yheng/.codex/visualizations/2026/07/18/019f741e-bf00-78a2-a5b3-169c934c805f/mcp-native-consumer-convergence-20261011T1117Z/renewed-native-consumer-acceptance-20261016T0620Z.json",
+        "scope": "project"
+      },
+      "complete_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "No hits in scope \"project\" across 0 source(s)."
+          }
+        ],
+        "isError": false
+      },
+      "source_count_scope": "Zero matched sources after the exact source filter, not a claim that the project database is empty"
+    },
+    "current_publisher_binding": {
+      "version": "2.1.0",
+      "server_mjs_sha256": "e96708b4dd546e43b830de4012d0b6e6844f5c2acee987fe04697b66c4a819ae",
+      "fresh_installed_server_digest_matches": true,
+      "actual_native_ancestry_ref": "#/actual_native_call"
+    },
+    "original_migration_record": {
+      "path": "/Users/yheng/projects/agent-memory/build/evidence/native-supply-chain-20261010/context-mode21-original-qualification-20261105/closeout-report.md",
+      "sha256": "fc55eb1d2acc507591efe783ad677a7dd9da734a20aac255265a34bc1158c57c",
+      "complete_read": true,
+      "reported": "Four native old snapshots preserve227 sources/3202 chunks; old live data was not imported into thev2 schema",
+      "private_data_read_by_Root": false,
+      "snapshot_contents_and_counts_independently_verified": false,
+      "qualification": "Attributed original-writer backup-time report, not current complete snapshot or migration acceptance"
+    },
+    "decision": "The exact previously retrievable public source is unavailable through the current2.1.0 index namespace. Do not retry this unchanged query or create a fresh fixture to represent retained migration. The record proves this missing continuity witness, not permanent data loss, a new upstream defect or failure of all old sources.",
+    "acceptance": {
+      "old_public_source_continuity_trial_completed": true,
+      "old_public_source_retrievable": false,
+      "complete_old_index_migration": false,
+      "same_connection_tool_withdrawal_refusal_restoration": false,
+      "executed_crash_or_rollback": false,
+      "other_clients_and_model_advantage": false,
+      "all_eight_outcomes_complete": false
+    },
+    "next_action": {
+      "owner": "Original Context Mode installation/recovery owner, with original indexed-source owners; Root same-consumer verifier",
+      "action": "Bind retained1.x source provenance and an official supported2.x migration/reconstruction or explicit original-source disposition before a recovery write; then verify the exact accepted source through this consumer. Select supported same-connection withdrawal/refusal/restoration and crash/rollback separately; preserve protected Apps and live foreign state.",
+      "review": "2026-11-06 or materially changed original evidence",
+      "recovery_review": "2026-11-19; unchanged"
+    },
+    "housekeeping": {
+      "new_index_fixture_workspace_or_controller": false,
+      "private_database_snapshot_or_credential_read": false,
+      "service_install_config_hook_trust_permission_model_session_foreground_change": false,
+      "duplicate_message_or_authentication_prompt": false,
+      "old_receipt_and_public_input_unchanged": true,
+      "required_recovery_and_foreign_state_preserved": true
+    },
+    "native_record_gates": {
+      "formatter": "deno task fmt; only declared owned Markdown/config/test inputs; publisher sources unchanged",
+      "check": "deno task check; all declared inputs pass",
+      "native_test_command": "gtimeout --signal=TERM --kill-after=2s 120s deno task test",
+      "tests_passed": 20,
+      "tests_failed": 0,
+      "execution_exit": 0,
+      "owned_session_terminal": true,
+      "owned_markdown_test_residue_count": 0,
+      "literal_other_actions_and_historical_bytes_preserved": true,
+      "complete_predecessor_receipt_action_and_checkpoint_digests_verified": true,
+      "changed_regular_files_mode": "0644; yheng:staff",
+      "git_diff_check": true
+    },
+    "predecessor": {
+      "signed_commit": "9366b43bd1530499d513728a1bdd310bbebab358",
+      "action_path": "provenance/agents-installed-2026-09-30.json",
+      "action_pointer": "#/next_actions/6",
+      "action_utf8_sha256": "ce98ca9dafe544998f8daa55cde6300256406f69539b3d86ce4b583c05beeb4a",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_utf8_sha256": "33c0eaff08c2ec609958f99e6d418d7fbc373b3f0b7e90955efe8ce6082fc3da",
+      "checkpoint_scope": "Exact heading/body plus separator before document-level ## Facts",
+      "receipt_path": "provenance/capability-admission/context-mode21-current-consumer-20261105.json",
+      "receipt_sha256": "7505cba89e6988f8b094aae4358dcaf624eb29d62e2bfbb030bf4a0aff58ab07",
+      "preserved": "Complete predecessor plus all inherited source/consumer/service/rights/coverage/CI/MEMORY/Mise/App/upstream/removal obligations; all seven other actions and historical fields unchanged"
+    }
   }
 }

@@ -9,42 +9,44 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **6** changes. Its complete
-predecessor and the native policy/coverage checkpoint remain at signed
-`afb45d22bde4d3037facdcfa0d9092b478982d7d`, bound by the
-[current Agent Desktop source receipt](capability-admission/AgentDesktop120-current-source-20261105.json).
+predecessor and Agent Desktop source checkpoint remain at signed
+`9366b43bd1530499d513728a1bdd310bbebab358`, bound by the
+[retained-index continuity receipt](capability-admission/context-mode21-current-consumer-20261105.json#/retained_old_index_source_search_20261105).
 
 ### Facts and evidence
 
-The original Agent Desktop writer upgraded its sole npm installation to official
-stable **1.2.0**. Root independently verifies the complete archived public package's
-SRI, **25** unchanged publisher files/modes, the native entry/helper and all checksum
-sidecars. The differing Node launcher is the official installer's documented hard-link
-transformation, not a local vendor patch. Complete installer and README reads confirm
-that boundary; no new install or native lifecycle command is run by Root.
+The current original Context Mode **2.1.0** consumer runs one exact public-source
+continuity trial. Both queries succeeded in the original **1.0.169** record;
+the current `ctx_search`, with that same source filter and project scope, returns
+**no hits across 0 matched sources**. This is not a claim that the whole database
+is empty. The complete prior query/response, public input and current installed
+server digest are verified; their original bytes and modes are preserved.
 
-Homebrew now also supplies **1.2.0**. The original writer's earlier **1.1.0** gap is
-therefore obsolete, not a permanent npm exception. Preserve one installation owner;
-any future native Brew cutover needs permission, entrypoint and recovery qualification.
-
-Manager remains installed/latest stable **1.43.3**, with its native App-published CLI
-and actual physical library resolved. No new confirmation-delivery remedy is proved,
-so the failed GUI route is not repeated. No package or Agent selection changes.
+The original installation owner reports that four backup-time snapshots preserve
+227 sources and 3,202 chunks, but old data was not imported into the 2.x schema.
+Root reads the complete public report, not private snapshots. This is attributed
+recovery custody, not independently qualified migration or permanent data loss.
+Accepted current file/batch/search operations do not close this continuity gap.
 
 ### Unproved scope and next action
 
-Agent Desktop **1.2.0** GUI/private-state recovery and Brew cutover equivalence remain
-unproved. The original owner retains its cold-code, failed-operation and global-object
-evidence; Root verifies exact candidate/cold-stage absence without retiring foreign
-custody. Manager confirmation and same-ID Nous PDF/OCR update/rollback remain open.
+The original recovery and indexed-source owners must bind retained source provenance
+and a supported native migration/reconstruction or explicit original-source disposition
+before a recovery write. Root then verifies that same consumer/source. No unchanged
+query replay, new fixture index, private-store read or protected App/session restart
+is performed. Retained-index/crash/rollback, same-connection tool withdrawal/refusal/
+restoration and other-client/model acceptance remain unfinished. Preserve the existing
+**2026-11-19** recovery review; do not renew budgets or permissions.
 
-The original Context Mode writer and Root still owe admitted same-connection recovery,
-old-index continuity/crash and other-client/model acceptance. Preserve its existing
-**2026-11-19** recovery review and Mise pin; no waiting budget or permission is renewed.
+Agent Desktop **1.2.0** source/supply acceptance and the now-current Brew option remain
+at the predecessor; fresh GUI/private recovery and Brew cutover equivalence are still
+unproved. Preserve its sole owner and original evidence. Manager **1.43.3** confirmation,
+same-ID Nous PDF/OCR update/rollback, Mise pin and all inherited duties remain open.
 
-All seven other actions and inherited source/consumer/rights/coverage/CI/recovery
-commitments remain unchanged at the signed predecessor. No new task, controller,
-message, model, credential/permission/session change, foreground operation or renewed
-budget occurs. Review **2026-11-06** or changed original evidence.
+All seven other actions and historical source/consumer/rights/coverage/CI/recovery
+commitments stay unchanged. No installation, service, index, config, hook, trust,
+credential/model/session/foreground, message or scheduler mutation occurs.
+Review **2026-11-06** or materially changed original evidence.
 
 ## Facts
 
