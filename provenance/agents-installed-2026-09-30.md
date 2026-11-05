@@ -8,42 +8,50 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes. Its complete
-predecessor and checkpoint remain at signed
-`e9d11045ab4c5bd7e2bcb7e443dabce29b892430`, bound by the
-[current Context Mode consumer receipt](capability-admission/context-mode21-current-consumer-20261105.json).
+is the sole executable progress owner. Only action **3** changes. Its complete
+predecessor and the accepted Context Mode checkpoint remain at signed
+`f66eded3c136e2913f4915980d5b851dad1ad6bc`, bound by the
+[current RepoWise semantic-source receipt](capability-admission/RepoWise-current-source-semantic-20261105.json).
 
 ### Facts and evidence
 
-The existing repair task records its same-chat refresh to official **2.1.0**.
-Root now independently calls the new file, batch and search tools in this existing
-SKILLS connection. The actual subprocess ancestry matches original Node
-`server.mjs --agent codex`, whose installed bytes equal the already-qualified
-publisher source. The current public inventory yields eight actions and the exact
-complete action **6**; native batch returns **2.1.0** and Node **v26.13.0**. Search
-retrieves its indexed public-output excerpt. These operations retire the stale
-"waiting for refresh" prerequisite, not the remaining recovery duties.
+The existing Root read-only MCP connection returned a current Hermes overview,
+not another public fixture or regenerated corpus. Its live-head prefix matches
+tracked source `e38ffacc9a58b236944f8677a781ea8b4c1613da`; five selected files
+retain their Git bytes. Four selected ACK/attachment, canonical approval recovery,
+routed lease and epoch-replay contracts have direct source support.
 
-A project-outside file is refused without widening access. An oversized caller
-selection is indexed normally; narrowing to the exact string action resolves it.
-README now uses the exposed `ctx_execute` / `CTX_FILE` contract instead of its old
-1.x recipe. No package install, restart, duplicate handoff, private-state read,
-permission/trust change or user-session mutation is performed.
+One real claim fails independent qualification: the overview's Windows row says
+CP1252 cannot encode `café`. The native codec encodes and decodes it successfully.
+The same false assertion is in the current `hermes_bootstrap.py` module header.
+This is inaccurate source propagated into the document, not proved RepoWise
+hallucination or an official upstream defect. No vendor-source patch follows.
+
+The human-authorized one-off feedback `root-repowise-cp1252-20261105` was accepted
+by the original thread tool for the existing Hermes Agent. Recipient execution,
+source correction and retained-corpus refresh remain unproved.
+
+The explicit overview body is received completely, but the envelope still names
+omitted references and preview-only fields. Those limits remain unqualified.
+Complete original public content is retained in two exact gzip captures under the
+existing ignored evidence owner, with named consumers and a release condition;
+neither raw databases nor account/key stores are captured.
 
 ### Unproved scope and next action
 
-Root selects a supported original-client lifecycle transaction before any mutation;
-the original repair task remains the sole service/configuration writer. Same-connection
-withdrawal/refusal/restoration, other original clients, retained old-index migration
-and search continuity, executed crash/rollback and model benefit remain unproved.
-Keep original recovery and failed evidence with their current consumers and unchanged
-**2026-11-19** retention review. The original writer's bundled Zod risk remains.
+The original Hermes source owner checks primary-source identity and corrects that
+documentation through its source workflow. The original RepoWise writer then
+refreshes the affected retained corpus; Root qualifies the changed original-reader
+claim and admitted expansion. Preserve prior versions, vectors and required failures.
+Actual retained-corpus deferred update, complete MCP output, warm/full/crash/vector
+recovery, provider/privacy/consent and model advantage remain unproved.
 
-All seven other actions and inherited source/consumer/rights/coverage/CI/recovery
-commitments stay unchanged and available through the signed predecessor. Preserve
-full sources/notices, IDs/choices/locks/Python 3.12/models/credentials, sessions, trust
-and foreground restrictions. No new manager, controller or renewed waiting budget.
-Review **2026-11-06** or changed original evidence.
+No model, pipeline/fixture replay, index write, disabled tool, editor-hook migration,
+reconnect, restart, credential/permission change, duplicate message or foreground
+operation occurs. All seven other actions and inherited source/consumer/rights/
+coverage/CI/recovery commitments remain at the signed predecessor. Preserve complete
+sources/notices, IDs/choices/locks/Python 3.12/models/credentials, sessions and trust.
+Review **2026-11-06** or changed original owner evidence.
 
 ## Facts
 

@@ -1,0 +1,238 @@
+{
+  "observed_at_utc": "2026-11-05T07:23:36.365510+00:00",
+  "scope": "Existing Root RepoWise read-only MCP connection: current model-written overview and selected current-source factual qualification, not a pipeline replay or corpus writer",
+  "native_tools": [
+    {
+      "name": "get_context",
+      "arguments": {
+        "targets": [
+          "README.md"
+        ],
+        "include": [
+          "provenance",
+          "last_change",
+          "full_doc",
+          "doc_drift"
+        ],
+        "compact": false
+      }
+    },
+    {
+      "name": "get_overview",
+      "arguments": {
+        "include": [
+          "content",
+          "scope",
+          "changes"
+        ]
+      }
+    }
+  ],
+  "public_complete_native_content_custody": [
+    {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/repowise-current-source-semantic-20261105/get-context-README.json.gz",
+      "original_utf8_bytes": 7576,
+      "original_sha256": "1908bdd9ac20541f03f39a185b612218b59a4f26aeca74675db4d04db937d0cf",
+      "gzip_bytes": 2491,
+      "gzip_sha256": "b959a50ab05f52277ace499c0fd46efb6b8b7a54e9ef077b87b211b2e6bd8c2f",
+      "mode": "0600",
+      "exact_decompression_equal": true
+    },
+    {
+      "path": "/Users/yheng/projects/personal-agent-skills/build/evidence/repowise-current-source-semantic-20261105/get-overview-content-scope-changes.json.gz",
+      "original_utf8_bytes": 19364,
+      "original_sha256": "79b5be120c98304a8113fde3930dc8188520ceb41999eacb4a3997ceb580dc57",
+      "gzip_bytes": 7304,
+      "gzip_sha256": "0861b4febfd171c642650765d82680051f455d45633e2a3d1ffc1bfa204082d1",
+      "mode": "0600",
+      "exact_decompression_equal": true
+    }
+  ],
+  "custody_contract": {
+    "consumer": "Root source/actual-reader reviewer and original Hermes/RepoWise source-corpus owner",
+    "binding": "Exactly these two native public JSON content blocks, not databases/account stores or original service wire frames",
+    "review_date": "2026-11-06",
+    "exit_condition": "Preserve the original failed claim and qualifying results until the owner resolves the source/corpus and both consumers release the capture; promote unique originals through a durable owner before exact local-stage retirement"
+  },
+  "current_source_binding": {
+    "root": "/Users/yheng/.hermes/hermes-agent",
+    "head": "e38ffacc9a58b236944f8677a781ea8b4c1613da",
+    "MCP_live_head_prefix_matches": true,
+    "README_preview": {
+      "lines": 243,
+      "characters": 17378,
+      "bytes": 17490,
+      "source_char_line_counts_match": true,
+      "qualification": "Matching metadata counts are not a complete body read"
+    },
+    "files": [
+      {
+        "path": "README.md",
+        "git_blob": "1f5cfb9b49f78a09f94c04e12b38fec478dcc722",
+        "bytes": 17490,
+        "sha256": "38b023e1bb33bf302dbc7d0856dd7d79e87cbd67de506dac47a3fed6e5c776bc",
+        "tracked_bytes_unmodified": true
+      },
+      {
+        "path": "hermes_bootstrap.py",
+        "git_blob": "619dc5747b4be1c80d587db13abc3051ee565d6a",
+        "bytes": 29373,
+        "sha256": "f242036b2d35b92283b9a7e97c7059e537607fc4b02026f657a6d00cb4683f69",
+        "tracked_bytes_unmodified": true
+      },
+      {
+        "path": "apps/desktop/src/api/client.ts",
+        "git_blob": "4541bd8797368addf7fe69427f8ed9df8022ae1f",
+        "bytes": 38283,
+        "sha256": "dfc3a6badcc1da402101c75d7edb97e543a6fc31561ef4a15bb3c0f881d7790c",
+        "tracked_bytes_unmodified": true
+      },
+      {
+        "path": "apps/desktop/src/store/gateway.ts",
+        "git_blob": "5da99b9e394050bb0b36da9a6ac8cc629150f823",
+        "bytes": 92241,
+        "sha256": "dcfef9ed6327cb5474a6452ec01d67553865741f2d58ed3dad563a780262f410",
+        "tracked_bytes_unmodified": true
+      },
+      {
+        "path": "ui-tui/src/gatewayClient.ts",
+        "git_blob": "538a59468e75c2d8620f6ba3b9ce242333249a68",
+        "bytes": 37923,
+        "sha256": "b4feec7a1427788017c51094b79e16ecb7b2bd7e8a70d797f558a59b5e6ceffa",
+        "tracked_bytes_unmodified": true
+      }
+    ],
+    "foreign_semantica_log_not_opened_hashed_or_changed": true,
+    "official_upstream_origin_of_current_fork_error_not_proved": true
+  },
+  "source_backed_selected_claims": [
+    {
+      "claim": "Desktop prompt-submit acknowledgement uses 1800000ms; RPC acknowledgement is not turn completion",
+      "file": "apps/desktop/src/api/client.ts",
+      "lines": [
+        27,
+        35
+      ],
+      "accepted_scope": "Current source constant and explicit event/ACK contract, not an actual Desktop turn or universal timeout guarantee"
+    },
+    {
+      "claim": "Canonical Desktop requests attach the selected session before prompt.submit or approval/clarification response",
+      "file": "apps/desktop/src/api/client.ts",
+      "lines": [
+        46,
+        55,
+        415,
+        423,
+        481,
+        501
+      ],
+      "accepted_scope": "Canonical-client ATTACH_REQUIRED and complete attachForRequest; legacy branch at line391 bypasses this client path, so an all-transports claim remains unproved"
+    },
+    {
+      "claim": "A lost canonical approval reply reconciles through session.resume rather than resending cached approval",
+      "file": "apps/desktop/src/api/client.ts",
+      "lines": [
+        177,
+        186
+      ],
+      "accepted_scope": "Complete recoverCanonicalPrompt implementation; no actual approval or user session exercised"
+    },
+    {
+      "claim": "Retained routed prompt leases are released by matching terminal events, not merely RPC acknowledgement; epoch-aware attach replay filters older frames",
+      "files": [
+        "apps/desktop/src/store/gateway.ts",
+        "ui-tui/src/gatewayClient.ts"
+      ],
+      "lines": [
+        [
+          1512,
+          1598
+        ],
+        [
+          493,
+          508
+        ]
+      ],
+      "accepted_scope": "Complete selected source methods, not warm/client_gone or crash recovery"
+    }
+  ],
+  "reproduced_source_truth_gap": {
+    "overview_field": "content_md / What it does / Windows row",
+    "assertion": "CP1252 makes print(\"café\") raise UnicodeEncodeError",
+    "current_source": "hermes_bootstrap.py:4-5",
+    "source_contains_same_false_assertion": true,
+    "independent_native_control": "café.encode(cp1252) == bytes.fromhex(636166e9); decode(cp1252) == café",
+    "control_result": "Encoding and round trip succeed without UnicodeEncodeError",
+    "not_a_Windows_host_execution_claim": true,
+    "attribution": "Faithful propagation of an inaccurate current source docstring, not proof of RepoWise hallucination or an official upstream defect",
+    "next_owner_action": "Original Hermes source owner checks primary-source identity and corrects the inaccurate documentation through its source workflow; original RepoWise writer then refreshes the affected retained corpus natively, preserving prior history. Root qualifies the returned corrected claim."
+  },
+  "native_output_completeness": {
+    "transport_content_JSON_complete": true,
+    "overview_content_md_utf8_bytes": 11765,
+    "overview_content_md_sha256": "f63f14ca6f81236f7ca21e532ef6c094ad968561c3565e7478fac372f3ab20a9",
+    "explicit_scope_returned": true,
+    "get_context_body_preview_not_full_file": true,
+    "context_omitted": {
+      "refs": [
+        "repowise#1a467d2bb8d2"
+      ],
+      "tokens": 2561,
+      "restore": "get_symbol(\"repowise#<ref>\", query=...), or `repowise expand <ref>`"
+    },
+    "overview_omitted": {
+      "refs": [
+        "repowise#be13ac1e36c3"
+      ],
+      "tokens": 1130,
+      "restore": "get_symbol(\"repowise#<ref>\", query=...), or `repowise expand <ref>`"
+    },
+    "overview_state": {
+      "truncated": true
+    },
+    "whole_expanded_result_qualified": false,
+    "qualification": "Explicit content_md was fully received/read; opaque omitted references and other body-elided fields were not expanded. Do not equate valid JSON, capped=false or token diagnostics with full-result acceptance."
+  },
+  "route_preservation": {
+    "disabled_or_unexposed_get_symbol_not_called": true,
+    "native_CLI_expand_not_run": "Installed repowise.cli.main.cli invokes editor migrations for commands other than augment/uninstall; this read-only acceptance does not authorize those host hook effects",
+    "source_or_runtime_vendor_patch": false,
+    "index_update_or_new_model_call": false,
+    "reconnect_restart_auth_foreground_or_permission_change": false,
+    "private_database_or_key_body_hash_or_copy": false,
+    "duplicate_or_unauthorized_thread_message": false
+  },
+  "authorized_owner_feedback": {
+    "date": "2026-11-05",
+    "human_authorization": "One precise feedback to the existing Hermes Agent, followed by Root re-verification; no new task, model, credential, permission or session change",
+    "recipient_title": "Hermes Agent",
+    "recipient_thread_id": "019f73f9-9810-7360-ae11-9a4068acf718",
+    "host": "local",
+    "marker": "root-repowise-cp1252-20261105",
+    "native_operation": "mcp__codex_app__send_message_to_thread",
+    "native_request_accepted": true,
+    "scope": "Verify primary-source identity and handle the inaccurate CP1252/cafe documentation through the existing source workflow; original RepoWise writer refreshes only the affected retained documentation, then Root re-verifies",
+    "owner_processed_feedback_or_corrected_source": false,
+    "retained_corpus_refreshed_and_independently_qualified": false,
+    "qualification": "The native thread tool accepted the one message; this is not proof of recipient execution, source correction or corpus refresh. No unchanged Context Mode handoff was resent."
+  },
+  "acceptance": {
+    "current_original_reader_new_source_semantic_evidence": true,
+    "selected_source_claims_qualified": true,
+    "all_overview_claims_true": false,
+    "all_MCP_expanded_fields_complete": false,
+    "actual_retained_corpus_update": false,
+    "warm_full_crash_vector_recovery": false,
+    "model_advantage_or_broader_goal_complete": false
+  },
+  "predecessor": {
+    "signed_commit": "f66eded3c136e2913f4915980d5b851dad1ad6bc",
+    "action_path": "provenance/agents-installed-2026-09-30.json",
+    "pointer": "#/next_actions/3",
+    "action_utf8_sha256": "b3dab508009610b99038cbf8a63665b1fd33c1aa33dba046f70d3e52cecc91a1",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_utf8_sha256": "9b9d56d725b90700873cd30310ca236d83fe9f83dfb880cd1ffd1bcfcee169b3",
+    "checkpoint_scope": "Exact heading/body plus separator before ## Facts",
+    "preserved": "Seven other actions, all historical records and original 85Page/default-query/consent/prose/CJK/history/vector/provider/privacy/GUI/crash/context-mode/sidecar/MCPorter484/CCSwitch/unknown-outcome commitments"
+  }
+}
