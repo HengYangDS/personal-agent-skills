@@ -8,40 +8,41 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
-Its complete predecessor and the preceding Context Mode/DI-Effect checkpoint remain
-at signed `b8e53160f10c6ef0de96a7919daa76382e0cac1b`, bound by
-[DI-Effect policy qualification](capability-admission/di-effect-policy-inputs-20261105.json).
+is the sole executable progress owner. Only action **6** changes here. Its complete
+predecessor and the preceding DI-Effect checkpoint remain at signed
+`f909fb0bd324267f3aaecfb65c487457798c8ade`, bound by
+[Context Mode admission](capability-admission/context-mode20-Desktop-admission-20261105.json).
 
 ### Facts and evidence
 
-The original DI-Effect writer signed the lexical permission-mechanism retirement
-and its remaining import cleanup. Root independently qualifies five retired source
-paths, the exact identifier absence in declared active scopes, three unchanged
-retained decision owner/reference sources and three retired directory absences.
-Selected domain-contract/spec/task diffs were read; this is not full generated-diff
-review or runtime, readiness and hosted acceptance.
+Context Mode's original writer installed official **2.1.0** through the existing
+npm owner. Root independently binds the original tar to current registry SHA-512
+and SHA-1, verifies all **40** publisher files, **6,274,150** bytes and modes against
+the installed package, and finds no extra non-dependency files. All three formerly
+modified artifacts are absent from the installation. Dependencies and private
+stores are outside this publisher-file claim.
 
-The complete later policy record is bound to signed `3594b267b`: **167** steps,
-exit **1**, one public import refusal at the opportunity CLI's package-root import.
-The recorded 91-test green was read, not replayed or promoted to full signed-current
-coverage. Signed `2243adb1f` keeps native gate binding/import and **95%** full-source
-coverage plus hosted acceptance unfinished.
+The original public native records show three records, ten files and seven healthy
+files; corrected path-label search succeeds, and source purge makes that fixture
+unsearchable. The initial wrong-label no-hit result is preserved. These are separate
+public fixture operations, not the existing-client lifecycle or model advantage.
 
 ### Unproved scope and next action
 
-The original writer resolves the concrete opportunity CLI owner and native gate
-source/verifier bindings, then runs changed-source policy and the unchanged coverage,
-measurement, readiness, actual-consumer, hosted, landing/recovery/retirement gates.
-Context Mode's original writer continues the authorized smaller MCP-entry/tool-name
-migration without hook/trust/Skills changes; installation and actual client loading
-remain separate, unqualified outcomes. Its prior correction and complete handoff stay
-at the predecessor receipt. No extra prompt, installation or source writer is added.
+The original same-chat record still warns **1.0.169**. Native `config/batchWrite`
+updated configuration without reloading that consumer; neither configuration nor
+installed bytes prove in-memory adoption. The original task has asked once for the
+precise client MCP refresh. No Root duplicate prompt, protected App restart, trust
+change or competing writer is introduced.
 
-Accepted NSS/Vim/LZ4/BOM/runbook cases are not replayed. All seven other action
-contracts and their waiting/budget boundaries are unchanged. Preserve owners, full
-sources/notices/evidence, IDs/choices/locks/Python 3.12/models/credentials/sessions,
-trust and foreground restrictions. Review **2026-11-06** or changed original evidence.
+After that native observation, the original writer and Root qualify the existing
+connection, useful task, withdrawal/refusal/restoration, retained data and exception
+retirement. Old data, recovery and required failed evidence remain with their owners.
+DI-Effect's signed source/reference retirement is accepted only in its declared
+scope; native gate binding/import, unchanged **95%** full coverage and hosted delivery
+remain open. All seven other action and waiting/budget contracts stay unchanged.
+Preserve owners, full sources/notices, IDs/choices/locks/Python 3.12/models/credentials,
+sessions, trust and foreground restrictions. Review **2026-11-06** or changed evidence.
 
 ## Facts
 
