@@ -1,51 +1,42 @@
 # Installed Agent consumers and Skills coverage
 
-This is the sole current progress owner for the workstation Skills/MCP goal.
-The same eight outcomes remain active. Installation, complete-source reading,
-useful tasks, natural selection, running-session effects and recovery have
-separate acceptance.
+This is the sole progress record for workstation Skills/MCP work.
+The user cleared the preceding execution goal; the current task is housekeeping only.
+The eight unresolved outcome commitments remain preserved, not resumed or completed.
+Installation, full reading, useful tasks, natural selection, running-session effects
+and recovery retain separate acceptance.
 
 ## Current checkpoint
 
-All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **3** changes. Complete
-predecessor action, checkpoint and original coverage qualification remain at signed
-`0354a919b4ef6e9549dc85500c2497a80e0bc707`, bound by the
-[Semantica current-head qualification](capability-admission/Semantica-PR1994-current-native-20261105.json).
+No active execution goal remains. This batch closes only Root-owned disposable residue
+and the current status record. All eight JSON `next_actions` are unchanged retained
+commitments. The complete preceding record, checkpoint and qualifications remain at
+signed `0ad4937fc49e9ebd1025ebd181960ef5e62d8247`.
 
 ### Facts and evidence
 
-Semantica PR **#1994** names `9b99f52c` on selected base `ef368ded`.
-Native range-diff preserves both authored patches. All **seven complete postimages**
-equal the current worktree, commit and remote blobs/modes. Its original six-module
-native run reports **137 passed / 2 skipped** on Python **3.13.18**.
-The exact regression source exercises both real stdio entry points through source
-replacement, refusal and restoration without restarting the process. Root reruns
-no foreign test and changes no source, service or consumer.
+[Exact housekeeping](agents-installed-2026-09-30.json#native_20261105_housekeeping_only_closeout)
+retires the old isolated Claude Superpowers fixture's `home` and `marketplace`:
+**468 files / 3,510,971 logical bytes and 150 directories**. All **460 official
+source files** match their original complete manifests; the archive preserves those
+files and the fixture marketplace definition, including modes and owners.
+Generated fixture configuration, backups and markers were metadata-only, never
+read, hashed or archived. Both exact roots are absent; all original evidence siblings remain.
 
-The PR is open and not draft. All **five exact-head workflows** report
-`action_required`, not executed test failure or hosted acceptance. GitHub's
-`behind` label contradicts its exact comparison (**2 ahead / 0 behind**);
-the original owner must recheck that discrepancy at integration. Local and
-fork-native recovery refs still preserve the exact old head.
+The original Manager's **270 package** IDs, sources, presets and choices and
+Claude's **eight native plugin entries** agree before and after cleanup.
+Root's `build/runtime/work` and `build/runtime/tool-cache` are empty.
+No child Agent or attached managed worktree remains. Seven PR attachments stay intact.
 
 ### Unproved scope and next action
 
-The original contribution owner obtains maintainer workflow approval/review, then
-qualifies current-head full-suite, wheel and Python 3.12 boundaries before release
-and installed adoption. The isolated native stdio regression does not prove retained
-production source-version/Library.base, private/history/vector preservation,
-unknown-outcome correlation, crash recovery or warm user-session behavior.
-All six MEMORY Repair2 composites remain open; its expired window is not renewed.
-
-The authorized CP1252 feedback is already sent once. Original Hermes source
-correction and the affected RepoWise retained-corpus refresh remain unqualified.
-The original DI Effect d79 run remains **9,684 passed**, with **81.23% coverage**
-below the unchanged **95%** requirement; action **4** retains that exact qualification.
-
-All seven other actions and inherited source/consumer/CI/measurement/DocOS/MEMORY/
-supply/rights/budget/recovery/retirement obligations remain unchanged.
-Review **2026-11-06** or materially changed original evidence.
+This is thread-owned housekeeping, not whole-workstation cleanliness or completion
+of the eight outcomes. Unique failures, recovery archives, pending uploads, active
+caches and foreign work remain with their existing consumers. Their original owners,
+next permitted actions and acceptance boundaries stay in the unchanged JSON backlog.
+The new public archive retains its source/recovery consumer and release condition;
+review **2026-11-06** or changed original-owner evidence, without automatic execution.
+No model, credential, user session, service, plugin selection or Skill deployment changed.
 
 ## Facts
 
@@ -339,16 +330,12 @@ directory/name specification mismatch remains separate from content availability
 
 ## Next actions
 
-These are historical execution notes for the same eight outcomes, not the current plan. The
-current checkpoint and JSON `/next_actions/0` through `/next_actions/7` own present actions,
-dependencies and acceptance. Preserve the dated results below without treating old versions,
-paths or pending operations as current state. Review at the next safe boundary after about sixty active minutes,
-before closeout or on materially changed delivery; idle time needs no scheduler.
-A missing required interface holds its dependent effect, not independent work.
-The scoped latest-stable boundary is the existing frozen batch, not endless
-chasing of releases published while acceptance runs.
-The companion JSON's current next actions carry the same owner and unfinished
-effect; complete earlier wording remains at signed `3a95efd9`, not a second ledger.
+These are historical execution notes, not commands to replay. JSON `/next_actions/0`
+through `/next_actions/7` preserve the eight unresolved owner/action/acceptance
+commitments; the current housekeeping task does not schedule or resume them.
+Complete preceding wording remains at signed `0ad4937fc49e9ebd1025ebd181960ef5e62d8247`.
+Preserve dated versions, pending operations, failed evidence and recovery qualifications
+without presenting them as current acceptance or reopening a closed trial.
 
 ### Complete useful Skill sources
 
