@@ -8,41 +8,49 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes in this batch.
-Its complete predecessor and the preceding LZ4/Mise checkpoint remain at signed
-`267a2505d51a9777c567ef7bc7c983ea853f4cf9`, bound by
-[native-supply-nss-vim-20261105.json](capability-admission/native-supply-nss-vim-20261105.json).
+is the sole executable progress owner. Only actions **4** and **6** change here.
+Their complete predecessors and the preceding NSS/Vim checkpoint remain at signed
+`a02f596f37bb0f5d326911b61d705324084c34d7`, bound by the incremental sections in
+[Context Mode admission](capability-admission/context-mode20-Desktop-admission-20261105.json)
+and [DI-Effect policy qualification](capability-admission/di-effect-policy-inputs-20261105.json).
 
 ### Facts and evidence
 
-Current Homebrew stable NSS **3.133** and Vim **9.2.1292** now have independent
-complete publisher qualification: 217 and 2,838 objects, native modes and links,
-70 strict Mach-O comparisons and original strict signature checks. Native
-load-command size changes are explained by exact documented path substitutions;
-all other executable body bytes outside parsed signatures agree. No vendor change,
-installation or accepted fixture replay was needed.
+The human authorized one precise Context Mode handoff. Original native delivery
+to **修复问题** succeeded; its exact new turn was observed live. It owns source,
+installation, service/loading and native data/recovery; Root owns independent
+actual-consumer acceptance. Official stable **2.1.0** is source-observed. Native
+tools still report **1.0.169**: no upgrade, loaded cutover, Desktop compatibility
+or recovery is claimed. Prior 2.0/2.0.1 evidence stays historical. No deadline or
+waiting-policy extension, protected App restart or second writer was introduced.
+The original repair owner withdrew its Zod approval question after reporting
+that the advisory already exists in the installed version. It continues under
+existing upgrade authority. Root verified the advisory itself, not that module
+comparison; it neither duplicates the question nor waives the retained risk.
 
-The complete original tests, linkage and scoped-use records remain with their
-writer. Three 160-byte NSS list outputs agree, but the public database is empty.
-The saved final Vim file is 40 bytes; intermediate-value parity remains an original
-owner report. The 3,057-object old-source archive is readable and digest-qualified;
-original full restoration parity is not a new independent restore. Four private
-progress/database bodies were not read. All 162 archived loose paths, old kegs,
-exact named cache and cold fixture are absent; unique evidence stays retained.
+DI-Effect's previously absent runbook evidence now resolves at task 2.1's native
+path. All 53 advertised bodies and modes, 3,953,176 public bytes and three
+preserved historical sources are qualified; three additional custody records
+remain preserved. Signed consumer-routing and typedness diffs were read. The
+recorded 19-test run predates the signed consumer commit, not a full-current-source
+claim. Complete later policy output reports 165 steps and exit **1**, with six
+findings in lexical semantic-identifier permission; AI-signature and command
+literal gates report pass. The original writer's retirement is still in progress.
 
 ### Unproved scope and next action
 
-The preceding LZ4 increment is accepted and not replayed. The recorded immutable
-Mise **2026.11.1** tag lacks both merged fixes; the **2026.10.25** pin remains.
-Its original owner qualifies the first relevant stable against the unchanged
-three-project safe+locked install, discovery and recovery contract before release.
-Populated NSS/private-state, broader consumer recovery, actual App use and Context
-Mode necessity/serving/intake/recovery remain unfinished. The precise Context Mode
-handoff is pending, not dispatched or renewed. Other seven action contracts,
-including DI-Effect full 95% coverage and hosted delivery, remain open. Preserve
-native owners, complete evidence, IDs, selections, locks, models, credentials,
-sessions and foreground restrictions. Review **2026-11-06** or materially changed
-evidence; no repeated fixture, test, prompt or new controller.
+The Context Mode owner qualifies original source/service/adoption, a useful
+same-consumer public task, withdrawal refusal/restoration, retained data and
+necessary exception retirement under unchanged authority. Root verifies returned
+evidence, not installed labels or a fork alone. DI-Effect's original writer
+qualifies changed policy and the unchanged **95%** whole-source coverage, native
+measurement, full readiness, actual consumers, hosted delivery and retirement.
+Accepted NSS/Vim/LZ4 cases are not replayed. Mise's **2026.10.25** pin stays until
+a repair-qualified stable passes all three original projects. All other action
+contracts remain open. Preserve native owners, complete evidence, IDs, choices,
+locks, models, credentials, sessions, trust and foreground restrictions. Review
+**2026-11-06** or changed original evidence; no repeated prompt, extra manager,
+controller, global hook or competing write.
 
 ## Facts
 
