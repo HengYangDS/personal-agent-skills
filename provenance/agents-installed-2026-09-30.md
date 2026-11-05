@@ -8,40 +8,37 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
-Its complete predecessor and the previous Mise checkpoint remain at signed
-`c9c66a42d79687f002887cb337366fa80845d216`, bound by
-[di-effect-policy-inputs-20261105.json](capability-admission/di-effect-policy-inputs-20261105.json).
+is the sole executable progress owner. Only action **6** changes in this batch.
+Its complete predecessor and the preceding DI-Effect checkpoint remain at signed
+`ab9ee10cbb20113ea5fd3672449d4f173fd50a3d`, bound by
+[native-supply-lz4-mise-20261105.json](capability-admission/native-supply-lz4-mise-20261105.json).
 
 ### Facts and evidence
 
-The original DI-Effect writer signed **9b59d51d8**: full BOM scans now reuse
-Git-owned input enumeration instead of scanning ignored native Tox output.
-Tracked content and unignored new source remain inputs; explicit targets still
-scan. Root compares the complete parent preimage and all three final source
-blobs, reads the existing native red/green records and confirms their reported
-**1 failed / 1 passed**, then **2 passed**, and actual-repository **exit 0**.
-The supplier activation file retains its UTF-8 BOM. No test is replayed by Root.
+LZ4 is now independently qualified at official stable **1.11.0**: all 38 publisher
+objects, native modes and literal links agree; only documented native dylib,
+pkgconfig and metadata transformations differ. Complete old-code and failed-install
+archives remain with the original writer. The saved five native outputs preserve
+all 60,156 input bytes through three decoded comparisons. Old keg, exact cache and
+cold-copy paths, and 91 archived loose inputs are absent. Root does not reinstall
+or replay the accepted test. Private progress bodies and xattr values remain unproved.
 
-The preceding 160-step policy run still exits **1**. Its remaining AI-signature
-finding matches a comment naming a language-list generation script; that phrase
-alone does not prove AI attribution. Its RUN-96A documentation names an
-unregistered command. Root's exact source-bound handoff has reached the original
-writer; neither a vendor-comment deletion nor a compatibility alias is proposed.
+Mise **2026.11.1** does not contain either merged repair: its exact stable tag is
+12 commits behind core PR 15392 and 23 behind npm-graph PR 15401. Both PRs are
+merged, but a repair-qualified stable is not delivered. The original **2026.10.25**
+Brew pin remains. No new candidate, changed lock or unchanged failing trial is used.
 
 ### Unproved scope and next action
 
-The original writer resolves those two consumers at their semantic owners and
-qualifies changed source through native policy. Whole-source **95%** coverage,
-DocOS/full readiness, actual consumer and hosted CI acceptance, signed delivery,
-retained recovery and retirement remain unfinished. The preceding 9,727-passed
-source has **80.85705796%** coverage; the newly signed head is not fully qualified.
-
-Actions **0–3** and **5–7** retain their complete contracts. Mise stays pinned;
-Manager/PDF-OCR, MEMORY, current-client recovery and native Stop binding remain
-unfinished. Preserve originals at their source owner, locks, models, credentials,
-foreign work and user sessions. No new source-writer budget is granted. Review
-**2026-11-06** or materially changed owner evidence; do not replay the BOM fixture.
+The original pin owner qualifies the first relevant stable with unchanged
+safe+locked install, discovery and recovery on all three declared projects before
+explicit pin release. Actual App use, Context Mode necessity/serving/intake/recovery
+and the other seven action contracts remain unfinished; its precise handoff is
+pending, not dispatched or renewed. The original DI-Effect writer continues its
+changed policy/documentation closure; full 95% coverage and hosted delivery are not
+qualified here. Preserve all native owners, complete evidence, IDs, selections,
+locks, models, credentials, sessions and foreground restrictions. Review
+**2026-11-06** or materially changed original evidence; no repeated fixture or prompt.
 
 ## Facts
 
