@@ -8,41 +8,40 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **6** changes in this batch.
-Its complete predecessor and the prior action **4** checkpoint remain at signed
-`e6f312f77618ca0f588736cc19c220103d8f290a`, bound by
-[mise2026110-safe-locked-20261105.json](capability-admission/mise2026110-safe-locked-20261105.json).
+is the sole executable progress owner. Only action **4** changes in this batch.
+Its complete predecessor and the previous Mise checkpoint remain at signed
+`c9c66a42d79687f002887cb337366fa80845d216`, bound by
+[di-effect-policy-inputs-20261105.json](capability-admission/di-effect-policy-inputs-20261105.json).
 
 ### Facts and evidence
 
-The complete official Mise 2026.11.0 bottle passes SHA-256, strict native signature
-and all fourteen file-body/mode comparisons. It is not promoted: Brew remains
-pinned to 2026.10.25.
+The original DI-Effect writer signed **9b59d51d8**: full BOM scans now reuse
+Git-owned input enumeration instead of scanning ignored native Tox output.
+Tracked content and unignored new source remain inputs; explicit targets still
+scan. Root compares the complete parent preimage and all three final source
+blobs, reads the existing native red/green records and confirms their reported
+**1 failed / 1 passed**, then **2 passed**, and actual-repository **exit 0**.
+The supplier activation file retains its UTF-8 BOM. No test is replayed by Root.
 
-The first outer guard denied ancestor metadata, preventing input canonicalization.
-That caller error is isolated and repaired with exact metadata-only exceptions;
-HOME file-data refusal remains effective. Both versions then list the actual
-fixture configuration before installer comparison. On the same complete public
-lock and aube sidecars, safe+locked dry-run exits **0** on 2026.10.25 and **1**
-on 2026.11.0. The isolated non-safe control exits **0**, not a production workaround.
-
-Existing [Issue #15363](https://github.com/jdx/mise/issues/15363) owns this report.
-Maintainer core [PR #15392](https://github.com/jdx/mise/pull/15392) is merged;
-registry-only graph [PR #15401](https://github.com/jdx/mise/pull/15401) is still
-open, non-draft and unmerged. No duplicate issue, fork or local patch is made.
+The preceding 160-step policy run still exits **1**. Its remaining AI-signature
+finding matches a comment naming a language-list generation script; that phrase
+alone does not prove AI attribution. Its RUN-96A documentation names an
+unregistered command. Root's exact source-bound handoff has reached the original
+writer; neither a vendor-comment deletion nor a compatibility alias is proposed.
 
 ### Unproved scope and next action
 
-The original pin owner qualifies a materially corrected **stable** supplier on
-all three original projects with unchanged safe+locked policy, install/discovery
-and recovery, then explicitly releases the pin. This public configured preflight
-is not actual installation, warm/private/crash recovery or three-project acceptance.
+The original writer resolves those two consumers at their semantic owners and
+qualifies changed source through native policy. Whole-source **95%** coverage,
+DocOS/full readiness, actual consumer and hosted CI acceptance, signed delivery,
+retained recovery and retirement remain unfinished. The preceding 9,727-passed
+source has **80.85705796%** coverage; the newly signed head is not fully qualified.
 
-Actions **0–5** and **7** retain their full contracts, including the 9,727-passed
-DI-Effect run whose 80.85705796% coverage still refuses the 95% gate. Manager/PDF-OCR,
-MEMORY, current-client recovery and native Stop binding remain unfinished. Preserve
-complete failures, recovery, locks, models, credentials, foreign work and user
-sessions. Review **2026-11-06** or materially changed owner evidence.
+Actions **0–3** and **5–7** retain their complete contracts. Mise stays pinned;
+Manager/PDF-OCR, MEMORY, current-client recovery and native Stop binding remain
+unfinished. Preserve originals at their source owner, locks, models, credentials,
+foreign work and user sessions. No new source-writer budget is granted. Review
+**2026-11-06** or materially changed owner evidence; do not replay the BOM fixture.
 
 ## Facts
 

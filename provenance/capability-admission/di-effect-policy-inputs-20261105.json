@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "subject": "DI-Effect Git-owned BOM input selection: independent source and existing native evidence qualification",
+  "observed_at": "2026-11-05T00:51:22Z",
+  "classification": "scoped mechanism repair accepted; whole delivery unfinished",
+  "predecessor": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills",
+    "commit": "c9c66a42d79687f002887cb337366fa80845d216",
+    "action": "provenance/agents-installed-2026-09-30.json#/next_actions/4",
+    "action_utf8_sha256": "7b1a50a86fc9df00fac244aa5f887d33995014b5e2e9012dd60d2312400c54b0",
+    "checkpoint": "provenance/agents-installed-2026-09-30.md#current-checkpoint",
+    "checkpoint_utf8_sha256": "9f724cf849af26ebf9e1cbbe74325ba6c2e23791c0282ec28dca4dc4144dc80c"
+  },
+  "source_owner": {
+    "thread": "019f4fbf-b0b7-7e22-85ea-9c546512972e",
+    "change": "tooling-core-runtime-convergence",
+    "signed_commit": "9b59d51d87202088ef26bda20de19c9a6bcfe075",
+    "parent": "e7be84e1c8d2d44be78ae52392184e6b5f4a88b4",
+    "three_staged_file_bodies_equal_signed_blobs_and_current_files": true,
+    "preimage_equal_parent_blob": true
+  },
+  "mechanism": {
+    "former_call": "iter_paths_by_glob(root, [\"*\"], skip_parts=EXCLUDED_PARTS)",
+    "diagnosed_gap": "The shared root skip set contains build, but the former caller supplied only the parts skip set. Ignored native virtualenv output entered the repository text scan.",
+    "repair": "Reuse original git_ls_files with include_untracked=True; retain explicit-target scanning.",
+    "fixture_contract": [
+      "ignored generated input excluded",
+      "unignored authored input retained",
+      "tracked authored input beneath ignored build retained",
+      "explicit generated target still scanned"
+    ],
+    "supplier_utf8_bom_still_present": true
+  },
+  "native_evidence": {
+    "owner_relative_root": "build/evidence/quality/kernel-closure-20261105-08496375d/git-owned-bom-inputs",
+    "red": {
+      "exit_code": 1,
+      "passed": 1,
+      "failed": 1,
+      "failure": "ignored supplied activation file incorrectly included"
+    },
+    "green": {
+      "exit_code": 0,
+      "passed": 2,
+      "failed": 0
+    },
+    "final_focused": {
+      "exit_code": 0,
+      "passed": 2,
+      "failed": 0
+    },
+    "actual_repository": {
+      "exit_code": 0,
+      "complete_stdout": "BOM/line ending passed.\n",
+      "native_thread_command_item": "exec-390adf43-f8c9-423c-b6c9-bc0c252bcd98"
+    },
+    "files": {
+      "bom-preimage.py": {
+        "bytes": 10269,
+        "sha256": "718561bdd2ed10ee79d8c822cc7b7d24b1f96f6ea48afd292b415b0d46105896"
+      },
+      "preimage-sha256.txt": {
+        "bytes": 65,
+        "sha256": "7e7dd4b2ba86d42e688e38910fbd119af52a0f9e28ef4ffc550775e6853bf5e3"
+      },
+      "staged-paths.json": {
+        "bytes": 460,
+        "sha256": "cf904376ab407aecb7bfc7b233c3199c59a39a05996d4c039fd39ba5f05708dd"
+      },
+      "actual-repo.stdout": {
+        "bytes": 24,
+        "sha256": "c003cde38d7689937563e48517cecb1eaeb74d18f1dc7c8446201d74d230b1c5"
+      },
+      "actual-repo.stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "red/stdout": {
+        "bytes": 2321,
+        "sha256": "41116e6d46932e7bd67f56da83e7f5069047ef3b69661e1ebd64d365de3fcb7c"
+      },
+      "red/stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "red/native/manifest.json": {
+        "bytes": 1621,
+        "sha256": "f86b19771ba20687c600b57fd7e9833025f85715172fb1eb131cd8a5a1420bd3"
+      },
+      "red/native/run-tests.log": {
+        "bytes": 2386,
+        "sha256": "3bb99c751f0b75bab2b46d17571181f7062e65911946532d4ca65c3d0953bc6a"
+      },
+      "green/stdout": {
+        "bytes": 116,
+        "sha256": "bf9192b6aa379d41d6bc7808b7322e8d00bc6e31a36e226714d5262fd30a4903"
+      },
+      "green/stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "green/native/manifest.json": {
+        "bytes": 1630,
+        "sha256": "bc356ddd86e8ff578764bec1ebf8dc6b9af13c0eaf449d664718dce240c319ea"
+      },
+      "green/native/run-tests.log": {
+        "bytes": 181,
+        "sha256": "7ff80fa901f51a4a79506b321c22e6387a6e59bda50ceda7c3caf94f0c7a725d"
+      },
+      "final-focused/stdout": {
+        "bytes": 116,
+        "sha256": "a41618c9750a1db5d468420225f9f9fe434bc46f0dbcc4bdf873f888001bec18"
+      },
+      "final-focused/stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "final-focused/native/manifest.json": {
+        "bytes": 1646,
+        "sha256": "272958da95ead773a367bdd1f845f1ab4ed1617d50bfe05a90867b0c12b4c6fd"
+      },
+      "final-focused/native/run-tests.log": {
+        "bytes": 181,
+        "sha256": "18dc0edc2a73f5b5ca7f4977649093d7969a634323ddd2b690b2a8a48d23bace"
+      }
+    },
+    "custody": "Original writer retains these complete originals for current policy/CI qualification. They are not duplicated here; release requires that owner to preserve required failures and reconstruction at its durable evidence owner."
+  },
+  "remaining_policy_findings": {
+    "reported_git_sha": "ca6ee4023c6148f9ab092dab950428b6fed82ab6",
+    "owner_relative_report": "build/evidence/quality/kernel-closure-20261105-08496375d/policy-after-passthrough-retirement/native/policy-gates.log",
+    "native_exit_code": 1,
+    "steps": 160,
+    "findings": [
+      ".serena/project.yml:126: generic generated-with regex matches an explicit script-generation comment; AI attribution and the owning policy must be resolved, not inferred from the phrase.",
+      "docs/guides/reference/runbook-registry-justfile-and-ci.md:68: migrate unregistered RUN-96A through the existing canonical command owner, without an alias."
+    ],
+    "handoff_received_item": "fco_01a1a928-b844-7171-a46b-bc716604a6c5",
+    "handoff_recipient_turn": "01a1a8dd-87ad-7370-b6c1-89f50c75a462"
+  },
+  "unproved": [
+    "changed-source full policy",
+    "unchanged 95 percent whole-source coverage",
+    "DocOS and full readiness",
+    "actual consumer and hosted CI acceptance",
+    "signed landing, publication, retained recovery and retirement"
+  ],
+  "preserved_boundaries": {
+    "root_DI_Effect_writes": false,
+    "root_test_replays": false,
+    "new_scanner_or_controller": false,
+    "supplier_normalization": false,
+    "source_owner_budget_renewal": false,
+    "all_eight_composite_outcomes_open": true
+  },
+  "next_action": "Original writer resolves the two semantic/command consumers and qualifies changed source through existing native policy, then finishes the unchanged coverage and full delivery contract. Root reads changed terminal evidence; do not replay this accepted BOM fixture.",
+  "review_date": "2026-11-06"
+}
