@@ -8,39 +8,41 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **4** changes in this batch.
-Its complete predecessor and checkpoint remain at signed
-`f2194990775ab0f4def45996c59b20623e472cc5`, bound by
-`native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_passed_tests_and_coverage_owner_audit/predecessor`.
+is the sole executable progress owner. Only action **6** changes in this batch.
+Its complete predecessor and the prior action **4** checkpoint remain at signed
+`e6f312f77618ca0f588736cc19c220103d8f290a`, bound by
+[mise2026110-safe-locked-20261105.json](capability-admission/mise2026110-safe-locked-20261105.json).
 
 ### Facts and evidence
 
-[Passed tests and coverage-owner audit](capability-admission/native-provider-and-adopter-increments-20261027.json#native_20261105_DI_Effect_passed_tests_and_coverage_owner_audit)
-qualifies the complete original after-retirement JUnit, coverage JSON/XML and
-native terminal result. **9,727** cases pass with no failures, errors or skips.
-The command still exits **1**: combined coverage **80.85705796%** fails the
-existing **95%** post-pytest gate. Root runs no duplicate suite and copies no
-bulk reports.
+The complete official Mise 2026.11.0 bottle passes SHA-256, strict native signature
+and all fourteen file-body/mode comparisons. It is not promoted: Brew remains
+pinned to 2026.10.25.
 
-Only **32** measured files have no executed statements, accounting for **1,143**
-of **34,790** missing line/branch obligations. Tooling and CLI own **91.92%**
-of the deficit. The configuration enables subprocess patching; actual child
-measurement remains unproved. The original policy also reports `var/tmp`
-residue; its writer, not Root, owns classification and cleanup.
+The first outer guard denied ancestor metadata, preventing input canonicalization.
+That caller error is isolated and repaired with exact metadata-only exceptions;
+HOME file-data refusal remains effective. Both versions then list the actual
+fixture configuration before installer comparison. On the same complete public
+lock and aube sidecars, safe+locked dry-run exits **0** on 2026.10.25 and **1**
+on 2026.11.0. The isolated non-safe control exits **0**, not a production workaround.
+
+Existing [Issue #15363](https://github.com/jdx/mise/issues/15363) owns this report.
+Maintainer core [PR #15392](https://github.com/jdx/mise/pull/15392) is merged;
+registry-only graph [PR #15401](https://github.com/jdx/mise/pull/15401) is still
+open, non-draft and unmerged. No duplicate issue, fork or local patch is made.
 
 ### Unproved scope and next action
 
-Resolve native measurement or a demonstrated shared-governance replacement in
-one bounded operation. Retire only qualified duplication and test required
-behavior; do not lower the gate, exclude required code or replay unchanged
-full suites. Then qualify changed frozen sources and complete native policy,
-DocOS/full-readiness, actual consumer/CI and signed/hosted retirement.
-Equal HEAD or scoped snapshot parity does not prove complete current inputs.
+The original pin owner qualifies a materially corrected **stable** supplier on
+all three original projects with unchanged safe+locked policy, install/discovery
+and recovery, then explicitly releases the pin. This public configured preflight
+is not actual installation, warm/private/crash recovery or three-project acceptance.
 
-Actions **0–3** and **5–7** retain their full contracts. Native Stop binding,
-Manager/PDF-OCR, MEMORY and current-client/warm/private/crash recovery remain
-unfinished. Preserve original failures, recovery, locks, models, credentials,
-foreign work and user sessions. Review **2026-11-06** or changed owner evidence.
+Actions **0–5** and **7** retain their full contracts, including the 9,727-passed
+DI-Effect run whose 80.85705796% coverage still refuses the 95% gate. Manager/PDF-OCR,
+MEMORY, current-client recovery and native Stop binding remain unfinished. Preserve
+complete failures, recovery, locks, models, credentials, foreign work and user
+sessions. Review **2026-11-06** or materially changed owner evidence.
 
 ## Facts
 

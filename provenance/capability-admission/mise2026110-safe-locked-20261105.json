@@ -1,0 +1,145 @@
+{
+  "observed_at_utc": "2026-11-05T00:28:08.434896+00:00",
+  "owner": "Root independent original-Brew candidate qualification; original pin and three-project release owners retain authority",
+  "scope": "Public copied-source safe+locked npm sidecar preflight, caller-isolation repair and exact closeout. No installation, pin release, project mutation, service or user-session operation.",
+  "predecessor": {
+    "signed_commit": "e6f312f77618ca0f588736cc19c220103d8f290a",
+    "inventory_path": "provenance/agents-installed-2026-09-30.json",
+    "action_pointer": "/next_actions/6",
+    "raw_action_utf8_sha256": "070dfe24ed52c098e6f02becffaad4a85a40e41e390b509afc03f50aad573527",
+    "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+    "checkpoint_bytes": 2141,
+    "checkpoint_sha256": "409ad6b52197374c63ac1fc4e6147ba433e634ab6ecea8b95227d7dbb114ea2f",
+    "retained": "Complete prior action6 supply/recovery contracts, prior action4 checkpoint and all inherited obligations; no acceptance narrowed"
+  },
+  "official_candidate": {
+    "source": "https://github.com/jdx/mise",
+    "stable": "2026.11.0",
+    "source_commit": "2067bf8ad16fdc2d4f2c19ae65bf390b2329e2f5",
+    "installation_owner": "homebrew/core/mise",
+    "bottle_tag": "arm64_golden_gate",
+    "bottle_sha256": "6196966a0418cd936cdad7601b2fb71618ffca42b03ef2768d491b2463b2e174",
+    "native_fetch_exit": 0,
+    "all14_regular_files_full_bodies_and_modes_equal": true,
+    "codesign_strict_exit": 0,
+    "native_Apple_linkage_read": true,
+    "production_not_promoted": true
+  },
+  "caller_isolation_defect": {
+    "native_trace": "is_persisted_ignored: path canonicalize failed; config_paths: []",
+    "independent_control": "Python strict realpath fails with errno1 at /Users/yheng; direct reading of the owned fixture succeeds",
+    "official_source": "https://github.com/jdx/mise/blob/2067bf8ad16fdc2d4f2c19ae65bf390b2329e2f5/src/config/config_file/mod.rs#L1172-L1192",
+    "meaning": "The initial outer guard denied ancestor metadata, so Mise could not canonicalize and ignored the inputs. Empty catalog/dry-run exit0 was not consumer qualification or an upstream defect.",
+    "minimal_repair": "Allow file-read-metadata only for the exact owned-stage ancestors. Preserve denial of HOME file data, out-of-stage writes, network and Mach lookups. No product source or user permission changes.",
+    "controls": "Strict realpath now succeeds; attempted read of HOME AGENTS.md still refuses with no content; both versions list the exact .config/mise/config.toml and selected npm:prettier before comparing installers."
+  },
+  "positive_input_contract": {
+    "source_repository": "web-ingestion-benchmark",
+    "committed_source_head": "a2e646c87c8f924b40643a3b838201ec964e2497",
+    "scoped_config": "Only npm:prettier3.9.10 is selected in the public fixture; full source mise.lock and two aube sidecar bodies are unchanged",
+    "original_layout": ".config/mise/config.toml; .config/mise/mise.lock; relative locks/npm-prettier/3.9.10/",
+    "lockfile_version": 3,
+    "error_wording_not_actual_revision": "The original error mentions revision2; do not mislabel the actual v3 producer input as corrupt.",
+    "config_listing_required_before_installer": true,
+    "network_denied_and_install_dry_run_only": true
+  },
+  "native_comparison": {
+    "same_public_inputs": true,
+    "old20261025_safe1_locked1_dry_run_exit": 0,
+    "candidate2026110_safe1_locked1_dry_run_exit": 1,
+    "candidate2026110_safe0_locked1_control_dry_run_exit": 0,
+    "exact_candidate_failure": "npm:prettier has no embedded-aube dependency graph in the revision 2 lockfile; run `mise lock` to repair it or disable locked mode",
+    "decision": "HOLD production upgrade. Do not disable safe/locked policy or rewrite project locks to bypass the refusal.",
+    "qualification": "Native configured preflight regression, not successful download/install, warm execution, complete three-project proof or whole-goal completion"
+  },
+  "existing_upstream_owners": {
+    "15392": {
+      "html_url": "https://github.com/jdx/mise/pull/15392",
+      "title": "fix(lock): resolve core tool downloads from checksum in safe mode",
+      "state": "closed",
+      "draft": false,
+      "merged": true,
+      "merged_at": "2026-11-04T21:45:26Z",
+      "merge_commit_sha": "98f2b511c30b4e843a51c66c91f5579ef0a7645f",
+      "updated_at": "2026-11-04T21:45:28Z",
+      "author": "jdx",
+      "head_sha": "bb3a98e354d2e64d76e9f9e04fc64f837ac58a65"
+    },
+    "15401": {
+      "html_url": "https://github.com/jdx/mise/pull/15401",
+      "title": "fix(lock): keep a registry-only aube graph when a lockfile is not trusted",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "merged_at": null,
+      "merge_commit_sha": "29c6363cc5326f2a904741670cdffd300f8ddab7",
+      "updated_at": "2026-11-04T22:22:53Z",
+      "author": "jdx",
+      "head_sha": "2b6164c6f5c903106283ff1ea5a0586af21be587"
+    },
+    "15363": {
+      "html_url": "https://github.com/jdx/mise/issues/15363",
+      "title": "Safe mode with locked mode can't install core tools (node, python) or aube-locked npm tools from a project lockfile since 2026.11.0",
+      "state": "open",
+      "created_at": "2026-11-04T05:50:27Z",
+      "updated_at": "2026-11-04T05:50:27Z",
+      "author": "HengYangDS"
+    },
+    "stable_tag_commit": {
+      "sha": "2067bf8ad16fdc2d4f2c19ae65bf390b2329e2f5",
+      "type": "commit",
+      "url": "https://api.github.com/repos/jdx/mise/git/commits/2067bf8ad16fdc2d4f2c19ae65bf390b2329e2f5"
+    }
+  },
+  "advisory_reuse": {
+    "signed_source_commit": "e6f312f77618ca0f588736cc19c220103d8f290a",
+    "receipt": "provenance/capability-admission/mise2026110-native-20261104-closeout.json#/advisory_scope",
+    "raw_originals": "provenance/capability-admission/mise2026110-native-20261104-public.json.gz",
+    "exact_prior_match": "gix0.89.0 / GHSA-q54r-jf2p-rfr2 / High; no new IDs in the preceding source-lock comparison",
+    "not_current_advisory_or_complete_binary_safety_claim": true,
+    "no_repeated_scan": true
+  },
+  "complete_new_public_originals": {
+    "path": "provenance/capability-admission/mise2026110-safe-locked-20261105-originals.json.gz",
+    "files": 17,
+    "bytes": 13386,
+    "sha256": "7c593e41ef62161e7fedc477fa2d6bba61b691fda4f1a0dfbd823b36f31ff0f9",
+    "all_member_bodies_reread_equal": true,
+    "generated_store_bodies_excluded": true
+  },
+  "housekeeping": {
+    "exact_owned_stage": "/Users/yheng/projects/personal-agent-skills/build/runtime/tool-cache/mise-2026.11.0-qualification",
+    "state": "accepted exact manifest-qualified retirement",
+    "preserve": "Homebrew native cache, pinned old keg and complete prior code recovery, source repositories, native stores, other agents and user windows",
+    "no_trash_or_shared_cleanup": true,
+    "verified_at_utc": "2026-11-05T00:29:30.366619+00:00",
+    "manifest_entries_removed": 67,
+    "stage_lstat_absent": true,
+    "all17_public_original_bodies_verified_before_retirement": true,
+    "all14_candidate_files_and_modes_equal_before_retirement": true,
+    "native_generated_store_bodies_not_read_hashed_or_published": true,
+    "no_stage_lsof_holders": true,
+    "literal_old_command_link_preserved": true,
+    "new_production_keg_absent": true,
+    "native_bottle_cache_and600_predecessor_recovery_retained": true
+  },
+  "next_action": "Original pin owner requires a materially repaired stable supplier, then same-policy safe+locked install/discovery/recovery on web-ingestion-benchmark, aigw-cli and architecture-publisher. Maintainer PR15392 is merged; PR15401 is open/non-draft, not merged or installed. Reuse the existing Issue15363 and do not duplicate it. Native missing-install discovery and all three release gates remain unproved. Review2026-11-06 or a relevant official release/owner result.",
+  "unproved": [
+    "Actual install/exec and retained private/warm/crash recovery",
+    "All three project current-source acceptance and original pin-owner release",
+    "Remaining source/current-client/MEMORY/Manager/Stop/supply/rights/adopter obligations"
+  ],
+  "all_eight_outcomes_open": true,
+  "native_repository_validation": {
+    "commands": [
+      "deno task fmt",
+      "deno task check",
+      "deno task test"
+    ],
+    "formatter_and_check_passed": true,
+    "original_markdown_regressions_passed": 20,
+    "original_markdown_regressions_failed": 0,
+    "seven_actions_and_all_existing_receipt_values_preserved": true,
+    "no_publisher_skill_formatting": true
+  }
+}
