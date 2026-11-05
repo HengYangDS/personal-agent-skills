@@ -8,49 +8,40 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only actions **4** and **6** change here.
-Their complete predecessors and the preceding NSS/Vim checkpoint remain at signed
-`a02f596f37bb0f5d326911b61d705324084c34d7`, bound by the incremental sections in
-[Context Mode admission](capability-admission/context-mode20-Desktop-admission-20261105.json)
-and [DI-Effect policy qualification](capability-admission/di-effect-policy-inputs-20261105.json).
+is the sole executable progress owner. Only action **4** changes in this batch.
+Its complete predecessor and the preceding Context Mode/DI-Effect checkpoint remain
+at signed `b8e53160f10c6ef0de96a7919daa76382e0cac1b`, bound by
+[DI-Effect policy qualification](capability-admission/di-effect-policy-inputs-20261105.json).
 
 ### Facts and evidence
 
-The human authorized one precise Context Mode handoff. Original native delivery
-to **修复问题** succeeded; its exact new turn was observed live. It owns source,
-installation, service/loading and native data/recovery; Root owns independent
-actual-consumer acceptance. Official stable **2.1.0** is source-observed. Native
-tools still report **1.0.169**: no upgrade, loaded cutover, Desktop compatibility
-or recovery is claimed. Prior 2.0/2.0.1 evidence stays historical. No deadline or
-waiting-policy extension, protected App restart or second writer was introduced.
-The original repair owner withdrew its Zod approval question after reporting
-that the advisory already exists in the installed version. It continues under
-existing upgrade authority. Root verified the advisory itself, not that module
-comparison; it neither duplicates the question nor waives the retained risk.
+The original DI-Effect writer signed the lexical permission-mechanism retirement
+and its remaining import cleanup. Root independently qualifies five retired source
+paths, the exact identifier absence in declared active scopes, three unchanged
+retained decision owner/reference sources and three retired directory absences.
+Selected domain-contract/spec/task diffs were read; this is not full generated-diff
+review or runtime, readiness and hosted acceptance.
 
-DI-Effect's previously absent runbook evidence now resolves at task 2.1's native
-path. All 53 advertised bodies and modes, 3,953,176 public bytes and three
-preserved historical sources are qualified; three additional custody records
-remain preserved. Signed consumer-routing and typedness diffs were read. The
-recorded 19-test run predates the signed consumer commit, not a full-current-source
-claim. Complete later policy output reports 165 steps and exit **1**, with six
-findings in lexical semantic-identifier permission; AI-signature and command
-literal gates report pass. The original writer's retirement is still in progress.
+The complete later policy record is bound to signed `3594b267b`: **167** steps,
+exit **1**, one public import refusal at the opportunity CLI's package-root import.
+The recorded 91-test green was read, not replayed or promoted to full signed-current
+coverage. Signed `2243adb1f` keeps native gate binding/import and **95%** full-source
+coverage plus hosted acceptance unfinished.
 
 ### Unproved scope and next action
 
-The Context Mode owner qualifies original source/service/adoption, a useful
-same-consumer public task, withdrawal refusal/restoration, retained data and
-necessary exception retirement under unchanged authority. Root verifies returned
-evidence, not installed labels or a fork alone. DI-Effect's original writer
-qualifies changed policy and the unchanged **95%** whole-source coverage, native
-measurement, full readiness, actual consumers, hosted delivery and retirement.
-Accepted NSS/Vim/LZ4 cases are not replayed. Mise's **2026.10.25** pin stays until
-a repair-qualified stable passes all three original projects. All other action
-contracts remain open. Preserve native owners, complete evidence, IDs, choices,
-locks, models, credentials, sessions, trust and foreground restrictions. Review
-**2026-11-06** or changed original evidence; no repeated prompt, extra manager,
-controller, global hook or competing write.
+The original writer resolves the concrete opportunity CLI owner and native gate
+source/verifier bindings, then runs changed-source policy and the unchanged coverage,
+measurement, readiness, actual-consumer, hosted, landing/recovery/retirement gates.
+Context Mode's original writer continues the authorized smaller MCP-entry/tool-name
+migration without hook/trust/Skills changes; installation and actual client loading
+remain separate, unqualified outcomes. Its prior correction and complete handoff stay
+at the predecessor receipt. No extra prompt, installation or source writer is added.
+
+Accepted NSS/Vim/LZ4/BOM/runbook cases are not replayed. All seven other action
+contracts and their waiting/budget boundaries are unchanged. Preserve owners, full
+sources/notices/evidence, IDs/choices/locks/Python 3.12/models/credentials/sessions,
+trust and foreground restrictions. Review **2026-11-06** or changed original evidence.
 
 ## Facts
 
