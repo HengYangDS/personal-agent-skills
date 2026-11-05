@@ -8,50 +8,41 @@ separate acceptance.
 ## Current checkpoint
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
-is the sole executable progress owner. Only action **3** changes. Its complete
-predecessor and the accepted Context Mode checkpoint remain at signed
-`f66eded3c136e2913f4915980d5b851dad1ad6bc`, bound by the
-[current RepoWise semantic-source receipt](capability-admission/RepoWise-current-source-semantic-20261105.json).
+is the sole executable progress owner. Only action **4** changes. Its complete
+predecessor and the accepted RepoWise checkpoint remain at signed
+`ea989485c00b60cd5e29045fa92fb2b2df613846`, bound by the
+[current native policy/coverage receipt](capability-admission/di-effect-policy-inputs-20261105.json).
 
 ### Facts and evidence
 
-The existing Root read-only MCP connection returned a current Hermes overview,
-not another public fixture or regenerated corpus. Its live-head prefix matches
-tracked source `e38ffacc9a58b236944f8677a781ea8b4c1613da`; five selected files
-retain their Git bytes. Four selected ACK/attachment, canonical approval recovery,
-routed lease and epoch-replay contracts have direct source support.
+The original source writer completed a native retained-policy run at signed
+`74231e446db0dc55b03bf893887564abf8000d70`. Root reads its complete manifest
+and derives the terminal result from the complete original log: exit **0**, **167**
+steps, **164** executed and **3** cached. The **127** close-first tests and public
+import contract pass; the earlier concrete-import refusal is no longer pending.
 
-One real claim fails independent qualification: the overview's Windows row says
-CP1252 cannot encode `café`. The native codec encodes and decodes it successfully.
-The same false assertion is in the current `hermes_bootstrap.py` module header.
-This is inaccurate source propagated into the document, not proved RepoWise
-hallucination or an official upstream defect. No vendor-source patch follows.
+The native full-source run at that same product head exits **1**. All **9,702**
+selected tests pass, but combined coverage is **80.87%**, below the unchanged
+**95%** requirement. The complete native summary and **17 MB** structured coverage
+JSON agree: **3,029** source files under `packages`, with statement and branch
+coverage kept distinct. Passing tests do not qualify the failed coverage gate.
 
-The human-authorized one-off feedback `root-repowise-cp1252-20261105` was accepted
-by the original thread tool for the existing Hermes Agent. Recipient execution,
-source correction and retained-corpus refresh remain unproved.
-
-The explicit overview body is received completely, but the envelope still names
-omitted references and preview-only fields. Those limits remain unqualified.
-Complete original public content is retained in two exact gzip captures under the
-existing ignored evidence owner, with named consumers and a release condition;
-neither raw databases nor account/key stores are captured.
+Signed task checkpoint `87070d8bdb0535fc7c10d31a873d097b3f2de2a2` differs from
+that product head only in `tasks.md`. Its three qualification/delivery tasks remain
+unchecked. Root replays no policy/test command and changes no foreign source.
 
 ### Unproved scope and next action
 
-The original Hermes source owner checks primary-source identity and corrects that
-documentation through its source workflow. The original RepoWise writer then
-refreshes the affected retained corpus; Root qualifies the changed original-reader
-claim and admitted expansion. Preserve prior versions, vectors and required failures.
-Actual retained-corpus deferred update, complete MCP output, warm/full/crash/vector
-recovery, provider/privacy/consent and model advantage remain unproved.
+The original writer resolves native gate source/verifier bindings and the measured
+coverage gap through its existing source and test owners without reducing admission.
+Full readiness, actual consumers/hosted CI, protected landing, recovery and retirement
+remain unproved. Keep original reports and required failed receipts with their named
+consumers; do not copy bulk evidence or retire foreign work from this review.
 
-No model, pipeline/fixture replay, index write, disabled tool, editor-hook migration,
-reconnect, restart, credential/permission change, duplicate message or foreground
-operation occurs. All seven other actions and inherited source/consumer/rights/
-coverage/CI/recovery commitments remain at the signed predecessor. Preserve complete
-sources/notices, IDs/choices/locks/Python 3.12/models/credentials, sessions and trust.
-Review **2026-11-06** or changed original owner evidence.
+All seven other actions and inherited source/consumer/rights/coverage/CI/recovery
+commitments remain unchanged at the signed predecessor. No new task, controller,
+message, model, credential/permission/session change, foreground operation or renewed
+budget occurs. Review **2026-11-06** or changed original evidence.
 
 ## Facts
 
