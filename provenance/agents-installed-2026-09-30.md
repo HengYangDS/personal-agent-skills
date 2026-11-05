@@ -9,36 +9,40 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **6** changes in this batch.
-Its complete predecessor and the preceding DI-Effect checkpoint remain at signed
-`ab9ee10cbb20113ea5fd3672449d4f173fd50a3d`, bound by
-[native-supply-lz4-mise-20261105.json](capability-admission/native-supply-lz4-mise-20261105.json).
+Its complete predecessor and the preceding LZ4/Mise checkpoint remain at signed
+`267a2505d51a9777c567ef7bc7c983ea853f4cf9`, bound by
+[native-supply-nss-vim-20261105.json](capability-admission/native-supply-nss-vim-20261105.json).
 
 ### Facts and evidence
 
-LZ4 is now independently qualified at official stable **1.11.0**: all 38 publisher
-objects, native modes and literal links agree; only documented native dylib,
-pkgconfig and metadata transformations differ. Complete old-code and failed-install
-archives remain with the original writer. The saved five native outputs preserve
-all 60,156 input bytes through three decoded comparisons. Old keg, exact cache and
-cold-copy paths, and 91 archived loose inputs are absent. Root does not reinstall
-or replay the accepted test. Private progress bodies and xattr values remain unproved.
+Current Homebrew stable NSS **3.133** and Vim **9.2.1292** now have independent
+complete publisher qualification: 217 and 2,838 objects, native modes and links,
+70 strict Mach-O comparisons and original strict signature checks. Native
+load-command size changes are explained by exact documented path substitutions;
+all other executable body bytes outside parsed signatures agree. No vendor change,
+installation or accepted fixture replay was needed.
 
-Mise **2026.11.1** does not contain either merged repair: its exact stable tag is
-12 commits behind core PR 15392 and 23 behind npm-graph PR 15401. Both PRs are
-merged, but a repair-qualified stable is not delivered. The original **2026.10.25**
-Brew pin remains. No new candidate, changed lock or unchanged failing trial is used.
+The complete original tests, linkage and scoped-use records remain with their
+writer. Three 160-byte NSS list outputs agree, but the public database is empty.
+The saved final Vim file is 40 bytes; intermediate-value parity remains an original
+owner report. The 3,057-object old-source archive is readable and digest-qualified;
+original full restoration parity is not a new independent restore. Four private
+progress/database bodies were not read. All 162 archived loose paths, old kegs,
+exact named cache and cold fixture are absent; unique evidence stays retained.
 
 ### Unproved scope and next action
 
-The original pin owner qualifies the first relevant stable with unchanged
-safe+locked install, discovery and recovery on all three declared projects before
-explicit pin release. Actual App use, Context Mode necessity/serving/intake/recovery
-and the other seven action contracts remain unfinished; its precise handoff is
-pending, not dispatched or renewed. The original DI-Effect writer continues its
-changed policy/documentation closure; full 95% coverage and hosted delivery are not
-qualified here. Preserve all native owners, complete evidence, IDs, selections,
-locks, models, credentials, sessions and foreground restrictions. Review
-**2026-11-06** or materially changed original evidence; no repeated fixture or prompt.
+The preceding LZ4 increment is accepted and not replayed. The recorded immutable
+Mise **2026.11.1** tag lacks both merged fixes; the **2026.10.25** pin remains.
+Its original owner qualifies the first relevant stable against the unchanged
+three-project safe+locked install, discovery and recovery contract before release.
+Populated NSS/private-state, broader consumer recovery, actual App use and Context
+Mode necessity/serving/intake/recovery remain unfinished. The precise Context Mode
+handoff is pending, not dispatched or renewed. Other seven action contracts,
+including DI-Effect full 95% coverage and hosted delivery, remain open. Preserve
+native owners, complete evidence, IDs, selections, locks, models, credentials,
+sessions and foreground restrictions. Review **2026-11-06** or materially changed
+evidence; no repeated fixture, test, prompt or new controller.
 
 ## Facts
 
