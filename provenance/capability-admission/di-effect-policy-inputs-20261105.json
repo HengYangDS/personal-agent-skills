@@ -928,5 +928,151 @@
       "checkpoint_utf8_sha256": "35a1f07bdffecd36610858452037931f715c912607e9024deea0924d40728a2a",
       "preserved": "Every original receipt field/predecessor, seven other actions, complete MD history, source identity, original 95percent/Python3.12/budget/DocOS/CI/measurement/source/consumer/rights/recovery/retirement commitments"
     }
+  },
+  "native_current_d79_whole_source_coverage_qualification_20261105": {
+    "observed_at_utc": "2026-11-05T10:35:52Z",
+    "scope": "Independent qualification of the original full d79 native diagnostic; no Root test replay, source mutation or threshold change",
+    "source": {
+      "root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership",
+      "subject": "d79a6ef0b8fddfda1e2e3a13e4dff01d2bc532b4",
+      "signature": "G",
+      "author": "Yang HENG <heng.yang.ds@hotmail.com>",
+      "observed_signed_successor": "45bfd303da4bba7d5eadc7c27b9c38a05f657b8a",
+      "successor_changes": [
+        "openspec/changes/tooling-core-runtime-convergence/tasks.md"
+      ],
+      "source_worktree_clean_at_observation": true,
+      "qualification": "The report names signed d79; observed coverage path membership is tracked at that subject, not exhaustive source-byte/runtime/gate binding. The clean signed task-only successor is preserved; this original run is not exact-successor proof."
+    },
+    "original_evidence_root": "/Users/yheng/projects/di-effect-worktrees/20261008-serena-activation-ownership/build/evidence/quality/kernel-closure-20261105-08496375d/full-source-d79a6ef0b-native-coverage",
+    "original_files": [
+      {
+        "path": "caller-command.json",
+        "bytes": 1901,
+        "sha256": "214ec7be9f71197d0952c7281e667f7d9d6573b857833bbea2c279c25eb6edc0"
+      },
+      {
+        "path": "caller-exit.txt",
+        "bytes": 2,
+        "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+      },
+      {
+        "path": "manifest.json",
+        "bytes": 2197,
+        "sha256": "c68e3af42751a47cc3c37eba71138c7a9142b8cfcce43d7bf24a7544f1d920a1"
+      },
+      {
+        "path": "run-tests.log",
+        "bytes": 452010,
+        "sha256": "24c7417f52f33ba7e971c89cccd5097e25a0207fb55d49ee8cbc97c9e9faae1f"
+      },
+      {
+        "path": "reports/junit.xml",
+        "bytes": 1621639,
+        "sha256": "f9f73cb47675eb15539552a075ca28ba674b9a0f0d91e59af9d946d67e51cc16"
+      },
+      {
+        "path": "reports/coverage.json",
+        "bytes": 17217813,
+        "sha256": "ed1c61ffbc90f9a648e5343459754ddde5cc245061ef6438cd2209e5dd0618ae"
+      }
+    ],
+    "native_run": {
+      "entrypoint": "./di-effect test run --workers 4 --cov-fail-under 95",
+      "complete_argv_record": "caller-command.json#/argv",
+      "selected_test_subset": false,
+      "caller_pid": 65809,
+      "caller_deadline_seconds": 600,
+      "started_at": "2026-11-05T09:53:05Z",
+      "finished_at": "2026-11-05T09:56:05Z",
+      "Python": "3.12.15",
+      "platform": "macOS-27.0.1-arm64-arm-64bit",
+      "exit_code": 1,
+      "status": "failed",
+      "failure": "Configured 95percent coverage was not reached; no test failure or error",
+      "tests": {
+        "passed": 9684,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "warnings": 2,
+        "log_seconds": 177.39
+      }
+    },
+    "native_coverage": {
+      "tool": "coverage.py",
+      "version": "7.16.2",
+      "format": 3,
+      "branch_coverage": true,
+      "observed_tracked_paths": 3014,
+      "combined_percent": 81.23220107559841,
+      "statement_percent": 84.90422631967435,
+      "branch_percent": 69.43805455142952,
+      "statements": 136833,
+      "covered_lines": 116177,
+      "missing_lines": 20656,
+      "excluded_lines": 1114,
+      "branches": 42602,
+      "covered_branches": 29582,
+      "missing_branches": 13020,
+      "unchanged_requirement_percent": 95,
+      "independent_combined_formula": "(116177 + 29582) / (136833 + 42602) * 100",
+      "threshold_met": false
+    },
+    "largest_uncovered_domains": [
+      {
+        "suffix": "di_effect_tooling/repo",
+        "missing_lines": 11584,
+        "missing_branches": 7186
+      },
+      {
+        "suffix": "di_effect_cli/control_plane",
+        "missing_lines": 1970,
+        "missing_branches": 1320
+      },
+      {
+        "suffix": "di_effect_tooling/docs",
+        "missing_lines": 1935,
+        "missing_branches": 1355
+      },
+      {
+        "suffix": "di_effect_tooling/mcp",
+        "missing_lines": 1149,
+        "missing_branches": 720
+      }
+    ],
+    "warning_boundary": {
+      "count": 2,
+      "test": "tests/unit/di_effect_tooling/repo/policy/checks/cli/layout/test_module_layout_name_shape.py::test_collect_results_preserves_order_across_execution_modes[2-False]",
+      "origin": "multiprocessing/popen_fork.py:66",
+      "message": "Forking a multithreaded process may deadlock the child",
+      "resolved": false
+    },
+    "unproved": [
+      "Exhaustive source/coverage-universe/runtime/gate binding",
+      "Original three stale design/tasks/CLI-help postimage records",
+      "Unchanged 95percent gate, native full proof, hosted delivery and landing/recovery/retirement",
+      "Warnings and exact generated-state cleanup; the original log also names var/reports/tests/htmlcov"
+    ],
+    "custody": {
+      "consumer": "Original DI Effect source/proof writer and Root exact-original reviewer",
+      "binding": "Six listed complete public native records and immutable signed subject; prior receipt/failures remain unchanged",
+      "review_date": "2026-11-06",
+      "exit_condition": "Preserve required native success/failure and recovery originals until native qualification and delivery close and their consumers release them",
+      "Root_new_bulk_stage_or_foreign_cleanup": false
+    },
+    "progress_predecessor": {
+      "signed_commit": "e2b4eceaf113bea38e79e8b98d02840aca327297",
+      "receipt_path": "provenance/capability-admission/di-effect-policy-inputs-20261105.json",
+      "receipt_sha256": "d73f4090190029a763ff5a5d29193708de34052868657ebaf64f0857992721e6",
+      "action_path": "provenance/agents-installed-2026-09-30.json#/next_actions/4",
+      "action_utf8_sha256": "0a49a0d5ebcec7730a1eb67a75a6202181d97e906d47927c7ed445ba27450701",
+      "checkpoint_path": "provenance/agents-installed-2026-09-30.md",
+      "checkpoint_utf8_sha256": "d96735b06ef55c1041397ce552a801814fb1f90bf49b55f431c5649a7017f467",
+      "checkpoint_selection": "From ## Current checkpoint through the byte before the document-level newline introducing ## Facts",
+      "preserved": "All original receipt fields, complete predecessor action/checkpoint, MD history, seven other actions, IDs/selections/pins/locks/identities/Python3.12/budgets/95percent/source/consumer/DocOS/CI/measurement/rights/recovery/retirement obligations"
+    },
+    "next_action": "Original writer prioritizes semantic source/test gaps in the largest uncovered domains and the multithreaded-fork warning, binds final source/gates through its existing native evidence owner, then completes unchanged 95percent coverage, full proof, hosted delivery and exact lifecycle recovery/cleanup. No exclusions, threshold reduction, metric gaming or unchanged full rerun.",
+    "all_eight_outcomes_open": true
   }
 }

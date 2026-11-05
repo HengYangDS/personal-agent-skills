@@ -9,41 +9,41 @@ separate acceptance.
 
 All eight outcomes remain **open**. JSON `next_actions/0` through `next_actions/7`
 is the sole executable progress owner. Only action **4** changes. Its complete
-predecessor, original receipt and primary-source checkpoint remain at signed
-`3d434ad2cfefac13575e73db8ddcd8cd7813a5ab`, bound by the
-[environment-owner qualification](capability-admission/di-effect-policy-inputs-20261105.json#/native_environment_owner_retirement_qualification_20261105).
+predecessor, original receipt and environment-owner checkpoint remain at signed
+`e2b4eceaf113bea38e79e8b98d02840aca327297`, bound by the
+[current-source coverage qualification](capability-admission/di-effect-policy-inputs-20261105.json#/native_current_d79_whole_source_coverage_qualification_20261105).
 
 ### Facts and evidence
 
-Signed DI Effect `d79a6ef0b` removes the coupled workspace bootstrap and two just
-recipes. Prepared environment apply/doctor/python reuse the original host-env
-control. All **16 complete current postimages** equal signed blobs; the retired
-source path is absent. The commit removes a net **406 lines** without a new controller.
-
-The original **60-test** result passes. The complete original **167-step** policy
-passes (**146 executed / 21 cached**, **134.25 seconds**); its volume record reports
-**4,457** files within the unchanged **4,475** ceiling. The old bootstrap and original
-CLI-help failure remain preserved. Root replays no foreign test or policy command.
+The original full native test run names signed DI Effect `d79a6ef0b`; it passes
+**9,684 tests**, with **0 failures, errors or skips**, and **2 warnings**.
+It exits **1** because combined coverage is **81.23220107559841%**, below the
+unchanged **95%** requirement. Statement coverage is **84.90422631967435%**;
+branch coverage is **69.43805455142952%**. All **3,014 observed coverage paths**
+are tracked at that signed subject. Complete command, manifest, log, JUnit and
+coverage originals are digest-bound; Root reruns no foreign test.
 
 ### Unproved scope and next action
 
-The recorded map matches **13 postimages plus deletion**, but its design, tasks and
-CLI-help hashes differ from the signed subject. The successful policy records the
-precommit parent. Current source parity therefore does not prove exact-final-HEAD
-or exhaustive runtime/gate binding. The three mismatches remain explicit, not hidden
-behind a green summary.
+The largest uncovered domains are tooling/repo, CLI/control_plane, tooling/docs
+and tooling/mcp. The original writer next addresses their semantic source/test
+gaps and the multithreaded-fork warning, then binds final source/gates through its
+native evidence owner. Do not add exclusions, lower the threshold, game the
+metric or repeat an unchanged full run.
 
-The original writer next binds the final candidate through its native evidence
-owner, then completes unchanged whole-source **95% coverage**, native full proof,
-hosted acceptance and native landing/recovery/retirement. Tasks **2.1 / 2.2 / 2.3**
-remain unchecked; **9,702 tests / 80.87055051956666%** belongs only to historical
-`74231e446`, not this subject. Original prepared macOS preview/doctor results are
-not cold-install, full-platform, private-client, warm-session or cleanup acceptance.
+Observed path membership and passing tests do not establish exhaustive
+source/coverage-universe/runtime/gate binding. Three stale design/tasks/CLI-help
+postimage records remain unresolved. Signed task-only successor `45bfd303d` is
+preserved; the d79 run is not exact-successor proof.
+Whole-source **95% coverage**, native full proof, hosted delivery and native
+landing/recovery/retirement remain unfinished. Tasks **2.1 / 2.2 / 2.3** stay open.
+The original run also reports `var/reports/tests/htmlcov`; warnings and exact
+generated-state cleanup are not independently qualified.
 
-All seven other actions, CP1252 official-source attribution, Context Mode historical
-answer retrieval and inherited source/consumer/CI/measurement/DocOS/MEMORY/supply/
-rights/budget/recovery/retirement commitments retain their original boundaries.
-Review **2026-11-06** or materially changed original evidence.
+All seven other actions, signed environment-owner retirement, CP1252 official-source
+attribution, Context Mode historical answer retrieval and inherited source/consumer/
+CI/measurement/DocOS/MEMORY/supply/rights/budget/recovery/retirement commitments retain
+their original boundaries. Review **2026-11-06** or materially changed original evidence.
 
 ## Facts
 
