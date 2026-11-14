@@ -88,7 +88,7 @@ Check latest stable publisher content separately from the selected branch or pin
 
 Keep licenses and notices from shared parent directories. An update with `held_back_removals` leaves the old package unchanged: preserve the listed paths rather than forcing deletion. [Manager Issue 572](https://github.com/xingkongliang/skills-manager/issues/572) was closed as not planned on 21 October 2026. The maintainer [recommends package-local publisher notices](https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267); preserve existing notices and the removal guard rather than wait for an automatic ancestor-copy feature.
 
-For an owned package or justified adaptation, maintain changes here, retain publisher originals, publish the complete source, then update the same Manager ID. Hindsight, OpenMontage, REA and Agent Memory retain their native source owners. Do not edit central publisher content in place: an update can silently overwrite surviving paths.
+For an owned package or justified adaptation, maintain changes here, retain publisher originals, publish the complete source, then update the same Manager ID. Hindsight, OpenMontage and REA retain their native source owners. Agent Memory is retired; use the [current cold-source pointer](provenance/agents-installed-2026-09-30.md#current-checkpoint), not its former active root. Do not edit central publisher content in place: an update can silently overwrite surviving paths.
 
 For large public JSON evidence, use the current original Context Mode file contract:
 `ctx_execute` with `language: "python"` and `file` set to the exact absolute input.

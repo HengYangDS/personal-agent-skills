@@ -8,35 +8,53 @@ and recovery retain separate acceptance.
 
 ## Current checkpoint
 
-No active execution goal remains. This batch closes only Root-owned disposable residue
-and the current status record. All eight JSON `next_actions` are unchanged retained
-commitments. The complete preceding record, checkpoint and qualifications remain at
-signed `0ad4937fc49e9ebd1025ebd181960ef5e62d8247`.
+The current task remains housekeeping only, observed on **14 November 2026**.
+No active execution goal exists. All eight JSON `next_actions` remain unchanged
+retained commitments, without scheduling, resumption or completion.
+The complete preceding checkpoint remains at signed
+[`a0a4671a578cc2d7a21dbc13c8ffcb9cd0812e66`](https://github.com/HengYangDS/personal-agent-skills/blob/a0a4671a578cc2d7a21dbc13c8ffcb9cd0812e66/provenance/agents-installed-2026-09-30.md#current-checkpoint).
 
 ### Facts and evidence
 
-[Exact housekeeping](agents-installed-2026-09-30.json#native_20261105_housekeeping_only_closeout)
-retires the old isolated Claude Superpowers fixture's `home` and `marketplace`:
-**468 files / 3,510,971 logical bytes and 150 directories**. All **460 official
-source files** match their original complete manifests; the archive preserves those
-files and the fixture marketplace definition, including modes and owners.
-Generated fixture configuration, backups and markers were metadata-only, never
-read, hashed or archived. Both exact roots are absent; all original evidence siblings remain.
+The [original Scanner release receipt](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Whole-supply-current-manager-native-20261106/host-stable-refresh-20261110/cisco-filelock-native-refresh-20261112-0127/preimage-release-20261112.json)
+records the original writer's release of the one **135,262,336-byte** recovery archive
+following Root's 12 November independent acceptance. Both that exact archive and
+`runtime-recovery` are absent. Original receipts, both constraint sets, offline
+rollback acceptance, the first failed reconstruction and the shared predecessor
+cache archive remain. The live UV receipt still equals the accepted postimage
+byte-for-byte: Scanner **2.3.2**, LiteLLM **1.108.4**, filelock **4.2.10**.
+No Scanner installation, recovery rehearsal or model task was replayed.
 
-The original Manager's **270 package** IDs, sources, presets and choices and
-Claude's **eight native plugin entries** agree before and after cleanup.
-Root's `build/runtime/work` and `build/runtime/tool-cache` are empty.
-No child Agent or attached managed worktree remains. Seven PR attachments stay intact.
+The [MEMORY terminal handoff](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/agent-memory-runtime-closeout/build-output-housekeeping-20261114/retirement-followthrough-terminal-handoff.md)
+and [current source pointer](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/agent-memory-runtime-closeout/build-output-housekeeping-20261114/source-retirement-archive/current-source-location.json)
+identify Agent Memory's cold checkout. Root independently observes the old
+`projects/agent-memory` root absent and the archived checkout clean at signed
+`a67f49686a8a1e31040c2b3726a63f2423705c0b`. Use that existing pointer; do not
+recreate the old root or execute its cold environments. The handoff retains
+Hindsight and Semantica MCP/data with their native owners and records six
+Repair2 composites as unaccepted. Retirement does not accept those composites.
+
+Root's `build/runtime/work` and `build/runtime/tool-cache` remain empty.
+This batch changes only the current checkpoint and README's stale source-owner
+sentence. Skill packages, central library, selections, service configuration,
+models, credentials and user sessions are outside this change.
 
 ### Unproved scope and next action
 
-This is thread-owned housekeeping, not whole-workstation cleanliness or completion
-of the eight outcomes. Unique failures, recovery archives, pending uploads, active
-caches and foreign work remain with their existing consumers. Their original owners,
-next permitted actions and acceptance boundaries stay in the unchanged JSON backlog.
-The new public archive retains its source/recovery consumer and release condition;
-review **2026-11-06** or changed original-owner evidence, without automatic execution.
-No model, credential, user session, service, plugin selection or Skill deployment changed.
+Scanner recovery was qualified by isolated offline reconstruction, not a live
+round-trip rollback or service/model request. The 12 November vulnerability
+queries qualified only the two changed versions against that database snapshot.
+MEMORY's early restart loss and universal consumer equivalence remain unproved;
+Root has not repeated retirement, native registry withdrawal or retained-service tests.
+
+The eight unresolved outcome commitments and all required failures, recovery,
+pending uploads and foreign state retain their existing owners. Continue only
+housekeeping on materially changed original-owner evidence; no automatic trial,
+restart, new goal, task message or broad deletion follows. Scanner's released
+archive has no remaining hold. Other recovery consumers, including the shared
+predecessor cache and original public Skill custody, are not released by this batch.
+Review this checkpoint on **21 November 2026** or changed original-owner evidence;
+that date schedules no execution.
 
 ## Facts
 
