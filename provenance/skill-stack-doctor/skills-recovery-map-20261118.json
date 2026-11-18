@@ -1340,13 +1340,22 @@
       "qualification": "Current production target rows are present and exact. A fresh-database reconstruction remains a separate fixture result and was not used as a production mutation authority."
     },
     "production_backup": {
-      "status": "published_and_read_back",
+      "status": "published_predecessor_read_back_current_map_not_published",
       "manager_commit": "a0f6daf17742aa8a250999c3dc4f11e78d126063",
       "manager_tag": "sm-v-20261118-131416-a0f6daf",
       "remote_head": "a0f6daf17742aa8a250999c3dc4f11e78d126063",
       "remote_tree": "420670b372b9af0bd6c76e6aa6adffa6b8ec6ecc",
       "changed_metadata_files": 90,
-      "scope": "The native Manager backup contains the confirmed HTTPS/default-branch source metadata. The live target rows remain owned by the native Manager store and were read separately."
+      "scope": "The native Manager backup contains the confirmed HTTPS/default-branch source metadata. The live target rows remain owned by the native Manager store and were read separately.",
+      "current_map_publish_attempt": {
+        "observed_at_local": "2026-11-18T23:36:06+08:00",
+        "native_gui": "Backup page showed 270 skills and the current per-agent counts totaling 479. Repeated native Again backup produced no new snapshot or log event.",
+        "native_cli": "repo status reported clean at cebb551 auto backup; native git commit returned Nothing to commit.",
+        "remote_tree_readback": "GitHub tree cf275b3c5f7dcc425c3b8bc3fb112d6052cf5ef9 contains 4,054 entries and equals the local Manager backup tree byte-for-byte, but its deployment-targets.json remains the historical 591-pair file with SHA-256 d90d7856e0eb2a2246d0f77724423404efaf3b1bc91e4f3aa392519bee497db9.",
+        "native_owner_boundary": "Installed Manager 1.44.0 sync_metadata::write_all_from_db writes .skills-manager metadata and Skill files. It does not generate deployment-targets.json.",
+        "production_unchanged": true,
+        "decision": "Do not edit SQLite, deployment-targets.json, or the remote repository outside the native Manager. Current 479-pair map remains unpublished and this goal remains open."
+      }
     },
     "transient_backfill": {
       "status": "observed_and_recovered",
