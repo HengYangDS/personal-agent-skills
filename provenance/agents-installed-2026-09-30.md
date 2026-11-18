@@ -139,6 +139,13 @@ Claude Code useful model execution, natural consumer routing, running Desktop
 acceptance, and the user-deferred ChatGPT and Claude Desktop/Cowork account
 journeys remain open. The native `planning-with-files` check is up to date.
 
+The next bounded Claude Code CLI route stopped before model submission at the
+native authentication boundary with `Not logged in · Please run /login`.
+It used isolated configuration, no session persistence, no built-in tools and
+no permission prompts. No credential, setting, production file or session was
+changed. Claude Code useful model execution therefore remains open pending a
+supported authenticated consumer state.
+
 ## Facts
 
 The following are retained dated source records. Their version, path and execution-state claims

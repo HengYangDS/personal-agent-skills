@@ -1334,10 +1334,20 @@
       "production_unchanged": true,
       "owned_processes_and_fixture_stopped": true
     },
+    "claude_native_cli_task": {
+      "status": "blocked_at_native_auth_preflight",
+      "scope": "Original Claude Code CLI 2.1.311, isolated CLAUDE_CONFIG_DIR, real native HOME/helper discovery, no session persistence, no built-in tools, no permission prompts, read-only checklist task.",
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/claude-native-task-1795008361",
+      "native_error": "Not logged in · Please run /login",
+      "model_prompt_submitted": false,
+      "production_unchanged": true,
+      "settings_credentials_and_sessions_unchanged": true,
+      "next_action": "Require a supported native authenticated Claude Code consumer state before another model-task attempt. Do not run login or copy credentials automatically."
+    },
     "account_surfaces": {
       "status": "deferred_by_user",
       "required_input": "A permitted ChatGPT workspace and Claude Desktop/Cowork account surface"
     }
   },
-  "open_acceptance": "Qualify a useful Claude Code model task and natural Codex/Hermes routing where a supported path exists; complete running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; finish role and current primary publisher checks for remaining maintained bindings."
+  "open_acceptance": "Qualify a useful Claude Code model task after a supported native authenticated consumer state exists; qualify natural Codex/Hermes routing where a supported path exists; complete running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; finish role and current primary publisher checks for remaining maintained bindings."
 }
