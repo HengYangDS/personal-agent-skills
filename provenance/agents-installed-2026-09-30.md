@@ -55,11 +55,11 @@ explicit and natural routing, and the applicable withdrawal/refusal/restoration
 journeys. Cloud account/workspace and foreground operation remain separately
 authorized; do not substitute the Claude Code catalog for Claude Desktop's
 account Skills. For official source repairs, continue with the Hindsight
-recovery metadata and the seven selected Addy deltas. The first frontend fixture
-restored its files and six links, but isolated source rebinding to the private
-maintained repository refused authentication. Verify the complete REA publisher
-package and notices before any same-ID trial. Retain the existing PDF/OCR
-approval and removal guard.
+recovery metadata and the seven selected Addy deltas. The frontend fixture
+restored both package files, all six links and its original Git source route
+through the native no-force binding. Its live and model-task acceptance remains
+open. Verify the complete REA publisher package and notices before any same-ID
+trial. Retain the existing PDF/OCR approval and removal guard.
 No new writer, live gateway change or protected restart is part of this batch.
 
 ## Facts

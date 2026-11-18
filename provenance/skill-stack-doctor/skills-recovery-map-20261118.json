@@ -502,9 +502,11 @@
         "publisher_entry_blob": "556b9878808486abb0d3e39daa985e6e34fa341c",
         "publisher_root_notice_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
         "required_accessibility_reference_blob": "214ab49b504869227015bfd8eaaeb44e4355467e",
-        "isolation": "Same-ID update and byte/notice/reference/six target checks ran in the existing fixture. Verified original two files and six links after rollback; fixture source remains local. The tracked production source tree and live package are not changed.",
-        "unaccepted": "Native same-ID source rebind dry-run refused private-maintainer HTTPS access in the credential-free fixture. No interactive authentication, public mirror, secret transfer, change to the production origin or rerun of the same denied path.",
-        "next": "Qualify the existing maintained source binding in an isolated supported transport using only already authorized native credentials; then test the exact affected consumers before production."
+        "isolation": "Same-ID update and byte/notice/reference/six target checks ran in the existing fixture. The fixture passed original no-force dry-run and applied rebinding over the preexisting noninteractive SSH route. The same branch and package subpath returned at the newer 76c1b470bfe52463c4eb83f1c01d17da41683b4c observation, with both files, six literal targets, tags and presets unchanged. The tracked production source tree and live package were not changed.",
+        "initial_transport_refusal": "Native same-ID source rebind refused private-maintainer HTTPS access. The distinct original SSH route did not repeat the refusal, require a prompt, copy credentials, or modify the origin.",
+        "source_rollback_receipt": "frontend-ui-engineering-source-rollback.json",
+        "source_rollback_receipt_sha256": "738288c0d7a81c5fe598bd19a2c574b1908147b6ff2a6682c487296129636788",
+        "next": "Use the exact source candidate and add affected native reader/use/refusal/restore evidence before production."
       }
     }
   },
