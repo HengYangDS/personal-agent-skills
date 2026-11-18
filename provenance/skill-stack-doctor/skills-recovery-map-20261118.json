@@ -1280,5 +1280,25 @@
       "decision": "All four active packages retain complete source under the same immutable stable publisher base. No update or rebind required."
     }
   },
+  "goal_continuation_blockers": {
+    "observed_at_local": "2026-11-18T20:45:12+08:00",
+    "hermes_native_model_task": {
+      "status": "blocked_before_model_submission",
+      "scope": "Isolated HERMES_HOME, copied configuration and auth metadata, one preloaded manage-skills Skill, hermes-cli toolset, one-shot text output and 45-second budget.",
+      "native_error": "invalid_params: toolsets not available on this surface, including kanban_attach, kanban_attach_url and kanban_attachments.",
+      "production_unchanged": true,
+      "owned_processes_and_fixture_stopped": true
+    },
+    "hermes_categorized_registration": {
+      "status": "blocked_by_manager_capability",
+      "missing_paths": 6,
+      "upstream_pr_554": "open and unmerged",
+      "upstream_pr_601": "open and unmerged"
+    },
+    "account_surfaces": {
+      "status": "deferred_by_user",
+      "required_input": "A permitted ChatGPT workspace and Claude Desktop/Cowork account surface"
+    }
+  },
   "open_acceptance": "Publish only tested exact recovery; natural Codex selection and useful Claude Code/Hermes tasks with explicit versus natural routing; running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; role and current primary publisher checks for remaining maintained bindings."
 }
