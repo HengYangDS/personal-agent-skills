@@ -4063,11 +4063,15 @@ The native Manager backup still reads back its predecessor snapshot. The live
 Manager UI and CLI read 270 Skills with 479 explicit pairs, but the backup
 working tree is clean at `cebb551` and the native `git commit` command returns
 `Nothing to commit`. Its remote tree contains 4,054 entries and matches the
-local backup tree, while the historical root `deployment-targets.json` still
-records 591 pairs. Manager 1.44.0's native metadata writer updates
-`.skills-manager` and Skill files, not that root mapping. No SQLite, mapping
-file or remote file was edited. The current 479-pair map is therefore retained
-as read-only evidence and remains unpublished through the native Manager.
+local backup tree. The native tree contains 270 `.skills-manager` Skill
+metadata files, one scenario file and no scenario-skill membership files, so
+explicit deployment pairs are not represented in that backup. The historical
+root `deployment-targets.json` still records 591 pairs, but it is an auxiliary
+recovery map rather than the current native backup authority. Manager 1.44.0's
+native metadata writer updates `.skills-manager` and Skill files, not explicit
+deployment-target rows. No SQLite, mapping file or remote file was edited. The
+current 479-pair map is therefore retained as read-only evidence and remains
+unpublished through the native Manager.
 
 An additional bounded native source check covered 42 deployed external Git
 packages, excluding the ten Emil packages held by the removal guard and the
