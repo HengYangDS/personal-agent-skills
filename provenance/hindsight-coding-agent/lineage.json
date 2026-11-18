@@ -232,5 +232,24 @@
     "same_ID_source_body_and15_choices_preserved": true,
     "historical_fields_preserved": true,
     "running_client_loaded_version_accepted": false
+  },
+  "native_20261118_current_publisher_087": {
+    "status": "Publisher, installed npm source and current Manager package bytes verified; recovery map update pending.",
+    "publisher_package": "@vectorize-io/hindsight-coding-agents",
+    "publisher_version": "0.8.7",
+    "publisher_commit": "329f8a5ac9baa5567f4516a24dc9fd0f753a75ae",
+    "publisher_subpath": "hindsight-integrations/coding-agents/skill",
+    "npm_subpath": "skill",
+    "complete_skill_files": 1,
+    "entry_git_blob": "e611bd653ecf7b125a7df475594907733792d74e",
+    "entry_bytes": 82920,
+    "entry_sha256": "44b897b391b3089b4d8a08ba6baf8ca993c1f2860211404e5d8977127fd737b4",
+    "unchanged_publisher_root_notice": {
+      "path": "provenance/hindsight-coding-agent/LICENSE",
+      "sha256": "01fde0bedf83bdc185065d7af524a61690efe576a67f922eaff3a1280c17b63a"
+    },
+    "receipt": "../skill-stack-doctor/skills-recovery-map-20261118.json#/source_route/local/hindsight-coding-agent",
+    "preserve": "Keep the native npm owner, Manager ID and all 15 explicit choices. This is not a package upgrade, running-client acceptance or a new installation route.",
+    "recovery": "Correct the stale 0.8.3 reference in the existing recovery map under exact isolated native recovery and remote-readback acceptance. Do not restore an obsolete Skill body over the verified current package."
   }
 }

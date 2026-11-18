@@ -467,5 +467,46 @@
     "protected_sessions_models_credentials_changed": false,
     "magpie_or_skillshare_writes": false
   },
+  "primary_publisher_group_comparisons": {
+    "method": "Complete nontruncated official stable Git trees, all package leaf bytes by Git blob and file modes, and distinct ancestor notice policy. Current source distribution snapshot d15d6edd1fc2c2293459bd68a268e772d66f3181.",
+    "NousResearch/hermes-agent": {
+      "stable": "v0.23.2",
+      "commit": "ae2a81ccc00e9b7c06301523e5bb09608397149c",
+      "compared": 47,
+      "exact_package_plus_publisher_root_notice": 32,
+      "review_delta_or_retained_adaptation": 12,
+      "exact_name_absent_or_ambiguous": 3,
+      "nonmatching_rows_have_zero_explicit_deployments": true,
+      "full_comparison": "source-public-check/nous-primary-current-batch.json",
+      "sha256": "63e8612414833099fa36aa8ddd756643df662ed08bcf5742b40c115fd78b1fec"
+    },
+    "addyosmani/agent-skills": {
+      "stable": "0.6.16",
+      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
+      "compared": 19,
+      "exact_package_plus_publisher_root_notice": 12,
+      "selected_delta_candidates": [
+        "constraint-driven-development",
+        "debugging-and-error-recovery",
+        "documentation-and-adrs",
+        "frontend-ui-engineering",
+        "security-and-hardening",
+        "spec-driven-development",
+        "test-driven-development"
+      ],
+      "full_comparison": "source-public-check/addy-primary-current-batch.json",
+      "sha256": "d44df6f83bf855e40ed9f9e0974826673d372bb36c228eaf6df68c837f6d1459",
+      "first_candidate": {
+        "package": "frontend-ui-engineering",
+        "package_id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
+        "publisher_entry_blob": "556b9878808486abb0d3e39daa985e6e34fa341c",
+        "publisher_root_notice_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+        "required_accessibility_reference_blob": "214ab49b504869227015bfd8eaaeb44e4355467e",
+        "isolation": "Same-ID update and byte/notice/reference/six target checks ran in the existing fixture. Verified original two files and six links after rollback; fixture source remains local. The tracked production source tree and live package are not changed.",
+        "unaccepted": "Native same-ID source rebind dry-run refused private-maintainer HTTPS access in the credential-free fixture. No interactive authentication, public mirror, secret transfer, change to the production origin or rerun of the same denied path.",
+        "next": "Qualify the existing maintained source binding in an isolated supported transport using only already authorized native credentials; then test the exact affected consumers before production."
+      }
+    }
+  },
   "open_acceptance": "Publish only tested exact recovery; useful native task and explicit vs natural selection for Codex, Claude Code and Hermes; native warm and account-level admission for ChatGPT and the intended Claude Desktop/Cowork surface; role and current primary publisher checks for remaining maintained bindings."
 }

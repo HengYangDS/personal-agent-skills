@@ -32,9 +32,12 @@ on restoration. These are not model-task, natural-trigger, running Desktop
 or account-level results. The production Skill remains at 1.43.4.
 
 All 1,656 leaves of the 188 maintained-distribution packages match the signed
-source snapshot in Git blobs and modes. This is distribution fidelity, not
-currency with each primary publisher. The Hindsight Skill already matches the
-complete official npm 0.8.7 package subpath; its backup still identifies 0.8.3.
+source snapshot in Git blobs and modes. The first primary-publisher pass
+compared 47 Nous and 19 Addy packages: 44 match the current stable publisher
+subtree plus its root notice; 19 need delta or adaptation review, and three
+are absent by the checked exact names. The Hindsight Skill already matches the
+complete official npm 0.8.7 package subpath and the publisher notice; its
+backup still identifies 0.8.3.
 The separately installed REA 6.9.0 Skill has one additional reference and
 eight changed files versus the Manager copy. Neither live Skill was changed.
 
@@ -52,8 +55,11 @@ explicit and natural routing, and the applicable withdrawal/refusal/restoration
 journeys. Cloud account/workspace and foreground operation remain separately
 authorized; do not substitute the Claude Code catalog for Claude Desktop's
 account Skills. For official source repairs, continue with the Hindsight
-recovery metadata, verify the complete REA publisher package and notices before
-any same-ID trial, and retain the existing PDF/OCR approval and removal guard.
+recovery metadata and the seven selected Addy deltas. The first frontend fixture
+restored its files and six links, but isolated source rebinding to the private
+maintained repository refused authentication. Verify the complete REA publisher
+package and notices before any same-ID trial. Retain the existing PDF/OCR
+approval and removal guard.
 No new writer, live gateway change or protected restart is part of this batch.
 
 ## Facts
