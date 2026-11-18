@@ -4095,3 +4095,17 @@ tracked package files have equal Git blobs and modes. Nine current-only files
 are Python `__pycache__` entries, while the backup-only `birdview/node_modules`
 entry is a mode-120000 link to the managed Birdview runtime directory. These
 are explicit cache/runtime boundaries, not package-content mismatches.
+
+The 19 November native readback again returned 270 Skill IDs and 479 explicit
+deployment pairs, with both disabled clients unchanged and six Hermes
+categorized paths present. Its receipt is
+`build/runtime/work/skills-recovery-map-20261118/current-live-readback-20261119.json`
+with SHA-256 `9c3b19f29010bbb5f1714c594fbb5c9c05f1fe3a87fe397a13bec8f71b12b37e`.
+
+Role coverage for the 188 maintained rows is also complete. All 188 are
+Git-backed, 102 are explicitly deployed, and their lineage is covered by 100
+`source_class` records, one `maintainer_role` record and one
+`primary_publisher_refresh` record. No deployed maintained row lacks a
+lineage file. The receipt is
+`build/runtime/work/skills-recovery-map-20261118/maintained-role-coverage-20261119.json`
+with SHA-256 `bbc312b9f439d9723c165cb7251952b050eb0b3ff4599b833ca4318a9f606a2f`.
