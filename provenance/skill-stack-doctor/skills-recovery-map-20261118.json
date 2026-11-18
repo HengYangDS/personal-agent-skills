@@ -755,5 +755,179 @@
       }
     ]
   },
+  "continued_local_recovery_and_source_qualification": {
+    "observed_at_local": "2026-11-18T20:00:39+08:00",
+    "confirmed_source_route_package_recovery_inputs": {
+      "verified_remote_default_branch_commit": "6c436d90a325ce9e91d7c05dc864aee658b5db3b",
+      "same_complete_git_blobs_and_modes_as_default_branch": 90,
+      "same_complete_git_blobs_and_modes_as_recorded_fixed_revision": 78,
+      "distinct_recorded_fixed_revisions": 8,
+      "entries_without_fixed_revision": 12,
+      "scope": "Active production package trees matched the complete corresponding source trees. This verifies the inputs and preserves the existing pinned recovery data. Pending: native restore of the exact map."
+    },
+    "enabled_and_disabled_recovery_control": {
+      "package_id": "b47c7ac5-4963-4aef-9aa4-f60981b854d8",
+      "manager_version": "1.44.0",
+      "recovered_disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ],
+      "disabled_preview_exit": 1,
+      "enabled_control": "codex",
+      "same_id_exact_target": true,
+      "original_package_files_hashes_and_modes": 4,
+      "unmanaged_files_preserved": 3,
+      "unrelated_agent_settings_preserved": true,
+      "scope": "Fresh original one-ID reindex from recorded metadata and schema into a private fixture. Original agents disable persisted the two candidate settings. Both individual deployment previews refused. Original Codex deployment produced the exact symlink.",
+      "incomplete_metadata_control": "Native startup refused a fixture lacking schema.json before any deployment. A complete schema and protocol snapshot allowed the bounded journey.",
+      "full_479_pair_recovery_qualified": false
+    },
+    "categorized_restore_upstream": {
+      "installed_stable": "v1.44.0",
+      "installed_source_commit": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+      "relevant_workspace_fix": {
+        "url": "https://github.com/xingkongliang/skills-manager/pull/554",
+        "head": "9bcb895b656982e55cf6c8e90e47a03d34e8f071",
+        "state": "open",
+        "merged": false,
+        "scope": "Expose the existing upload action for a matching but unmanaged workspace entry. Native UI and exact-target behavior are still unqualified."
+      },
+      "local_source_fix": {
+        "url": "https://github.com/xingkongliang/skills-manager/pull/601",
+        "head": "52102aa2a3f48504e27483d04af0071a4fade1fd",
+        "state": "open",
+        "merged": false,
+        "scope": "Populate missing local/import source paths by directory name. It does not directly register exact targets or change the Git-bound creative-ideation source."
+      }
+    },
+    "addy_selected_package_followup": {
+      "tag": "0.6.16",
+      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
+      "previous_frontend_evidence": "/primary_publisher_group_comparisons/addyosmani~1agent-skills/first_candidate",
+      "result_scope": "The six local-donor controls used the original installed Manager. Every complete package and original MIT notice was kept. Only changed bodies matched the immutable official blobs. Original same-ID update and rollback preserved four existing fixture target paths per package. Current-source changes, behavior of native consumers and production promotion remain unqualified.",
+      "packages": [
+        {
+          "name": "constraint-driven-development",
+          "id": "bd3991db-6fd3-4831-b1b7-d9175a61e327",
+          "decision": "Use the current dependency-cruiser invocation when the project uses v13 or newer with its native config. Preserve older project-specific invocations.",
+          "complete_package_files": 4,
+          "changed_files": [
+            {
+              "path": "SKILL.md",
+              "prior_git_blob": "d41ab055104f249d505fb6ea706e20b15f439a9f",
+              "publisher_git_blob": "20cef20c0938923fe784c77c625f9f9256d665fe",
+              "publisher_sha256": "4b8934e4026745ae663dbe80150230f2bbcdbb3dec49a6fbcaef23e07f34b22a",
+              "publisher_bytes": 22205
+            }
+          ],
+          "same_id_update_and_rollback": true,
+          "literal_targets_preserved": 4
+        },
+        {
+          "name": "debugging-and-error-recovery",
+          "id": "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+          "decision": "The description extends routing to inline diagnostic cases. Verify useful routing separately before production promotion.",
+          "complete_package_files": 2,
+          "changed_files": [
+            {
+              "path": "SKILL.md",
+              "prior_git_blob": "13c1a431626c23270542c7b570d7193ba79c3a96",
+              "publisher_git_blob": "a078674507959e787e0bc031aaf65fa919382375",
+              "publisher_sha256": "95e393819043b50b3ba6f4d89f0fea620d03e560eb52b592b3eb7a41836aaea1",
+              "publisher_bytes": 11169
+            }
+          ],
+          "same_id_update_and_rollback": true,
+          "literal_targets_preserved": 4
+        },
+        {
+          "name": "documentation-and-adrs",
+          "id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+          "decision": "The release adds a repository-history heuristic. It can identify review candidates. A newer documentation commit or shared commit still requires checking the actual behavior described.",
+          "complete_package_files": 2,
+          "changed_files": [
+            {
+              "path": "SKILL.md",
+              "prior_git_blob": "eff8fddc25d972bc0e3b367d23afa0705b7a87b5",
+              "publisher_git_blob": "019bf43d1845051775f83b4d894ee090365091b0",
+              "publisher_sha256": "a55e540b4544237c2d76873965869e2e6add1e7eee935324f194411eee11e096",
+              "publisher_bytes": 12594
+            }
+          ],
+          "same_id_update_and_rollback": true,
+          "literal_targets_preserved": 4
+        },
+        {
+          "name": "security-and-hardening",
+          "id": "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
+          "decision": "The A01, A03 and A06 labels match the official 2025 OWASP categories. The session example now fails closed without its configured secret.",
+          "complete_package_files": 3,
+          "changed_files": [
+            {
+              "path": "SKILL.md",
+              "prior_git_blob": "fc85325b50e72b935f2916dd74af12c650e9c7f4",
+              "publisher_git_blob": "c714f94a5ca2a9e73429e66ef624ef09d48088df",
+              "publisher_sha256": "f78655c64329b53ee216c9bc1b8c01f6cd40d2e9caad35944f4b0dbed8fd16b7",
+              "publisher_bytes": 17592
+            },
+            {
+              "path": "references/hardening-patterns.md",
+              "prior_git_blob": "ad1d8fe783a605fef5be622c02062626cc06a948",
+              "publisher_git_blob": "34b65e524c48f878d4cdc4b93c73ea493506de76",
+              "publisher_sha256": "451abdcef110e61470d8969151986f397b84c6eb2770d7788787b2b857c31e33",
+              "publisher_bytes": 13462
+            }
+          ],
+          "same_id_update_and_rollback": true,
+          "literal_targets_preserved": 4
+        },
+        {
+          "name": "spec-driven-development",
+          "id": "8c782234-1c0c-412d-ad92-c20217d78929",
+          "decision": "The release adds version-scoped specifications and follow-up deltas. Existing repository spec contracts retain authority.",
+          "complete_package_files": 2,
+          "changed_files": [
+            {
+              "path": "SKILL.md",
+              "prior_git_blob": "3fcc536f14f261dab1a785ef906ddf6f12074389",
+              "publisher_git_blob": "927c79d8bfb1b482517048c5b4719c3c450a839a",
+              "publisher_sha256": "58dd9f5f2e53830c0c0dd9651998bd6ee4e2a1cc520c9dcf855dfb2fbb3f5059",
+              "publisher_bytes": 16893
+            }
+          ],
+          "same_id_update_and_rollback": true,
+          "literal_targets_preserved": 4
+        },
+        {
+          "name": "test-driven-development",
+          "id": "df78263c-b293-4e0c-a97d-6a9fceadb1d2",
+          "decision": "The description makes the failing-test-first requirement explicit for inline requests. Existing task and repository test boundaries retain authority.",
+          "complete_package_files": 2,
+          "changed_files": [
+            {
+              "path": "SKILL.md",
+              "prior_git_blob": "1937b9b9798d8986f4d979355565311bbaa7244f",
+              "publisher_git_blob": "5dc0ae7e4ae4e4f6d60a6815f2643cda6ba3e99c",
+              "publisher_sha256": "24ff76db6227bd74075381f16a5830add333439968f23c3f73987fac2290fe2a",
+              "publisher_bytes": 16984
+            }
+          ],
+          "same_id_update_and_rollback": true,
+          "literal_targets_preserved": 4
+        }
+      ]
+    },
+    "claude_restricted_streaming": {
+      "native_cli": "2.1.311",
+      "same_model_effort": true,
+      "native_helper_seen_with_isolated_alias": true,
+      "selected_skill_seen_with_isolated_alias": false,
+      "selected_skill_seen_with_local_file": false,
+      "model_submitted": false,
+      "verdict": "Restricted native print initialized without exposing manage-skills in either tested layout. Keep prior passing SDK-only reader and bare CLI negative control."
+    },
+    "production_metadata_and_map_unchanged": true,
+    "temporary_fixtures_retired": true
+  },
   "open_acceptance": "Publish only tested exact recovery; natural Codex selection and useful Claude Code/Hermes tasks with explicit versus natural routing; running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; role and current primary publisher checks for remaining maintained bindings."
 }

@@ -76,26 +76,33 @@ has one missing reference and eight changed files.
 The Manager owner must qualify exact categorized-target restoration on the
 new 479-pair map. Stable 1.44.0 falls back to a flat path when the target row
 is absent, and its workspace hides actions for an equal but unmanaged entry.
-Upstream PR 601 remains open. The original Manager applied the private HTTPS
+Upstream PR 554 would expose the relevant workspace action and remains open.
+PR 601 addresses local source lookup. The original Manager applied the private HTTPS
 default-branch binding for `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
-literal targets survived. Qualify a supported path that registers all six
-categorized targets. On a fresh DB, reconcile omitted local and import refs with
+literal targets survived. All 90 production package trees also match the
+default-branch source commit, and all 78 recorded recovery revisions match
+their respective package trees. In a fresh one-ID fixture, native recovery of both
+disabled-client settings passed deployment refusal and an enabled Codex control.
+Qualify a supported path that registers all six categorized targets and exercise
+the exact map as a whole. On a fresh DB, reconcile omitted local and import refs with
 their destination owners and keep the retired source excluded. Then sign,
 publish and read back the exact tested map.
 
 Claude Code and Hermes still owe useful model tasks. Natural selection and
 running Desktop behavior remain unproved. The user deferred ChatGPT and Claude Desktop/Cowork account
-acceptance for this continuation. For official source repairs, continue with the seven selected
-Addy deltas. The frontend fixture
-restored both package files, all six links and its original Git source route
-through the native no-force binding. Its live and model-task acceptance remains
+acceptance for this continuation. All seven selected Addy deltas were reviewed.
+The six remaining packages passed original same-ID file, notice, and four-target
+update and rollback in isolation. The frontend package retains its separate
+six-target and source-route proof. Package behavior and live promotion remain
 open. Qualify the REA package and license disposition without executing its
 reverse-engineering workflows. The earlier Claude SDK task stopped at helper
 preflight. A separate original CLI bare-mode run confirmed its helper and
 completed a model turn, but missed the Skill and gave invalid commands.
-Keep the SDK's passed reader evidence and use a supported Skill-capable
-mode for the next task. Retain the PDF/OCR approval and removal guard.
+Native restricted streaming confirmed the helper in one configuration, but
+neither exact alias nor owned file variant exposed the selected Skill. No model
+request was sent on that route. Keep the SDK's passed reader evidence and
+qualify a supported mode that exposes the selected Skill before inference. Retain the PDF/OCR approval and removal guard.
 No new writer, live gateway change or protected restart is part of this batch.
 
 ## Facts
