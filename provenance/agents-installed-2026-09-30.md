@@ -91,10 +91,11 @@ Addy deltas. The frontend fixture
 restored both package files, all six links and its original Git source route
 through the native no-force binding. Its live and model-task acceptance remains
 open. Qualify the REA package and license disposition without executing its
-reverse-engineering workflows. The isolated Claude Code task stopped before
-submission because the exact query did not confirm its native authentication
-helper; a metadata-only control did. Preserve both results. Retain the
-existing PDF/OCR approval and removal guard.
+reverse-engineering workflows. The earlier Claude SDK task stopped at helper
+preflight. A separate original CLI bare-mode run confirmed its helper and
+completed a model turn, but missed the Skill and gave invalid commands.
+Keep the SDK's passed reader evidence and use a supported Skill-capable
+mode for the next task. Retain the PDF/OCR approval and removal guard.
 No new writer, live gateway change or protected restart is part of this batch.
 
 ## Facts
