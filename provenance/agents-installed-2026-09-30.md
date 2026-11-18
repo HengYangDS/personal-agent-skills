@@ -17,29 +17,41 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 ### Facts and evidence
 
 The [18 November partial acceptance receipt](skill-stack-doctor/skills-recovery-map-20261118.json)
-binds the exact candidate to 270 live IDs and 581 distinct live deployment pairs.
-It removes ten retired `local-mem0-memory` pairs and corrects three stale source
+binds the exact candidate to the earlier 270 IDs and 581 distinct deployment
+pairs. It removes ten retired `local-mem0-memory` pairs and corrects three stale source
 references. Original Manager 1.44.0 recovered 575 pairs in isolation; the six
 Hermes categorized paths exist there, but their Manager target records are absent.
-The candidate was not substituted for or published over the current library map.
+All six now pass complete native Hermes and isolated Dashboard reads. The
+candidate was not substituted for or published over the current library map.
+
+At 18:10 CST, the live Manager retained the 270 IDs but reported 479 pairs:
+51 Gemini CLI and 51 GitHub Copilot choices from the earlier baseline were
+absent. An independent native CLI writer was still changing metadata during
+inspection. The source team did not write or revert those changes. Freeze
+backup publication and production updates until the owner settles the
+intended selections and source bindings; rebase the candidate after that.
 
 The official `manage-skills` 1.44.0 update, rollback and restoration preserved
 its ID and three choices in the isolated original Manager. Codex's original
-catalog reloaded it on the same connection; Claude Code refreshed its command
-catalog in fresh isolated processes; Hermes's original reader and Dashboard
-route read the full body, refused after withdrawal and returned the same body
-on restoration. These are not model-task, natural-trigger, running Desktop
-or account-level results. The production Skill remains at 1.43.4.
+catalog reloaded it on the same connection. Claude Code's original SDK now
+also verifies full native reads, withdrawal refusal and restoration on one
+connection. Hermes verified the same lifecycle through its original reader,
+isolated Dashboard route and CLI slash invocation builder. These results do
+not prove a useful model task, natural triggering, running Desktop behavior
+or account-level availability. The production Skill remains at 1.43.4.
 
 All 1,656 leaves of the 188 maintained-distribution packages match the signed
-source snapshot in Git blobs and modes. The first primary-publisher pass
-compared 47 Nous and 19 Addy packages: 44 match the current stable publisher
-subtree plus its root notice; 19 need delta or adaptation review, and three
-are absent by the checked exact names. The Hindsight Skill already matches the
-complete official npm 0.8.7 package subpath and the publisher notice; its
-backup still identifies 0.8.3.
-The separately installed REA 6.9.0 Skill has one additional reference and
-eight changed files versus the Manager copy. Neither live Skill was changed.
+source snapshot in Git blobs and modes. Publisher trees were compared for
+81 packages: 47 match the stable publisher subtree plus its root notice,
+31 have differences, and three are absent or ambiguous by the checked names.
+Two of the 31 differences are against an Emil default-branch snapshot, not a
+verified stable release. The ten OMH differences are reserve-only.
+
+Hindsight and OpenMontage both match their native sources and passed exact
+local-source rebinding in isolation; their backup fields are stale. The
+official npm REA 6.9.0 archive, nine Skill files and root MIT notice are
+verified; the Manager copy still has one missing reference and eight changed
+files. No live Skill was changed.
 
 ### Unproved scope and next action
 
@@ -58,8 +70,11 @@ account Skills. For official source repairs, continue with the Hindsight
 recovery metadata and the seven selected Addy deltas. The frontend fixture
 restored both package files, all six links and its original Git source route
 through the native no-force binding. Its live and model-task acceptance remains
-open. Verify the complete REA publisher package and notices before any same-ID
-trial. Retain the existing PDF/OCR approval and removal guard.
+open. Qualify the REA package and license disposition without executing its
+reverse-engineering workflows. The isolated Claude Code task stopped before
+submission because the exact query did not confirm its native authentication
+helper; a metadata-only control did. Preserve both results. Retain the
+existing PDF/OCR approval and removal guard.
 No new writer, live gateway change or protected restart is part of this batch.
 
 ## Facts

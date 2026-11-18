@@ -21,7 +21,21 @@
       "bytes": 704722,
       "outcome": null
     },
-    "exact_live_id_pairs_equal_candidate": true,
+    "exact_live_id_pairs_equal_candidate_at_initial_preflight": true,
+    "concurrent_owner_boundary": {
+      "observed_at_local": "2026-11-18T18:10:40+08:00",
+      "same_ids": 270,
+      "earlier_candidate_pairs": 581,
+      "live_pairs_observed": 479,
+      "missing_from_live_by_agent": {
+        "gemini_cli": 51,
+        "github_copilot": 51
+      },
+      "new_live_only_pairs": 0,
+      "foreign_or_user_writer_not_yet_attributed": true,
+      "independent_native_cli_seen_holding_live_db": true,
+      "publication": "Held. No rollback of the independent writer, and no decision inferred from directory presence or mtime. Once the owner confirms intended results, re-derive and retest the backup candidate from the new stable native state."
+    },
     "candidate_not_published": true,
     "preflight": {
       "relative_fixture_path": "stage-preflight.json",
@@ -412,10 +426,21 @@
           "sha256": "d393ed13351f60a7d42bbae6b77ef60e872d5b6f6918faff5737cc10d5a70b4d"
         }
       },
-      "openmontage": "Keep toolkit-generated discovery entry with its own pinned native runtime and all seven choices. The complete installed generated entry equals the Manager copy. No new renderer/task acceptance.",
+      "openmontage": {
+        "disposition": "Keep the toolkit-generated discovery entry and its pinned native runtime. Only its current recovery hash is stale.",
+        "source_revision": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+        "entry_bytes": 6331,
+        "entry_sha256": "5be8e9d0f4355fc7389b80bbaa2be1f3bf08d3bda062684a8f3d31bbd72bc257",
+        "obsolete_recovery_entry_sha256": "f1d01e16291b145fb047fda6713bfe43a294ab7f8dc8fd431264c13cdb3e6d80",
+        "manager_and_installed_generated_entry_equal": true,
+        "original_isolated_local_rebind_preserved_id_tags_preset_and_seven_literal_targets": true,
+        "receipt": "openmontage-native-local-rebind.json",
+        "receipt_sha256": "fa2c0276f7d4cfa9caf5cb3cdfcb4546649e7bb43388e11b2aac0fc392e32042",
+        "renderer_or_model_test_executed": false
+      },
       "local-mem0-memory": "Retired, centrally retained, zero current explicit choices. The old native source root is not recreated.",
       "reverse-engineer-anything": {
-        "disposition": "Actual local source drift; qualify original package-only update separately after complete publisher notices/resources and recovery checks. No script execution or projection change.",
+        "disposition": "Actual local source drift; verify the package-only update, notice disposition and rollback separately. No publisher helper was executed.",
         "installed_publisher_package": "rea-agents 6.9.0",
         "native_candidate_files": 9,
         "manager_current_files": 8,
@@ -423,7 +448,11 @@
         "added": [
           "references/desktop-build.md"
         ],
-        "full_published_tarball_qualified": false
+        "full_published_tarball_integrity_and_nine_skill_leaves_verified": true,
+        "publisher_root_mit_notice_sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b",
+        "receipt": "source-public-check/rea-690-publisher-package-comparison.json",
+        "receipt_sha256": "ce2824cb7687c32386015bc38a7ad017fa534d9fe937cd6845a3ee929f88de74",
+        "native_update_or_actual_use_qualified": false
       }
     },
     "imports": {
@@ -517,6 +546,39 @@
         "source_rollback_receipt_sha256": "738288c0d7a81c5fe598bd19a2c574b1908147b6ff2a6682c487296129636788",
         "next": "Use the exact source candidate and add affected native reader/use/refusal/restore evidence before production."
       }
+    }
+  },
+  "second_publisher_group_comparison": {
+    "receipt": "source-public-check/omh-matt-emil-current-batch.json",
+    "sha256": "cfd0f20ac0780850753fab28f55c99169a260c9c68e04f3fff6ba726095f8ed7",
+    "om_h": "Stable v4.0.8; all ten retained package subtrees checked, all differ, no Manager explicit deployment for any.",
+    "matt_pocock": "Stable v1.3.2; all three full package subtrees equal the maintained package excluding the identical root notice.",
+    "emil": "Two maintained entries differ from official immutable main; no GitHub latest release confirmed. Preserve tracked versions and local agent metadata pending native release resolution."
+  },
+  "continued_native_consumer_acceptance": {
+    "hermes_six_categorized_paths": {
+      "result": "The six earlier missing Manager rows were independently checked at their exact categorized paths. The original Hermes reader and isolated Dashboard returned complete exact bytes for all six after the original config writer installed the exact references. The fixture config returned byte-equal. This does not register Manager target rows.",
+      "receipt": "hermes-six-categorized-reader-recovery.json",
+      "sha256": "267ed0c601bb61726288aafbd1607893762397dd6645afb8f84a35055406da19"
+    },
+    "claude_code_original_sdk": {
+      "result": "Before and after restoration, native readFile returned all 23,134 source bytes. On the same connection, original reloadSkills removed the catalogue entry and native readFile refused the withdrawn alias. No model, user or Desktop session.",
+      "receipt": "claude-sdk-warm-native-read.json",
+      "sha256": "ce3897174e89c68f79f08b644ddc0d8d6c2c205c877738ce2589495660b2fad5"
+    },
+    "hermes_original_cli_command": {
+      "result": "Native reload and /manage-skills expansion include the complete publisher body before and after; the original invocation builder refused while withdrawn. Exact fixture YAML restored. No model or Desktop switch.",
+      "receipt": "hermes-native-slash-invocation.json",
+      "sha256": "0beb10f33b571c724f57569b667d40543065fb635ee35cf711a0605f7efaf655"
+    },
+    "claude_code_useful_task": {
+      "result": "No task was submitted. The exact task preflight did not report the native helper; a metadata-only control did. No settings, credential or model changes.",
+      "closed_preflight_evidence": [
+        "claude-actual-manager-use.json",
+        "claude-actual-manager-use-qualified-config.json",
+        "claude-actual-manager-use-native-helper.json",
+        "claude-no-model-config-matrix.json"
+      ]
     }
   },
   "open_acceptance": "Publish only tested exact recovery; useful native task and explicit vs natural selection for Codex, Claude Code and Hermes; native warm and account-level admission for ChatGPT and the intended Claude Desktop/Cowork surface; role and current primary publisher checks for remaining maintained bindings."
