@@ -66,6 +66,11 @@ The two PM Claude Skills deltas add an assumption rule and a browser link.
 Keep the existing `accessibility-audit` and `risk-register` adaptations, which
 already handle missing inputs under their own evidence rules.
 
+The next publisher review retained six current source bases and the existing
+UI/UX host adaptation. Planning With Files v3.28.1 adds a reference and
+changes scripts or file modes. Compare those effects and the original entrypoint
+before considering an update.
+
 Hindsight and OpenMontage both match their native sources and passed exact
 local-source rebinding in isolation. The official npm REA 6.9.0 archive,
 nine Skill files and root MIT notice are verified. The Manager copy still

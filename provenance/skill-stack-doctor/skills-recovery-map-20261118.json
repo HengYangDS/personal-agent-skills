@@ -929,5 +929,314 @@
     "production_metadata_and_map_unchanged": true,
     "temporary_fixtures_retired": true
   },
+  "additional_current_publisher_sources": {
+    "observed_at_local": "2026-11-18T20:09:57+08:00",
+    "base_commit": "cc43c0ab2961f871d2c270bbc3ccc2014a28c8f0",
+    "versioned_publishers": [
+      {
+        "repo": "phuryn/pm-skills",
+        "tag": "v2.3.0",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "name": "release-notes",
+        "publisher_path": "pm-execution/skills/release-notes",
+        "comparison_path": "provenance/release-notes/publisher-original-pm",
+        "publisher_count": 2,
+        "local_count": 2,
+        "same_count": 2,
+        "publisher_only": [],
+        "local_only": [],
+        "changed": {},
+        "decision": "Both retained publisher leaves, including the notice, are current. Preserve the adapted package."
+      },
+      {
+        "repo": "phuryn/pm-skills",
+        "tag": "v2.3.0",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "name": "test-pilot",
+        "publisher_path": "pm-execution/skills/test-scenarios",
+        "comparison_path": "provenance/test-pilot/publisher-original-2026-10-01",
+        "publisher_count": 2,
+        "local_count": 2,
+        "same_count": 2,
+        "publisher_only": [],
+        "local_only": [],
+        "changed": {},
+        "decision": "Both retained test-scenarios publisher leaves, including the notice, are current. Preserve the adapted package."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "tag": "v2.15.0",
+        "commit": "a38d04c3d5c298c851dbe5e6ee1965ee3de42cb5",
+        "name": "ui-ux-pro-max",
+        "publisher_path": ".claude/skills/ui-ux-pro-max",
+        "comparison_path": "skills/ui-ux-pro-max",
+        "publisher_count": 71,
+        "local_count": 71,
+        "same_count": 70,
+        "publisher_only": [],
+        "local_only": [],
+        "changed": {
+          "SKILL.md": [
+            [
+              "100644",
+              "b91ef63e03ef1aff414acee7713bfa582833b5be"
+            ],
+            [
+              "100644",
+              "41f8e2fd7f8c568228d0b55186ebe3f7b4007377"
+            ]
+          ]
+        },
+        "decision": "Current stable release remains the authorized upstream base. The 70 other leaves match exactly and the sole entry delta is the recorded host adaptation."
+      },
+      {
+        "repo": "OthmanAdi/planning-with-files",
+        "tag": "v3.28.1",
+        "commit": "2362ca385ad74f061aa0e7b73f56543a4b7e6df2",
+        "name": "planning-with-files",
+        "publisher_path": ".codex/skills/planning-with-files",
+        "comparison_path": "skills/planning-with-files",
+        "publisher_count": 28,
+        "local_count": 27,
+        "same_count": 11,
+        "publisher_only": [
+          "references/plan-inventory.md"
+        ],
+        "local_only": [],
+        "changed": {
+          "SKILL.md": [
+            [
+              "100644",
+              "0bb586944be9213eb35bf932f36ee41edafd84f2"
+            ],
+            [
+              "100644",
+              "78a97d53aa7ebba2d91fabe3b8b0a237ac8cf717"
+            ]
+          ],
+          "scripts/attest-plan.ps1": [
+            [
+              "100644",
+              "71f1ffbedccfa1134fc17239fce826cb6993a1d8"
+            ],
+            [
+              "100644",
+              "21dd41ec6639265ceae8686bb46a94804e0ea64f"
+            ]
+          ],
+          "scripts/attest-plan.sh": [
+            [
+              "100644",
+              "a490847e5d15150e4d4896e38fcc135cd1897314"
+            ],
+            [
+              "100644",
+              "85bd0e0a689237fe10ac82a8383ce69f78c295fd"
+            ]
+          ],
+          "scripts/check-complete.ps1": [
+            [
+              "100644",
+              "c163041fb02e781b94fe0f54a49fb3a91cc4dca4"
+            ],
+            [
+              "100644",
+              "09bec31d9d0a6ea83b4304193439e0e0a3adbe3b"
+            ]
+          ],
+          "scripts/check-complete.sh": [
+            [
+              "100644",
+              "fca4b1e832e0fde3b1ba93f48fa39a6f5307ee3b"
+            ],
+            [
+              "100755",
+              "eb2979c0f9b53bee3d170fdabaaf139c76b59135"
+            ]
+          ],
+          "scripts/gate-stop.sh": [
+            [
+              "100644",
+              "ae1682f35d33e85dba4319fd290ec7d6b7bbb6c8"
+            ],
+            [
+              "100755",
+              "ae1682f35d33e85dba4319fd290ec7d6b7bbb6c8"
+            ]
+          ],
+          "scripts/init-session.ps1": [
+            [
+              "100644",
+              "8562c5ac2689c7f7d9d3d892412a516b1fa48df4"
+            ],
+            [
+              "100644",
+              "a795859f0df516ce10e545615eae0c17f95cbed0"
+            ]
+          ],
+          "scripts/init-session.sh": [
+            [
+              "100644",
+              "f2fe9292b185769521bbcbc15b65f9163ef9a06e"
+            ],
+            [
+              "100755",
+              "5224e9c574860744f3868e8c606166a715b888bb"
+            ]
+          ],
+          "scripts/inject-plan.py": [
+            [
+              "100644",
+              "461fe5b4dc21f358a1fced3830bdb99b6f2a37ee"
+            ],
+            [
+              "100644",
+              "adf91de0992213fcc1f20e2ae1d42605c8f11712"
+            ]
+          ],
+          "scripts/inject-plan.sh": [
+            [
+              "100644",
+              "8d58144e6cc7de87eaebb8718d404161690e196c"
+            ],
+            [
+              "100644",
+              "8d1fb0d47ddbd716cb67bee907190c37e6cf58d9"
+            ]
+          ],
+          "scripts/plan-doctor.sh": [
+            [
+              "100644",
+              "7182646cd52eff8c678e49738333840126f88839"
+            ],
+            [
+              "100644",
+              "47ab2fb88a1d8e036e781035fe7e5b22b2e590a5"
+            ]
+          ],
+          "scripts/resolve-plan-dir.ps1": [
+            [
+              "100644",
+              "096d614cc7845b9b69a83a5489d3b405e0475b74"
+            ],
+            [
+              "100644",
+              "5645309f7d37cf1bce00b6c0ff258b7e50dbcb55"
+            ]
+          ],
+          "scripts/session-catchup.py": [
+            [
+              "100644",
+              "74159a6d23f3a1977c874d29867ac6a0ea3ab4ed"
+            ],
+            [
+              "100755",
+              "74159a6d23f3a1977c874d29867ac6a0ea3ab4ed"
+            ]
+          ],
+          "scripts/set-active-plan.ps1": [
+            [
+              "100644",
+              "fc513e2bdc57d1a0b93efa764418a8df1c3528fb"
+            ],
+            [
+              "100755",
+              "874ce5103d7018d6025d614241896607843a643b"
+            ]
+          ],
+          "scripts/set-active-plan.sh": [
+            [
+              "100644",
+              "7d75783b52fc0459926e4d48c63a0db7ebaf84db"
+            ],
+            [
+              "100755",
+              "b03582098643a814a63d1ceca08cc2aa28f33a5b"
+            ]
+          ],
+          "scripts/skill-hook.sh": [
+            [
+              "100644",
+              "2c0ee280dea082cba547db70293375eee9c3bbf1"
+            ],
+            [
+              "100755",
+              "8ae148d1e092d09bfef692158fe1633f83e7b183"
+            ]
+          ]
+        },
+        "decision": "The new stable release adds a reference and changes scripts or file modes. Hold any update until the owned planning entrypoint and exact script effects are compared with the existing task and host boundaries."
+      }
+    ],
+    "technical_writer": {
+      "tag": "v1.8.4",
+      "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+      "retained_package_mappings": [
+        {
+          "name": "changelog-miner",
+          "repository": "riekelt/technical-writer",
+          "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+          "retained_originals": {
+            "SKILL.md": true,
+            "LICENSE": true
+          },
+          "publisher_path_mapping": {
+            "SKILL.md": "writing-changelogs/SKILL.md",
+            "LICENSE": "@root"
+          }
+        },
+        {
+          "name": "incident-runbook",
+          "repository": "riekelt/technical-writer",
+          "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+          "retained_originals": {
+            "writing-runbooks/SKILL.md": true,
+            "writing-postmortems/SKILL.md": true,
+            "LICENSE": true
+          },
+          "publisher_path_mapping": {
+            "writing-runbooks/SKILL.md": "writing-runbooks/SKILL.md",
+            "writing-postmortems/SKILL.md": "writing-postmortems/SKILL.md",
+            "LICENSE": "@root"
+          }
+        },
+        {
+          "name": "issue-gardener",
+          "repository": "riekelt/technical-writer",
+          "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+          "retained_originals": {
+            "writing-issues/SKILL.md": true,
+            "writing-design-docs/SKILL.md": true,
+            "LICENSE": true
+          },
+          "publisher_path_mapping": {
+            "writing-issues/SKILL.md": "writing-issues/SKILL.md",
+            "writing-design-docs/SKILL.md": "writing-design-docs/SKILL.md",
+            "LICENSE": "@root"
+          }
+        },
+        {
+          "name": "technical-writing-architect",
+          "repository": "riekelt/technical-writer",
+          "revision": "85e53729dd959a2795d593d6769068e342cf3486",
+          "retained_originals": {
+            "SKILL.md": true,
+            "references/reviewing-technical-prose.md": true,
+            "references/style.md": true,
+            "references/truth.md": true,
+            "LICENSE": true
+          },
+          "publisher_path_mapping": {
+            "SKILL.md": "technical-writing/SKILL.md",
+            "references/reviewing-technical-prose.md": "reviewing-technical-prose/SKILL.md",
+            "references/style.md": "technical-writing/references/style.md",
+            "references/truth.md": "technical-writing/references/truth.md",
+            "LICENSE": "@root"
+          }
+        }
+      ],
+      "decision": "All four active packages retain complete source under the same immutable stable publisher base. No update or rebind required."
+    }
+  },
   "open_acceptance": "Publish only tested exact recovery; natural Codex selection and useful Claude Code/Hermes tasks with explicit versus natural routing; running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; role and current primary publisher checks for remaining maintained bindings."
 }
