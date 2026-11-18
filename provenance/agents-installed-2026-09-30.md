@@ -4049,3 +4049,12 @@ deployment pairs, exact source metadata, tags, presets, explicit targets and
 per-file SHA-256, byte-length and POSIX-mode records. The two disabled clients
 and six Hermes categorized paths were checked in the same read. It is a
 read-only current-state receipt, not a publication or a production rollback.
+
+The ten current Emil publisher updates were checked sequentially through the
+original Manager. `animate`, `animate-expo`, `animation-vocabulary`,
+`apple-design`, `ask-sonner`, `emil-design-eng`, `find-animation-opportunities`,
+`improve-animations`, `mobile-native` and `write-swift` all returned
+`refreshed=false` with `held_back_removals=[library: LICENSE]`. Their local
+package-local MIT notices match the publisher root notice, so no file was
+deleted and no package or deployment was replaced. The updates remain
+deferred until the user explicitly authorizes removal of those ten notices.

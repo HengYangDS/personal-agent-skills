@@ -1394,6 +1394,29 @@
       "single_skill_control": "planning-with-files returned up_to_date",
       "freshness_all_188": "unverified"
     },
+    "emil_updates_20261118": {
+      "status": "held_by_native_removal_guard",
+      "source_repo": "https://github.com/emilkowalski/skills.git",
+      "source_revision_checked": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "packages_checked_sequentially": [
+        "animate",
+        "animate-expo",
+        "animation-vocabulary",
+        "apple-design",
+        "ask-sonner",
+        "emil-design-eng",
+        "find-animation-opportunities",
+        "improve-animations",
+        "mobile-native",
+        "write-swift"
+      ],
+      "native_results": "All ten original skills update commands returned refreshed=false with held_back_removals=[library: LICENSE]. No source package or deployment was replaced.",
+      "upstream_diff_shape": "Each package has changed publisher content and the only removed local path is its package-local LICENSE. No upstream-added path was observed in the checked package trees.",
+      "local_license_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "license_owner": "The LICENSE bytes match the publisher repository root MIT notice at the checked revision.",
+      "decision": "Keep all ten existing package-local LICENSE files and defer promotion until the user explicitly authorizes their deletion. Do not pass --force or delete files automatically.",
+      "production_unchanged": true
+    },
     "legacy_hermes_native_model_task": {
       "status": "closed_failed_control",
       "scope": "Isolated HERMES_HOME, copied configuration and auth metadata, one preloaded manage-skills Skill, hermes-cli toolset, one-shot text output and 45-second budget.",
