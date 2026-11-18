@@ -146,6 +146,15 @@ no permission prompts. No credential, setting, production file or session was
 changed. Claude Code useful model execution therefore remains open pending a
 supported authenticated consumer state.
 
+The current native Claude Code 2.1.311 route then succeeded with
+`/manage-skills`, only the native `Read` tool allowed and session persistence
+disabled. It read the complete Skill and returned the read-only Manager
+inspection checklist and rollback boundaries. The receipt is
+`claude-native-read-1795010816.json` with SHA-256
+`dcd4f791a37908d9af9f5d1efdbad2c379c348b000a4151d4467d66db0e05741`.
+Natural selection, running Desktop behavior and account-level workspace
+acceptance remain separate.
+
 The isolated original Manager fixture also qualified the local
 `reverse-engineer-anything` package against official `rea-agents` 6.9.0.
 Same-ID forward, rollback to 6.8.0 and restore to 6.9.0 preserved the package

@@ -572,7 +572,14 @@
       "sha256": "0beb10f33b571c724f57569b667d40543065fb635ee35cf711a0605f7efaf655"
     },
     "claude_code_useful_task": {
-      "result": "No task was submitted. The exact task preflight did not report the native helper; a metadata-only control did. No settings, credential or model changes.",
+      "result": "A native Claude Code 2.1.311 print task succeeded with /manage-skills, only the native Read tool allowed, no session persistence, no write tools and no permission prompts. The complete manage-skills Skill was read and the model returned a 264-word read-only repo/agent/deployment checklist with refusal and rollback boundaries.",
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/claude-native-read-1795010816.json",
+      "sha256": "dcd4f791a37908d9af9f5d1efdbad2c379c348b000a4151d4467d66db0e05741",
+      "session_id": "a19a8c2b-a340-4f11-800b-f45bcf7f1c63",
+      "model": "claude-opus-5-5",
+      "model_submitted": true,
+      "native_skill_read": true,
+      "scope": "One read-only text task. No command execution, file mutation, deployment, undeployment or message sending.",
       "closed_preflight_evidence": [
         "claude-actual-manager-use.json",
         "claude-actual-manager-use-qualified-config.json",
