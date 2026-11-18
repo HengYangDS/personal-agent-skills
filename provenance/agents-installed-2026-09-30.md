@@ -4076,3 +4076,9 @@ complete receipt is
 `build/runtime/work/skills-recovery-map-20261118/external-deployed-source-check-20261118.json`
 with SHA-256 `c97098b082b414e352893f54add14c5198ad73325cc6dcb81f8f18897eadc350`.
 Freshness for all 188 maintained-distribution packages remains unverified.
+
+The exact package comparison also records the backup boundary. All shared
+tracked package files have equal Git blobs and modes. Nine current-only files
+are Python `__pycache__` entries, while the backup-only `birdview/node_modules`
+entry is a mode-120000 link to the managed Birdview runtime directory. These
+are explicit cache/runtime boundaries, not package-content mismatches.

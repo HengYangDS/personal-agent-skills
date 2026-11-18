@@ -1385,6 +1385,14 @@
       "deployment_pairs": 479,
       "package_file_records": "Complete per-file SHA-256, byte length and POSIX mode for all 270 package directories.",
       "source_metadata": "Exact current Manager source type, source reference, tags, presets and explicit deployment targets for every package ID.",
+      "backup_file_comparison": {
+        "local_package_files": 2947,
+        "git_blob_and_mode_equal_for_shared_files": true,
+        "current_only_files": 9,
+        "current_only_paths_are": "Python __pycache__ files under fireworks-tech-graph/scripts and gh-address-comments/scripts.",
+        "backup_only_directory_entry": "birdview/node_modules is a 120000 gitlink to /Users/yheng/.local/share/skill-runtimes/birdview/0.3.1/node_modules, matching the managed runtime link rather than a missing package file.",
+        "interpretation": "The exact map retains the complete local file and mode inventory. Native backup readback proves shared tracked blobs and modes, with these explicit runtime/cache boundary differences."
+      },
       "disabled_clients": ["gemini_cli", "github_copilot"],
       "hermes_categorized_targets": [
         ".hermes/skills/creative/creative-ideation",
