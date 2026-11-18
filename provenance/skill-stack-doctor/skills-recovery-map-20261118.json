@@ -1281,24 +1281,63 @@
     }
   },
   "goal_continuation_blockers": {
-    "observed_at_local": "2026-11-18T20:45:12+08:00",
+    "observed_at_local": "2026-11-18T21:18:00+08:00",
     "hermes_native_model_task": {
-      "status": "blocked_before_model_submission",
-      "scope": "Isolated HERMES_HOME, copied configuration and auth metadata, one preloaded manage-skills Skill, hermes-cli toolset, one-shot text output and 45-second budget.",
-      "native_error": "invalid_params: toolsets not available on this surface, including kanban_attach, kanban_attach_url and kanban_attachments.",
+      "status": "passed_isolated_native_task",
+      "scope": "Isolated HERMES_HOME, copied configuration and auth metadata, one preloaded manage-skills Skill, explicit skills toolset, one-shot text output and 150-second caller deadline.",
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-skill-use-1PyyoY/out-minskills-1795006813",
+      "usage_receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-skill-use-1PyyoY/usage-minskills-1795006813.json",
+      "stdout_sha256": "d9561879638f742412bcba63efed35e226cdcd4d9b1d331549147f0002d6c69f",
+      "usage_sha256": "5188fa421c372c1a8686908231963017edffc9fa695b849bb1d9c01f773bda68",
+      "observed_result": "The native Skills tool read the complete manage-skills source and returned the exact read-only status sequence and refusal/rollback boundaries. No shell command or file mutation was performed in the task.",
+      "model_submission": true,
       "production_unchanged": true,
       "owned_processes_and_fixture_stopped": true
     },
     "hermes_categorized_registration": {
-      "status": "blocked_by_manager_capability",
-      "missing_paths": 6,
+      "status": "verified_in_current_production_manager",
+      "missing_paths": 0,
+      "current_pairs": 479,
+      "exact_paths": [
+        ".hermes/skills/creative/creative-ideation",
+        ".hermes/skills/productivity/nano-pdf",
+        ".hermes/skills/productivity/ocr-and-documents",
+        ".hermes/skills/productivity/petdex",
+        ".hermes/skills/productivity/session-librarian",
+        ".hermes/skills/software-development/plan"
+      ],
+      "current_native_status_receipt": "skills-manager-cli skills status for all six names, read 2026-11-18T21:15+08:00",
       "upstream_pr_554": "open and unmerged",
-      "upstream_pr_601": "open and unmerged"
+      "upstream_pr_601": "open and unmerged",
+      "qualification": "Current production target rows are present and exact. A fresh-database reconstruction remains a separate fixture result and was not used as a production mutation authority."
+    },
+    "production_backup": {
+      "status": "published_and_read_back",
+      "manager_commit": "a0f6daf17742aa8a250999c3dc4f11e78d126063",
+      "manager_tag": "sm-v-20261118-131416-a0f6daf",
+      "remote_head": "a0f6daf17742aa8a250999c3dc4f11e78d126063",
+      "remote_tree": "420670b372b9af0bd6c76e6aa6adffa6b8ec6ecc",
+      "changed_metadata_files": 90,
+      "scope": "The native Manager backup contains the confirmed HTTPS/default-branch source metadata. The live target rows remain owned by the native Manager store and were read separately."
+    },
+    "transient_backfill": {
+      "status": "observed_and_recovered",
+      "effect": "A read immediately after push showed 478 pairs with humanizer absent from Codex. The next native read restored humanizer to Codex, returning to 479 pairs.",
+      "owner": "Original Manager startup/backfill path",
+      "production_final_pairs": 479,
+      "unresolved": "The transient disappearance is retained as evidence. No manual restore or direct database edit was performed."
+    },
+    "legacy_hermes_native_model_task": {
+      "status": "closed_failed_control",
+      "scope": "Isolated HERMES_HOME, copied configuration and auth metadata, one preloaded manage-skills Skill, hermes-cli toolset, one-shot text output and 45-second budget.",
+      "native_error": "invalid_params: toolsets not available on this surface, including kanban_attach, kanban_attach_url and kanban_attachments.",
+      "production_unchanged": true,
+      "owned_processes_and_fixture_stopped": true
     },
     "account_surfaces": {
       "status": "deferred_by_user",
       "required_input": "A permitted ChatGPT workspace and Claude Desktop/Cowork account surface"
     }
   },
-  "open_acceptance": "Publish only tested exact recovery; natural Codex selection and useful Claude Code/Hermes tasks with explicit versus natural routing; running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; role and current primary publisher checks for remaining maintained bindings."
+  "open_acceptance": "Qualify a useful Claude Code model task and natural Codex/Hermes routing where a supported path exists; complete running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; finish role and current primary publisher checks for remaining maintained bindings."
 }

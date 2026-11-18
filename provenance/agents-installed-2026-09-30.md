@@ -113,6 +113,32 @@ qualify a supported mode that exposes the selected Skill and confirms the
 original helper before inference. Retain the PDF/OCR approval and removal guard.
 No new writer, live gateway change or protected restart is part of this batch.
 
+### Current continuation result at 21:18 CST
+
+The current production Skills Manager is stable at 270 Skill IDs and 479
+deployment pairs. Gemini CLI and GitHub Copilot remain disabled. The native
+Manager committed and pushed the 90 confirmed HTTPS/default-branch metadata
+changes as `sm-v-20261118-131416-a0f6daf`, and the remote main head and tree
+matched byte for byte. The six Hermes categorized targets are present at
+`.hermes/skills/creative/creative-ideation`,
+`.hermes/skills/productivity/nano-pdf`,
+`.hermes/skills/productivity/ocr-and-documents`,
+`.hermes/skills/productivity/petdex`,
+`.hermes/skills/productivity/session-librarian`, and
+`.hermes/skills/software-development/plan`.
+
+The first post-push native read briefly showed 478 pairs because
+`humanizer` was absent from Codex. A subsequent native Manager read restored
+the target and returned to 479 without manual repair or direct database
+editing. Preserve the transient receipt when interpreting future drift.
+
+Hermes now has one successful isolated useful task through the explicit
+`skills` toolset. The complete `manage-skills` Skill was read and its
+read-only command sequence and refusal/rollback boundaries were returned.
+Claude Code useful model execution, natural consumer routing, running Desktop
+acceptance, and the user-deferred ChatGPT and Claude Desktop/Cowork account
+journeys remain open. The native `planning-with-files` check is up to date.
+
 ## Facts
 
 The following are retained dated source records. Their version, path and execution-state claims
