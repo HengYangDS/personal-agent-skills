@@ -1401,7 +1401,16 @@
       "command": "skills-manager-cli --json skills check --all",
       "scope": "A single native Manager process ran for more than six minutes with zero CPU, held the native library lock and produced no result. It was terminated as the exact owned process after resource and liveness checks. No production mutation occurred.",
       "single_skill_control": "planning-with-files returned up_to_date",
-      "freshness_all_188": "unverified"
+      "freshness_all_188": "unverified",
+      "external_deployed_source_check": {
+        "status": "verified_read_only_subset",
+        "receipt": "build/runtime/work/skills-recovery-map-20261118/external-deployed-source-check-20261118.json",
+        "receipt_sha256": "c97098b082b414e352893f54add14c5198ad73325cc6dcb81f8f18897eadc350",
+        "selected_packages": 42,
+        "selection": "Deployed external Git sources, excluding the ten Emil packages held by the removal guard and planning-with-files whose single-package check already passed.",
+        "result": "All 42 native skills check calls returned up_to_date.",
+        "scope_limit": "This subset does not establish freshness for all 188 maintained-distribution packages or primary-publisher currency."
+      }
     },
     "emil_updates_20261118": {
       "status": "held_by_native_removal_guard",

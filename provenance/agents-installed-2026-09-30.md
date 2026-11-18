@@ -4068,3 +4068,11 @@ records 591 pairs. Manager 1.44.0's native metadata writer updates
 `.skills-manager` and Skill files, not that root mapping. No SQLite, mapping
 file or remote file was edited. The current 479-pair map is therefore retained
 as read-only evidence and remains unpublished through the native Manager.
+
+An additional bounded native source check covered 42 deployed external Git
+packages, excluding the ten Emil packages held by the removal guard and the
+already checked `planning-with-files`. Every call returned `up_to_date`; the
+complete receipt is
+`build/runtime/work/skills-recovery-map-20261118/external-deployed-source-check-20261118.json`
+with SHA-256 `c97098b082b414e352893f54add14c5198ad73325cc6dcb81f8f18897eadc350`.
+Freshness for all 188 maintained-distribution packages remains unverified.
