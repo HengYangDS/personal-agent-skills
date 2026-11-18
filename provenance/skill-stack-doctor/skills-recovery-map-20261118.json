@@ -971,6 +971,27 @@
     "production_metadata_and_map_unchanged": true,
     "temporary_fixtures_retired": true
   },
+  "rea_source_qualification": {
+    "package": "reverse-engineer-anything",
+    "skill_id": "d68c641f-ef84-4f9f-9217-7b02d312f214",
+    "production_source_type": "local",
+    "production_source_ref": "/opt/homebrew/lib/node_modules/rea-agents/skills/reverse-engineer-anything",
+    "official_release": "rea-agents-6.9.0",
+    "official_revision": "d74549e495c58eb4a560279fd9f05508401ea0a0",
+    "official_subpath": ".agents/skills/reverse-engineer-anything",
+    "official_package_files": 9,
+    "official_root_license_retained_separately": true,
+    "isolated_manager_transaction": {
+      "fixture_library": "build/runtime/work/skills-recovery-map-20261118/library",
+      "forward": {"revision": "d74549e495c58eb4a560279fd9f05508401ea0a0", "skill_bytes": 43592, "skill_sha256": "b53cce995c43ca59fd6f6a306106fcfbf5db3dc2837f13598bb665e230ef798e", "same_id": true},
+      "rollback": {"revision": "160d821ac9a0310afcb8d1fc427862dd6508add5", "skill_bytes": 35203, "skill_sha256": "8d766911b3d3c6ced4d8928643d1d6d3826686aedcae56fe56a865b869398110", "same_id": true},
+      "restore": {"revision": "d74549e495c58eb4a560279fd9f05508401ea0a0", "skill_bytes": 43592, "skill_sha256": "b53cce995c43ca59fd6f6a306106fcfbf5db3dc2837f13598bb665e230ef798e", "same_id": true},
+      "production_untouched": true,
+      "native_consumer_or_model_use": false,
+      "publisher_helper_executed": false,
+      "disposition": "Promotable source qualification in isolation only. Production package and its two live deployments remain unchanged pending native consumer read/use evidence."
+    }
+  },
   "additional_current_publisher_sources": {
     "observed_at_local": "2026-11-18T20:09:57+08:00",
     "base_commit": "cc43c0ab2961f871d2c270bbc3ccc2014a28c8f0",

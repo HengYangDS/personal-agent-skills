@@ -146,6 +146,13 @@ no permission prompts. No credential, setting, production file or session was
 changed. Claude Code useful model execution therefore remains open pending a
 supported authenticated consumer state.
 
+The isolated original Manager fixture also qualified the local
+`reverse-engineer-anything` package against official `rea-agents` 6.9.0.
+Same-ID forward, rollback to 6.8.0 and restore to 6.9.0 preserved the package
+identity and complete source files. No publisher helper ran and the live
+package or its two deployments changed. Native consumer use remains separate
+and unproved.
+
 ## Facts
 
 The following are retained dated source records. Their version, path and execution-state claims
