@@ -579,6 +579,27 @@
         "claude-actual-manager-use-native-helper.json",
         "claude-no-model-config-matrix.json"
       ]
+    },
+    "codex_explicit_useful_task": {
+      "observed_at_local": "2026-11-18T19:09:14+08:00",
+      "runtime": "Original Codex app-server 0.170.0 with the current model, effort and existing AIGW helper, forked no user session, and used an ephemeral thread.",
+      "protocol": "Native turn/start text with explicit dollar-name and matching skill input pointing at the isolated Manager projection. The documented native skill item injects its complete instructions.",
+      "skill_sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+      "skill_bytes": 23134,
+      "project_instruction_sha256": "4361fd5f9d663757328a3f24d22064f2506e73b19d02a8fc8a768e716e20c73b",
+      "scope": "One read-only, text-output turn. Shell, web, apps, browser, computer use, hooks and MCP tools were disabled. The expected scope, preview, JSON mode and foreign-directory conflict options all matched the completed result. No tool-use items were observed.",
+      "observed_answer": "Handoff:\n\n- Withdraw only alpha-triage from Codex: `$SM skills undeploy alpha-triage --agent codex`\n- Preview beta-release for Codex only: `$SM --json skills deploy beta-release --agent codex --dry-run`\n- JSON-parsing callers must include `--json`.\n\nFor `TARGET_CONFLICT`, the unowned target directory and its contents remain untouched. The operator can either adopt it with `skills adopt <target-path>`, or move it aside and retry the beta-release deployment.",
+      "token_usage": {
+        "total": 22192,
+        "input": 21563,
+        "cached_input": 0,
+        "output": 629,
+        "reasoning_output": 516
+      },
+      "caller_preflight_corrections": "The expected repository AGENTS.md was loaded in the isolated cwd. The installed protocol rejected deprecated readOnly.access before submission. The only submitted explicit turn used native read-only with shell and external tools disabled.",
+      "natural_selection_control": "No model request. The original named restricted profile failed while its macOS sandbox helper tried to load repository instructions. Adding the exact canonical executable and instruction path did not change the refusal. Preserve the boundary and wait for a materially different supported read path.",
+      "original_app_server_exit_and_owned_scratch_removal_verified": true,
+      "desktop_and_natural_selection_qualified": false
     }
   },
   "confirmed_recovery_baseline": {
@@ -720,5 +741,5 @@
       }
     ]
   },
-  "open_acceptance": "Publish only tested exact recovery; useful native task and explicit vs natural selection for Codex, Claude Code and Hermes; native warm and account-level admission for ChatGPT and the intended Claude Desktop/Cowork surface; role and current primary publisher checks for remaining maintained bindings."
+  "open_acceptance": "Publish only tested exact recovery; natural Codex selection and useful Claude Code/Hermes tasks with explicit versus natural routing; running Desktop acceptance and the deferred ChatGPT and Claude Desktop/Cowork account journeys; role and current primary publisher checks for remaining maintained bindings."
 }

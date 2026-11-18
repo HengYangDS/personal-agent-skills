@@ -33,7 +33,7 @@ with explicit `main` to HTTPS with the default branch. The source repository
 is private and its current default is `main`. GitHub readback confirmed that
 the published backup still holds its earlier map.
 
-The new [isolated recovery preview](skill-stack-doctor/skills-recovery-map-20261118.json#L584)
+The new [isolated recovery preview](skill-stack-doctor/skills-recovery-map-20261118.json)
 matches the confirmed IDs, tags, preset memberships and deployment pairs. It
 preserves 78 fixed recovery revisions among the 90 changed bindings and
 corrects the stale Humanizer, Hindsight and OpenMontage records. Humanizer's
@@ -46,9 +46,11 @@ its ID and three choices in the isolated original Manager. Codex's original
 catalog reloaded it on the same connection. Claude Code's original SDK now
 also verifies full native reads, withdrawal refusal and restoration on one
 connection. Hermes verified the same lifecycle through its original reader,
-isolated Dashboard route and CLI slash invocation builder. These results do
-not prove a useful model task, natural triggering, running Desktop behavior
-or account-level availability. The production Skill remains at 1.43.4.
+isolated Dashboard route and CLI slash invocation builder. The Codex
+app-server also completed a useful text-only deployment handoff through an
+explicit invocation in an ephemeral thread with the current model and effort.
+The restricted native profile could not start a separate natural-selection
+control. The production Skill remains at 1.43.4.
 
 All 1,656 leaves of the 188 maintained-distribution packages match the signed
 source snapshot in Git blobs and modes. Publisher trees were compared for
@@ -82,9 +84,8 @@ categorized targets. On a fresh DB, reconcile omitted local and import refs with
 their destination owners and keep the retired source excluded. Then sign,
 publish and read back the exact tested map.
 
-The native consumer owners still owe useful tasks, independently observed
-explicit and natural routing, and the applicable withdrawal/refusal/restoration
-journeys. The user deferred ChatGPT and Claude Desktop/Cowork account
+Claude Code and Hermes still owe useful model tasks. Natural selection and
+running Desktop behavior remain unproved. The user deferred ChatGPT and Claude Desktop/Cowork account
 acceptance for this continuation. For official source repairs, continue with the seven selected
 Addy deltas. The frontend fixture
 restored both package files, all six links and its original Git source route
