@@ -1,60 +1,60 @@
 # Installed Agent consumers and Skills coverage
 
 This is the sole progress record for workstation Skills/MCP work.
-The user cleared the preceding execution goal; the current task is housekeeping only.
 The eight unresolved outcome commitments remain preserved, not resumed or completed.
 Installation, full reading, useful tasks, natural selection, running-session effects
 and recovery retain separate acceptance.
 
 ## Current checkpoint
 
-The current task remains housekeeping only, observed on **14 November 2026**.
-No active execution goal exists. All eight JSON `next_actions` remain unchanged
-retained commitments, without scheduling, resumption or completion.
-The complete preceding checkpoint remains at signed
-[`a0a4671a578cc2d7a21dbc13c8ffcb9cd0812e66`](https://github.com/HengYangDS/personal-agent-skills/blob/a0a4671a578cc2d7a21dbc13c8ffcb9cd0812e66/provenance/agents-installed-2026-09-30.md#current-checkpoint).
+The user opened a bounded Skills-system execution goal on **18 November 2026**.
+It retains the original Skills Manager as the sole local library writer and
+leaves account-level distribution with each native product. It does not reopen
+the preceding eight-outcome goal wholesale. Its complete preceding checkpoint,
+including the Scanner and MEMORY housekeeping acceptance, remains at signed
+[`d15d6edd1fc2c2293459bd68a268e772d66f3181`](https://github.com/HengYangDS/personal-agent-skills/blob/d15d6edd1fc2c2293459bd68a268e772d66f3181/provenance/agents-installed-2026-09-30.md#current-checkpoint).
 
 ### Facts and evidence
 
-The [original Scanner release receipt](/Users/yheng/Documents/Codex/2026-10-01/runner-capacity/Whole-supply-current-manager-native-20261106/host-stable-refresh-20261110/cisco-filelock-native-refresh-20261112-0127/preimage-release-20261112.json)
-records the original writer's release of the one **135,262,336-byte** recovery archive
-following Root's 12 November independent acceptance. Both that exact archive and
-`runtime-recovery` are absent. Original receipts, both constraint sets, offline
-rollback acceptance, the first failed reconstruction and the shared predecessor
-cache archive remain. The live UV receipt still equals the accepted postimage
-byte-for-byte: Scanner **2.3.2**, LiteLLM **1.108.4**, filelock **4.2.10**.
-No Scanner installation, recovery rehearsal or model task was replayed.
+The [18 November partial acceptance receipt](skill-stack-doctor/skills-recovery-map-20261118.json)
+binds the exact candidate to 270 live IDs and 581 distinct live deployment pairs.
+It removes ten retired `local-mem0-memory` pairs and corrects three stale source
+references. Original Manager 1.44.0 recovered 575 pairs in isolation; the six
+Hermes categorized paths exist there, but their Manager target records are absent.
+The candidate was not substituted for or published over the current library map.
 
-The [MEMORY terminal handoff](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/agent-memory-runtime-closeout/build-output-housekeeping-20261114/retirement-followthrough-terminal-handoff.md)
-and [current source pointer](/Users/yheng/Documents/Codex/2026-10-01/agentic-capabilities/native-stable-supply-20261006T1205Z/agent-memory-runtime-closeout/build-output-housekeeping-20261114/source-retirement-archive/current-source-location.json)
-identify Agent Memory's cold checkout. Root independently observes the old
-`projects/agent-memory` root absent and the archived checkout clean at signed
-`a67f49686a8a1e31040c2b3726a63f2423705c0b`. Use that existing pointer; do not
-recreate the old root or execute its cold environments. The handoff retains
-Hindsight and Semantica MCP/data with their native owners and records six
-Repair2 composites as unaccepted. Retirement does not accept those composites.
+The official `manage-skills` 1.44.0 update, rollback and restoration preserved
+its ID and three choices in the isolated original Manager. Codex's original
+catalog reloaded it on the same connection; Claude Code refreshed its command
+catalog in fresh isolated processes; Hermes's original reader and Dashboard
+route read the full body, refused after withdrawal and returned the same body
+on restoration. These are not model-task, natural-trigger, running Desktop
+or account-level results. The production Skill remains at 1.43.4.
 
-Root's `build/runtime/work` and `build/runtime/tool-cache` remain empty.
-This batch changes only the current checkpoint and README's stale source-owner
-sentence. Skill packages, central library, selections, service configuration,
-models, credentials and user sessions are outside this change.
+All 1,656 leaves of the 188 maintained-distribution packages match the signed
+source snapshot in Git blobs and modes. This is distribution fidelity, not
+currency with each primary publisher. The Hindsight Skill already matches the
+complete official npm 0.8.7 package subpath; its backup still identifies 0.8.3.
+The separately installed REA 6.9.0 Skill has one additional reference and
+eight changed files versus the Manager copy. Neither live Skill was changed.
 
 ### Unproved scope and next action
 
-Scanner recovery was qualified by isolated offline reconstruction, not a live
-round-trip rollback or service/model request. The 12 November vulnerability
-queries qualified only the two changed versions against that database snapshot.
-MEMORY's early restart loss and universal consumer equivalence remain unproved;
-Root has not repeated retirement, native registry withdrawal or retained-service tests.
+The Manager owner must qualify exact categorized-target restoration through a
+supported native operation, without flattening paths, editing the database or
+treating a link as registration. On a fresh DB, native reindex also leaves local
+and import source refs unset by design; reconcile those with the destination's
+actual source owners and keep the retired source excluded. After acceptance,
+sign and publish the exact tested map and compare the complete remote bytes.
 
-The eight unresolved outcome commitments and all required failures, recovery,
-pending uploads and foreign state retain their existing owners. Continue only
-housekeeping on materially changed original-owner evidence; no automatic trial,
-restart, new goal, task message or broad deletion follows. Scanner's released
-archive has no remaining hold. Other recovery consumers, including the shared
-predecessor cache and original public Skill custody, are not released by this batch.
-Review this checkpoint on **21 November 2026** or changed original-owner evidence;
-that date schedules no execution.
+The native consumer owners still owe useful tasks, independently observed
+explicit and natural routing, and the applicable withdrawal/refusal/restoration
+journeys. Cloud account/workspace and foreground operation remain separately
+authorized; do not substitute the Claude Code catalog for Claude Desktop's
+account Skills. For official source repairs, continue with the Hindsight
+recovery metadata, verify the complete REA publisher package and notices before
+any same-ID trial, and retain the existing PDF/OCR approval and removal guard.
+No new writer, live gateway change or protected restart is part of this batch.
 
 ## Facts
 
@@ -350,7 +350,8 @@ directory/name specification mismatch remains separate from content availability
 
 These are historical execution notes, not commands to replay. JSON `/next_actions/0`
 through `/next_actions/7` preserve the eight unresolved owner/action/acceptance
-commitments; the current housekeeping task does not schedule or resume them.
+commitments. Use the current checkpoint and native goal for the active Skills
+scope; the historical entries do not schedule or reopen unrelated work.
 Complete preceding wording remains at signed `0ad4937fc49e9ebd1025ebd181960ef5e62d8247`.
 Preserve dated versions, pending operations, failed evidence and recovery qualifications
 without presenting them as current acceptance or reopening a closed trial.

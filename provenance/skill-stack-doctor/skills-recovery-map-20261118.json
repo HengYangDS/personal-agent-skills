@@ -1,0 +1,471 @@
+{
+  "observed_at_utc": "2026-11-18T08:43:22.746177+00:00",
+  "scope": "The active bounded Skills objective. Partial recovery and isolated original consumer results, not a published, production, user-session, cloud or model acceptance.",
+  "previous_current_checkpoint": {
+    "commit": "d15d6edd1fc2c2293459bd68a268e772d66f3181",
+    "path": "provenance/agents-installed-2026-09-30.md",
+    "heading": "Current checkpoint"
+  },
+  "local_evidence_owner": "build/runtime/work/skills-recovery-map-20261118",
+  "manager": {
+    "application_and_bridge_version": "1.44.0",
+    "official_source_commit": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+    "preserve_existing_only_writer": true
+  },
+  "backup": {
+    "published_predecessor": "e2ad80b4391d4ec7ddc44a5eec679fcc1da3ab85",
+    "published_predecessor_map_sha256": "d90d7856e0eb2a2246d0f77724423404efaf3b1bc91e4f3aa392519bee497db9",
+    "candidate": {
+      "relative_fixture_path": "candidate-deployment-targets.json",
+      "sha256": "5a33aad4c8fe316a36a50c0b11a0790d3b998eb129a8d5b60c15d8bebfa4a21f",
+      "bytes": 704722,
+      "outcome": null
+    },
+    "exact_live_id_pairs_equal_candidate": true,
+    "candidate_not_published": true,
+    "preflight": {
+      "relative_fixture_path": "stage-preflight.json",
+      "sha256": "d5714e0c0bb10396305f73816d08bc3998f23f877a541a6fa8169684295d543e",
+      "bytes": 694,
+      "outcome": {
+        "preimage_git": "e2ad80b4391d4ec7ddc44a5eec679fcc1da3ab85",
+        "preimage_sha256": "d90d7856e0eb2a2246d0f77724423404efaf3b1bc91e4f3aa392519bee497db9",
+        "candidate_sha256": "5a33aad4c8fe316a36a50c0b11a0790d3b998eb129a8d5b60c15d8bebfa4a21f",
+        "changed_fields": [
+          "captured_at_utc",
+          "library_head_before_snapshot",
+          "skills",
+          "native_reference_recovery",
+          "native_projection_exceptions",
+          "count_boundary",
+          "retired_native_reference_recovery"
+        ],
+        "changed_rows": [
+          "local-mem0-memory",
+          "manage-skills",
+          "open-code-review",
+          "open-code-review-delegate"
+        ],
+        "native_pairs": 581,
+        "active_hermes_refs": 135,
+        "retired_paths_confirmed_absent": 11
+      }
+    },
+    "partial_recovery": {
+      "relative_fixture_path": "partial-native-recovery.json",
+      "sha256": "5a589b990a6755e654c7ede41024e89d585cc071c303a521ecb29fabebb4756c",
+      "bytes": 2676,
+      "outcome": {
+        "map_sha256": "5a33aad4c8fe316a36a50c0b11a0790d3b998eb129a8d5b60c15d8bebfa4a21f",
+        "native_version": "1.44.0",
+        "recovered_ids": 270,
+        "native_pairs_recovered_exact": 575,
+        "per_consumer": [
+          {
+            "agent": "claude_code",
+            "exact_preview_and_restore": 61
+          },
+          {
+            "agent": "codex",
+            "exact_preview_and_restore": 125
+          },
+          {
+            "agent": "cursor",
+            "exact_preview_and_restore": 51
+          },
+          {
+            "agent": "gemini_cli",
+            "exact_preview_and_restore": 51
+          },
+          {
+            "agent": "github_copilot",
+            "exact_preview_and_restore": 51
+          },
+          {
+            "agent": "hermes",
+            "exact_preview_and_restore": 129
+          },
+          {
+            "agent": "jetbrains_codex",
+            "exact_preview_and_restore": 7
+          },
+          {
+            "agent": "junie",
+            "exact_preview_and_restore": 6
+          },
+          {
+            "agent": "muse_code",
+            "exact_preview_and_restore": 7
+          },
+          {
+            "agent": "omp_agent",
+            "exact_preview_and_restore": 9
+          },
+          {
+            "agent": "opencode",
+            "exact_preview_and_restore": 51
+          },
+          {
+            "agent": "qoder",
+            "exact_preview_and_restore": 6
+          },
+          {
+            "agent": "qwen_code",
+            "exact_preview_and_restore": 7
+          },
+          {
+            "agent": "trae_cn",
+            "exact_preview_and_restore": 7
+          },
+          {
+            "agent": "workbuddy",
+            "exact_preview_and_restore": 7
+          }
+        ],
+        "categorized_paths_resolve_but_not_adopted_by_cli": {
+          "nano-pdf": "skills/productivity/nano-pdf",
+          "creative-ideation": "skills/creative/creative-ideation",
+          "ocr-and-documents": "skills/productivity/ocr-and-documents",
+          "petdex": "skills/productivity/petdex",
+          "plan": "skills/software-development/plan",
+          "session-librarian": "skills/productivity/session-librarian"
+        },
+        "retired_paths_confirmed_absent": 11,
+        "changed_source_refs_exact": 3,
+        "unchanged_platform_source_ref_values_not_equal": [
+          [
+            "communication-preferences",
+            "import",
+            "import"
+          ],
+          [
+            "hindsight-coding-agent",
+            "local",
+            "local"
+          ],
+          [
+            "local-mem0-memory",
+            "local",
+            "local"
+          ],
+          [
+            "nano-pdf",
+            "import",
+            "import"
+          ],
+          [
+            "ocr-and-documents",
+            "import",
+            "import"
+          ],
+          [
+            "openmontage",
+            "local",
+            "local"
+          ],
+          [
+            "petdex",
+            "import",
+            "import"
+          ],
+          [
+            "plan",
+            "import",
+            "import"
+          ],
+          [
+            "reverse-engineer-anything",
+            "local",
+            "local"
+          ],
+          [
+            "session-librarian",
+            "import",
+            "import"
+          ]
+        ],
+        "no_services_models_or_gui_started": true,
+        "original_default_preset_preserved": true
+      }
+    },
+    "native_adopt_dry_run": "Six exact categorized links skipped as already managed with no Hermes deployment in native CLI status. Same-ID flat deploy is not categorized-path restoration.",
+    "native_owner_gap": "CLI cannot select an individual alternate target path. The supported app startup backfill requires an exact local source reference and no target row; source code alone does not qualify the six rows. Fresh DB reindex leaves import/local refs null by design. Upstream PR 601 is open, not installed or an accepted remedy.",
+    "next_action": "Qualify original app recovery or a relevant shipped native operation against these exact six categorized links and all destination-local refs, maintaining the existing IDs and 581 pairs. Publish only the exact accepted candidate after remote preimage recheck."
+  },
+  "upgrade_and_consumers": {
+    "upgrade-preflight.json": {
+      "relative_fixture_path": "upgrade-preflight.json",
+      "sha256": "c5ea947366a89f67a93e0d13d79212617a6070372da110783682d746c0dbb802",
+      "bytes": 790,
+      "outcome": {
+        "kind": "Single official full entry: original isolated no-force update and rollback",
+        "publisher_subpath": "skills/manage-skills",
+        "same_ID": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+        "leaf_changes": [
+          "SKILL.md"
+        ],
+        "deletions": [],
+        "additional_scripts": [],
+        "official_root_notice_sha256": "85296e22a24b1af83b2f8e859052f71999dbdf0d631a1d118004b56c21e2f50d",
+        "baseline_sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+        "candidate_sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+        "added_lines": 60,
+        "removed_lines": 2,
+        "all_source_writes_confined_to": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-recovery-map-20261118",
+        "production_writes_authorized_by_this_rehearsal": false
+      }
+    },
+    "isolated-manage-skills-upgrade.json": {
+      "relative_fixture_path": "isolated-manage-skills-upgrade.json",
+      "sha256": "bc2d4db6b071f57a3ab8ccac96b24d20bc517fa7e0db89de41c13c5b2d8b26a8",
+      "bytes": 1700,
+      "outcome": {
+        "original_binary": "1.44.0",
+        "package_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+        "transitions": [
+          {
+            "phase": "forward",
+            "complete_manager_and_three_target_entry_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+            "id_and_choices_preserved": true
+          },
+          {
+            "phase": "rollback",
+            "complete_manager_and_three_target_entry_bytes": 18351,
+            "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
+            "id_and_choices_preserved": true
+          },
+          {
+            "phase": "restore",
+            "complete_manager_and_three_target_entry_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+            "id_and_choices_preserved": true
+          }
+        ],
+        "official_no_force_content_equal_binding": {
+          "skill_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
+          "name": "manage-skills",
+          "previous_source_type": "local",
+          "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/skills-recovery-map-20261118/upgrade-donor/manage-skills",
+          "clone_url": "https://github.com/xingkongliang/skills-manager.git",
+          "subpath": "skills/manage-skills",
+          "branch": "v1.44.0",
+          "revision": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+          "content_changed": false,
+          "dry_run": false
+        },
+        "three_projection_path_withdrawals_return_absent_and_restore_full_bytes": [
+          "claude_code",
+          "codex",
+          "hermes"
+        ],
+        "native_running_client_or_model_acceptance": false,
+        "all_269_other_native_rows_unchanged": true,
+        "first_caller_correction": "Read original update_status enum; wrong caller field refused before first update."
+      }
+    },
+    "codex-native-catalog-journey.json": {
+      "relative_fixture_path": "codex-native-catalog-journey.json",
+      "sha256": "144d66051cfbfce4f273c9c5290ec43b9ee2113cfdc5abf0c368515ca5f7d891",
+      "bytes": 831,
+      "outcome": {
+        "version": "0.170.0",
+        "scope": "isolated, same original app-server stdio connection; native forced catalog refresh and full source bytes at returned path; no model, no thread, not Skill-tool-use or original Desktop acceptance",
+        "phases": [
+          {
+            "phase": "before",
+            "native_catalog_name": "manage-skills",
+            "complete_selected_path_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b"
+          },
+          {
+            "phase": "withdrawn",
+            "native_catalog_refused_resolution": true,
+            "alias_absent": true
+          },
+          {
+            "phase": "restored",
+            "native_catalog_name": "manage-skills",
+            "complete_selected_path_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b"
+          }
+        ],
+        "owned_app_server_exit_code": 0
+      }
+    },
+    "claude-native-init-catalog-journey.json": {
+      "relative_fixture_path": "claude-native-init-catalog-journey.json",
+      "sha256": "65cee76a7297e246c60d00f957d6bf230798ab028624c2be5ea39984c4180aee",
+      "bytes": 835,
+      "outcome": {
+        "scope": "Original Claude Code stream-JSON initialize; fresh isolated no-session-persistence native subprocess at each phase; no login, model request, Skill tool invocation or warm reload claim.",
+        "phases": [
+          {
+            "phase": "before",
+            "native_command_count": 104,
+            "native_registration_visible": true,
+            "selected_filesystem_entry_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b"
+          },
+          {
+            "phase": "withdrawn",
+            "native_command_count": 103,
+            "native_registration_visible": false
+          },
+          {
+            "phase": "restored",
+            "native_command_count": 104,
+            "native_registration_visible": true,
+            "selected_filesystem_entry_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b"
+          }
+        ]
+      }
+    },
+    "hermes-native-reader-journey.json": {
+      "relative_fixture_path": "hermes-native-reader-journey.json",
+      "sha256": "f88ef6f4f54acd580abf105efb789e4c0518b25dff4476846bf62ec0334e24bd",
+      "bytes": 844,
+      "outcome": {
+        "scope": "Original Hermes skill_view(preprocess=False) and atomic_config_write on same Python process; installed dependency generation as read-only interpreter; isolated profile; no model, Desktop or original running-session acceptance",
+        "phases": [
+          {
+            "phase": "before",
+            "complete_native_skill_view_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+            "selected_external_ref": true
+          },
+          {
+            "phase": "withdrawn",
+            "native_skill_view_refused": true,
+            "error": "Skill 'manage-skills' not found.",
+            "external_ref_absent": true
+          },
+          {
+            "phase": "restored",
+            "complete_native_skill_view_bytes": 23134,
+            "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+            "selected_external_ref": true
+          }
+        ]
+      }
+    },
+    "hermes-original-dashboard-route-journey.json": {
+      "relative_fixture_path": "hermes-original-dashboard-route-journey.json",
+      "sha256": "21d370feab2e59d6ddc0b95414c4e094f4e30e2dfdfcb4b2ad3707f58b9b2e5a",
+      "bytes": 475,
+      "outcome": {
+        "scope": "Original installed Dashboard router, mounted in an isolated ASGI test application without the production server, desktop UI, auth or model.",
+        "phases": [
+          {
+            "phase": "before",
+            "HTTP": 200,
+            "complete_source_bytes": 23134
+          },
+          {
+            "phase": "withdrawn",
+            "HTTP": 404,
+            "error": "Skill 'manage-skills' not found."
+          },
+          {
+            "phase": "restored",
+            "HTTP": 200,
+            "complete_source_bytes": 23134
+          }
+        ]
+      }
+    }
+  },
+  "source_route": {
+    "maintained_distributions": {
+      "compared": 188,
+      "exact_git_blob_and_mode": 188,
+      "missing_any": 0,
+      "extra_any": 0,
+      "changed_any": 0,
+      "existing_row_or_group_lineage": 188,
+      "complete_git_blobs_and_modes": 1656,
+      "selected_packages": 102,
+      "signed_source": "d15d6edd1fc2c2293459bd68a268e772d66f3181",
+      "full_comparison_manifest_sha256": "9895c77fd594f500c5cfb28f492c0642df90b12cac49972d1ecd0d660237b864",
+      "primary_publisher_freshness_proven_for_all": false
+    },
+    "local": {
+      "hindsight-coding-agent": {
+        "disposition": "retain native npm owner; fix effective recovery fields after original map acceptance",
+        "publisher_version": "0.8.7",
+        "publisher_commit": "329f8a5ac9baa5567f4516a24dc9fd0f753a75ae",
+        "official_tarball_dist_integrity": "sha512-GuGJdqvcPQpUuu9jWOjJa5OtaI/eAx20DgsiLKKEhfuSCDZXDBWH8Aa7lyj03dAVLMt40K7IciUBtD81QhdTBg==",
+        "official_package_subpath": "skill",
+        "complete_package_count": 1,
+        "entry_bytes": 82920,
+        "entry_sha256": "44b897b391b3089b4d8a08ba6baf8ca993c1f2860211404e5d8977127fd737b4",
+        "native_owner_and_manager_match": true,
+        "map_recorded_version": "0.8.3"
+      },
+      "openmontage": "Keep toolkit-generated discovery entry with its own pinned native runtime and all seven choices. The complete installed generated entry equals the Manager copy. No new renderer/task acceptance.",
+      "local-mem0-memory": "Retired, centrally retained, zero current explicit choices. The old native source root is not recreated.",
+      "reverse-engineer-anything": {
+        "disposition": "Actual local source drift; qualify original package-only update separately after complete publisher notices/resources and recovery checks. No script execution or projection change.",
+        "installed_publisher_package": "rea-agents 6.9.0",
+        "native_candidate_files": 9,
+        "manager_current_files": 8,
+        "changed_paths": 8,
+        "added": [
+          "references/desktop-build.md"
+        ],
+        "full_published_tarball_qualified": false
+      }
+    },
+    "imports": {
+      "verified_hermes_latest_stable": "v0.23.2",
+      "publisher_tree_commit": "ae2a81ccc00e9b7c06301523e5bb09608397149c",
+      "whole_upstream_tree_not_truncated": true,
+      "communication-preferences": "Archive-derived personal instructions with no deployment, not external publisher content. Preserve exact user choice.",
+      "nano-pdf": "Historical complete Nous edit-text procedure; absent by the exact package path/name in the checked stable tree. PDF/OCR extraction is not evidence of edit-text equivalence. Keep explicit Hermes selection pending role-matched official replacement.",
+      "ocr-and-documents": "The current stable Nous PDF subtree has 21 files including OCR extraction. Keep the existing approved consolidation, exact original removal guard and existing predecessor evidence; no production switch.",
+      "petdex": "Historical official publisher provenance recorded. No same-named package in the checked current stable tree. Keep current intentional selection unless a qualified role-matched replacement is known.",
+      "plan": "Historical official publisher provenance recorded. No same-named package in the checked current stable tree. Keep the Hermes plan-only role despite unrelated plan tools.",
+      "session-librarian": "Existing exact publisher retirement evidence. Current stable tree still has no same-named package. Keep selected historical procedure pending exact role equivalence."
+    },
+    "creative-ideation": "The official stable publisher subtree has all 28 unchanged files with equal Git modes and blobs; the maintained distribution adds only the identical publisher root notice. Keep the notice-bearing distribution and current Hermes choice."
+  },
+  "housekeeping": {
+    "relative_fixture_path": "exact-derived-cleanup.json",
+    "sha256": "4522b3ef460932676c32c9ac32e90d02f9d19ead4bc5a324a93e9903ae52a4ba",
+    "bytes": 702,
+    "outcome": {
+      "scope": "Only generated Codex schema and the aborted fixture-only Hermes dependency preparation; no live cache or recovery fixture was retired.",
+      "removed": [
+        {
+          "path": "codex-schema",
+          "manifest_entries": 331,
+          "regular_file_bytes": 3937583
+        },
+        {
+          "path": "home/.hermes/cache",
+          "manifest_entries": 7121,
+          "regular_file_bytes": 195293576
+        },
+        {
+          "path": "home/.hermes/installs",
+          "manifest_entries": 3405,
+          "regular_file_bytes": 60912151
+        },
+        {
+          "path": "home/.hermes/.hermes-update-in-progress",
+          "manifest_entries": 1,
+          "regular_file_bytes": 35
+        }
+      ],
+      "preserved_fixture_recovery_and_readback": true
+    }
+  },
+  "production_untouched": {
+    "manager_deployments": true,
+    "account_skill_changes": false,
+    "protected_sessions_models_credentials_changed": false,
+    "magpie_or_skillshare_writes": false
+  },
+  "open_acceptance": "Publish only tested exact recovery; useful native task and explicit vs natural selection for Codex, Claude Code and Hermes; native warm and account-level admission for ChatGPT and the intended Claude Desktop/Cowork surface; role and current primary publisher checks for remaining maintained bindings."
+}
