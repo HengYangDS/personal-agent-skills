@@ -24,12 +24,22 @@ Hermes categorized paths exist there, but their Manager target records are absen
 All six now pass complete native Hermes and isolated Dashboard reads. The
 candidate was not substituted for or published over the current library map.
 
-At 18:10 CST, the live Manager retained the 270 IDs but reported 479 pairs:
-51 Gemini CLI and 51 GitHub Copilot choices from the earlier baseline were
-absent. An independent native CLI writer was still changing metadata during
-inspection. The source team did not write or revert those changes. Freeze
-backup publication and production updates until the owner settles the
-intended selections and source bindings; rebase the candidate after that.
+At 18:33 CST, a stable native read confirmed the same 270 IDs, 479 pairs
+across 13 consumers, and no new pairs. Gemini CLI and GitHub Copilot were
+installed but disabled, with 51 earlier choices removed from each. The old
+Codex chat was archived and the observed Manager process had exited. The
+user confirmed both the disabled clients and the 90 source changes from SSH
+with explicit `main` to HTTPS with the default branch. The source repository
+is private and its current default is `main`. GitHub readback confirmed that
+the published backup still holds its earlier map.
+
+The new [isolated recovery preview](skill-stack-doctor/skills-recovery-map-20261118.json#L584)
+matches the confirmed IDs, tags, preset memberships and deployment pairs. It
+preserves 78 fixed recovery revisions among the 90 changed bindings and
+corrects the stale Humanizer, Hindsight and OpenMontage records. Humanizer's
+15 files match official `v4.0.0` in Git blob and file mode. The isolated
+preview has been read back byte for byte. No production deployment or source
+change was applied by this continuation.
 
 The official `manage-skills` 1.44.0 update, rollback and restoration preserved
 its ID and three choices in the isolated original Manager. Codex's original
@@ -47,27 +57,36 @@ source snapshot in Git blobs and modes. Publisher trees were compared for
 Two of the 31 differences are against an Emil default-branch snapshot, not a
 verified stable release. The ten OMH differences are reserve-only.
 
+The next publisher comparison covered four selected packages. The four
+`agent-handoff-packet` original files, including the notice, match the current EveryInc
+release, and Agent Reach's existing `v1.6.1` remains its latest stable release.
+The two PM Claude Skills deltas add an assumption rule and a browser link.
+Keep the existing `accessibility-audit` and `risk-register` adaptations, which
+already handle missing inputs under their own evidence rules.
+
 Hindsight and OpenMontage both match their native sources and passed exact
-local-source rebinding in isolation; their backup fields are stale. The
-official npm REA 6.9.0 archive, nine Skill files and root MIT notice are
-verified; the Manager copy still has one missing reference and eight changed
-files. No live Skill was changed.
+local-source rebinding in isolation. The official npm REA 6.9.0 archive,
+nine Skill files and root MIT notice are verified. The Manager copy still
+has one missing reference and eight changed files.
 
 ### Unproved scope and next action
 
-The Manager owner must qualify exact categorized-target restoration through a
-supported native operation, without flattening paths, editing the database or
-treating a link as registration. On a fresh DB, native reindex also leaves local
-and import source refs unset by design; reconcile those with the destination's
-actual source owners and keep the retired source excluded. After acceptance,
-sign and publish the exact tested map and compare the complete remote bytes.
+The Manager owner must qualify exact categorized-target restoration on the
+new 479-pair map. Stable 1.44.0 falls back to a flat path when the target row
+is absent, and its workspace hides actions for an equal but unmanaged entry.
+Upstream PR 601 remains open. The original Manager applied the private HTTPS
+default-branch binding for `frontend-ui-engineering` and restored the earlier
+SSH binding in isolation. The same ID, files, modes, tags, presets and six
+literal targets survived. Qualify a supported path that registers all six
+categorized targets. On a fresh DB, reconcile omitted local and import refs with
+their destination owners and keep the retired source excluded. Then sign,
+publish and read back the exact tested map.
 
 The native consumer owners still owe useful tasks, independently observed
 explicit and natural routing, and the applicable withdrawal/refusal/restoration
-journeys. Cloud account/workspace and foreground operation remain separately
-authorized; do not substitute the Claude Code catalog for Claude Desktop's
-account Skills. For official source repairs, continue with the Hindsight
-recovery metadata and the seven selected Addy deltas. The frontend fixture
+journeys. The user deferred ChatGPT and Claude Desktop/Cowork account
+acceptance for this continuation. For official source repairs, continue with the seven selected
+Addy deltas. The frontend fixture
 restored both package files, all six links and its original Git source route
 through the native no-force binding. Its live and model-task acceptance remains
 open. Qualify the REA package and license disposition without executing its

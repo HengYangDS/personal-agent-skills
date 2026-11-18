@@ -581,5 +581,144 @@
       ]
     }
   },
+  "confirmed_recovery_baseline": {
+    "previous_observation": {
+      "commit": "931c956aedc9f64bbd3ac52b2f6176f4633d6e81",
+      "path": "provenance/skill-stack-doctor/skills-recovery-map-20261118.json",
+      "pointer": "/backup/concurrent_owner_boundary"
+    },
+    "observed_at_local": "2026-11-18T18:33:12+08:00",
+    "owner_confirmation": "The user confirmed both disabled client selections and all 90 HTTPS/default-branch binding changes in the continuation chat.",
+    "previous_codex_chat": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "previous_codex_chat_archived": true,
+    "previous_live_database_holder_exited": true,
+    "stable_metadata_hashes_during_native_read": true,
+    "package_ids": 270,
+    "explicit_deployment_pairs": 479,
+    "consumer_count": 13,
+    "disabled_installed_clients": {
+      "gemini_cli": 51,
+      "github_copilot": 51
+    },
+    "new_pairs": 0,
+    "authorized_git_binding_changes": {
+      "count": 90,
+      "source": "HengYangDS/personal-agent-skills",
+      "private": true,
+      "protocol_before": "ssh",
+      "protocol_after": "https",
+      "branch_before": "main",
+      "branch_after": null,
+      "observed_default_branch": "main",
+      "fixed_recovery_revisions_preserved": 78
+    },
+    "exact_candidate": {
+      "captured_at_utc": "2026-11-18T10:40:46+00:00",
+      "relative_fixture_path": "confirmed-live-deployment-targets-preview.json",
+      "purpose": "Validate exact native recovery from the confirmed baseline before promotion.",
+      "retention": "The existing recovery fixture owns these bytes until the tested successor is published and read back.",
+      "sha256": "c71c9908f7b3c68cf50040b768788a3ee7bb88c7941cb20cfe52e16a9e5acd9d",
+      "bytes": 702633,
+      "file_mode": "0600",
+      "ready_for_publication": false
+    },
+    "source_record_corrections": {
+      "humanizer": {
+        "release": "v4.0.0",
+        "publisher_commit": "b48c832f0f809c1b5658edbb838c2521b72f2413",
+        "complete_matching_blobs_and_modes": 15
+      },
+      "hindsight_coding_agent": {
+        "release": "0.8.7",
+        "prior_receipt": "/source_route/local/hindsight-coding-agent",
+        "complete_entry_sha256": "44b897b391b3089b4d8a08ba6baf8ca993c1f2860211404e5d8977127fd737b4"
+      },
+      "openmontage": {
+        "prior_receipt": "/source_route/local/openmontage",
+        "pinned_revision": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+        "complete_entry_sha256": "5be8e9d0f4355fc7389b80bbaa2be1f3bf08d3bda062684a8f3d31bbd72bc257"
+      }
+    },
+    "existing_remote_verified": {
+      "commit": "e2ad80b4391d4ec7ddc44a5eec679fcc1da3ab85",
+      "bytes": 714690,
+      "sha256": "d90d7856e0eb2a2246d0f77724423404efaf3b1bc91e4f3aa392519bee497db9",
+      "exact_local_file_match": true
+    },
+    "remaining_recovery": {
+      "manager_release": "v1.44.0",
+      "manager_commit": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+      "fallback_source": "src-tauri/src/core/scenario_service.rs:107",
+      "hidden_ui_action_source": "src/views/WorkspaceView.tsx:727",
+      "current_upstream_pull": "https://github.com/xingkongliang/skills-manager/pull/601",
+      "upstream_pull_head": "52102aa2a3f48504e27483d04af0071a4fade1fd",
+      "upstream_pull_merged": false,
+      "exact_new_candidate_restore_verified": false
+    },
+    "private_https_exact_manager_rebind": {
+      "observed_at_utc": "2026-11-18T10:57:09.302540+00:00",
+      "package": "frontend-ui-engineering",
+      "id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
+      "subpath": "skills/frontend-ui-engineering",
+      "verified_revision": "931c956aedc9f64bbd3ac52b2f6176f4633d6e81",
+      "scope": "Original Manager 1.44.0 in the existing isolated fixture. HTTPS used the existing GitHub credential helper through a process-only setting. Its caller used the helper's actual HOME, while Manager kept its isolated HOME.",
+      "dry_run_content_changed": false,
+      "https_default_branch_applied_same_id": true,
+      "original_ssh_main_binding_restored": true,
+      "identical_files_hashes_and_modes": true,
+      "identical_literal_targets": 6,
+      "tags_presets_and_metadata_preimage_preserved": true,
+      "production_metadata_and_map_hashes_equal": true,
+      "all_90_bindings_and_fixed_revisions_rehearsed": false
+    },
+    "account_acceptance": "The user deferred ChatGPT and Claude Desktop/Cowork acceptance for this continuation.",
+    "production_deployments_sources_and_backup_unchanged_by_continuation": true
+  },
+  "continued_publisher_selection": {
+    "observed_at_local": "2026-11-18",
+    "base_source_commit": "931c956aedc9f64bbd3ac52b2f6176f4633d6e81",
+    "comparisons": [
+      {
+        "name": "agent-handoff-packet",
+        "repository": "EveryInc/compound-engineering-plugin",
+        "tag": "compound-engineering-v3.38.2",
+        "commit": "8f7614639e7f3792a6f9337d8742a80a232bd596",
+        "publisher_path": "skills/ce-handoff",
+        "retained_original_path": "provenance/agent-handoff-packet/publisher-ce-handoff-stable",
+        "matching_files_including_notice": 4,
+        "decision": "Retain the existing adapted package. The four original blobs and modes are unchanged."
+      },
+      {
+        "name": "agent-reach",
+        "repository": "Panniantong/Agent-Reach",
+        "tag": "v1.6.1",
+        "commit": "7a38047acf26a729cbb27851e3cb81639da86b29",
+        "evidence": "provenance/agent-reach/lineage.json#/publisher",
+        "decision": "Latest stable tag equals the existing generated package basis. Reuse existing package acceptance."
+      },
+      {
+        "name": "accessibility-audit",
+        "repository": "mohitagw15856/pm-claude-skills",
+        "tag": "v84.0.0",
+        "commit": "e0009a385c480fb0b5687e7412df67c7c64f7cee",
+        "publisher_path": "plugins/pm-design/skills/accessibility-audit",
+        "prior_blob": "024e097c24e8791beb8bd91a0b16097ccc0af655",
+        "updated_blob": "ea0c95bc98e5a8a424de7d20465e39a51df5a421",
+        "complete_body_sha256": "2343ec274b064b265785c3cbe4a84cce7d7375b34cc7d26f3187c8909accac7b",
+        "decision": "Retain the evidence-grounded host adaptation. The unchanged MIT notice and the only changed file were checked. The additions permit assumptions and link to a browser workflow."
+      },
+      {
+        "name": "risk-register",
+        "repository": "mohitagw15856/pm-claude-skills",
+        "tag": "v84.0.0",
+        "commit": "e0009a385c480fb0b5687e7412df67c7c64f7cee",
+        "publisher_path": "plugins/pm-operations/skills/risk-register",
+        "prior_blob": "ba16452f6282158a9e1de96cf58c34e6628935f8",
+        "updated_blob": "0563fc4ef607d1e5f67f76598c2cea610eb9ad3e",
+        "complete_body_sha256": "aa939cead9fc9228b1ad500741af68952fd8f08c17112e01738ac61362aa5ba0",
+        "decision": "Retain the host adaptation that keeps unknown risk inputs explicit. The unchanged MIT notice and the only changed file were checked. The additions permit assumptions and link to a browser workflow."
+      }
+    ]
+  },
   "open_acceptance": "Publish only tested exact recovery; useful native task and explicit vs natural selection for Codex, Claude Code and Hermes; native warm and account-level admission for ChatGPT and the intended Claude Desktop/Cowork surface; role and current primary publisher checks for remaining maintained bindings."
 }
