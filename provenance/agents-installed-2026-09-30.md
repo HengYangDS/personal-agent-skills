@@ -4022,3 +4022,12 @@ The goal closes by current requirement-by-requirement acceptance, not installed
 counts or a claim that all running Agents loaded a file. Self-iteration preserves
 complete publisher procedures and privacy, uses the existing task owner and
 activity-bound retrospective, and creates no controller or scheduler.
+
+The current production readback is preserved in
+`build/runtime/work/skills-recovery-map-20261118/current-live-readback-20261118.json`
+with SHA-256 `4013a7975d9cb3bdd0f36ce6e3d35efd8da0c0c9c3ad01e8a47f8b54c84edb47`.
+It records the 270 IDs, 479 pairs, disabled clients, per-agent counts and six
+Hermes categorized paths. A single all-package Manager check was stopped after
+more than six minutes of zero-CPU waiting while holding the native lock. The
+single `planning-with-files` check passed as `up_to_date`. Full package
+freshness remains unverified.
