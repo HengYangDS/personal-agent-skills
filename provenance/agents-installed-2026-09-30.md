@@ -4040,3 +4040,12 @@ Hermes categorized paths. A single all-package Manager check was stopped after
 more than six minutes of zero-CPU waiting while holding the native lock. The
 single `planning-with-files` check passed as `up_to_date`. Full package
 freshness remains unverified.
+
+The fresh exact recovery map is preserved in
+`build/runtime/work/skills-recovery-map-20261118/current-exact-recovery-map-20261118.json`
+with SHA-256 `034477bb64b7335c5d144e253de3cbab642382efec5bf90efe4a7b58a3528164`
+and 715,157 bytes. It contains all 270 current package IDs, 479 explicit
+deployment pairs, exact source metadata, tags, presets, explicit targets and
+per-file SHA-256, byte-length and POSIX-mode records. The two disabled clients
+and six Hermes categorized paths were checked in the same read. It is a
+read-only current-state receipt, not a publication or a production rollback.

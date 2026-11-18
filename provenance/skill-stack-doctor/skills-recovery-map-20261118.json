@@ -1366,6 +1366,27 @@
       "hermes_categorized_targets": 6,
       "scope": "Current native Manager repo status, agent list, skill list and six exact skill status reads. Read-only production evidence."
     },
+    "current_exact_recovery_map": {
+      "status": "verified_read_only",
+      "observed_at_local": "2026-11-18T23:06:07+08:00",
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/current-exact-recovery-map-20261118.json",
+      "receipt_sha256": "034477bb64b7335c5d144e253de3cbab642382efec5bf90efe4a7b58a3528164",
+      "bytes": 715157,
+      "skill_ids": 270,
+      "deployment_pairs": 479,
+      "package_file_records": "Complete per-file SHA-256, byte length and POSIX mode for all 270 package directories.",
+      "source_metadata": "Exact current Manager source type, source reference, tags, presets and explicit deployment targets for every package ID.",
+      "disabled_clients": ["gemini_cli", "github_copilot"],
+      "hermes_categorized_targets": [
+        ".hermes/skills/creative/creative-ideation",
+        ".hermes/skills/productivity/nano-pdf",
+        ".hermes/skills/productivity/ocr-and-documents",
+        ".hermes/skills/productivity/petdex",
+        ".hermes/skills/productivity/session-librarian",
+        ".hermes/skills/software-development/plan"
+      ],
+      "rollback_basis": "The previously published Manager backup and the isolated same-ID recovery and rollback fixtures remain the rollback sources. This readback did not publish or mutate production."
+    },
     "full_source_check": {
       "status": "stopped_after_no_progress",
       "command": "skills-manager-cli --json skills check --all",
