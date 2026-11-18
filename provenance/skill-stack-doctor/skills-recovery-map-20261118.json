@@ -757,6 +757,48 @@
   },
   "continued_local_recovery_and_source_qualification": {
     "observed_at_local": "2026-11-18T20:00:39+08:00",
+    "current_confirmed_map_partial_recovery": {
+      "observed_at_local": "2026-11-18T20:19:37+08:00",
+      "candidate_sha256": "c71c9908f7b3c68cf50040b768788a3ee7bb88c7941cb20cfe52e16a9e5acd9d",
+      "ids": 270,
+      "expected_pairs": 479,
+      "registered_exact_pairs": 473,
+      "missing_all_categorized_only": [
+        ".hermes/skills/creative/creative-ideation",
+        ".hermes/skills/productivity/nano-pdf",
+        ".hermes/skills/productivity/ocr-and-documents",
+        ".hermes/skills/productivity/petdex",
+        ".hermes/skills/productivity/session-librarian",
+        ".hermes/skills/software-development/plan"
+      ],
+      "disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ],
+      "agent_counts": {
+        "hermes": 129,
+        "cursor": 51,
+        "junie": 6,
+        "opencode": 51,
+        "codex": 125,
+        "claude_code": 61,
+        "omp_agent": 9,
+        "qwen_code": 7,
+        "jetbrains_codex": 7,
+        "qoder": 6,
+        "workbuddy": 7,
+        "muse_code": 7,
+        "trae_cn": 7
+      },
+      "unchanged_package_manifests": 270,
+      "complete_file_mode_and_hash_count": 2947,
+      "reread_stable_production": true,
+      "native_configs_and_local_ref_effects": "existing fixture evidence only, not re-run here",
+      "native_source_route_restore": "metadata id and recorded Git ref fields; historical local rebind proofs separate",
+      "fixture_retired": true,
+      "quality": "Fresh installed Manager with complete source and schema snapshots. Both existing custom agents were registered under the original empty Default. Each native deploy preview ran before its corresponding deployment. Both disabled clients refused a scoped preview. The exact symmetric difference contains only the six categorized Hermes registrations. Existing native reader proofs remain in the earlier recorded fixture.",
+      "claude_distinct_skill_only_preflight": "The original CLI streamed with only Skill allowed and found the exact selected package, but account metadata did not confirm the original helper under any of three invocation-only layouts. No model was submitted on that route."
+    },
     "confirmed_source_route_package_recovery_inputs": {
       "verified_remote_default_branch_commit": "6c436d90a325ce9e91d7c05dc864aee658b5db3b",
       "same_complete_git_blobs_and_modes_as_default_branch": 90,
