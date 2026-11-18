@@ -1419,6 +1419,17 @@
         "selection": "Deployed external Git sources, excluding the ten Emil packages held by the removal guard and planning-with-files whose single-package check already passed.",
         "result": "All 42 native skills check calls returned up_to_date.",
         "scope_limit": "This subset does not establish freshness for all 188 maintained-distribution packages or primary-publisher currency."
+      },
+      "full_maintained_source_check": {
+        "status": "verified_read_only_all_packages",
+        "receipt": "build/runtime/work/skills-recovery-map-20261118/full-maintained-source-check-20261119.json",
+        "receipt_sha256": "0bf19ee03010417e0c9c59275f837fb833c031a923ef5dd2d5c4abac01613048",
+        "manifest_rows": 188,
+        "checked_rows": 185,
+        "excluded_rows": ["codebase-design", "improve-codebase-architecture", "planning-with-files"],
+        "excluded_evidence": "codebase-design and improve-codebase-architecture have complete publisher lineage and byte/mode comparison records. planning-with-files returned up_to_date in its dedicated check.",
+        "result": "All 185 native single-package skills check calls returned up_to_date. Combined with the 3 excluded rows, all 188 maintained-distribution packages have current native check evidence.",
+        "scope_limit": "This proves native source freshness checks, not primary-publisher currency, consumer runtime use, or update promotion."
       }
     },
     "emil_updates_20261118": {

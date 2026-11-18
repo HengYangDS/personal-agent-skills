@@ -4038,8 +4038,8 @@ with SHA-256 `4013a7975d9cb3bdd0f36ce6e3d35efd8da0c0c9c3ad01e8a47f8b54c84edb47`.
 It records the 270 IDs, 479 pairs, disabled clients, per-agent counts and six
 Hermes categorized paths. A single all-package Manager check was stopped after
 more than six minutes of zero-CPU waiting while holding the native lock. The
-single `planning-with-files` check passed as `up_to_date`. Full package
-freshness remains unverified.
+single `planning-with-files` check passed as `up_to_date`. At that earlier
+checkpoint, full package freshness remained unverified.
 
 The fresh exact recovery map is preserved in
 `build/runtime/work/skills-recovery-map-20261118/current-exact-recovery-map-20261118.json`
@@ -4080,6 +4080,15 @@ complete receipt is
 `build/runtime/work/skills-recovery-map-20261118/external-deployed-source-check-20261118.json`
 with SHA-256 `c97098b082b414e352893f54add14c5198ad73325cc6dcb81f8f18897eadc350`.
 Freshness for all 188 maintained-distribution packages remains unverified.
+
+The remaining 185 maintained-distribution packages were then checked one by
+one through the native Manager. Every call returned `up_to_date`. Together
+with the dedicated checks for `planning-with-files`, `codebase-design` and
+`improve-codebase-architecture`, this closes native freshness evidence for
+all 188 maintained-distribution rows. The full receipt is
+`build/runtime/work/skills-recovery-map-20261118/full-maintained-source-check-20261119.json`
+with SHA-256 `0bf19ee03010417e0c9c59275f837fb833c031a923ef5dd2d5c4abac01613048`.
+This does not prove primary-publisher currency, runtime use or update promotion.
 
 The exact package comparison also records the backup boundary. All shared
 tracked package files have equal Git blobs and modes. Nine current-only files
