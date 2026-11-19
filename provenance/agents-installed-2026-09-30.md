@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [16:35 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#refactor_lens_live_update_20261119)
+The [16:59 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#addy_workflows_live_updates_20261119)
 verified 271 Skill IDs, 2,938 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `180d8b9` is unsigned and retains the older
+Manager automatic backup at `9829079` is unsigned and retains the older
 deployment manifest. Complete native recovery and signed publication remain open.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
@@ -67,6 +67,17 @@ description. The host trigger, procedures, both MIT notices and UI metadata
 remain as verified. Both original readers returned all six files from their
 actual deployment paths. An isolated same-ID rollback and withdrawal journey
 proved predecessor restoration and refusal in each client.
+
+The original Manager updated `ci-cd-and-automation` and
+`spec-driven-development` from Addy Osmani's stable `0.6.17` through signed
+[`362cc9d`](https://github.com/HengYangDS/personal-agent-skills/commit/362cc9de0d8b0e76056a0b476b4df116c21391a1).
+Each package keeps its ID, tag, notice and all four deployment links. Codex,
+Hermes and OpenCode's filesystem debug reader returned both files through
+the actual deployments. Cursor coverage is limited to its deployment links.
+The Vercel example uses the documented environment variable for the token.
+The OpenSpec adaptation uses the existing project change, capability spec
+and tasks paths. Native Vercel help, actionlint and isolated OpenSpec strict
+validation passed. Running sessions and actual Vercel rollback remain untested.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
