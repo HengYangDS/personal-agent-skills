@@ -23,10 +23,14 @@ adaptations or packaging. `diagram-design` has an official default-branch
 candidate declaring plugin version 2.6.168. Its 323 files include 31 additions,
 16 changed files and both unchanged publisher notices. The original PlantUML
 extractor passed a sequence and rejected an unsupported input. The original
-geometry check reported no findings across 242 files. In an isolated Manager,
-the same Skill ID, Codex symlink, file bytes and modes survived update, rollback
-and restoration. The candidate remains isolated pending qualification of its
-actual affected consumers and the production cutover.
+geometry check reported no findings across 242 files. Original Manager snapshots
+restored all 292 predecessor files and all 323 candidate files in isolation,
+with exact bytes and modes, the same Skill ID, tag and literal Codex symlink.
+Isolated Codex, Claude Code and Hermes each read seven complete files,
+refused two withdrawn reads and returned the same seven files after restoration.
+The production backup already holds its current tree but has no native tag on
+that commit. The candidate awaits a supported exact production rollback point.
+Running Desktop refresh remains unproved.
 
 The [current Hermes natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_natural_selection_20261119)
 used Hermes v0.23.2+1.gf9479d7 and its existing provider helper from an isolated
