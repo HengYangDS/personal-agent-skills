@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [16:19 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#migration_buddy_live_update_20261119)
+The [16:35 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#refactor_lens_live_update_20261119)
 verified 271 Skill IDs, 2,938 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `a0427a4` is unsigned and retains the older
+Manager automatic backup at `180d8b9` is unsigned and retains the older
 deployment manifest. Complete native recovery and signed publication remain open.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
@@ -59,6 +59,14 @@ qualified the package-only rollback and Hermes withdrawal, refusal and
 restoration. The updated entry retains the installed trigger, compatibility
 limits and original helpers. Running Hermes refresh and actual migration
 execution remain unverified.
+
+The original Manager applied signed [`9f469ef`](https://github.com/HengYangDS/personal-agent-skills/commit/9f469ef5d15d931e4350b03dd00128fd9bdbb274)
+to `refactor-lens` with the same ID, `engineering` tag and exact Codex and
+Hermes deployments. The Addy Osmani `0.6.17` publisher reference changes its
+description. The host trigger, procedures, both MIT notices and UI metadata
+remain as verified. Both original readers returned all six files from their
+actual deployment paths. An isolated same-ID rollback and withdrawal journey
+proved predecessor restoration and refusal in each client.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
@@ -194,10 +202,12 @@ has one missing reference and eight changed files.
 ### Unproved scope and next action
 
 The Manager owner must qualify exact categorized-target restoration on the
-new 479-pair map. Stable 1.44.0 falls back to a flat path when the target row
-is absent, and its workspace hides actions for an equal but unmanaged entry.
-Upstream PR 554 would expose the relevant workspace action and remains open.
-PR 601 addresses local source lookup. The original Manager applied the private HTTPS
+480-pair map, including the original 479-pair cohort. Stable 1.44.0 falls back
+to a flat path when the target row is absent, and its workspace hides actions
+for an equal but unmanaged entry. Its shipped agent directory setting releases
+existing target records before syncing and cannot accumulate the category paths.
+Upstream PR 554 would expose the relevant workspace action. PR 601 addresses
+local source lookup. Both remain open with merge conflicts. The original Manager applied the private HTTPS
 default-branch binding for `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
 literal targets survived. All 90 production package trees also match the
