@@ -1,0 +1,22 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -255,7 +255,7 @@
+   workflow_dispatch:
+     inputs:
+       version:
+-        description: 'Version to rollback to'
++        description: 'Approved previous production deployment ID or URL'
+         required: true
+ 
+ jobs:
+@@ -269,8 +269,8 @@
+         run: |
+           # Deploy the specified previous version. Pass the input through env,
+           # never interpolate it into the script (shell injection). The runner
+-          # has no Vercel login, so the CLI needs the token explicitly.
+-          npx vercel rollback "$VERSION" --token "$VERCEL_TOKEN" --yes
++          # has no Vercel login, so the CLI reads VERCEL_TOKEN from the environment. Keep it out of command-line arguments.
++          npx vercel rollback "$VERSION" --yes
+ ```
+ 
+ ## Environment Management
