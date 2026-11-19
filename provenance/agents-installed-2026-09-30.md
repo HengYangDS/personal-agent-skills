@@ -365,8 +365,17 @@ upstream PR 482. Separately, the CLI project import recognized the nested
 `creative-ideation` path in isolation and returned `unchanged`. Global
 deployments for that ID remained at zero. PR 554 would expose the relevant
 global workspace action. PR 601 addresses local source lookup. Both remain
-open with merge conflicts. The 20 November forge recheck found no newer stable
-release or material upstream change to trigger another recovery rehearsal.
+open with merge conflicts. Upstream main has an unreleased version bump and
+no change to these routes since `v1.44.0`.
+
+The [native startup preparation](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_startup_prebind_20261120)
+recovered all six original IDs in a fresh isolated database. A byte-identical
+local install let each existing ID reference its exact nested Hermes path,
+including the distinct center basename `ideation` for `creative-ideation`.
+All six package manifests and tag and preset assignments matched. The CLI
+still reported zero Hermes target rows. The desktop startup repair and
+return to the original Git and import source bindings require an authorized
+isolated desktop route or a supported upstream registration operation.
 
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
