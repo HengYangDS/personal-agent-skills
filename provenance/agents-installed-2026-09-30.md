@@ -24,13 +24,15 @@ Both returned bodies match the currently deployed files byte for byte. This
 covers the recorded one-shot CLI task. Current-version natural selection and
 running Desktop behavior still require their own evidence.
 
-Codex CLI 0.170.0 now renders the complete project instructions and the
-isolated `manage-skills` catalog entry under an invocation-only profile.
-The native sandbox reads both required files and refuses an outside read and
-a write inside the fixture. The one model-task invocation produced no events
-before its deadline. Two no-model app-server controls also stopped before an
-`initialize` response. The [preflight and terminal receipts](skill-stack-doctor/skills-recovery-map-20261118.json#codex_isolated_catalog_and_startup_20261119)
-leave model submission and natural selection unverified.
+The [Codex 0.170.0 natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#codex_native_natural_selection_20261119)
+used an isolated `CODEX_HOME` after startup sampling found history decoding
+with the original home. The original app-server initialized, confirmed the
+configured model, provider and effort, and completed a task that did not name
+the Skill. The model selected `manage-skills`, read its entire 18,351-byte
+entry, and gave the correct single-Skill update check, removal-guard handling,
+and Codex-only deployment preview. This covers one CLI app-server task with
+the complete project rules and existing credential helper. It does not cover
+the running Desktop, the full user configuration, or a live deployment change.
 
 Manager 1.44.0 remains the latest stable release, and the two upstream PRs
 for the recovery gaps remain open. The six categorized Hermes paths still
