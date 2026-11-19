@@ -16,15 +16,15 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [15:17 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#exact_current_map_with_owner_intent_20261119)
+The [15:51 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#data_lineage_live_update_20261119)
 verified 271 Skill IDs, 2,938 package files and all 480 literal deployment
-links. All 270 earlier IDs and 479 selections match the recorded state,
-including both disabled clients and all six categorized Hermes targets.
+links. All 270 earlier IDs and 479 selections remain registered, including
+all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
-Code target. Its Manager automatic backup at `46ba650` still omits the
-explicit target and live local source path. Fresh-database native recovery
-of the added ID, local source binding and Claude Code target passed in
-isolation. Complete native recovery and signed publication remain open.
+Code target. Its isolated fresh-database recovery passed with its original
+ID, restored local source binding and exact Claude Code target. The current
+Manager automatic backup at `f794f7b` is unsigned and retains the older
+deployment manifest. Complete native recovery and signed publication remain open.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
 checked ten more deployed packages and both changed entries from Addy Osmani's
@@ -35,18 +35,19 @@ rollback example in `ci-cd-and-automation`, and specification layout and
 versioning in `spec-driven-development`. The host adaptations and existing
 selections remain in place. No package was updated in this review.
 
-The [isolated data-lineage candidate](skill-stack-doctor/skills-recovery-map-20261118.json#data_lineage_candidate_20261119)
-preserves all ten publisher files, the existing SQLGlot guide and local trigger.
-Original Manager updated and restored both 12-file versions under the same ID.
-Codex and Hermes each read all twelve files, refused two reads after withdrawal
-and returned all twelve after restoration. The native SQLGlot offline trace
-passed. The publisher's OpenLineage event example has a placeholder UUID and
-omits required fields. Preserve the original as a reference and qualify actual
-integration separately. A subsequent isolated Git-bound test also restored
-only this package with a forward revert at the same URL and default branch.
-The original Manager's HTTPS dry-run reached the exact private distribution
-through the existing Git credential helper. Production remains on the
-predecessor while the running Manager's update route is being verified.
+The original Manager updated `data-lineage` to signed distribution commit
+[`1b796fe`](https://github.com/HengYangDS/personal-agent-skills/commit/1b796fe7c52aba601596f8960fd49e8cbc5607d7)
+under its existing ID and Git binding. All twelve files match the tested
+candidate in bytes and modes. Fresh Codex and Hermes readers each returned
+all twelve files from the actual deployment paths. The other 270 package
+manifests and all 480 explicit links matched the prior readback, and the full
+4,047-entry remote backup tree matched the native local commit. The earlier
+[isolated test](skill-stack-doctor/skills-recovery-map-20261118.json#data_lineage_candidate_20261119)
+qualified withdrawal, refusal, restoration and a package-only rollback at
+the same Git URL and default branch. The offline SQLGlot trace passed.
+The original OpenLineage event example still has a placeholder run ID and
+omits required fields. Live event emission and running consumer refresh
+remain unverified.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
