@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#manage_skills_live_update_20261119)
+The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_live_update_20261120)
 verified 271 Skill IDs, 2,970 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
-automatic backup at `1d408ea` is unsigned and retains the earlier 591-pair
+automatic backup at `8fe42f2` is unsigned and retains the earlier 591-pair
 manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
@@ -63,22 +63,14 @@ unchanged. Answer Me With HTML, Birdview and both Open Code Review Skills have
 source deltas. Birdview moves review reports to schema 3. The exact pins and
 runtime bindings are preserved pending qualification of the changed workflows.
 
-The [Answer Me With HTML candidate](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_candidate_20261120)
-matches the five official `v0.6.1` Skill files and the original MIT notice.
-The isolated Manager updated, rolled back and restored the same ID with both
-targets. Codex and Claude Code read all six files before withdrawal and after
-restoration and refused the withdrawn reads. The original renderer produced
-a state diagram and API tables with zero strict-lint warnings. Its `--replace`
-control preserved an unmanaged file outside the configured output directory.
-Production remains on `v0.5.10`. The direct Git binding preview excludes the
-required notice because the publisher keeps it outside the Skill subtree.
-An isolated native snapshot restored the exact official `v0.5.10` source and
-both targets. The candidate's local snapshot restored the files but left the
-old Git URL in its local source row. The complete six-file distribution now
-has a signed tag. Original Manager applied the exact binding without force
-in isolation and restored both source versions with the original ID, file
-modes and target paths. Revalidate the live preimage, writer and rollback
-snapshot before applying the tested same-ID update to production.
+The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
+to `v0.6.1` through the signed complete distribution. The guarded update
+replaced four files and preserved both notices, the original ID and both
+literal targets. The no-force Git rebind matched the installed content.
+The [isolated acceptance](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_candidate_20261120)
+binds the renderer, both native-reader lifecycles and exact rollback to the
+same bytes. Production readback matched every package and deployment in the
+refreshed private map. Running-session refresh and model use remain unverified.
 
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five
