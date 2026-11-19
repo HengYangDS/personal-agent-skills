@@ -48,6 +48,14 @@ root notices and 30 deployment links. Six explicit Addy `0.6.13` pins are
 retained. Three of their entries differ in `0.6.17`. The upstream MIT notice
 for `observability-integrator` remains at the publisher repository root.
 
+The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
+matched 552 publisher files and 53 deployment links across eight pinned Skills.
+The selected Archify and Fireworks tags remain the latest stable releases.
+Newer AI SDK and Vercel Skills releases leave the selected Skill subtrees
+unchanged. Answer Me With HTML, Birdview and both Open Code Review Skills have
+source deltas. Birdview moves review reports to schema 3. The exact pins and
+runtime bindings are preserved pending qualification of the changed workflows.
+
 The [Remotion candidate](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_guarded_update_review_20261119)
 uses the untagged publisher commit declaring 4.0.545. The original Manager
 held 17 removal entries covering 19 files. All 131 relative Markdown

@@ -2829,5 +2829,84 @@
       }
     }
   },
+  "versioned_direct_source_review_20261119": {
+    "observed_at_utc": "2026-11-19T14:51:40Z",
+    "recovery_map_sha256": "55066cff06a7124a63e4d8330ec21f1b771a515eab17e0a61ea7c0b3088e996c",
+    "scope": "Eight deployed packages, 552 unchanged publisher files and 53 exact selected links. Compared complete pinned and stable Git package subtrees by blob and mode. Every recorded package leaf also matched the private exact recovery map by SHA-256 and mode. Birdview's managed external dependency link is outside its package manifest.",
+    "groups": [
+      {
+        "publisher": "vercel/ai",
+        "selected_tag": "ai@7.0.143",
+        "selected_commit": "b7f6255acaae7724adc0fd37aac3dae3f3466578",
+        "latest_stable": "ai@7.0.177",
+        "latest_commit": "b518409c5d1003f719fad7f6cef8122f1ae5b91d",
+        "packages": {
+          "ai-sdk": {"manager_id":"2983236d-cd93-4dc0-9fa4-ffc37a2826f4","source_subpath":"skills/use-ai-sdk","publisher_files":1,"local_files":3,"literal_targets":2,"local_only":["LICENSE.Apache-2.0","LICENSE.Vercel"],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"Retain the selected Skill ref and its two existing notice files. The npm ai latest tag identifies the 7.0.177 package source. The full Skill subtree is unchanged."}
+        }
+      },
+      {
+        "publisher": "QingYunA/answer-me-with-html",
+        "selected_tag": "v0.5.10",
+        "selected_commit": "f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f",
+        "latest_stable": "v0.6.1",
+        "latest_commit": "9908ace6ee9254d51cb88e3b6db93738f2a90b53",
+        "packages": {
+          "answer-me-with-html": {"manager_id":"e9a48652-4932-4f7b-a412-bb70bbd81091","source_subpath":"skills/answer-me-with-html","publisher_files":5,"local_files":6,"literal_targets":2,"local_only":["LICENSE"],"latest_delta":{"removed":0,"added":0,"changed":4},"latest_entry_changed":true,"disposition":"New state, class, and API diagram syntax, output-directory configuration and clipboard export. Qualify the original renderer and its output-directory and clipboard boundaries in isolation with the complete candidate."}
+        }
+      },
+      {
+        "publisher": "tt-a1i/archify",
+        "selected_tag": "v3.2.0",
+        "selected_commit": "208acba8d412335185b2056fedf54b3405df43fb",
+        "latest_stable": "v3.2.0",
+        "latest_commit": "208acba8d412335185b2056fedf54b3405df43fb",
+        "packages": {
+          "archify": {"manager_id":"8e457245-adb8-46fc-9d1a-7f32136804dc","source_subpath":"archify","publisher_files":203,"local_files":203,"literal_targets":5,"local_only":[],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"Selected tag is the latest stable release. Retain the already accepted source and runtime."}
+        }
+      },
+      {
+        "publisher": "Qiuner/birdview",
+        "selected_tag": "v0.4.0",
+        "selected_commit": "cdea5340f9710d71c9375e1ca99910c6f59c9704",
+        "latest_stable": "v0.5.0",
+        "latest_commit": "9ee285d1668936d03a5d2ea78607a87314bd211e",
+        "packages": {
+          "birdview": {"manager_id":"08761f50-abb0-4a62-9f3b-a75c1eb76654","source_subpath":null,"publisher_files":218,"local_files":218,"literal_targets":4,"local_only":[],"latest_delta":{"removed":0,"added":2,"changed":37},"disposition":"v0.5.0 removes review schema 2 support and changes renderer, dependency manifest and lock. Retain the working independent runtime. Qualify v3 review fixtures and the exact runtime lock before any cutover."}
+        }
+      },
+      {
+        "publisher": "vercel-labs/skills",
+        "selected_tag": "v1.7.2",
+        "selected_commit": "671e8c320810d36fed80fac5f1a2c1bf7e82d812",
+        "latest_stable": "v1.9.0",
+        "latest_commit": "50894c1d98bc45ca1ab127213e59d6525065b5e7",
+        "packages": {
+          "find-skills": {"manager_id":"c8187960-7577-494e-b4b8-58902ae67968","source_subpath":"skills/find-skills","publisher_files":1,"local_files":2,"literal_targets":13,"local_only":["LICENSE"],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"The latest CLI release retains the exact same Skill body and root notice. Retain the selected binding and independent CLI runtime."}
+        }
+      },
+      {
+        "publisher": "yizhiyanhua-ai/fireworks-tech-graph",
+        "selected_tag": "v1.2.0",
+        "selected_commit": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3",
+        "latest_stable": "v1.2.0",
+        "latest_commit": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3",
+        "packages": {
+          "fireworks-tech-graph": {"manager_id":"253ba9b7-4558-4597-b5a3-07c27603d4c1","source_subpath":"skills/fireworks-tech-graph","publisher_files":122,"local_files":130,"literal_targets":3,"local_only":["scripts/__pycache__/composition_quality.cpython-312.pyc","scripts/__pycache__/diagram_ir.cpython-312.pyc","scripts/__pycache__/fireworks_geometry.cpython-312.pyc","scripts/__pycache__/generate-from-template.cpython-312.pyc","scripts/__pycache__/interactive_html.cpython-312.pyc","scripts/__pycache__/motion.cpython-312.pyc","scripts/__pycache__/semantic_contracts.cpython-312.pyc","scripts/__pycache__/validate_svg.cpython-312.pyc"],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"Selected tag is the latest stable release. The eight Python bytecode files are recorded local generated paths. Retain current source and consumers."}
+        }
+      },
+      {
+        "publisher": "alibaba/open-code-review",
+        "selected_tag": "v1.13.8",
+        "selected_commit": "4236c871fe8130aa840a2a1c0922f469e87e0416",
+        "latest_stable": "v1.13.13",
+        "latest_commit": "445ad9dea3057346986197385858a1a281253cc9",
+        "packages": {
+          "open-code-review": {"manager_id":"e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc","source_subpath":"plugins/open-code-review/skills/open-code-review","publisher_files":1,"local_files":1,"literal_targets":12,"local_only":[],"latest_delta":{"removed":0,"added":0,"changed":1},"latest_entry_changed":true,"disposition":"v1.13.13 makes native review contingent on an independently configured OCR provider, documents merge-base to HEAD semantics and changes missing-auth guidance. Retain the existing choice. Qualify the range and no-provider behavior through the original CLI."},
+          "open-code-review-delegate": {"manager_id":"36f8c297-51ff-4e0b-84a7-f443dbacdfff","source_subpath":"plugins/open-code-review/skills/open-code-review-delegate","publisher_files":1,"local_files":1,"literal_targets":12,"local_only":[],"latest_delta":{"removed":0,"added":0,"changed":1},"latest_entry_changed":true,"disposition":"v1.13.13 documents omitted target as HEAD, adds commit-range rule resolution and changes how delegate mode is described. Retain the existing choice. Qualify preview and rule output on the same scoped synthetic commit range before promotion."}
+        }
+      }
+    ],
+    "production_effect": "None. No helper or renderer was invoked. Pinned sources, current runtime bindings and generated cache files were retained. Newer release content has source-delta evidence only."
+  },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }
