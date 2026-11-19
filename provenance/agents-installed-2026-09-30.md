@@ -16,6 +16,21 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
+On 19 November, the user approved the ten individually listed package-local
+`LICENSE` removals. Skills Manager 1.44.0 applied each update after its own
+confirmation and showed zero pending updates. The 15 current package files
+match the Emil publisher revision, and all 38 affected deployment links
+resolve to those files. The other 260 package manifests and all 479 explicit
+selections match the preceding inventory. The six categorized Hermes targets
+and both disabled integrations were verified again. The
+[update receipt](skill-stack-doctor/skills-recovery-map-20261118.json#emil_live_update_20261119)
+binds the current local recovery map and the isolated rollback evidence.
+
+Manager automatic backup `41cb127` contains the ten package updates. GitHub
+readback matched the full 4,044-entry local Git tree. The automatic commit is
+unsigned and the published tree still lacks the current explicit deployment
+records.
+
 The [18 November partial acceptance receipt](skill-stack-doctor/skills-recovery-map-20261118.json)
 binds the exact candidate to the earlier 270 IDs and 581 distinct deployment
 pairs. It removes ten retired `local-mem0-memory` pairs and corrects three stale source
