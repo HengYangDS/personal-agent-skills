@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [16:59 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#addy_workflows_live_updates_20261119)
-verified 271 Skill IDs, 2,938 package files and all 480 literal deployment
+The [17:18 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#diagram_design_live_update_20261119)
+verified 271 Skill IDs, 2,969 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `9829079` is unsigned and retains the older
+Manager automatic backup at `9c53d6a` is unsigned and retains the older
 deployment manifest. Complete native recovery and signed publication remain open.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
@@ -80,20 +80,17 @@ and tasks paths. Native Vercel help, actionlint and isolated OpenSpec strict
 validation passed. Running sessions and actual Vercel rollback remain untested.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
-verified eight deployed maintained packages against their primary publishers.
-Seven retain the same publisher content and their existing documented host
-adaptations or packaging. `diagram-design` has an official default-branch
-candidate declaring plugin version 2.6.168. Its 323 files include 31 additions,
-16 changed files and both unchanged publisher notices. The original PlantUML
-extractor passed a sequence and rejected an unsupported input. The original
-geometry check reported no findings across 242 files. Original Manager snapshots
-restored all 292 predecessor files and all 323 candidate files in isolation,
-with exact bytes and modes, the same Skill ID, tag and literal Codex symlink.
-Isolated Codex, Claude Code and Hermes each read seven complete files,
-refused two withdrawn reads and returned the same seven files after restoration.
-The production backup already holds its current tree but has no native tag on
-that commit. The candidate awaits a supported exact production rollback point.
-Running Desktop refresh remains unproved.
+verified eight deployed packages. Seven retain their documented source and
+packaging. The original Manager updated `diagram-design` from the official
+default-branch snapshot declaring plugin version `2.6.168`, distributed in
+signed [`219ec81`](https://github.com/HengYangDS/personal-agent-skills/commit/219ec81c1f77dc7f4cb3055f5c8c84ef8a4dd67b).
+The 323 installed files include 31 additions, 16 changes and both preserved
+notices. The isolated Git rollback retained the ID and all three deployments
+while restoring the exact 292-file predecessor. Codex, Claude Code and Hermes
+passed the previous isolated read, refusal and restoration. Fresh Codex and
+Hermes also read the seven selected files from the production paths. The
+production Claude Code check covers its exact link and package files. Running
+sessions remain unverified.
 
 The [current Hermes natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_natural_selection_20261119)
 used Hermes v0.23.2+1.gf9479d7 and its existing provider helper from an isolated
