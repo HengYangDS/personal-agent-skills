@@ -33,6 +33,15 @@ rollback example in `ci-cd-and-automation`, and specification layout and
 versioning in `spec-driven-development`. The host adaptations and existing
 selections remain in place. No package was updated in this review.
 
+The [isolated data-lineage candidate](skill-stack-doctor/skills-recovery-map-20261118.json#data_lineage_candidate_20261119)
+preserves all ten publisher files, the existing SQLGlot guide and local trigger.
+Original Manager updated and restored both 12-file versions under the same ID.
+Codex and Hermes each read all twelve files, refused two reads after withdrawal
+and returned all twelve after restoration. The native SQLGlot offline trace
+passed. The publisher's OpenLineage event example has a placeholder UUID and
+omits required fields. Preserve the original as a reference and qualify actual
+integration separately. Production remains on the predecessor.
+
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
 Seven retain the same publisher content and their existing documented host
