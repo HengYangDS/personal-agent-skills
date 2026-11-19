@@ -16,13 +16,15 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [19 November native consumer evidence review](skill-stack-doctor/skills-recovery-map-20261118.json#native_consumer_evidence_review_20261119)
-reuses the 3 November Hermes CLI task. In the original session export, the
-model chose `analysis-memo-writer` without the user naming it, read the full
-procedure and decision-memo reference, and produced a useful decision brief.
-Both returned bodies match the currently deployed files byte for byte. This
-covers the recorded one-shot CLI task. Current-version natural selection and
-running Desktop behavior still require their own evidence.
+The [current Hermes natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_natural_selection_20261119)
+used Hermes v0.23.2+1.gf9479d7 and its existing provider helper from an isolated
+profile. With no Skill name or preload in the task, the model called
+`skill_view` for `manage-skills`. The complete native session export returned
+all 18,351 bytes, equal to the installed source. The answer got the removal
+guard and Codex-only preview right. Its update check used `skills check --all`
+and filtering. The installed Manager supports `skills check <skill>` directly.
+The exact test session was exported and deleted, and the isolated gateway and
+profile were retired. Running Desktop behavior remains unproved.
 
 The [Codex 0.170.0 natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#codex_native_natural_selection_20261119)
 used an isolated `CODEX_HOME` after startup sampling found history decoding
