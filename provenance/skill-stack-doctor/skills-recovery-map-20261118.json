@@ -2074,6 +2074,31 @@
     "decision": "Keep the installed documentation-and-adrs version until the history heuristic is qualified in the host entry. The complete new publisher body can be retained as source. Git commit order can identify a document for inspection. Its accuracy requires comparing the actual current behavior and the documented claim.",
     "controls": "A disposable Git repository demonstrated three cases using the last commits on the code and document paths. A later heading-only document edit and a same-commit change with an incorrect limit both produced false current outcomes. A later comment-only code change with an accurate document produced a false stale outcome. The fixture was retired. No skill update was applied."
   },
+  "documentation_and_adrs_live_update_20261119": {
+    "observed_at_utc": "2026-11-19T09:41:06.914195+00:00",
+    "publisher_release": "0.6.17",
+    "publisher_commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+    "signed_distribution_commit": "f7106539e4b7a57f09ea0ccf475a0c1398c24a1f",
+    "production_id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+    "acceptance": "The candidate's Git commands returned source and documentation revisions in all three controlled cases. Independently comparing the current limits to the documented claims returned stale, stale, and verified as expected. The published upstream file and reversible patch preserve the exact original. The native same-ID transaction passed update, withdrawal, refusal, restoration and package-only rollback in isolation. Cursor coverage was limited to its links and bytes. All four exact deployed links, the writing tag, Git binding, preset membership and notice survived production promotion. Fresh Codex, Hermes and OpenCode debug filesystem reads matched both files through their actual deployment paths. No model judgment or running-session refresh is claimed.",
+    "local_receipt_owner": "build/runtime/work/skills-recovery-map-20261118/source-public-check/documentation-and-adrs-addy-0.6.17-candidate-20261119",
+    "local_receipts_sha256": {
+      "documentation-drift-controls.json": "2c099e58da7105dbf33ca3b338b9c480ad384c860f4fb031dad3736af292f18a",
+      "native-same-id-lifecycle.json": "b4c2927a8e9f0f2bf709552032fc9cc9c2c5e2c2bd4d12f3b8572ef2347ed1ad",
+      "isolated-source-history.bundle": "d04f06c0097eb0628ccb769606798e00c76df269f6486711689d4a412aa8c672",
+      "production-native-update.json": "a072af1f2965cdb5a3102a631b516cfe4dc25a2559a7311ff368ae4eed62bf9b",
+      "production-native-read.json": "54b3b234562087cdd0739e0724f8b8138cca364fc01b37cc1fa5501b798f7e3d"
+    },
+    "local_private_map": "build/runtime/work/skills-recovery-map-20261118/verified-exact-current-recovery-map-after-documentation-and-adrs-20261119.json",
+    "local_private_map_sha256": "eb38792b87bf7029760253dee20bb46c6ccc34dcf5cd704bf1dbaeb8f62d4369",
+    "native_backup": {
+      "commit": "e2bd87a37b75be938a8cb600c376a89c8a28f82d",
+      "tree": "8e23eb36332eca15b475640add173aca712514da",
+      "tree_entries": 4078,
+      "verified_signature": false,
+      "readback": "The complete remote tree matched the automatic backup. The updated entry and historical deployment map matched byte for byte. The original Manager inventory was reconciled at 271 IDs, 2,969 files and 480 exact links. Only one entry body changed. Both disabled integrations and all six existing categorized rows are preserved."
+    }
+  },
   "native_signed_backup_transport_20261119": {
     "observed_at_utc": "2026-11-19T09:26:55.186026+00:00",
     "manager_release": "v1.44.0",

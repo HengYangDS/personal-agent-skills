@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [17:18 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#diagram_design_live_update_20261119)
+The [17:41 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#documentation_and_adrs_live_update_20261119)
 verified 271 Skill IDs, 2,969 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `9c53d6a` is unsigned and retains the older
+Manager automatic backup at `e2bd87a` is unsigned and retains the older
 deployment manifest. A disposable Manager library created and pushed a
 signed snapshot using the existing Git signing configuration. Publication of
 the actual map remains gated by exact native recovery of all targets.
@@ -81,11 +81,15 @@ The OpenSpec adaptation uses the existing project change, capability spec
 and tasks paths. Native Vercel help, actionlint and isolated OpenSpec strict
 validation passed. Running sessions and actual Vercel rollback remain untested.
 
-The [documentation drift check](skill-stack-doctor/skills-recovery-map-20261118.json#documentation_drift_source_qualification_20261119)
-reproduced two false current results and one false stale result from the
-upstream Git history example. Keep `documentation-and-adrs` on its installed
-version until the candidate treats commit ordering as a review signal and
-verifies the documented claim against current behavior.
+The original Manager updated `documentation-and-adrs` from signed
+[`f710653`](https://github.com/HengYangDS/personal-agent-skills/commit/f7106539e4b7a57f09ea0ccf475a0c1398c24a1f).
+The adaptation uses Git history to locate changes for review and checks the
+documented claim against current behavior. All three isolated controls had
+the expected outcome. The full publisher original and reversible patch
+remain available. The production ID, `writing` tag, notice and four exact
+deployments are preserved. Codex, Hermes and OpenCode's debug filesystem
+reader returned both full files from the actual paths. Cursor coverage is
+limited to the deployed link and its bytes.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed packages. Seven retain their documented source and
