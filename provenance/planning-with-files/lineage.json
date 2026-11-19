@@ -735,5 +735,136 @@
     "native_backup_snapshot_tag": "sm-v-20261006-164600-d3b68b1",
     "full_signed_remote_source_and_backup_tree_blob_acceptance": true,
     "natural_triggering_accepted": false
+  },
+  "stable_source_review_20261119": {
+    "release": "v3.28.1",
+    "publisher_commit": "2362ca385ad74f061aa0e7b73f56543a4b7e6df2",
+    "publisher_tree": "a819cca7bd5899b11bb12945af75759bb72f6416",
+    "publisher_path": ".codex/skills/planning-with-files",
+    "publisher_notice": "LICENSE",
+    "publisher_original_entry": "provenance/planning-with-files/publisher-v3.28.1-SKILL.md",
+    "host_patch": "provenance/planning-with-files/native-adaptation-v3.28.1.diff",
+    "host_patch_sha256": "76ef256de7abe50d14c75b0ac2925791e59fb4b639497d62610f72aabe0a8e2f",
+    "publisher_subtree_and_notice": {
+      "LICENSE": {
+        "sha256": "4f2e5ecfaa4e0833621cfe54c0bdc2f60f086c0925540d7bdc713517eafb3c84",
+        "mode": "0644"
+      },
+      "SKILL.md": {
+        "sha256": "2ce41d5d1c13ee2f96a30ed3d95c885f9bfdae849eba8cb501c0cabf56fe6135",
+        "mode": "0644"
+      },
+      "references/examples.md": {
+        "sha256": "450355fac69e0fac93453b6c7383c8fb9ba3470662f6c8291080028f73ce00dc",
+        "mode": "0644"
+      },
+      "references/plan-inventory.md": {
+        "sha256": "8e93540069c7c68d5f816a8969776c6fe3d012872e508e1535b275b9000c71dd",
+        "mode": "0644"
+      },
+      "references/reference.md": {
+        "sha256": "8f7d9cfe1971c5a32f3e5edb63ddfad73a11cc7de19d5065a6ec75fd118c0fdb",
+        "mode": "0644"
+      },
+      "scripts/attest-plan.ps1": {
+        "sha256": "a67a9c9c908d8d3e052a436d0a5e2fdbbde1ac92d32ef305349d93f3cf411cb6",
+        "mode": "0644"
+      },
+      "scripts/attest-plan.sh": {
+        "sha256": "42ca53d8c7d08d50bcb92fa9d0926ec8cadaab2aab90261919fb184445d6208a",
+        "mode": "0644"
+      },
+      "scripts/check-complete.ps1": {
+        "sha256": "c3b3d3a6067c1781647526d0d4367a04bdacf9f8165940cb6d699fb194d794cd",
+        "mode": "0644"
+      },
+      "scripts/check-complete.sh": {
+        "sha256": "1b051cfad0e03a207322989fff4b620799bd2463c62c03ebef350fce1d4e1b08",
+        "mode": "0755"
+      },
+      "scripts/gate-stop.sh": {
+        "sha256": "ed4f138ccd9ec727ccc5d966a523c8f8506779d93a30ec0329282b23c511c0e6",
+        "mode": "0755"
+      },
+      "scripts/init-session.ps1": {
+        "sha256": "2131b4311332c9a55c39e908403d71a4f33335f06d9730893ad306ebff6da6d5",
+        "mode": "0644"
+      },
+      "scripts/init-session.sh": {
+        "sha256": "47d57b7c1a3601c44f9b85524cc77ed62df12b845d4ca6c3d8ebf6b59a33ec54",
+        "mode": "0755"
+      },
+      "scripts/inject-plan.py": {
+        "sha256": "40e7bcef7d526222c65efeae5340c6c6e39a3504a147eb356fc02e019f71b78b",
+        "mode": "0644"
+      },
+      "scripts/inject-plan.sh": {
+        "sha256": "4afd8706b257a8417b7634228aa557f7c0ee0dccf09cc27aaf21ce34ee6ee1ca",
+        "mode": "0644"
+      },
+      "scripts/ledger-summary.sh": {
+        "sha256": "064486ba5c0519eb9df7e5fb2f8c98e121b9d4b454ccaa1550bab6dffb047839",
+        "mode": "0644"
+      },
+      "scripts/plan-doctor.sh": {
+        "sha256": "5a4ef77e2889469f7d1172acde7edb6bf65134d70455aa632f405fea8dbf772d",
+        "mode": "0644"
+      },
+      "scripts/resolve-plan-dir.ps1": {
+        "sha256": "e6e83b070e98b7d6c1cbccbc4e8ebc15dff3bd5fcb5515c8a6fb50fc26845f66",
+        "mode": "0644"
+      },
+      "scripts/resolve-plan-dir.sh": {
+        "sha256": "3a4cbbefb518147a34081f747e677ce228b80eca886e849c132990362314a65d",
+        "mode": "0644"
+      },
+      "scripts/session-catchup.py": {
+        "sha256": "ce8e81ff88748185d6afc82860cdfa37bf5134d92ceb7db674585e1db1a4003d",
+        "mode": "0755"
+      },
+      "scripts/set-active-plan.ps1": {
+        "sha256": "a25384724e887b8bb8e073ddcf8e2e9adea31e7c0049007b04fe7cdddad96cb9",
+        "mode": "0755"
+      },
+      "scripts/set-active-plan.sh": {
+        "sha256": "351778753db8ecb5ec4b698e2782c63b49b20b5168aebd9f1c043959c3b110bd",
+        "mode": "0755"
+      },
+      "scripts/skill-hook.sh": {
+        "sha256": "94222927ed8a8f9f4cade8cf8911059dd40fa5090b8728fde007bfbee7782cb9",
+        "mode": "0755"
+      },
+      "templates/analytics_findings.md": {
+        "sha256": "cd46495d0a7d59f150f1ecc7f9528bb1b0856bec73a2d04e06f48cdb6798ec0f",
+        "mode": "0644"
+      },
+      "templates/analytics_task_plan.md": {
+        "sha256": "c58c0cff7148117a0728c136462faf256848f1e5ef9a7ed528b4f60b7a831ff9",
+        "mode": "0644"
+      },
+      "templates/findings.md": {
+        "sha256": "bb9237ccbf08148d7f7f23ad58fbc9bd7c879c6d0cbca1d533b5b5f21c26c529",
+        "mode": "0644"
+      },
+      "templates/loop.md": {
+        "sha256": "cb13b5f1030a015442a981da69fa0dc910f78f4782ebfa2fd0eac00d6e71a143",
+        "mode": "0644"
+      },
+      "templates/progress.md": {
+        "sha256": "28fc357000ed2b18910c4e436f0f2e02f4abf0acd29cce370a2670640974f31c",
+        "mode": "0644"
+      },
+      "templates/task_plan.md": {
+        "sha256": "3c4b61444270f689c3dab81b7113467fb87e9705175aea9c3a3b970bd4e777a3",
+        "mode": "0644"
+      }
+    },
+    "host_entry_sha256": "de2a532b2df5267daad54975d71005c852f0225713cd90e3d6dfc9d2ef4a0008",
+    "host_contract": "Use native file tools and the existing progress owner. Preserve plan selection, session history and hook boundaries. The new reference documents the publisher inventory and archive operations. The native workflow keeps the publisher phase markers when creating a plan.",
+    "scope": "Complete source, template validation, original isolated Manager update, same-connection Codex reads, withdrawal/refusal, restoration, guarded rollback and reapply. Publisher automated workflow, Windows execution and active user-session refresh remain unverified.",
+    "isolated_lifecycle": "build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.28.1-candidate-20261119/isolated-lifecycle.json",
+    "isolated_lifecycle_sha256": "eb1004b4d3aa7a0213c7c3a0271dfd1d90adabf4e7dfe9ab60c364c1cee31d1a",
+    "isolated_rollback_bundle": "build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.28.1-candidate-20261119/isolated-source-history.bundle",
+    "isolated_rollback_bundle_sha256": "08865bccaa301f10db1504727291e4f50535140ccc898a8a1b16975be5cb7947"
   }
 }
