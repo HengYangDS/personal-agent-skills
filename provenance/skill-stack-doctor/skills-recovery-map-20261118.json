@@ -2155,6 +2155,51 @@
       "security-and-hardening": "The package refresh references OWASP Top 10:2025, while the installed shared security checklist still uses the 2021 numbering. Qualify the shared checklist and exact consumers before promoting the package together with that guidance."
     }
   },
+  "debugging_and_error_recovery_live_update_20261119": {
+    "observed_at_utc": "2026-11-19T10:52:01.119777+00:00",
+    "release": "0.6.17",
+    "publisher_revision": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+    "signed_distribution_commit": "c022e8de4c648054855876a7767e80a0b56903a0",
+    "production_id": "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+    "source_and_runtime_scope": "The complete publisher release differs only in the description of inline diagnostic cases. Original Manager restored the full preimage and reapplied the candidate under the production Git source shape in isolation. The ID, default branch, engineering tag, MIT notice and four literal deployment paths passed production readback. Fresh native Codex, Hermes and OpenCode readers returned both package files. Cursor acceptance covers the link, bytes and modes. Running consumer sessions were not exercised.",
+    "codex_inline_task": {
+      "result": "One synthetic inline failure prompt did not name or explicitly invoke the Skill. Original Codex app-server selected and successfully read all 11,169 Skill bytes before its final message. It explained the empty string behavior of nullish coalescing, proposed restoring the explicit empty-string check, and named the failing test plus nonempty and whitespace controls.",
+      "native_usage": {
+        "totalTokens": 42087,
+        "inputTokens": 41568,
+        "cachedInputTokens": 25768,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 519,
+        "reasoningOutputTokens": 211
+      },
+      "preflight_correction": "The Homebrew alias was refused by the sandboxed filesystem helper before any model submission. The physical installed binary and its exact read path passed the complete input reads and outside-file, live-alias and write refusal controls. The sole submitted turn used the existing configured credential command, model and effort.",
+      "fixture_cleanup": "Both isolated homes were confirmed absent after the owned process exited."
+    },
+    "local_receipt_owner": "build/runtime/work/skills-recovery-map-20261118/source-public-check/debugging-and-error-recovery-addy-0.6.17-candidate-20261119",
+    "local_receipts_sha256": {
+      "inline-diagnostic.json": "377a7f89ee63ad0f4e178f1dc499c1b5c54aa578ebd6358b9ba549ce5e135a7c",
+      "inline-diagnostic-prompt.md": "a8ded9dc208a5744056c1e3c0e2bb7481161e70a087c39090cf56d9432606c37",
+      "physical-inline-diagnostic.json": "f696e2c080ffd335ecb104226186242c882459accfd73ddd269e5f165b5e726a",
+      "physical-native.jsonl": "cffb8c4f32927b46ed15116b0302dc0b02a6cd07b64fa80d54973b48b99158d2",
+      "native-answer.md": "7aef07f5c1cbce984071bc1a04541dada874a9be41ba8d6af272981697919954",
+      "native-git-rollback.json": "9d881504bee3d4e6f97fb7af48e0ceb01c567bc334d39211f3ccf893a96ae123",
+      "isolated-source-history.bundle": "e5997a13dc4299e05c820f32869139c9453459cf64d4f7161b39b9e959140f17",
+      "production-native-update.json": "f033790afc61a0d6b4f97d1310b7a82a3d4fa5731ef15db430b3cc827c4e640e",
+      "production-native-read.json": "e990f0796fc1fea286e8de2c6d244420f54eab77f7e26e39d2fb901673021fcc",
+      "automatic-backup-readback.json": "9ec4b4bb93d7355ddeda04b88c42d7c94613fbb2c3be6c47d884f59cedd0899b"
+    },
+    "local_private_map": "build/runtime/work/skills-recovery-map-20261118/verified-exact-current-recovery-map-after-debugging-and-error-recovery-20261119.json",
+    "local_private_map_sha256": "c461967df826d6a5fc4560a0f7bc8f0b46e01684e460e1e98d97c89fe1c11db5",
+    "native_backup": {
+      "head": "cb8dcc01452b75c83a756df6f3161acafd1e7374",
+      "tree": "2a307148c36ca72968e89aa1ac180bebf8e02f7c",
+      "entries": 4078,
+      "verified_signature": false,
+      "historical_manifest_pairs": 591,
+      "observed_at_utc": "2026-11-19T10:53:09.286646+00:00",
+      "boundary": "All 4078 Git tree entries and the changed Skill and existing deployment-targets.json bytes matched the remote. The older manifest remains in this automatic backup. Current selection recovery and signed publication require the existing categorized-target gate."
+    }
+  },
   "native_signed_backup_transport_20261119": {
     "observed_at_utc": "2026-11-19T09:26:55.186026+00:00",
     "manager_release": "v1.44.0",

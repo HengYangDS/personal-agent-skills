@@ -16,17 +16,29 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#test_driven_development_live_update_20261119)
+The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#debugging_and_error_recovery_live_update_20261119)
 verified 271 Skill IDs, 2,969 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
-automatic backup at `c994c3a` is unsigned and retains the earlier 591-pair
+automatic backup at `cb8dcc0` is unsigned and retains the earlier 591-pair
 manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
+
+The original Manager updated `debugging-and-error-recovery` from signed
+distribution commit
+[`c022e8d`](https://github.com/HengYangDS/personal-agent-skills/commit/c022e8de4c648054855876a7767e80a0b56903a0).
+In one isolated Codex task, an inline test failure prompted automatic
+selection and a complete read of the candidate. The answer diagnosed the
+empty-string regression, proposed the minimal correction and identified
+the tests to rerun. The original Manager passed same-ID Git update and
+rollback in isolation. The production package retains its default-branch
+binding, tag, license and four deployments. Fresh Codex, Hermes and OpenCode
+readers returned both live files. Cursor coverage is limited to the
+deployment link and files. Running-session refresh remains unverified.
 
 The original Manager updated `test-driven-development` to the complete Addy
 Osmani 0.6.17 entry from signed distribution commit
