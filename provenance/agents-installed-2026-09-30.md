@@ -372,8 +372,11 @@ The [native startup preparation](skill-stack-doctor/skills-recovery-map-20261118
 recovered all six original IDs in a fresh isolated database. A byte-identical
 local install let each existing ID reference its exact nested Hermes path,
 including the distinct center basename `ideation` for `creative-ideation`.
-All six package manifests and tag and preset assignments matched. The CLI
-still reported zero Hermes target rows. The desktop startup repair and
+All six package manifests and tag and preset assignments matched. The
+`--skills-root` control used a separate external CLI database. The successor
+fixture uses the default desktop data layout, and the original CLI without
+an override verified all six prepared settings there. It still reported
+zero Hermes target rows. The desktop startup repair and
 return to the original Git and import source bindings require an authorized
 isolated desktop route or a supported upstream registration operation.
 
