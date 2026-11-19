@@ -16,6 +16,15 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
+The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
+checked ten more deployed packages and both changed entries from Addy Osmani's
+stable 0.6.17. Seven keep their current source. Five have changes to review for
+promotion: OpenLineage integrations in `data-lineage`, documentation in
+`migration-buddy`, a trigger description in `refactor-lens`, the Vercel
+rollback example in `ci-cd-and-automation`, and specification layout and
+versioning in `spec-driven-development`. The host adaptations and existing
+selections remain in place. No package was updated in this review.
+
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
 Seven retain the same publisher content and their existing documented host
