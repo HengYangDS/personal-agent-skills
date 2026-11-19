@@ -16,17 +16,28 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [17:58 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#constraint_driven_development_live_update_20261119)
+The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#test_driven_development_live_update_20261119)
 verified 271 Skill IDs, 2,969 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
-ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `1eb9866` is unsigned and retains the older
-deployment manifest. A disposable Manager library created and pushed a
-signed snapshot using the existing Git signing configuration. Publication of
-the actual map remains gated by exact native recovery of all targets.
+ID, restored local source binding and exact Claude Code target. The Manager
+automatic backup at `c994c3a` is unsigned and retains the earlier 591-pair
+manifest. Its entire tree matches the remote. A disposable Manager library
+created and pushed a signed synthetic snapshot. Publication of the actual map
+remains gated by native recovery of all registered targets.
+
+The original Manager updated `test-driven-development` to the complete Addy
+Osmani 0.6.17 entry from signed distribution commit
+[`74d3cb7`](https://github.com/HengYangDS/personal-agent-skills/commit/74d3cb7d06f6615cdf3c702a390d7836e0dbc420).
+The only change is the trigger description. The procedure already covered
+real rollback testing. The same ID, explicit `main` binding, MIT license,
+tag and four deployments passed readback. The isolated fixture verified
+update, rollback, withdrawal, refusal and restoration. Fresh Codex, Hermes
+and OpenCode readers returned both live package files. Cursor coverage was
+limited to its literal deployment link and bytes. Running-session refresh and
+natural triggering for this update remain unverified.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
 checked ten more deployed packages and both changed entries from Addy Osmani's
