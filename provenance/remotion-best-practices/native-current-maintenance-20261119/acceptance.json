@@ -1,0 +1,124 @@
+{
+  "observed_at_utc": "2026-11-19T13:24:10Z",
+  "runtime": "Remotion 4.0.545 isolated project, Node 26.13.1, existing Chrome Headless Shell 159.0.8154.6",
+  "source": {
+    "commit": "7b2960d29bc236f7799c1eef1da58088f1de160f",
+    "path": "provenance/remotion-best-practices/native-current-maintenance-20261011/native-task-source",
+    "retained_inputs": [
+      "src/Composition.tsx",
+      "src/basic-captions.tsx",
+      "src/index.tsx",
+      "public/next.mp4",
+      "public/opening.mp4",
+      "public/tone.wav"
+    ]
+  },
+  "dependencies": "package-lock updated to @remotion/cli, renderer, media and captions 4.0.545. Existing React 19.2.3 retained. npm install used --ignore-scripts --no-audit --no-fund --omit=dev.",
+  "command": "remotion render src/index.tsx CaptionsStayTogether <output> --browser-executable=<existing Chrome Headless Shell> --chrome-mode=headless-shell --concurrency=1 --is-production=false --log=verbose",
+  "output": "4.011-second H.264 video, 1280x720, 120 frames at 30fps, AAC audio at 48kHz.",
+  "visual_review": "Eight contact-sheet images at output frame indices 0, 7, 12, 29, 30, 65, 90 and 119. Caption lines remain readable and aligned at the cut and timing transitions.",
+  "host_ticket": "ETHOS host run admitted the bounded render after waiting. The exact owned process exited and no process or ticket remains.",
+  "files": {
+    "render-fixture/install.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": "0o644"
+    },
+    "render-fixture/install.stdout": {
+      "sha256": "7d7d7a12098217ffc8866ac6307976406a82795ad2bc6a85bf3d40f95f0554b6",
+      "bytes": 27,
+      "mode": "0o644"
+    },
+    "render-fixture/lock-cached.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": "0o644"
+    },
+    "render-fixture/lock-cached.stdout": {
+      "sha256": "4c2a0edc189edd72682ff8adda87e72f27972256071a3d6d6047b99e6aa11b40",
+      "bytes": 18,
+      "mode": "0o644"
+    },
+    "render-fixture/lock.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": "0o644"
+    },
+    "render-fixture/lock.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mode": "0o644"
+    },
+    "render-fixture/npm-cache/_logs/2026-11-19T13_16_03_111Z-debug-0.log": {
+      "sha256": "088c1f0377cfe6f22c11f324558a638bca4d803377964b5bfb309736e60d1e5c",
+      "bytes": 127098,
+      "mode": "0o644"
+    },
+    "render-fixture/npm-cache/_logs/2026-11-19T13_17_35_397Z-debug-0.log": {
+      "sha256": "dbaa00f73c4976fd59334b646f900ee1bbe486b97f2100f508dbdc6d0f9e635d",
+      "bytes": 124519,
+      "mode": "0o644"
+    },
+    "render-fixture/npm-cache/_logs/2026-11-19T13_17_39_581Z-debug-0.log": {
+      "sha256": "1b0d7a23e5bf1be8859898470ee84e4f88291fd3327d5ccce2c883faaaf358ba",
+      "bytes": 103451,
+      "mode": "0o644"
+    },
+    "render-fixture/output/captions-v4.0.545.mp4": {
+      "sha256": "e663ce80a636943445f802bced31b7b94db953a4b1cce2a099b8a86723bff704",
+      "bytes": 264712,
+      "mode": "0o644"
+    },
+    "render-fixture/output/ffprobe.json": {
+      "sha256": "dc1f78c0d14e233b796d175732797b2de9918a15169a13ca95a47a7e9843424e",
+      "bytes": 731,
+      "mode": "0o644"
+    },
+    "render-fixture/output/frames-contact.png": {
+      "sha256": "e4664aba742d88d1f05b53396a143d9a11bdcbfac6e43f4fc9a1e24d4eba3df8",
+      "bytes": 187836,
+      "mode": "0o644"
+    },
+    "render-fixture/project/package-lock.json": {
+      "sha256": "d6f57acba71f4999890a5de4ecfb98f452321fff647931105e2d07a83b08677c",
+      "bytes": 139359,
+      "mode": "0o644"
+    },
+    "render-fixture/project/package.json": {
+      "sha256": "a748ca3a0d432a484741e68f1f930e43e5c439753e98cd61f84b334789e35227",
+      "bytes": 316,
+      "mode": "0o644"
+    },
+    "render-fixture/run.stderr": {
+      "sha256": "9c13c212ea1c3ddba003e244709f93aca08fe331fd9a37be89fd5b44b08ff74a",
+      "bytes": 229,
+      "mode": "0o644"
+    },
+    "render-fixture/run.stdout": {
+      "sha256": "e24021923ddad009fb35472308f027d38f45cef0232c8f91357df2811faf508d",
+      "bytes": 94528,
+      "mode": "0o644"
+    },
+    "render-fixture/ticket-end.txt": {
+      "sha256": "b041552ea5c9526a305a1f03d16abf131f8e77f80fa894192a3a0247adde01f1",
+      "bytes": 25,
+      "mode": "0o644"
+    },
+    "render-fixture/ticket-start.txt": {
+      "sha256": "ba9b179ec893b26846854be025519ec7f0c11477099636e4ce4a09880ea8d2a2",
+      "bytes": 25,
+      "mode": "0o644"
+    }
+  },
+  "production_boundary": "No Skills Manager production write. No model, cloud, Studio window, upload or license key used. Running consumer refresh and natural triggering remain unverified.",
+  "lock_retry": "The first lockfile-only install reached its deadline. Its isolated npm cache was reused for a successful lockfile-only invocation and dependency install.",
+  "scope": "Local caption render with committed fixture media. OTIO import, video matting, online maps, task behavior in a running consumer and natural selection were not verified.",
+  "archive": {
+    "local_path": "build/evidence/remotion-4.0.545-20261119/render-originals.zip",
+    "sha256": "45e6db8161320d7b8eecdf58fd24097254b9c39d84a057c808cbf0b9571fa369",
+    "bytes": 404825,
+    "mode": "0o600",
+    "consumer": "Remotion 4.0.545 same-ID source and promotion qualification",
+    "release_condition": "Retain until the source and rollback owner releases this exact render evidence."
+  }
+}

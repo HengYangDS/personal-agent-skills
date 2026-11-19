@@ -42,7 +42,10 @@ references resolved in the 132-file candidate. Native snapshots restored
 the exact 145-file preimage and 132-file candidate with the same ID and three
 targets. One Codex connection read both packages completely and refused the
 withdrawn reads before redeployment. Production remains on its previous
-package. The candidate awaits removal authorization and render acceptance.
+package. The [isolated caption render](remotion-best-practices/native-current-maintenance-20261119/acceptance.json)
+passed with the 4.0.545 runtime. The receipt binds the locked inputs, render
+output, eight inspected frames and original setup and render logs.
+Production promotion awaits authorization for the exact 19 removals.
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
