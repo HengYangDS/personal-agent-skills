@@ -28,6 +28,16 @@ manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
 
+The [remaining publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#remaining_deployed_publishers_review_20261119)
+checked ten more deployed packages. Each of their 289 installed files matches
+the signed distribution, and all 26 deployment links resolve to the selected
+packages. Five publisher subtrees match their retained originals. The review
+keeps the measured accessibility and unknown-risk inputs and preserves
+`ponytail-review` as a narrow complexity review. `planning-with-files` has a
+new inventory reference and revised helpers. The untagged Remotion Skill
+candidate removes 19 files present in the library. Both candidates remain
+subject to complete source and rollback acceptance.
+
 The [shared-reference review](skill-stack-doctor/skills-recovery-map-20261118.json#addy_shared_reference_and_project_import_review_20261119)
 found four deployed Addy Skills that consume the accessibility or security
 checklist. The current stable packages and shared checklists disagree on the

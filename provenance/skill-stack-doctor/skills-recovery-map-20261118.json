@@ -2274,6 +2274,151 @@
     },
     "disposition": "Keep production packages and shared originals while the publisher reference versions and selected consumer contracts are reconciled. The shared transport proof is not release acceptance."
   },
+  "remaining_deployed_publishers_review_20261119": {
+    "observed_at_utc": "2026-11-19T11:32:00.711370+00:00",
+    "signed_source_head": "58bcd92368cb2f543cd78339375b24f35194cdb9",
+    "live_backup_head": "cb8dcc01452b75c83a756df6f3161acafd1e7374",
+    "scope": "Ten deployed packages. Complete publisher subtree names, Git blob IDs and modes compare immutable revisions. All 289 installed files match the signed distribution. All 26 explicit native links lead to their package. Captured the full changed entries, the new planning reference and the Remotion runtime notice. No package code ran and no production update was made.",
+    "base_receipt": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remaining-publishers-stable-20261119.json",
+    "base_receipt_sha256": "335f07656539797209e0e5bc431773875244ffe49f3f57ec6bd3535d9b6af8ef",
+    "source_readback_receipt": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remaining-publisher-body-review-20261119/readback.json",
+    "source_readback_receipt_sha256": "9d22912b38cf6eaf129748446b923fae17c03a169e75b022184f5b304d546b25",
+    "remotion_runtime_license": {
+      "release": "v4.0.545",
+      "commit": "f587adbd69c04c051fb2bd69ce23ae99d23d8634",
+      "changed_lines": "Company pricing and FAQ link lines only",
+      "preimage": "bd65083b940f61904f6ef298aade918a7cad72a3e35bc406e36fab365844b673",
+      "candidate": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09"
+    },
+    "packages": {
+      "agent-reach": {
+        "installed_id": "c4fb3761-6157-4e42-b60c-5ef63c79d157",
+        "publisher": "Panniantong/Agent-Reach",
+        "publisher_ref": "v1.6.1",
+        "publisher_commit": "7a38047acf26a729cbb27851e3cb81639da86b29",
+        "publisher_files": 5,
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "decision": "retain",
+        "reason": "Stable v1.6.1 still points at the publisher revision from the existing renderer evidence. Keep the complete generated bilingual distribution and its native installation choices."
+      },
+      "cli-anything": {
+        "installed_id": "8304e46d-5f0d-4701-9256-3a790cee0d10",
+        "publisher": "HKUDS/CLI-Anything",
+        "publisher_ref": "v0.4.0",
+        "publisher_commit": "dc7392489222dbcc520817609290755d6dd8b0bb",
+        "publisher_files": 5,
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "decision": "retain",
+        "reason": "Stable v0.4.0 package tree and notice match the original publisher input. Keep the recorded installation-owner and reference adaptation."
+      },
+      "cli-hub-meta-skill": {
+        "installed_id": "0dcc465b-1c74-4964-a94e-34eb75b23adb",
+        "publisher": "HKUDS/CLI-Anything",
+        "publisher_ref": "v0.4.0",
+        "publisher_commit": "dc7392489222dbcc520817609290755d6dd8b0bb",
+        "publisher_files": 1,
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "decision": "retain",
+        "reason": "Stable v0.4.0 package tree and notice match the original publisher input. Keep the recorded local owner and telemetry controls."
+      },
+      "accessibility-audit": {
+        "installed_id": "1cdb6375-786a-4761-8d71-75434a46c4d3",
+        "publisher": "mohitagw15856/pm-claude-skills",
+        "publisher_ref": "v84.0.0",
+        "publisher_commit": "e0009a385c480fb0b5687e7412df67c7c64f7cee",
+        "publisher_files": 1,
+        "added": 0,
+        "removed": 0,
+        "changed": 1,
+        "decision": "retain_host_evidence_contract",
+        "reason": "The v84.0.0 delta is an intake rule that fills missing inputs with labelled assumptions plus a browser link. The installed audit already asks only for material information, records missing measurements and follows the project standard. Keep that behavior for unmeasured accessibility claims."
+      },
+      "risk-register": {
+        "installed_id": "c9c4f8a7-dbfc-4c9a-a355-241868e610c8",
+        "publisher": "mohitagw15856/pm-claude-skills",
+        "publisher_ref": "v84.0.0",
+        "publisher_commit": "e0009a385c480fb0b5687e7412df67c7c64f7cee",
+        "publisher_files": 1,
+        "added": 0,
+        "removed": 0,
+        "changed": 1,
+        "decision": "retain_host_evidence_contract",
+        "reason": "The v84.0.0 delta is an intake rule that fills missing inputs with labelled assumptions plus a browser link. The installed register explicitly records unknown probabilities, owners and dates. Keep that behavior and the current risk owner."
+      },
+      "release-notes": {
+        "installed_id": "aa9128fa-79b2-4e4c-8abd-9999166a1c24",
+        "publisher": "phuryn/pm-skills",
+        "publisher_ref": "v2.3.0",
+        "publisher_commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "publisher_files": 1,
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "decision": "retain",
+        "reason": "Stable v2.3.0 and the v2.1.0 selected publisher source have identical scoped procedure and root notice. The existing host trigger and publication boundary remain applicable."
+      },
+      "ponytail-review": {
+        "installed_id": "3ed8eefc-400e-44c1-9dd0-4496b8ea15c4",
+        "publisher": "DietrichGebert/ponytail",
+        "publisher_ref": "v5.3.3",
+        "publisher_commit": "7801d061243d7b753bad0e0b3c057cd250b11755",
+        "publisher_files": 1,
+        "added": 0,
+        "removed": 0,
+        "changed": 1,
+        "decision": "retain_role_matched_version",
+        "reason": "Stable v5.3.3 replaces the narrow over-engineering review and one-line finding format with general review across correctness, security, scale, testing and speed. The existing role contract covers complexity only, with independent review routes for other concerns. The newest stable tag on the 4.x line remains v4.13.0. Retain the current complete 4.13.0 adaptation."
+      },
+      "planning-with-files": {
+        "installed_id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
+        "publisher": "OthmanAdi/planning-with-files",
+        "publisher_ref": "v3.28.1",
+        "publisher_commit": "2362ca385ad74f061aa0e7b73f56543a4b7e6df2",
+        "publisher_files": 27,
+        "added": 1,
+        "removed": 0,
+        "changed": 14,
+        "decision": "candidate_requires_host_reconciliation",
+        "reason": "Stable v3.28.1 adds one inventory reference and changes the entry plus thirteen helpers. The publisher now calls an initializer and validator for new plans and documents inventory and archive controls. Retain the current no-hook, native-file workflow and existing progress owner until a complete candidate preserves those boundaries and passes same-ID rollback."
+      },
+      "ui-ux-pro-max": {
+        "installed_id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
+        "publisher": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "publisher_ref": "v2.15.0",
+        "publisher_commit": "a38d04c3d5c298c851dbe5e6ee1965ee3de42cb5",
+        "publisher_files": 70,
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "decision": "retain",
+        "reason": "Stable v2.15.0 matches the complete 70-leaf original tree and root notice. Keep the existing portability adaptation."
+      },
+      "remotion-best-practices": {
+        "installed_id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+        "publisher": "remotion-dev/skills",
+        "publisher_ref": "main",
+        "publisher_commit": "6f55706d1069e512430582ad86e4e57dc07afe1b",
+        "publisher_files": 130,
+        "added": 6,
+        "removed": 19,
+        "changed": 46,
+        "decision": "candidate_requires_reference_and_removal_review",
+        "reason": "The immutable, untagged Skill snapshot adds six leaves, removes nineteen installed leaves and changes forty-six. No exact moved blob corresponds to the nineteen removals. The stable Remotion v4.0.545 runtime notice differs only in pricing and FAQ links. Qualify the complete reference set, any removed paths and representative read, render and rollback behavior before promotion. The existing approval applies only to previously identified Manager removal paths."
+      }
+    },
+    "manager_restore_boundary": {
+      "latest_release": "v1.44.0",
+      "pr_554": "open, unmerged, merge conflict",
+      "pr_601": "open, unmerged, merge conflict",
+      "change": "No new supported route observed. Reuse the isolated project-import and prior 473-pair recovery evidence. Publish only after the six exact global Hermes registrations can be restored."
+    }
+  },
   "native_signed_backup_transport_20261119": {
     "observed_at_utc": "2026-11-19T09:26:55.186026+00:00",
     "manager_release": "v1.44.0",
