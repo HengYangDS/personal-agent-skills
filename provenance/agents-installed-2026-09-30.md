@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#planning_with_files_live_update_20261119)
+The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#frontend_ui_engineering_live_update_20261119)
 verified 271 Skill IDs, 2,970 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
-automatic backup at `46260f8` is unsigned and retains the earlier 591-pair
+automatic backup at `18b8f3a` is unsigned and retains the earlier 591-pair
 manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
@@ -55,7 +55,21 @@ checklist. The current stable packages and shared checklists disagree on the
 WCAG or OWASP edition in specific links. Original Manager Git pull and rollback
 in isolation preserved 16 deployment links and resolved all 20 reference paths
 to the expected files across the three phases. Production promotion remains
-open pending coherent reference versions and consumer acceptance.
+open for the two shared checklists. The stable security entry uses OWASP
+2025 numbers while its companion still describes the linked table as 2021.
+The stable frontend entry keeps WCAG 2.1 AA while the new checklist specifies
+2.2 AA. The shipping contrast check retains the same normal-text threshold.
+
+The original Manager updated `frontend-ui-engineering` to the complete Addy
+0.6.17 entry from signed distribution commit
+[`9ebc8b1`](https://github.com/HengYangDS/personal-agent-skills/commit/9ebc8b1de97cdb108b5ca128398c983e57a83cba).
+It keeps the original ID, MIT notice, four deployment links and existing WCAG
+2.1 AA reference. The isolated Codex lifecycle verified withdrawal refusal,
+restoration and same-ID rollback. Fresh Codex and Hermes readers and
+OpenCode's filesystem debug reader returned the complete two-file package.
+Codex read the shared checklist through its canonical path after the literal
+relative alias returned an error. Cursor coverage is limited to its link and
+filesystem readback. Running sessions and model tasks remain unverified.
 
 The original Manager updated `debugging-and-error-recovery` from signed
 distribution commit
