@@ -74,8 +74,11 @@ Production remains on `v0.5.10`. The direct Git binding preview excludes the
 required notice because the publisher keeps it outside the Skill subtree.
 An isolated native snapshot restored the exact official `v0.5.10` source and
 both targets. The candidate's local snapshot restored the files but left the
-old Git URL in its local source row. Qualify a versioned six-file source in
-the existing source repository before promotion.
+old Git URL in its local source row. The complete six-file distribution now
+has a signed tag. Original Manager applied the exact binding without force
+in isolation and restored both source versions with the original ID, file
+modes and target paths. Revalidate the live preimage, writer and rollback
+snapshot before applying the tested same-ID update to production.
 
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five
