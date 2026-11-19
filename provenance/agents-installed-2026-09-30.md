@@ -16,17 +16,24 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#frontend_ui_engineering_live_update_20261119)
+The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#manage_skills_live_update_20261119)
 verified 271 Skill IDs, 2,970 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
-automatic backup at `18b8f3a` is unsigned and retains the earlier 591-pair
+automatic backup at `1d408ea` is unsigned and retains the earlier 591-pair
 manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
+
+The original Manager updated [manage-skills](manage-skills/lineage.json)
+from official `v1.43.4` to `v1.44.0`. The update replaced only `SKILL.md`
+and retained its ID, tag and three deployments. The complete 23,134-byte
+body matches the isolated rollback candidate and was read at all three
+live deployment paths. The official root notice is retained in provenance.
+Running-session refresh and model use of this version remain unverified.
 
 The [remaining publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#remaining_deployed_publishers_review_20261119)
 checked ten more deployed packages. Each of their 289 installed files matches
@@ -311,7 +318,7 @@ isolated Dashboard route and CLI slash invocation builder. The Codex
 app-server also completed a useful text-only deployment handoff through an
 explicit invocation in an ephemeral thread with the current model and effort.
 The restricted native profile could not start a separate natural-selection
-control. The production Skill remains at 1.43.4.
+control. At the time of that rehearsal the production Skill was at 1.43.4.
 
 All 1,656 leaves of the 188 maintained-distribution packages match the signed
 source snapshot in Git blobs and modes. Publisher trees were compared for

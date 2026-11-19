@@ -1,7 +1,7 @@
 {
   "source_type": "Complete official upstream package; current source verified through the original Manager",
   "repository": "https://github.com/xingkongliang/skills-manager",
-  "fixed_commit": "d30530c0ce473bc7c74fdb5952ebc08f2097eff2",
+  "fixed_commit": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
   "upstream_path": "skills/manage-skills",
   "license": "MIT; original repository root notice retained",
   "installed_package_id": "1d86f12d-8bc9-4498-a35c-bd5f336b972e",
@@ -14,8 +14,8 @@
   "upstream_complete_files": [
     {
       "path": "SKILL.md",
-      "sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
-      "bytes": 18351,
+      "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
+      "bytes": 23134,
       "mode": "0644"
     }
   ],
@@ -29,6 +29,7 @@
     "No blind bulk update or deploy despite examples; preserve explicit target selection and complete package preimages"
   ],
   "acceptance": {
+    "scope": "Historical native reader and model evidence; the v1.44.0 body and its deployment-path readback are covered by current_native_selection_20261119.",
     "fixed_complete_blob_match": true,
     "native_cli_and_Dashboard_complete_lookup": true,
     "real_model_task_or_natural_trigger": true,
@@ -40,8 +41,17 @@
   "current_source_recovery": "Original same-ID no-force set-source using the stable ref/subpath/branch; require exact selected commit and complete unchanged bytes/modes. Former main selection is historical, not claimed restored.",
   "original_installation_actor": "Concurrent native UI operation; this batch preserves/classifies, does not claim it installed the package",
   "historical_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
-  "selected_stable_version": "v1.43.3",
-  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.43.3/skills/manage-skills",
+  "selected_stable_version": "v1.44.0",
+  "current_source_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.44.0/skills/manage-skills",
+  "current_native_selection_20261119": {
+    "prior_lineage": "d12a562c77bb462d1533e161d872caf82f08a09d:provenance/manage-skills/lineage.json",
+    "prior_live_ref": "https://github.com/xingkongliang/skills-manager/tree/v1.43.4/skills/manage-skills",
+    "prior_live_revision": "115dda049ec22d7267a5fe2dcffe78ba7a63c214",
+    "current_source_receipt": "../skill-stack-doctor/skills-recovery-map-20261118.json#manage_skills_live_update_20261119",
+    "root_notice": "upstream/LICENSE",
+    "root_notice_sha256": "85296e22a24b1af83b2f8e859052f71999dbdf0d631a1d118004b56c21e2f50d",
+    "scope": "Same-ID production package update and original Git binding, with full bytes read at all three deployment paths. Existing isolated v1.44.0 native reader and rollback evidence applies to this exact body. Production running-session refresh and model use of this version remain unverified."
+  },
   "maintenance_source_transition": {
     "observed_at_utc": "2026-10-01T19:44:42.771087+00:00",
     "previous_selected_main_commit": "0e0c8a6a4dfff9585fc02e63f2fae2a46a88224a",
