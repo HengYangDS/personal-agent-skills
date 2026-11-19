@@ -2200,6 +2200,80 @@
       "boundary": "All 4078 Git tree entries and the changed Skill and existing deployment-targets.json bytes matched the remote. The older manifest remains in this automatic backup. Current selection recovery and signed publication require the existing categorized-target gate."
     }
   },
+  "addy_shared_reference_and_project_import_review_20261119": {
+    "observed_at_utc": "2026-11-19T11:15:56.582773+00:00",
+    "addy_publisher": {
+      "release": "0.6.17",
+      "revision": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee"
+    },
+    "manager_release": "1.44.0",
+    "library_preimage": "cb8dcc01452b75c83a756df6f3161acafd1e7374",
+    "production_changed": false,
+    "shared_references": {
+      "accessibility-checklist.md": {
+        "publisher_sha256": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+        "production_sha256": "bf6448af1a98833dcd5974ca4a823aef3c5d99873446fdfe9e64020d3fb8cd2f",
+        "mode": "0o644",
+        "publisher_git_blob": "48f15da2526662bf14c3f0703c2920b5b0e40ce5",
+        "literal_consumers": [
+          "frontend-ui-engineering",
+          "shipping-and-launch"
+        ],
+        "decision": "The upstream checklist targets WCAG 2.2 AA. The frontend entry still names WCAG 2.1 AA; shipping-and-launch still names 2.1 in its contrast check. The checklist also names accessibility-engineering, which is absent from the live Manager catalog. The selected accessibility-audit package independently applies WCAG 2.2 where the project has no required standard."
+      },
+      "security-checklist.md": {
+        "publisher_sha256": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+        "production_sha256": "84ed77cbba419c95390618f857eca2fadfeec12f2e5d39af4cc1833b94d82a39",
+        "mode": "0o644",
+        "publisher_git_blob": "dbad3cc327ae035b64c762560ff779fae226ae48",
+        "literal_consumers": [
+          "code-review-and-quality",
+          "security-and-hardening",
+          "shipping-and-launch"
+        ],
+        "decision": "The upstream checklist follows OWASP Top 10:2025. The current security entry would acquire 2025 references, while the same stable package still labels the shared table as the 2021 ordering. The direct-publisher code-review-and-quality and the retained shipping-and-launch also consume the shared table."
+      }
+    },
+    "standards_checked": [
+      "https://owasp.org/Top10/2025/",
+      "https://www.w3.org/TR/WCAG22/"
+    ],
+    "isolated_transport": {
+      "result": "Original Manager git pull fast-forwarded two shared-library reference files and restored their exact preimage from a forward rollback commit. Across the three phases, four Skill IDs, 16 literal deployments, the original notice and an unrelated shared sibling survived. All 20 resolved consumer reference paths returned the expected complete bytes and modes in each phase.",
+      "scope": "Isolated local Git transport and filesystem reads at exact consumer path shapes. No production import, publication, running-session or model acceptance."
+    },
+    "categorized_recovery": {
+      "shipped_exact_path_implementation": {
+        "pull_request": "https://github.com/xingkongliang/skills-manager/pull/482",
+        "merge_commit": "e6ac75bb75af48b72ddb44610ad4d3edf6bb047c",
+        "in_installed_1_44_0": true
+      },
+      "project_import_control": {
+        "source_ref_equal": true,
+        "production_id_preserved_in_fixture": "1fb9a268-6bc0-449e-8881-4b102ddc7335",
+        "original_hermes_project_scanner_found_nested_path": "creative/creative-ideation",
+        "native_import_report": "unchanged",
+        "global_hermes_pairs_after_import": 0,
+        "selection_and_full_metadata_unchanged": true,
+        "fixture_removed": true,
+        "observed_at_utc": "2026-11-19T11:13:32.171308+00:00",
+        "scope": "Original 1.44.0 CLI project import, separate empty native database with exact production Git package and metadata."
+      },
+      "result": "Original project scanner sees the nested path. Its equal-content import returns unchanged without registering a global Hermes deployment. Global workspace exact adoption is a distinct supported feature whose action remains hidden for an in-sync unmanaged entry. Earlier 473-of-479 acceptance retains its original scope.",
+      "remaining_route": "A shipped global action or equivalent native restore must register the six exact paths with their original ids, source bindings, and Hermes key in a fresh database."
+    },
+    "local_receipt_owner": "build/runtime/work/skills-recovery-map-20261118/source-public-check/addy-shared-reference-review-20261119",
+    "local_receipts_sha256": {
+      "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "native-project-import-boundary.json": "c5f624401ffad417457057553a4468e1b7c93874241df5b0abb4676972c48f5e",
+      "isolated-shared-history.bundle": "ebc8d74d0ad79e085d69bf6c9079c40dc8c3177d53f13921fc8f3f8fc69e7557",
+      "security-checklist.md": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+      "native-shared-file-transport.json": "4e413be9bea81ee8f0f3818c3ee5d979da94e6f9cdd1d7d9720891d530f426a6",
+      "accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+      "native-shared-file-pull-rollback.json": "ecb0ce597363a076ffa500ce47aa7ae2f273d88691877e49174670a2dedb18e5"
+    },
+    "disposition": "Keep production packages and shared originals while the publisher reference versions and selected consumer contracts are reconciled. The shared transport proof is not release acceptance."
+  },
   "native_signed_backup_transport_20261119": {
     "observed_at_utc": "2026-11-19T09:26:55.186026+00:00",
     "manager_release": "v1.44.0",

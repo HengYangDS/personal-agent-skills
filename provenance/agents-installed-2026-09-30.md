@@ -28,6 +28,14 @@ manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
 
+The [shared-reference review](skill-stack-doctor/skills-recovery-map-20261118.json#addy_shared_reference_and_project_import_review_20261119)
+found four deployed Addy Skills that consume the accessibility or security
+checklist. The current stable packages and shared checklists disagree on the
+WCAG or OWASP edition in specific links. Original Manager Git pull and rollback
+in isolation preserved 16 deployment links and resolved all 20 reference paths
+to the expected files across the three phases. Production promotion remains
+open pending coherent reference versions and consumer acceptance.
+
 The original Manager updated `debugging-and-error-recovery` from signed
 distribution commit
 [`c022e8d`](https://github.com/HengYangDS/personal-agent-skills/commit/c022e8de4c648054855876a7767e80a0b56903a0).
@@ -259,10 +267,15 @@ The Manager owner must qualify exact categorized-target restoration on the
 to a flat path when the target row is absent, and its workspace hides actions
 for an equal but unmanaged entry. Its shipped agent directory setting releases
 existing target records before syncing and cannot accumulate the category paths.
-Upstream PR 554 would expose the relevant workspace action. PR 601 addresses
-local source lookup. Both remain open with merge conflicts. The original
-Manager applied the private HTTPS
-default-branch binding for `frontend-ui-engineering` and restored the earlier
+The installed release includes the global workspace adoption implemented in
+upstream PR 482. Separately, the CLI project import recognized the nested
+`creative-ideation` path in isolation and returned `unchanged`. Global
+deployments for that ID remained at zero. PR 554 would expose the relevant
+global workspace action. PR 601 addresses local source lookup. Both remain
+open with merge conflicts.
+
+The original Manager applied the private HTTPS default-branch binding for
+`frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
 literal targets survived. All 90 production package trees also match the
 default-branch source commit, and all 78 recorded recovery revisions match
