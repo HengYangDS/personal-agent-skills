@@ -16,6 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
+At 14:31 CST, the native library held 271 Skill IDs and 480 deployment
+pairs. The new local `owner-intent` package adds one Claude Code target.
+All 270 earlier IDs and their 479 recorded selections remain present, and
+Gemini CLI and GitHub Copilot distribution remains disabled. The Manager
+automatically published the package at `46ba650`. Its explicit target is
+absent from the unchanged backup map. Preserve the addition and qualify its
+recovery with its source owner before publishing an exact current map.
+
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
 checked ten more deployed packages and both changed entries from Addy Osmani's
 stable 0.6.17. Seven keep their current source. Five have changes to review for
