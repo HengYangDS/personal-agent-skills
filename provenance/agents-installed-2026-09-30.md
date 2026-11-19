@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#debugging_and_error_recovery_live_update_20261119)
-verified 271 Skill IDs, 2,969 package files and all 480 literal deployment
+The [current production readback](skill-stack-doctor/skills-recovery-map-20261118.json#planning_with_files_live_update_20261119)
+verified 271 Skill IDs, 2,970 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
-automatic backup at `cb8dcc0` is unsigned and retains the earlier 591-pair
+automatic backup at `46260f8` is unsigned and retains the earlier 591-pair
 manifest. Its entire tree matches the remote. A disposable Manager library
 created and pushed a signed synthetic snapshot. Publication of the actual map
 remains gated by native recovery of all registered targets.
@@ -33,10 +33,21 @@ checked ten more deployed packages. Each of their 289 installed files matches
 the signed distribution, and all 26 deployment links resolve to the selected
 packages. Five publisher subtrees match their retained originals. The review
 keeps the measured accessibility and unknown-risk inputs and preserves
-`ponytail-review` as a narrow complexity review. `planning-with-files` has a
-new inventory reference and revised helpers. The untagged Remotion Skill
-candidate removes 19 files present in the library. Both candidates remain
-subject to complete source and rollback acceptance.
+`ponytail-review` as a narrow complexity review. The untagged Remotion Skill
+candidate removes 19 files present in the library and remains subject to
+reference, rollback and removal review.
+
+The original Manager updated `planning-with-files` to stable v3.28.1 from
+signed distribution commit
+[`8ba4113`](https://github.com/HengYangDS/personal-agent-skills/commit/8ba4113e5954f38a4790ff599aedb6dca5ac97bb).
+The package retains its original ID, planning tag, default-branch binding
+and sole Codex target. Its native workflow still uses the existing progress
+owner and native file tools without hooks. The complete publisher package and
+MIT notice are retained, with an exact reversible patch for the host entry.
+An isolated Codex connection read all files through update, withdrawal,
+restoration and guarded rollback. A fresh reader returned all 28 production
+files at the actual deployment path. Running-session refresh and model-task
+behavior for this update remain unverified.
 
 The [shared-reference review](skill-stack-doctor/skills-recovery-map-20261118.json#addy_shared_reference_and_project_import_review_20261119)
 found four deployed Addy Skills that consume the accessibility or security
