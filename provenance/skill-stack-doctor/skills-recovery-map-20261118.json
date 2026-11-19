@@ -2495,5 +2495,90 @@
       "boundary": "Complete remote tree, updated Skill blob and historical 591-pair deployment manifest matched the original Manager snapshot. The exact recovery manifest remains local."
     }
   },
+  "remotion_guarded_update_review_20261119": {
+    "observed_at_utc": "2026-11-19T13:01:20Z",
+    "publisher": {
+      "repository": "remotion-dev/skills",
+      "commit": "6f55706d1069e512430582ad86e4e57dc07afe1b",
+      "tree": "69304a1c9e2f7f12e45997319f5ec110d71168cd",
+      "package_files": 130,
+      "release": "No tagged Skill release. The default branch is the selected immutable source."
+    },
+    "production_preimage": {
+      "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+      "files": 145,
+      "targets": ["claude_code", "codex", "hermes"],
+      "source": "https://github.com/HengYangDS/personal-agent-skills.git#skills/remotion-best-practices",
+      "tags": ["media"]
+    },
+    "candidate": {
+      "files": 132,
+      "added_vs_production": [
+        "remotion-license/REFERENCE.md",
+        "remotion-license/agents/openai.yaml",
+        "remotion-license/assets/remotion-icon.svg",
+        "remotion-markup/arabic-text.md",
+        "remotion-markup/video-matting.md",
+        "remotion-render/opentimeline.md"
+      ],
+      "changed_paths": 48,
+      "host_packaging": "Adapted SKILL.md, retained SOURCE.md and the complete v4.0.545 runtime LICENSE.md.",
+      "removed_files": 19,
+      "removed_paths": "The exact 19 removed paths are recorded with SHA-256 and modes in the guarded-removals receipt.",
+      "manifest": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remotion-6f55706-review-20261119/candidate-source-manifest.json",
+      "manifest_sha256": "c3e5c384ce6c36924a83b29ae6175adb571a59e07c5d9a5a90cfbd6d6b01f748",
+      "host_entry_patch_sha256": "ad15aaa714db1cf4f851d3d44c38d4104cf885460eef33b7afe06b5a5cc8e50c",
+      "references_checked": 131,
+      "unresolved_relative_links": 0,
+      "credential_boundary": "The candidate retains placeholder keys and adds a host instruction to provide authorized keys through existing secret configuration. No key, render, upload or browser action was performed."
+    },
+    "native_manager_guard": {
+      "manager_release": "1.44.0",
+      "result": "The same-ID isolated update returned refreshed=false and held_back_removals for 17 paths. Four directory entries expand to all 19 removed files. The preimage package, ID, media tag and all three deployment links remained unchanged.",
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remotion-6f55706-review-20261119/guarded-removals.json",
+      "receipt_sha256": "2a66727c6abca7e4e625172c84b0bd0c6afc8a3430acf2a1bd868ce66220ffeb",
+      "source_bundle": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remotion-6f55706-review-20261119/isolated-guard-source-history.bundle",
+      "source_bundle_sha256": "c3ef1d1d828d6dc69a93364945d44e53692272ceee89c2cc1abdb63feecd23"
+    },
+    "snapshot_lifecycle": {
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remotion-6f55706-review-20261119/native-snapshot-lifecycle.json",
+      "receipt_sha256": "757ce46dfff0a80e17abb3bc1a22f285aaa9076184cc120825cb851ead204a83",
+      "history_bundle": "build/runtime/work/skills-recovery-map-20261118/source-public-check/remotion-6f55706-review-20261119/native-manager-snapshot-history.bundle",
+      "history_bundle_sha256": "2b6c8b79e3f45dcc4b0a0bdbcaf4c27b10b8cab1392fd943f1998659725c81c6",
+      "result": "Original Manager snapshot restore in isolation returned the complete 145-file preimage and 132-file candidate on the same package ID and three target links. Codex read every file in both states, withdrawal refused both reads, and redeployment restored the exact candidate. The fixture ID and generated roots were retired after bundle verification."
+    },
+    "production_boundary": "No production Remotion write occurred. This full candidate still needs explicit removal authorization and acceptance for the changed render workflow. Running consumers, natural triggering and model use remain unverified. The prior 4.0.534 render retains its original runtime and scope."
+  },
+  "hermes_categorized_restore_block_20261119": {
+    "manager_release": "1.44.0",
+    "latest_release": "v1.44.0",
+    "release_commit": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+    "current_production_holder": "Skills Manager desktop PID 47818",
+    "six_targets": [
+      "creative/creative-ideation",
+      "productivity/nano-pdf",
+      "productivity/ocr-and-documents",
+      "productivity/petdex",
+      "productivity/session-librarian",
+      "software-development/plan"
+    ],
+    "supported_paths_checked": [
+      "skills adopt --dry-run",
+      "projects import",
+      "built-in global workspace backfill",
+      "built-in tool path override"
+    ],
+    "result": "The project scanner finds creative/creative-ideation, but projects import returns unchanged and leaves global Hermes deployments at zero. Startup backfill only repairs a center row whose source_ref still points to an agent directory and has no target row. Changing the built-in Hermes path releases the old target records before resync, so it cannot restore the six original IDs at their categorized paths.",
+    "upstream_state": {
+      "pr_554": {"state": "open", "mergeable": false, "head": "9bcb895b656982e55cf6c8e90e47a03d34e8f071"},
+      "pr_601": {"state": "open", "mergeable": false, "head": "52102aa2a3f48504e27483d04af0071a4fade1fd"}
+    },
+    "evidence": {
+      "project_import": "build/runtime/work/skills-recovery-map-20261118/source-public-check/addy-shared-reference-review-20261119/native-project-import-boundary.json",
+      "native_path_override": "https://github.com/xingkongliang/skills-manager/blob/172ba80bf2fba235be32a5ee508c7e2556a1da8c/src-tauri/src/commands/tools.rs#L46-L80",
+      "managed_target_selection": "https://github.com/xingkongliang/skills-manager/blob/172ba80bf2fba235be32a5ee508c7e2556a1da8c/src-tauri/src/core/scenario_service.rs#L107-L120"
+    },
+    "production_boundary": "No production path change or database edit was attempted. The six exact IDs, source bindings, Hermes key and categorized paths remain preserved in the live map."
+  },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }

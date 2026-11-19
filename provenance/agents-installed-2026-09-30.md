@@ -33,9 +33,16 @@ checked ten more deployed packages. Each of their 289 installed files matches
 the signed distribution, and all 26 deployment links resolve to the selected
 packages. Five publisher subtrees match their retained originals. The review
 keeps the measured accessibility and unknown-risk inputs and preserves
-`ponytail-review` as a narrow complexity review. The untagged Remotion Skill
-candidate removes 19 files present in the library and remains subject to
-reference, rollback and removal review.
+`ponytail-review` as a narrow complexity review.
+
+The [Remotion candidate](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_guarded_update_review_20261119)
+uses the untagged publisher commit declaring 4.0.545. The original Manager
+held 17 removal entries covering 19 files. All 131 relative Markdown
+references resolved in the 132-file candidate. Native snapshots restored
+the exact 145-file preimage and 132-file candidate with the same ID and three
+targets. One Codex connection read both packages completely and refused the
+withdrawn reads before redeployment. Production remains on its previous
+package. The candidate awaits removal authorization and render acceptance.
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
@@ -201,9 +208,11 @@ the complete project rules and existing credential helper. It does not cover
 the running Desktop, the full user configuration, or a live deployment change.
 
 Manager 1.44.0 remains the latest stable release, and the two upstream PRs
-for the recovery gaps remain open. The six categorized Hermes paths still
-need a supported native restore operation before the complete map can be
-published as a tested backup.
+for the recovery gaps remain open. The
+[path-override review](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_categorized_restore_block_20261119)
+confirmed that changing the Hermes root releases the existing target records
+before resync. The six categorized paths still need a supported native
+restore operation before the complete map can be published as a tested backup.
 
 The 19 November [recovery-map and Claude Code readback](skill-stack-doctor/skills-recovery-map-20261118.json#current_exact_native_path_and_source_readback_20261119)
 adds native target paths, literal and canonical links, Git branch and subpath,
