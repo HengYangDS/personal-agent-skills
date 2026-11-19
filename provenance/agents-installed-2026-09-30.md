@@ -376,8 +376,11 @@ All six package manifests and tag and preset assignments matched. The
 `--skills-root` control used a separate external CLI database. The successor
 fixture uses the default desktop data layout, and the original CLI without
 an override verified all six prepared settings there. It still reported
-zero Hermes target rows. The desktop startup repair and
-return to the original Git and import source bindings require an authorized
+zero Hermes target rows. The original Git source for `creative-ideation`
+passed a same-ID preview with `content_changed=false` on its recorded default
+branch. All 29 source files matched the fixture in bytes and modes. The six
+temporary source refs stayed in place for startup. The desktop registration
+and restoration of the original source records still require an authorized
 isolated desktop route or a supported upstream registration operation.
 
 The original Manager applied the private HTTPS default-branch binding for
