@@ -3075,5 +3075,48 @@
     },
     "boundary": "No deployment, preset, or disabled-client change. Production running-session refresh and model use of the new body remain unverified. The original automatic backup does not represent the tested current recovery map."
   },
+  "answer_me_with_html_candidate_20261120": {
+    "render_completed_at_utc": "2026-11-19T16:30:05Z",
+    "publisher": "QingYunA/answer-me-with-html",
+    "candidate": {
+      "tag": "v0.6.1",
+      "revision": "9908ace6ee9254d51cb88e3b6db93738f2a90b53",
+      "publisher_tree": "ef1f6109f84bea7edb376886db3799babeb04b61",
+      "skill_subpath": "skills/answer-me-with-html",
+      "publisher_notice": "LICENSE",
+      "files": 6,
+      "changed_files": 4,
+      "deleted_files": 0
+    },
+    "production_preimage": {
+      "tag": "v0.5.10",
+      "same_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+      "explicit_targets": ["claude_code", "codex"]
+    },
+    "local_originals_owner": "build/runtime/work/skills-recovery-map-20261118/source-public-check/answer-me-with-html-061-review-20261119",
+    "receipts_sha256": {
+      "source-review.json": "601de07a108874d369aa75d9c011f65ad08aaa7b4075d866cc80ce8fed911424",
+      "manager-transaction.json": "799ee4d64591aaf5f06590c003a02b851a227c2c9cfa1592981c7c595c11532d",
+      "codex-native-candidate-reads.json": "c6f7a7289c1fcf62a68008c81153f716da72cd0f7a616bd3a3282e52fdb37d99",
+      "claude-native-candidate-reads.json": "4336f82d035efff492e6748c414e5f8cf6e571433611f2fd6fbbf471444f302c",
+      "renderer/draft.md": "06328e21d99c943a6ccc40d46f73537743d645d558d6055279d1b5b7f39e15be",
+      "renderer/runtime.log": "4009b34677d42c453fc5a6435ec07b55612b036861f8acc658b3b15231e82726",
+      "renderer/replace-refusal.receipt": "1016e95020b9f004cdf91226871e303655d99b83eab478c535de75ecf88cc048"
+    },
+    "isolated_lifecycle": "Original Manager 1.44.0 verified the six-file production preimage and preserved one fixture ID and two target links through update, rollback and restoration. The retired fixture's 46 command streams are retained under manager-streams. Original Codex app-server and Claude Agent SDK each read all six files, refused the reads after withdrawal, and read them after restoration on the same connection.",
+    "render": {
+      "output": "renderer/state/owned-pages/request-lifecycle-20261120-003005.html",
+      "bytes": 162773,
+      "mode": "0600",
+      "sha256": "9ef6a5aa8a215b84b3488e171f8383669e3309ddba8d224f295ebcbeedd9d269",
+      "exit_code": 0,
+      "strict_lint_warnings": 0,
+      "readback": "The document contains the state SVG, API tables and embedded draft. The configured output directory holds the rendered page.",
+      "unmanaged_replace_exit_code": 2,
+      "unmanaged_preimage_retained_sha256": "bd7f24b50e2639b286e0cd1a8c63ef725c1f4ed51b66ad3f7224dff3c5ce4728"
+    },
+    "next_action": "Qualify a supported same-ID source binding that retains the original MIT notice. The published v0.6.1 release has no attached package asset. Its five-file Git subtree excludes both copies of the identical notice at LICENSE and skills/LICENSE. The original no-force binding preview reported content_changed=true.",
+    "boundary": "Isolated renderer and native reader acceptance only. Browser layout, clipboard, TTS, model invocation, and promotion remain unverified. The exact originals remain in the local review directory until the source decision closes."
+  },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }

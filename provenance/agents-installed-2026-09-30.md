@@ -63,6 +63,17 @@ unchanged. Answer Me With HTML, Birdview and both Open Code Review Skills have
 source deltas. Birdview moves review reports to schema 3. The exact pins and
 runtime bindings are preserved pending qualification of the changed workflows.
 
+The [Answer Me With HTML candidate](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_candidate_20261120)
+matches the five official `v0.6.1` Skill files and the original MIT notice.
+The isolated Manager updated, rolled back and restored the same ID with both
+targets. Codex and Claude Code read all six files before withdrawal and after
+restoration and refused the withdrawn reads. The original renderer produced
+a state diagram and API tables with zero strict-lint warnings. Its `--replace`
+control preserved an unmanaged file outside the configured output directory.
+Production remains on `v0.5.10`. The direct Git binding preview excludes the
+required notice because the publisher keeps it outside the Skill subtree.
+Promotion requires a supported same-ID source route for all six files.
+
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five
 package-local notice files match their publisher root notices. Combined with
@@ -356,7 +367,8 @@ upstream PR 482. Separately, the CLI project import recognized the nested
 `creative-ideation` path in isolation and returned `unchanged`. Global
 deployments for that ID remained at zero. PR 554 would expose the relevant
 global workspace action. PR 601 addresses local source lookup. Both remain
-open with merge conflicts.
+open with merge conflicts. The 20 November forge recheck found no newer stable
+release or material upstream change to trigger another recovery rehearsal.
 
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
