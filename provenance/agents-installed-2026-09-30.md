@@ -16,13 +16,15 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-At 14:31 CST, the native library held 271 Skill IDs and 480 deployment
-pairs. The new local `owner-intent` package adds one Claude Code target.
-All 270 earlier IDs and their 479 recorded selections remain present, and
-Gemini CLI and GitHub Copilot distribution remains disabled. The Manager
-automatically published the package at `46ba650`. Its explicit target is
-absent from the unchanged backup map. Preserve the addition and qualify its
-recovery with its source owner before publishing an exact current map.
+The [15:17 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#exact_current_map_with_owner_intent_20261119)
+verified 271 Skill IDs, 2,938 package files and all 480 literal deployment
+links. All 270 earlier IDs and 479 selections match the recorded state,
+including both disabled clients and all six categorized Hermes targets.
+The added `owner-intent` package matches its local source and has one Claude
+Code target. Its Manager automatic backup at `46ba650` still omits the
+explicit target and live local source path. Fresh-database native recovery
+of the added ID, local source binding and Claude Code target passed in
+isolation. Complete native recovery and signed publication remain open.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
 checked ten more deployed packages and both changed entries from Addy Osmani's
@@ -40,7 +42,11 @@ Codex and Hermes each read all twelve files, refused two reads after withdrawal
 and returned all twelve after restoration. The native SQLGlot offline trace
 passed. The publisher's OpenLineage event example has a placeholder UUID and
 omits required fields. Preserve the original as a reference and qualify actual
-integration separately. Production remains on the predecessor.
+integration separately. A subsequent isolated Git-bound test also restored
+only this package with a forward revert at the same URL and default branch.
+The original Manager's HTTPS dry-run reached the exact private distribution
+through the existing Git credential helper. Production remains on the
+predecessor while the running Manager's update route is being verified.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
