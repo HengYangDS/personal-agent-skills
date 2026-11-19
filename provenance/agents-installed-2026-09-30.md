@@ -16,6 +16,18 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
+The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
+verified eight deployed maintained packages against their primary publishers.
+Seven retain the same publisher content and their existing documented host
+adaptations or packaging. `diagram-design` has an official default-branch
+candidate declaring plugin version 2.6.168. Its 323 files include 31 additions,
+16 changed files and both unchanged publisher notices. The original PlantUML
+extractor passed a sequence and rejected an unsupported input. The original
+geometry check reported no findings across 242 files. In an isolated Manager,
+the same Skill ID, Codex symlink, file bytes and modes survived update, rollback
+and restoration. The candidate remains isolated pending qualification of its
+actual affected consumers and the production cutover.
+
 The [current Hermes natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_natural_selection_20261119)
 used Hermes v0.23.2+1.gf9479d7 and its existing provider helper from an isolated
 profile. With no Skill name or preload in the task, the model called
