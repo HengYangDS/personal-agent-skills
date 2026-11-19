@@ -16,6 +16,21 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
+The 19 November [recovery-map and Claude Code readback](skill-stack-doctor/skills-recovery-map-20261118.json#current_exact_native_path_and_source_readback_20261119)
+adds native target paths, literal and canonical links, Git branch and subpath,
+and the Default preset identity to the current recovery map. All 479
+registered deployments resolve to their corresponding central package. The
+map keeps live local/import source refs alongside their deliberately empty
+backup metadata fields. Fresh-database restoration and native publication
+of the current map remain open.
+
+On a separate Claude Code connection with its configured authentication
+helper, the model chose `manage-skills` from the native catalog without a
+slash command and loaded the complete procedure. It correctly explained the
+removal guard and the Codex-only deployment preview. For checking one Skill,
+it proposed checking all Skills and filtering the result. Manager 1.44.0
+also accepts the smaller `skills check <skill>` operation.
+
 On 19 November, the user approved the ten individually listed package-local
 `LICENSE` removals. Skills Manager 1.44.0 applied each update after its own
 confirmation and showed zero pending updates. The 15 current package files
