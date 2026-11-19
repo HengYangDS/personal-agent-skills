@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [17:41 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#documentation_and_adrs_live_update_20261119)
+The [17:58 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#constraint_driven_development_live_update_20261119)
 verified 271 Skill IDs, 2,969 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `e2bd87a` is unsigned and retains the older
+Manager automatic backup at `1eb9866` is unsigned and retains the older
 deployment manifest. A disposable Manager library created and pushed a
 signed snapshot using the existing Git signing configuration. Publication of
 the actual map remains gated by exact native recovery of all targets.
@@ -90,6 +90,16 @@ remain available. The production ID, `writing` tag, notice and four exact
 deployments are preserved. Codex, Hermes and OpenCode's debug filesystem
 reader returned both full files from the actual paths. Cursor coverage is
 limited to the deployed link and its bytes.
+
+The original Manager updated `constraint-driven-development` from signed
+[`f16894b`](https://github.com/HengYangDS/personal-agent-skills/commit/f16894b9fb0f15bfce37f8dafdd082f8636887e8).
+The native dependency-cruiser `18.8.0` test found the configured violation
+with either default or explicit configuration, then passed after removing
+the forbidden import. The adaptation preserves project-specific invocations
+for older versions and custom config paths. The same ID, `engineering` tag,
+notice, helper and four deployment links were verified. Codex, Hermes and
+OpenCode's filesystem debug reader returned all four deployed files. Cursor
+coverage is limited to the link and its bytes.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed packages. Seven retain their documented source and
