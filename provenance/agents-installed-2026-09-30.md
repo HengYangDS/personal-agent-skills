@@ -24,7 +24,9 @@ The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
 Manager automatic backup at `9c53d6a` is unsigned and retains the older
-deployment manifest. Complete native recovery and signed publication remain open.
+deployment manifest. A disposable Manager library created and pushed a
+signed snapshot using the existing Git signing configuration. Publication of
+the actual map remains gated by exact native recovery of all targets.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
 checked ten more deployed packages and both changed entries from Addy Osmani's
@@ -78,6 +80,12 @@ The Vercel example uses the documented environment variable for the token.
 The OpenSpec adaptation uses the existing project change, capability spec
 and tasks paths. Native Vercel help, actionlint and isolated OpenSpec strict
 validation passed. Running sessions and actual Vercel rollback remain untested.
+
+The [documentation drift check](skill-stack-doctor/skills-recovery-map-20261118.json#documentation_drift_source_qualification_20261119)
+reproduced two false current results and one false stale result from the
+upstream Git history example. Keep `documentation-and-adrs` on its installed
+version until the candidate treats commit ordering as a review signal and
+verifies the documented claim against current behavior.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed packages. Seven retain their documented source and
@@ -215,7 +223,8 @@ to a flat path when the target row is absent, and its workspace hides actions
 for an equal but unmanaged entry. Its shipped agent directory setting releases
 existing target records before syncing and cannot accumulate the category paths.
 Upstream PR 554 would expose the relevant workspace action. PR 601 addresses
-local source lookup. Both remain open with merge conflicts. The original Manager applied the private HTTPS
+local source lookup. Both remain open with merge conflicts. The original
+Manager applied the private HTTPS
 default-branch binding for `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
 literal targets survived. All 90 production package trees also match the
