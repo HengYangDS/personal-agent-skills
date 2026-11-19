@@ -16,6 +16,21 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
+The [19 November native consumer evidence review](skill-stack-doctor/skills-recovery-map-20261118.json#native_consumer_evidence_review_20261119)
+reuses the 3 November Hermes CLI task. In the original session export, the
+model chose `analysis-memo-writer` without the user naming it, read the full
+procedure and decision-memo reference, and produced a useful decision brief.
+Both returned bodies match the currently deployed files byte for byte. This
+covers the recorded one-shot CLI task. Current-version natural selection and
+running Desktop behavior still require their own evidence.
+
+In the separate Codex CLI 0.170.0 preflight, launching the installed binary
+directly got past the symlink launch error. The restricted profile still
+refused instruction loading before any model request. Manager 1.44.0 remains
+the latest stable release, and the two upstream PRs for the recovery gaps
+remain open. The six categorized Hermes paths still need a supported native
+restore operation before the complete map can be published as a tested backup.
+
 The 19 November [recovery-map and Claude Code readback](skill-stack-doctor/skills-recovery-map-20261118.json#current_exact_native_path_and_source_readback_20261119)
 adds native target paths, literal and canonical links, Git branch and subpath,
 and the Default preset identity to the current recovery map. All 479
