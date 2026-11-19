@@ -56,6 +56,15 @@ unchanged. Answer Me With HTML, Birdview and both Open Code Review Skills have
 source deltas. Birdview moves review reports to schema 3. The exact pins and
 runtime bindings are preserved pending qualification of the changed workflows.
 
+The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
+matched 216 upstream files and 30 deployment links across eight Skills. Five
+package-local notice files match their publisher root notices. Combined with
+the maintained-distribution, pinned-source, local and imported package evidence,
+the [coverage reconciliation](skill-stack-doctor/skills-recovery-map-20261118.json#deployed_source_role_coverage_20261119)
+accounts for all 161 deployed Skills and 480 explicit deployments. This is
+source and role coverage. Pending updates and consumer acceptance keep their
+existing individual dependencies.
+
 The [Remotion candidate](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_guarded_update_review_20261119)
 uses the untagged publisher commit declaring 4.0.545. The original Manager
 held 17 removal entries covering 19 files. All 131 relative Markdown

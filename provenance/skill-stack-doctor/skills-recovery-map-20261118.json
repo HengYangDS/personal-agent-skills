@@ -2908,5 +2908,144 @@
     ],
     "production_effect": "None. No helper or renderer was invoked. Pinned sources, current runtime bindings and generated cache files were retained. Newer release content has source-delta evidence only."
   },
+  "direct_branch_source_review_20261119": {
+    "observed_at_utc": "2026-11-19T15:03:44Z",
+    "method": "Compared complete immutable branch trees by Git blob and mode. Verified private recovery-map SHA-256 and modes for each installed file and its literal deployment links.",
+    "recovery_map_sha256": "55066cff06a7124a63e4d8330ec21f1b771a515eab17e0a61ea7c0b3088e996c",
+    "packages": {
+      "code-review": {
+        "manager_id": "7af058f1-0027-4dba-801e-db4135bf7a82",
+        "publisher": "getsentry/skills",
+        "branch": "main",
+        "tracking": "default",
+        "revision": "a582c51ee29d0f35e6ac321340796f77d43da733",
+        "tree": "e908e2dbcdcde94ebd1e5c5dc73cd4c7c12a1104",
+        "subpath": "skills/code-review",
+        "publisher_files": 1,
+        "links": 3,
+        "retained_root_notices": [
+          "LICENSE"
+        ]
+      },
+      "gpt-image-2-style-library": {
+        "manager_id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
+        "publisher": "freestylefly/awesome-gpt-image-2",
+        "branch": "main",
+        "tracking": "default",
+        "revision": "af24cae98d95cc308260b1d637fb1227f9a6e5ca",
+        "tree": "9b2336ffdeffbbd153cca587189457e7f372edf7",
+        "subpath": "agents/skills/gpt-image-2-style-library",
+        "publisher_files": 6,
+        "links": 3,
+        "retained_root_notices": [
+          "LICENSE.freestylefly"
+        ]
+      },
+      "hallmark": {
+        "manager_id": "e18e621f-13e3-400e-96b2-6a5b69b0459e",
+        "publisher": "Nutlope/hallmark",
+        "branch": "main",
+        "tracking": "default",
+        "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+        "tree": "301c0e0383196bc3cd65dd36ca42af5c04c062c8",
+        "subpath": "skills/hallmark",
+        "publisher_files": 187,
+        "links": 5,
+        "retained_root_notices": []
+      },
+      "humanizer-zh": {
+        "manager_id": "45e14222-f5d6-479b-bea2-63dfb1847138",
+        "publisher": "op7418/Humanizer-zh",
+        "branch": "main",
+        "tracking": "default",
+        "revision": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+        "tree": "ded2b658950f2d854d82c7903fa51aee855cfb44",
+        "subpath": null,
+        "publisher_files": 9,
+        "links": 3,
+        "retained_root_notices": []
+      },
+      "i-have-adhd": {
+        "manager_id": "58e3f1c3-750e-46f2-a4da-4f5c9d82623d",
+        "publisher": "ayghri/i-have-adhd",
+        "branch": "main",
+        "tracking": "explicit",
+        "revision": "1ecea1993b7fce257ffbd686c070948b5e07eda6",
+        "tree": "d4775095f471d938babccea77838d43b7fd39bc3",
+        "subpath": "skills/i-have-adhd",
+        "publisher_files": 3,
+        "links": 10,
+        "retained_root_notices": [
+          "LICENSE"
+        ]
+      },
+      "pptx-generator": {
+        "manager_id": "d4cdf3b1-16e8-41b5-aa98-1271b9a28b6b",
+        "publisher": "MiniMax-AI/skills",
+        "branch": "main",
+        "tracking": "default",
+        "revision": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+        "tree": "a987ed9e0be7f93b40ca80dfff8c8baebbe7e49e",
+        "subpath": "skills/pptx-generator",
+        "publisher_files": 6,
+        "links": 1,
+        "retained_root_notices": [
+          "LICENSE"
+        ]
+      },
+      "show-me": {
+        "manager_id": "4ee8b274-7ac0-4223-83b4-f6ba96bc3d2b",
+        "publisher": "humanlayer/skills",
+        "branch": "main",
+        "tracking": "default",
+        "revision": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+        "tree": "629496d43bc02aa29ed49af7b9c482e3eb06c580",
+        "subpath": "plugins/show-me/skills/show-me",
+        "publisher_files": 2,
+        "links": 2,
+        "retained_root_notices": [
+          "LICENSE"
+        ]
+      },
+      "writing-clearly-and-concisely": {
+        "manager_id": "42d9097e-5b76-437f-87a8-b053c015151d",
+        "publisher": "obra/the-elements-of-style",
+        "branch": "main",
+        "tracking": "explicit",
+        "revision": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e",
+        "tree": "13bb9a9a6d943f2fba80c5c449a9acd6ea1fd9e1",
+        "subpath": "skills/writing-clearly-and-concisely",
+        "publisher_files": 2,
+        "links": 3,
+        "retained_root_notices": []
+      }
+    },
+    "totals": {
+      "packages": 8,
+      "publisher_files": 216,
+      "literal_targets": 30,
+      "extra_copy_of_upstream_root_notice": 5
+    },
+    "disposition": "Retain all eight direct bindings and explicit selections. Existing manual-only choices and root notices are preserved. Source parity does not qualify running-client refresh or deployment recovery."
+  },
+  "deployed_source_role_coverage_20261119": {
+    "observed_at_utc": "2026-11-19T15:11:23Z",
+    "native_inventory": {"package_ids": 271, "deployed_ids": 161, "deployment_pairs": 480, "disabled_clients": ["gemini_cli", "github_copilot"]},
+    "readback": "Original Manager native IDs, names and exact per-Agent selections match the current private recovery map. The 161 deployed IDs have disjoint source and role evidence in the groups below.",
+    "groups": [
+      {"deployed_ids": 102, "owner": "/goal_continuation_blockers/maintained_role_coverage_20261119"},
+      {"deployed_ids": 13, "owner": "/direct_openai_anthropic_source_review_20261119"},
+      {"deployed_ids": 9, "owner": "/other_direct_source_review_20261119"},
+      {"deployed_ids": 8, "owner": "/versioned_direct_source_review_20261119"},
+      {"deployed_ids": 8, "owner": "/direct_branch_source_review_20261119"},
+      {"deployed_ids": 10, "owner": "/emil_live_update_20261119"},
+      {"deployed_ids": 5, "owner": "/source_route/imports", "names": ["nano-pdf", "ocr-and-documents", "petdex", "plan", "session-librarian"]},
+      {"deployed_ids": 3, "owner": "/source_route/local", "names": ["hindsight-coding-agent", "openmontage", "reverse-engineer-anything"]},
+      {"deployed_ids": 1, "owner": "/exact_current_map_with_owner_intent_20261119", "names": ["owner-intent"]},
+      {"deployed_ids": 1, "owner": "/confirmed_recovery_baseline/source_record_corrections/humanizer", "names": ["humanizer"]},
+      {"deployed_ids": 1, "owner": "/upgrade_and_consumers/upgrade-preflight.json", "names": ["manage-skills"]}
+    ],
+    "boundary": "Source and role classification covers the current deployed set. It does not establish latest primary-publisher versions for every maintained copy, promote any pending candidate or resolve the six categorized Hermes registrations."
+  },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }
