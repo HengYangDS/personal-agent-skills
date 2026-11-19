@@ -72,7 +72,10 @@ a state diagram and API tables with zero strict-lint warnings. Its `--replace`
 control preserved an unmanaged file outside the configured output directory.
 Production remains on `v0.5.10`. The direct Git binding preview excludes the
 required notice because the publisher keeps it outside the Skill subtree.
-Promotion requires a supported same-ID source route for all six files.
+An isolated native snapshot restored the exact official `v0.5.10` source and
+both targets. The candidate's local snapshot restored the files but left the
+old Git URL in its local source row. Qualify a versioned six-file source in
+the existing source repository before promotion.
 
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five
