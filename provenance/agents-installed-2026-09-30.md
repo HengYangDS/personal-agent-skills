@@ -16,14 +16,14 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [15:51 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#data_lineage_live_update_20261119)
+The [16:19 CST production readback](skill-stack-doctor/skills-recovery-map-20261118.json#migration_buddy_live_update_20261119)
 verified 271 Skill IDs, 2,938 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 selections remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The current
-Manager automatic backup at `f794f7b` is unsigned and retains the older
+Manager automatic backup at `a0427a4` is unsigned and retains the older
 deployment manifest. Complete native recovery and signed publication remain open.
 
 The [maintained-package publisher review](skill-stack-doctor/skills-recovery-map-20261118.json#maintained_adapter_publisher_review_20261119)
@@ -49,14 +49,16 @@ The original OpenLineage event example still has a placeholder run ID and
 omits required fields. Live event emission and running consumer refresh
 remain unverified.
 
-The [isolated migration-buddy candidate](skill-stack-doctor/skills-recovery-map-20261118.json#migration_buddy_candidate_20261119)
-matches stable Migration Architect `v2.14.14` and retains the installed
-trigger, compatibility limits and original helpers. All 23 files and modes
-were checked through a package-only Git rollback. On one isolated process,
-Hermes read every file, refused the withdrawn entry and reference, and read
-all 23 files after restoration. The live package still matches its full
-preimage. The isolated entry had no tag, so the live `operations` tag is part
-of the preflight and readback for the production cutover.
+The original Manager updated `migration-buddy` to signed distribution commit
+[`ece3eb9`](https://github.com/HengYangDS/personal-agent-skills/commit/ece3eb95ffd070c98ae8aad8bb371d1e4a7a8a1a)
+from stable Migration Architect `v2.14.14`. It retained the same ID,
+`operations` tag, Git binding and literal Hermes target. All 23 files and modes
+match the tested candidate, and a fresh Hermes reader returned all 23 from
+the actual deployment path. The [isolated lifecycle](skill-stack-doctor/skills-recovery-map-20261118.json#migration_buddy_candidate_20261119)
+qualified the package-only rollback and Hermes withdrawal, refusal and
+restoration. The updated entry retains the installed trigger, compatibility
+limits and original helpers. Running Hermes refresh and actual migration
+execution remain unverified.
 
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
