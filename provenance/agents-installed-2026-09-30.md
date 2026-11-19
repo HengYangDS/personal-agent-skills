@@ -49,6 +49,15 @@ The original OpenLineage event example still has a placeholder run ID and
 omits required fields. Live event emission and running consumer refresh
 remain unverified.
 
+The [isolated migration-buddy candidate](skill-stack-doctor/skills-recovery-map-20261118.json#migration_buddy_candidate_20261119)
+matches stable Migration Architect `v2.14.14` and retains the installed
+trigger, compatibility limits and original helpers. All 23 files and modes
+were checked through a package-only Git rollback. On one isolated process,
+Hermes read every file, refused the withdrawn entry and reference, and read
+all 23 files after restoration. The live package still matches its full
+preimage. The isolated entry had no tag, so the live `operations` tag is part
+of the preflight and readback for the production cutover.
+
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed maintained packages against their primary publishers.
 Seven retain the same publisher content and their existing documented host
