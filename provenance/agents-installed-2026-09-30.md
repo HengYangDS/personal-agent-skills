@@ -72,6 +72,12 @@ binds the renderer, both native-reader lifecycles and exact rollback to the
 same bytes. Production readback matched every package and deployment in the
 refreshed private map. Running-session refresh and model use remain unverified.
 
+The existing rendered page passed settled headless Chrome layout at 320,
+390, 768 and 1440 pixels, including the state labels, three API tables and
+text-size controls. An immediate resize read saw transient page overflow
+before the publisher's 150 ms relayout. The original observation and
+settled measurements are both retained in the candidate receipt.
+
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five
 package-local notice files match their publisher root notices. Combined with
