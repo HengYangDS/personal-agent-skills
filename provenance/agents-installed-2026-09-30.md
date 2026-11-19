@@ -35,6 +35,19 @@ packages. Five publisher subtrees match their retained originals. The review
 keeps the measured accessibility and unknown-risk inputs and preserves
 `ponytail-review` as a narrow complexity review.
 
+The [direct OpenAI and Anthropic review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_openai_anthropic_source_review_20261119)
+verified all 183 publisher files across 13 deployed Skills against their
+recorded `main` branch sources, including the package notices. All 17 literal
+deployment links matched the private recovery map. The only additional leaf
+was an existing Python bytecode cache in `gh-address-comments`. All 13
+bindings and selections are retained.
+
+The [other direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#other_direct_source_review_20261119)
+verified nine more deployed packages, 16 publisher files, seven retained
+root notices and 30 deployment links. Six explicit Addy `0.6.13` pins are
+retained. Three of their entries differ in `0.6.17`. The upstream MIT notice
+for `observability-integrator` remains at the publisher repository root.
+
 The [Remotion candidate](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_guarded_update_review_20261119)
 uses the untagged publisher commit declaring 4.0.545. The original Manager
 held 17 removal entries covering 19 files. All 131 relative Markdown

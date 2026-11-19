@@ -2591,5 +2591,243 @@
     },
     "production_boundary": "No production path change or database edit was attempted. The six exact IDs, source bindings, Hermes key and categorized paths remain preserved in the live map."
   },
+  "direct_openai_anthropic_source_review_20261119": {
+    "observed_at_utc": "2026-11-19T13:53:33Z",
+    "method": "Complete immutable publisher Git trees compared with every installed package leaf by Git blob and mode. Local SHA-256, permission mode and literal selected links also matched the existing private recovery map.",
+    "recovery_map_sha256": "55066cff06a7124a63e4d8330ec21f1b771a515eab17e0a61ea7c0b3088e996c",
+    "package_ids_checked": 13,
+    "publisher_files_equal": 183,
+    "deployment_links_equal": 17,
+    "groups": [
+      {
+        "publisher": "openai/skills",
+        "branch": "main",
+        "revision": "49f948faa9258a0c61caceaf225e179651397431",
+        "tree": "224b363928698e143876aef008232ed73d8e6f81",
+        "packages": {
+          "cli-creator": {
+            "manager_id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
+            "subpath": "skills/.curated/cli-creator",
+            "tree": "4f534f22c18693e327ea79e6d429f454a5c0059b",
+            "publisher_files": 4,
+            "agents": [
+              "codex"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "define-goal": {
+            "manager_id": "daf3de00-5c91-4ec7-8ce8-bb1493fe2ef8",
+            "subpath": "skills/.curated/define-goal",
+            "tree": "eac32ae7b2ef0061267e908c316c29ec18f87a33",
+            "publisher_files": 3,
+            "agents": [
+              "codex"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "gh-address-comments": {
+            "manager_id": "e62b1413-b18c-4fc6-8f1c-ca87f06b2313",
+            "subpath": "skills/.curated/gh-address-comments",
+            "tree": "042316bece4a9f832145dcff7d5506e99fe3ecf1",
+            "publisher_files": 6,
+            "agents": [
+              "codex",
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ],
+            "local_only": [
+              "scripts/__pycache__/fetch_comments.cpython-315.pyc"
+            ]
+          },
+          "jupyter-notebook": {
+            "manager_id": "9c83abe5-c7a8-499b-b1c4-4ac11fe29f30",
+            "subpath": "skills/.curated/jupyter-notebook",
+            "tree": "ed23a98404260af659ef6bae9cb734bcfb0ca6c2",
+            "publisher_files": 12,
+            "agents": [
+              "codex"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "pdf": {
+            "manager_id": "cada786b-f74d-4764-abeb-1039e8466121",
+            "subpath": "skills/.curated/pdf",
+            "tree": "4cffaac4541278a5b142f9773e8a83ccbabc9231",
+            "publisher_files": 4,
+            "agents": [
+              "claude_code",
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "playwright": {
+            "manager_id": "352e0129-fda1-420b-b32c-0268a367be26",
+            "subpath": "skills/.curated/playwright",
+            "tree": "74888f3c1d5581aea6415e78d5fbd760a8ab2a41",
+            "publisher_files": 9,
+            "agents": [
+              "codex",
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt",
+              "NOTICE.txt"
+            ]
+          },
+          "screenshot": {
+            "manager_id": "976adfdd-9067-4f02-8508-b2e099acdab0",
+            "subpath": "skills/.curated/screenshot",
+            "tree": "52b8e26e5313cfeba3da7cb9057bdb94c1cf7ed1",
+            "publisher_files": 11,
+            "agents": [
+              "codex"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "security-best-practices": {
+            "manager_id": "2099d4de-b8db-4cbb-8929-1f9ee4776a20",
+            "subpath": "skills/.curated/security-best-practices",
+            "tree": "349d45885fd3e432e7d0e5c6e21a2a712db158ef",
+            "publisher_files": 13,
+            "agents": [
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "security-ownership-map": {
+            "manager_id": "5573cccb-e22e-49a5-94b5-cfc8d7b20ed6",
+            "subpath": "skills/.curated/security-ownership-map",
+            "tree": "59e92b875f9213d0efe8881071978cca4cac54f1",
+            "publisher_files": 8,
+            "agents": [
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          }
+        }
+      },
+      {
+        "publisher": "anthropics/skills",
+        "branch": "main",
+        "revision": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "tree": "d495c40fdd16cfe817a71aa05ecc1969ba98e925",
+        "packages": {
+          "canvas-design": {
+            "manager_id": "153a9309-4937-4884-8eba-80258d63a4a8",
+            "subpath": "skills/canvas-design",
+            "tree": "95095faaee2ea943e85a5d1d562fde06841e835e",
+            "publisher_files": 83,
+            "agents": [
+              "codex",
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "internal-comms": {
+            "manager_id": "87d90248-27c8-49d6-aee3-0077a4cca924",
+            "subpath": "skills/internal-comms",
+            "tree": "9869687dcf6deb6802ca88ac11e67b6f7278017a",
+            "publisher_files": 6,
+            "agents": [
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "mcp-builder": {
+            "manager_id": "8b553f25-8b23-44b0-b129-a0181c52cfe9",
+            "subpath": "skills/mcp-builder",
+            "tree": "ea6e4d7bc108b44b3009129688049e23d801f0f3",
+            "publisher_files": 11,
+            "agents": [
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          },
+          "theme-factory": {
+            "manager_id": "3a7a90ae-eefe-4818-9127-d3d3c3750461",
+            "subpath": "skills/theme-factory",
+            "tree": "e05534d132fb1b21f9917840874758e30f0a9b1a",
+            "publisher_files": 13,
+            "agents": [
+              "hermes"
+            ],
+            "notices": [
+              "LICENSE.txt"
+            ]
+          }
+        }
+      }
+    ],
+    "disposition": "Retain all thirteen source bindings, roles and selections. The single extra path is an existing generated Python bytecode cache, absent upstream and included in the private map. No cache was removed and no package helper or consumer journey was run."
+  },
+  "other_direct_source_review_20261119": {
+    "observed_at_utc": "2026-11-19T14:08:22Z",
+    "recovery_map_sha256": "55066cff06a7124a63e4d8330ec21f1b771a515eab17e0a61ea7c0b3088e996c",
+    "scope": "Nine deployed packages, 16 equal publisher files and 30 literal deployment links. Complete nontruncated Git trees, installed SHA-256 and file modes, and selected links matched the recorded sources and recovery map. Seven ancestor notices retained alongside the packages matched their publisher blobs and modes.",
+    "groups": {
+      "addyosmani/agent-skills": {
+        "sources": [{"ref":"0.6.13","commit":"aeac41d4d005999432bb7312f7ff06383a91d59d","tree":"8483a004722df18e33800e00da9880f328db5e7c"},{"ref":"0.6.17","commit":"8c99fa36d90068c82d547f7c12a9d67a3e95f4ee","tree":"f40b099883eafebb90a919f00cac172f074cd2d4"}],
+        "notice": "All six installed LICENSE files match the selected repository root LICENSE in bytes and executable mode.",
+        "root_notice_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+        "decision": "Retain all six explicit 0.6.13 pins. Three 0.6.17 entry changes are recorded below. A latest-release difference leaves the selected binding valid.",
+        "packages": {
+          "code-review-and-quality": {"manager_id":"c93d5026-175a-4371-88e6-9721ad2968a7","subpath":"skills/code-review-and-quality","publisher_files":1,"deployments":4,"latest_release_delta":"Trigger clarification, verify findings against caller paths and tests, distinguish existing issues, and check the reviewed Git ref before probes."},
+          "incremental-implementation": {"manager_id":"ff0b4950-c7b3-4535-98af-19425727f6c4","subpath":"skills/incremental-implementation","publisher_files":1,"deployments":4},
+          "interview-me": {"manager_id":"a982f30d-38bd-4473-8d46-797c36cc3320","subpath":"skills/interview-me","publisher_files":1,"deployments":4},
+          "observability-and-instrumentation": {"manager_id":"ab3f9d6d-20d0-489d-bce2-b6405d9df2cc","subpath":"skills/observability-and-instrumentation","publisher_files":1,"deployments":4},
+          "planning-and-task-breakdown": {"manager_id":"c06d0708-e6f4-4323-a1bc-a4a7d3ef9963","subpath":"skills/planning-and-task-breakdown","publisher_files":1,"deployments":5,"latest_release_delta":"Adds an optional source-spec path to the plan template."},
+          "using-agent-skills": {"manager_id":"cda30d3f-86df-49a8-88a8-406959608fd7","subpath":"skills/using-agent-skills","publisher_files":1,"deployments":4,"latest_release_delta":"Adds an accessibility-engineering route that requires separate selection and shared-reference review."}
+        }
+      },
+      "EgoistDeveloper/codex-skills-foundation": {
+        "sources": [{"ref":"v0.2.1","commit":"bc796e5dd87eeedcdf589f235c956bfe4c8ce215","tree":"a17d0b289f502d09a0e28da89519511d183eaf34"}],
+        "notice": "The installed LICENSE matches the selected repository root LICENSE in bytes and executable mode.",
+        "root_notice_blob": "0240ccf64af0c5a712858efa4f65d67a3127dd8d",
+        "decision": "Retain the selected v0.2.1 source.",
+        "packages": {
+          "source-grounded-research": {"manager_id":"78a38f53-b000-4b3c-9fa2-9e34edccebf2","subpath":"plugins/engineering-foundation-core/skills/source-grounded-research","publisher_files":3,"deployments":3}
+        }
+      },
+      "forketyfork/agentic-skills": {
+        "sources": [{"ref":"main","commit":"5d2330244484caa2096a367bb1c4e803f70e47eb","tree":"a0e41ef63b49765742b465323b3da1d3b0357674"}],
+        "notice": "No package or root license file in the selected tree. Existing lineage records the publisher README's Apache 2.0 declaration.",
+        "decision": "Retain exact direct source and existing lineage qualification.",
+        "packages": {
+          "managing-youtrack": {"manager_id":"24589b21-8082-42f1-bbc7-c6223508ccbd","subpath":"skills/managing-youtrack/skills/managing-youtrack","publisher_files":5,"deployments":1}
+        }
+      },
+      "yalishevant/kotlin-backend-agent-skills": {
+        "sources": [{"ref":"main","commit":"fd0ed521d22efd28221d532c9abab97af0b9bf0e","tree":"467b83a61ca0d406c940ab8ce5a099a7a209ff7d"}],
+        "notice": "The root MIT LICENSE is outside the selected upstream package subtree and absent from its deployed copy.",
+        "root_notice_blob": "e530be9fdd5bc0ed13745b80de9685ad244b44e8",
+        "decision": "Retain exact direct source. Package-tree parity does not establish that this distributed copy includes the root notice.",
+        "packages": {
+          "observability-integrator": {"manager_id":"c0f16424-c151-42bf-af4c-57b4b0c6be55","subpath":".agents/skills/observability-integrator","publisher_files":2,"deployments":1}
+        }
+      }
+    }
+  },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }
