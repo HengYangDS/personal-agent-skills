@@ -501,12 +501,20 @@ guidance. One original Manager update of the existing pinned package restored
 both publisher references in the fixture without a removal request.
 The [authorized production repair](skill-stack-doctor/skills-recovery-map-20261118.json#fireworks_production_restore_20261120)
 restored the two publisher references at `v1.2.0`. It preserved 271 IDs,
-480 literal links and 2,962 package files. The only remaining tracked
-library change is five lines in `evidence-auditor/SKILL.md`. The user
-identified Hermes as a possible writer. The change keeps the publisher body
-and MIT notice byte-identical. Original Manager and Hermes in isolation
-verified full-body reads before, during and after rollback. The local edit
-still needs an accepted source disposition before backup publication.
+480 literal links and 2,962 package files. The five-line
+`evidence-auditor` host adaptation then entered the signed source. The
+original Manager rebound the existing production ID to those identical
+bytes. The user identified Hermes as a possible writer. The publisher
+body and MIT notice remain exact.
+
+The [signed private backup](skill-stack-doctor/skills-recovery-map-20261118.json#signed_private_backup_publication_20261120)
+contains the tested 271 IDs, 480 literal deployments and 2,962 package
+files. The original Manager committed and pushed the tested map from an
+isolated library. GitHub verified the signature and snapshot tag. The
+complete remote tree and all blob bytes matched the rehearsal. Production
+still points to the earlier local backup commit and retains the tested
+package and deployment state. Verify the original Manager merge before
+advancing the production backup pointer.
 
 The [flat Hermes layout candidate](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_flat_layout_candidate_20261120)
 used the original Manager CLI to deploy, withdraw, and redeploy all six IDs in
@@ -526,8 +534,8 @@ default-branch source commit, and all 78 recorded recovery revisions match
 their respective package trees. The new map was exercised in a fresh native
 fixture. It restored all 270 IDs, 473 exact deployment pairs and both disabled
 clients, preserving the package manifest. The integrated source and
-placement rehearsal above supersedes that result. Resume native signing
-and remote readback after the production reference changes are resolved.
+placement rehearsal above supersedes that result. The signed private backup
+and remote readback are recorded above.
 
 Claude Code and Hermes still owe useful model tasks. Natural selection and
 running Desktop behavior remain unproved. The user deferred ChatGPT and
