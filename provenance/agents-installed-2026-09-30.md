@@ -273,7 +273,7 @@ Hermes also read the seven selected files from the production paths. The
 production Claude Code check covers its exact link and package files. Running
 sessions remain unverified.
 
-The [current Hermes natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_natural_selection_20261119)
+The [19 November Hermes natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_natural_selection_20261119)
 used Hermes v0.23.2+1.gf9479d7 and its existing provider helper from an isolated
 profile. With no Skill name or preload in the task, the model called
 `skill_view` for `manage-skills`. The complete native session export returned
@@ -282,6 +282,18 @@ guard and Codex-only preview right. Its update check used `skills check --all`
 and filtering. The installed Manager supports `skills check <skill>` directly.
 The exact test session was exported and deleted, and the isolated gateway and
 profile were retired. Running Desktop behavior remains unproved.
+
+The [20 November native CLI tasks](skill-stack-doctor/skills-recovery-map-20261118.json#claude_hermes_current_natural_tasks_20261120)
+closed the earlier Claude Code and Hermes output gaps. Claude Code 2.1.329
+selected `manage-skills` through its native Skill tool. Hermes 0.23.3
+selected the same Skill through `skill_view`. Their native messages
+contained the complete current 23,134-byte entry. Both returned the exact
+single-Skill check, Codex-only deployment dry-run and removal-guard
+disposition. Neither performed a Manager operation. Hermes exported and
+deleted its exact test session, and a further original export refused
+that ID. The earlier explicit tasks and isolated withdrawal and restoration
+receipts retain their own runtime bindings. Running Desktop and account
+use remain unverified.
 
 The [Codex 0.170.0 natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#codex_native_natural_selection_20261119)
 used an isolated `CODEX_HOME` after startup sampling found history decoding
@@ -537,8 +549,8 @@ clients, preserving the package manifest. The integrated source and
 placement rehearsal above supersedes that result. The signed private backup
 and remote readback are recorded above.
 
-Claude Code and Hermes still owe useful model tasks. Natural selection and
-running Desktop behavior remain unproved. The user deferred ChatGPT and
+Claude Code and Hermes natural-selection tasks passed on 20 November.
+Running Desktop behavior remains unproved. The user deferred ChatGPT and
 Claude Desktop/Cowork account acceptance for this continuation. All seven
 selected Addy deltas were reviewed.
 The six remaining packages passed original same-ID file, notice, and four-target
