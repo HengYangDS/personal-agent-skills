@@ -2908,6 +2908,20 @@
     ],
     "production_effect": "None. No helper or renderer was invoked. Pinned sources, current runtime bindings and generated cache files were retained. Newer release content has source-delta evidence only."
   },
+  "open_code_review_native_range_20261120": {
+    "release": "v1.13.13",
+    "publisher_commit": "445ad9dea3057346986197385858a1a281253cc9",
+    "release_source": "https://github.com/alibaba/open-code-review/releases/tag/v1.13.13",
+    "receipt": "build/runtime/work/skills-recovery-map-20261118/source-public-check/ocr-11313-commit-range-20261120/native-ocr-range.json",
+    "receipt_sha256": "32e997f6efb2958a69ba6d0144f0842757d0b66e4e3a73dd915228266eed92c2",
+    "native_runtime": "Homebrew open-code-review 1.13.13 darwin/arm64, isolated empty HOME and environment without provider credentials",
+    "candidate_sources": "Both complete plugin entries and their corresponding top-level variants were captured from the release commit. Each plugin adds only its mirror notice to the top-level entry. Both retained publisher root licenses match the release byte for byte.",
+    "delegate_preview": "Omitted target and explicit HEAD produced identical JSON. Independent Git diff confirmed the exact merge base and the one reviewable change. The preview excluded the explicitly named rule file and omitted the main-only commit and all three dirty workspace controls. Native review preview selected the same file.",
+    "rule_lookup": "Delegate loaded the dirty working-tree rule for an implicit HEAD range, explicit HEAD range and exact commit. Native --rule with the file extracted directly from the exact target commit returned its target rule with source custom, detecting the dropped counter increment in the synthetic diff.",
+    "native_without_provider": {"exit_code": 1, "error": "no valid LLM endpoint configured", "stdout_bytes": 0},
+    "disposition": "Retain both production pins. Native review preview and no-provider refusal are qualified. The candidate delegate instructions do not bind rule content to the target revision with range flags alone. A native explicit rule-file control works for the tested path. Full provider-backed model review, a corrected published procedure, Manager update and rollback, and live consumer refresh remain unverified.",
+    "custody": "The synthetic repository, exact target rule, publisher originals, receipt and 21 native evidence files remain under the existing source-review owner until the corresponding release is requalified. No production Manager, install, review provider or remote review content was changed."
+  },
   "direct_branch_source_review_20261119": {
     "observed_at_utc": "2026-11-19T15:03:44Z",
     "method": "Compared complete immutable branch trees by Git blob and mode. Verified private recovery-map SHA-256 and modes for each installed file and its literal deployment links.",

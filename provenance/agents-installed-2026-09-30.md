@@ -63,6 +63,16 @@ unchanged. Answer Me With HTML, Birdview and both Open Code Review Skills have
 source deltas. Birdview moves review reports to schema 3. The exact pins and
 runtime bindings are preserved pending qualification of the changed workflows.
 
+The [Open Code Review 1.13.13 range check](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_native_range_20261120)
+verified that the native preview uses the merge base and excludes staged,
+unstaged, and untracked changes. The delegate rule command still read the
+uncommitted project rule with `--from main`, with `--to HEAD`, and with
+`--commit`. Passing the rule file extracted from the exact target commit with
+`--rule` selected the intended rule. Native model review refused the empty
+provider configuration. Keep both installed packages on their recorded pins
+until the delegate instructions match the released runtime and native model
+review has its own provider acceptance.
+
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update
 replaced four files and preserved both notices, the original ID and both
