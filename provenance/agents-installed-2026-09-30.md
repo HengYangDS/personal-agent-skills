@@ -412,9 +412,12 @@ changes scripts or file modes. Compare those effects and the original entrypoint
 before considering an update.
 
 Hindsight and OpenMontage both match their native sources and passed exact
-local-source rebinding in isolation. The official npm REA 6.9.0 archive,
-nine Skill files and root MIT notice are verified. The Manager copy still
-has one missing reference and eight changed files.
+local-source rebinding in isolation. The [current REA readback](skill-stack-doctor/skills-recovery-map-20261118.json#rea_current_npm_source_readback_20261120)
+verified all nine production files and both deployment links against the
+installed npm 6.9.0 source and the verified npm archive manifest. The MIT
+notice remains at the npm package root. The 6.10.1 npm release is current
+and its Git tag changes six of the nine Skill files. Keep the current
+binding pending complete 6.10.1 npm source and consumer qualification.
 
 ### Unproved scope and next action
 
@@ -570,8 +573,8 @@ selected Addy deltas were reviewed.
 The six remaining packages passed original same-ID file, notice, and four-target
 update and rollback in isolation. The frontend package retains its separate
 six-target and source-route proof. Package behavior and live promotion remain
-open. Qualify the REA package and license disposition without executing its
-reverse-engineering workflows. The earlier Claude SDK task stopped at helper
+open. The REA npm source and root notice are verified at the current
+production version. The earlier Claude SDK task stopped at helper
 preflight. A separate original CLI bare-mode run confirmed its helper and
 completed a model turn, but missed the Skill and gave invalid commands.
 Native restricted streaming confirmed the helper in one configuration, but

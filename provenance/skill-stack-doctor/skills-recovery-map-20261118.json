@@ -999,6 +999,34 @@
       "disposition": "Promotable source qualification in isolation only. Production package and its two live deployments remain unchanged pending native consumer read/use evidence."
     }
   },
+  "rea_current_npm_source_readback_20261120": {
+    "observed_at_utc": "2026-11-20T15:23:23Z",
+    "production": {
+      "recovery_map": "#/signed_private_backup_publication_20261120",
+      "npm_package": "rea-agents@6.9.0",
+      "native_source": "#/rea_source_qualification/production_source_ref",
+      "npm_origin_manifest": "build/runtime/work/skills-recovery-map-20261118/source-public-check/rea-690-publisher-package-comparison.json",
+      "npm_origin_manifest_sha256": "ce2824cb7687c32386015bc38a7ad017fa534d9fe937cd6845a3ee929f88de74",
+      "readback": "All nine files match the verified npm 6.9.0 archive manifest, installed local source, and production recovery map. Both physical trees have mode 0644 for all nine files. The two literal Claude Code and Codex links resolve to the same Manager package.",
+      "source_difference": "The production entry matches the npm archive's 43,608-byte SKILL.md. The v6.9.0 Git tag's 43,592-byte entry differs in front matter and two Markdown lines. Its eight references match production. The older isolated Git-source transaction used the Git-tag form.",
+      "notice": "The 1,064-byte MIT notice in the installed npm package root matches the publisher root notice and the retained archive manifest. It is outside the Manager Skill subpath."
+    },
+    "publisher_current": {
+      "registry_dist_tag": "latest",
+      "registry_version": "6.10.1",
+      "git_tag": "rea-agents-6.10.1",
+      "git_revision": "8bb01b514ac766c0c3ecc8f362bd38186eaec9c2",
+      "git_subpath": ".agents/skills/reverse-engineer-anything",
+      "git_file_count": 9,
+      "git_changed_file_count_from_6_9_0": 6,
+      "git_added_file_count": 0,
+      "git_removed_file_count": 0,
+      "publisher_root_notice_unchanged": true,
+      "disposition": "Retain the verified local npm source and current selections. The 6.10.1 Git and registry metadata identify a new candidate. Its npm Skill bytes and complete consumer lifecycle need separate qualification before promotion."
+    },
+    "also_rechecked": "The Remotion default branch remains at the commit in /remotion_guarded_update_review_20261119/publisher, with the same pinned Skill subtree. Its existing removal authorization dependency remains.",
+    "boundary": "Metadata and exact current source readback only. No npm install, Skill execution, Manager write, model request or license redistribution."
+  },
   "additional_current_publisher_sources": {
     "observed_at_local": "2026-11-18T20:09:57+08:00",
     "base_commit": "cc43c0ab2961f871d2c270bbc3ccc2014a28c8f0",
