@@ -499,10 +499,14 @@ The [focused repair rehearsal](skill-stack-doctor/skills-recovery-map-20261118.j
 found counterexamples to the pixel alignment and dark-background contrast
 guidance. One original Manager update of the existing pinned package restored
 both publisher references in the fixture without a removal request.
-The next production read also found a separate edit to
-`evidence-auditor/SKILL.md` whose writer is unconfirmed. The complete changed
-files are retained in the existing private recovery fixture. Publication
-requires a disposition and complete readback for both affected packages.
+The [authorized production repair](skill-stack-doctor/skills-recovery-map-20261118.json#fireworks_production_restore_20261120)
+restored the two publisher references at `v1.2.0`. It preserved 271 IDs,
+480 literal links and 2,962 package files. The only remaining tracked
+library change is five lines in `evidence-auditor/SKILL.md`. The user
+identified Hermes as a possible writer. The change keeps the publisher body
+and MIT notice byte-identical. Original Manager and Hermes in isolation
+verified full-body reads before, during and after rollback. The local edit
+still needs an accepted source disposition before backup publication.
 
 The [flat Hermes layout candidate](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_flat_layout_candidate_20261120)
 used the original Manager CLI to deploy, withdraw, and redeploy all six IDs in
