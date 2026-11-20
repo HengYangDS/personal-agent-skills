@@ -3290,6 +3290,35 @@
     "revision_coverage": {"git_skills": 260, "distinct_source_revisions": 33, "matching_source_and_remote_revisions": 260},
     "boundary": "The newly recorded resolved URLs and source and remote revision fields describe the tested production database snapshot. They do not qualify remote ancestry, a fresh restore of all targets or signed publication. The complete map stays private while those checks are open."
   },
+  "manager_recorded_git_revisions_comparison_20261120": {
+    "input_map": "/exact_production_readback_with_revisions_20261120",
+    "local_maintained_distribution": {
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/manager-recorded-distribution-revision-proof-20261120.json",
+      "sha256": "01ee9d2129609b28858d74965966a4f4888b7d7f5fe7b6a58dff05c4df78f03f",
+      "package_ids": 189,
+      "files_matching_recorded_source_bytes": 1694,
+      "mode_class_differences": 4
+    },
+    "other_git_sources": {
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/manager-recorded-external-revision-proof-20261120.json",
+      "sha256": "75a038e35d58a662c6172c950791242756d3c989ff1879ae582cc6e907da0ebc",
+      "package_ids": 71,
+      "complete_forge_trees": 27,
+      "files_matching_recorded_source_bytes": 1206,
+      "production_only_files": 42,
+      "mode_class_differences": 218
+    },
+    "backup_coverage": "All 33 production-only license and notice leaves match the recorded native backup blobs by SHA-256. The other nine leaves are excluded Python bytecode caches. The existing historical preimage has none of the nine.",
+    "local_cache_preimage": {
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/manager-backup-omitted-bytecode-20261120.tar",
+      "sha256": "2273731a03018a98684ae078056e91aceda65b7f727ac6b7005fa75ad9934ea2",
+      "archive_bytes": 471040,
+      "mode": "0600",
+      "scope": "Nine regular files only. Exact package-relative paths, bytes and modes checked against the private recovery map before capture and after archive readback.",
+      "custody": "The existing private recovery-map owner retains this exact preimage until native recovery has accepted those files or the owner explicitly changes their scope. No archive bytes were published."
+    },
+    "boundary": "Compared the captured production source revisions, not tracking-branch freshness. All 2,900 shared source files matched by content. Native backup reconstruction, exact permissions, the six categorized registrations and signed publication still require acceptance."
+  },
   "hermes_flat_layout_candidate_20261120": {
     "receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/flat-layout-candidate/native-flat-layout-candidate.json",
     "receipt_sha256": "b43a8e581c0755d034ecfb4743def94f60f91f6db6f8b4f2f79022b28b8bbfe8",

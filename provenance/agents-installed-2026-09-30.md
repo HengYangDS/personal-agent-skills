@@ -24,6 +24,15 @@ The private recovery map now includes the resolved Git source and both
 Manager-recorded revision fields for each of the 260 Git skills. These record
 the observed Manager state. Upstream ancestry and fresh restore are separate
 acceptance checks. The previous private map remains available by digest.
+
+The [recorded Git revision comparison](skill-stack-doctor/skills-recovery-map-20261118.json#manager_recorded_git_revisions_comparison_20261120)
+checked all 260 Git packages against the captured Manager source revisions.
+All 2,900 files shared with their recorded sources match in bytes. The
+backup contains all 33 additional license and notice files byte for byte.
+It excludes nine Python cache files in the captured package manifests. A
+private archive retains the exact bytes and modes of those nine files for
+the restore rehearsal. The private map also identifies 222 file modes that differ from
+Git's checkout mode classes. Exact mode and deployment replay remain open.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
