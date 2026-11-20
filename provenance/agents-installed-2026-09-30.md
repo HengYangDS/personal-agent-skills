@@ -426,6 +426,16 @@ The next registration check needs an authorized isolated desktop on which the
 original startup backfill can run. The live app holds the Tauri socket in `/tmp`,
 so another `HOME` on this host still encounters the same single-instance gate.
 
+The [five imported source bindings](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_startup_prebind_20261120)
+passed a separate native CLI recovery. A temporary alias of the whole isolated
+library base opened the same database inode and let the original installer
+reuse the five physical packages as sources. Returning to the original base,
+restoring the native snapshot, and reindexing retained the exact source paths
+with their `import` types. Rollback to the preceding source refs and reapply
+preserved all five IDs, 14 files and modes, tags, presets, and five existing
+flat Hermes deployments. The alias was removed. The same transition still
+needs readback against the categorized target rows after startup backfill.
+
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
