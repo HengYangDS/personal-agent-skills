@@ -31,8 +31,17 @@ All 2,900 files shared with their recorded sources match in bytes. The
 backup contains all 33 additional license and notice files byte for byte.
 It excludes nine Python cache files in the captured package manifests. A
 private archive retains the exact bytes and modes of those nine files for
-the restore rehearsal. The private map also identifies 222 file modes that differ from
-Git's checkout mode classes. Exact mode and deployment replay remain open.
+the restore rehearsal. The private map also identifies 222 Git-package file
+modes that differ from Git's checkout mode classes.
+
+The [full package replay](skill-stack-doctor/skills-recovery-map-20261118.json#full_native_package_replay_20261120)
+used the original Manager to clone the pinned backup into a fresh isolated
+library. The clone matched 2,961 regular file bodies. Applying the captured
+mode data to 223 files, including one non-Git package file, and restoring the
+nine cached files completed the 2,970-file manifest. Native reindex preserved
+the exact bytes and modes, all 271 IDs, tags, and preset definitions and
+memberships. The separately owned Birdview runtime link was excluded from
+the fixture. Source revision rebinding and deployment are separate steps.
 The added `owner-intent` package matches its local source and has one Claude
 Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
@@ -457,7 +466,16 @@ local source, and reapply preserved the original ID, 29 files and modes,
 tag, empty preset membership, and one flat Hermes control deployment. The
 stable adoption code also repoints matched path references to the physical
 library before replacing their source directories. Its behavior on the six
-categorized registrations still needs independent desktop readback.
+categorized registrations was subsequently exercised on the original desktop.
+
+After the production Manager exited, the [isolated first-instance startup](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_categorized_startup_and_source_readback_20261120)
+opened the prepared fixture database and registered all six original Hermes
+paths as symlinks. Restoring the five original import types through native
+snapshot restore and rebinding `creative-ideation` to the captured Git
+revision preserved all six rows and 43 exact files. The production package
+count and deployment rows matched before and after. The isolated application exited.
+Integrate this operation with the full recovery map and verify rollback of the
+categorized registrations before publication.
 
 The [flat Hermes layout candidate](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_flat_layout_candidate_20261120)
 used the original Manager CLI to deploy, withdraw, and redeploy all six IDs in
