@@ -303,8 +303,11 @@ backend checks the directory signature when it resolves the command catalog.
 The earlier same-connection `/help` failure remains recorded. The Hermes
 consumer owner can use the Capabilities refresh on an authorized connection
 after reconciling the selected profile references, then confirm withdrawal,
-safe invocation refusal, and full restoration in that connection. This
-source review leaves actual Desktop behavior unverified.
+safe invocation refusal, and full restoration in that connection. The
+publisher's composer component test re-requested its mock catalog after
+invalidation. The running window was in another macOS Space and the
+read-only inspection could not verify the target session. Desktop
+withdrawal, refusal, and restoration remain unverified.
 
 The [Codex 0.170.0 natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#codex_native_natural_selection_20261119)
 used an isolated `CODEX_HOME` after startup sampling found history decoding
