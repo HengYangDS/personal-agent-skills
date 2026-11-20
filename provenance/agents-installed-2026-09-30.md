@@ -436,6 +436,16 @@ preserved all five IDs, 14 files and modes, tags, presets, and five existing
 flat Hermes deployments. The alias was removed. The same transition still
 needs readback against the categorized target rows after startup backfill.
 
+The original Manager recovered the [sixth source binding](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_startup_prebind_20261120)
+in a separate `creative-ideation` fixture. A local Git donor at signed
+`b7238a0` reproduced the production HTTPS URL, default branch, subpath, and
+both recorded revisions. The native no-force apply, rollback to the nested
+local source, and reapply preserved the original ID, 29 files and modes,
+tag, empty preset membership, and one flat Hermes control deployment. The
+stable adoption code also repoints matched path references to the physical
+library before replacing their source directories. Its behavior on the six
+categorized registrations still needs independent desktop readback.
+
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
