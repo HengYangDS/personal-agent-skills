@@ -295,6 +295,17 @@ that ID. The earlier explicit tasks and isolated withdrawal and restoration
 receipts retain their own runtime bindings. Running Desktop and account
 use remain unverified.
 
+The [installed Hermes Desktop refresh review](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_capabilities_refresh_20261120)
+identified a native candidate on the Capabilities Skills page. Pressing
+`r` outside an editable field refreshes that page's skill queries and
+invalidates composer completions in the installed renderer. The current
+backend checks the directory signature when it resolves the command catalog.
+The earlier same-connection `/help` failure remains recorded. The Hermes
+consumer owner can use the Capabilities refresh on an authorized connection
+after reconciling the selected profile references, then confirm withdrawal,
+safe invocation refusal, and full restoration in that connection. This
+source review leaves actual Desktop behavior unverified.
+
 The [Codex 0.170.0 natural-selection task](skill-stack-doctor/skills-recovery-map-20261118.json#codex_native_natural_selection_20261119)
 used an isolated `CODEX_HOME` after startup sampling found history decoding
 with the original home. The original app-server initialized, confirmed the
