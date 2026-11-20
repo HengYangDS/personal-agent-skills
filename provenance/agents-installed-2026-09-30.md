@@ -387,7 +387,12 @@ passed a same-ID preview with `content_changed=false` on its recorded default
 branch. All 29 source files matched the fixture in bytes and modes. The six
 temporary source refs stayed in place for startup. The desktop registration
 and restoration of the original source records still require an authorized
-isolated desktop route or a supported upstream registration operation.
+isolated desktop route or a supported upstream registration operation. A
+bounded launch of the existing application binary with the fixture HOME exited
+with code 0 after 18 seconds without a window or startup log. The isolated
+database remained at six local refs and zero target rows. This does not identify
+whether the single-instance path forwarded the launch or whether the startup
+callback ran. The launch receipt is retained.
 
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier

@@ -3184,7 +3184,9 @@
     "desktop_default_fixture": {
       "receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/desktop-default/desktop-default-prebind.json",
       "sha256": "f58302441e3d97204d4c527287dffc8b402e27c90a7ac42814c15478b46a4f5d",
-      "result": "The original CLI without an explicit root selected the isolated HOME's default Manager library and database, which the desktop startup resolver also uses. Native readback verified the six prepared local references, IDs, file hashes and modes, tags and presets. There is no external CLI state, pending migration or registered Hermes target. No desktop process was launched."
+      "result": "The original CLI without an explicit root selected the isolated HOME's default Manager library and database, which the desktop startup resolver also uses. Native readback verified the six prepared local references, IDs, file hashes and modes, tags and presets. There is no external CLI state, pending migration or registered Hermes target. A bounded launch of the existing application binary exited with code 0 before a desktop window or startup log appeared, leaving the six local refs and zero targets unchanged.",
+      "launch_receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/desktop-default/isolated-desktop-launch-20261120.json",
+      "launch_receipt_sha256": "67eac5fd3ce88e986c6ec86fdceb2326bf6a361bc2f0468d16f8fbb9b5acfa45"
     },
     "original_git_source_preview": {
       "receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/desktop-default/creative-original-source-preview.json",
@@ -3197,7 +3199,7 @@
       "content_changed": false,
       "result": "Original Manager selected the original Git HTTPS/default-branch binding. All 29 Git leaves matched file bytes and modes. The preview left all six prepared local source records and zero placements unchanged. Recheck the default-branch candidate immediately before any eventual effect. Successful startup, persistent original import refs and categorized placement persistence remain unverified."
     },
-    "custody": "The default-layout fixture, three receipts and 58 CLI streams remain with the existing recovery owner. The retired external CLI working fixture is reconstructible from the recorded backup and original streams. The default-layout fixture is retained until an authorized isolated startup consumes it or a shipped operation supersedes it."
+    "custody": "The default-layout fixture, four receipts and 58 CLI streams remain with the existing recovery owner. The retired external CLI working fixture is reconstructible from the recorded backup and original streams. The default-layout fixture is retained until an authorized isolated startup consumes it or a shipped operation supersedes it."
   },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }
