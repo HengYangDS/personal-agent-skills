@@ -415,9 +415,10 @@ Hindsight and OpenMontage both match their native sources and passed exact
 local-source rebinding in isolation. The [current REA readback](skill-stack-doctor/skills-recovery-map-20261118.json#rea_current_npm_source_readback_20261120)
 verified all nine production files and both deployment links against the
 installed npm 6.9.0 source and the verified npm archive manifest. The MIT
-notice remains at the npm package root. The 6.10.1 npm release is current
-and its Git tag changes six of the nine Skill files. Keep the current
-binding pending complete 6.10.1 npm source and consumer qualification.
+notice remains at the npm package root. The original 6.10.1 npm archive
+passed registry integrity verification. Compared with the 6.9.0 npm archive,
+six of nine Skill files changed and the root MIT notice matched. Keep the
+current binding pending same-ID rollback and actual consumer acceptance.
 
 ### Unproved scope and next action
 

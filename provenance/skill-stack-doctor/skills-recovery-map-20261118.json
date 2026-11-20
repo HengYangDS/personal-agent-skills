@@ -1022,10 +1022,29 @@
       "git_added_file_count": 0,
       "git_removed_file_count": 0,
       "publisher_root_notice_unchanged": true,
-      "disposition": "Retain the verified local npm source and current selections. The 6.10.1 Git and registry metadata identify a new candidate. Its npm Skill bytes and complete consumer lifecycle need separate qualification before promotion."
+      "npm_archive": {
+        "observed_at_utc": "2026-11-20T15:29:15Z",
+        "url": "https://registry.npmjs.org/rea-agents/-/rea-agents-6.10.1.tgz",
+        "compressed_bytes": 42255486,
+        "registry_integrity_verified": "sha512-3AWrfFEXppvC98FWhZR2Tzulnqs5xJQrSKmAub6+QME/I58Pr3h8pHqqwM30z2DvlnIx/8Hsu8woMngfi4SNyg==",
+        "skill_files": {
+          "SKILL.md":  {"sha256": "679b545b31730bfc0f91ebdcb4c5d519c8368ec366eb27b852b65e17635124e6", "bytes": 48164, "mode": "0o644"},
+          "references/android-applications.md":  {"sha256": "4fe894d463daaf9175192633186160fc50fb6718b5cc8186bf853377a9f72e7f", "bytes": 4092, "mode": "0o644"},
+          "references/connection-and-recovery.md":  {"sha256": "b5654bf13171b6fbe0dadaeccb48764de504ea560b3c8d55cf6831838c0fa776", "bytes": 19728, "mode": "0o644"},
+          "references/desktop-build.md":  {"sha256": "7e0b1ab7ff7372d39681bc88e924b4afbabd95091d13aba72928f55668a82b17", "bytes": 51806, "mode": "0o644"},
+          "references/environments.md":  {"sha256": "1be68bc9b15e5ace9b731a64125b64eb457ab0276c7961a41b6fa1240d179007", "bytes": 22010, "mode": "0o644"},
+          "references/evidence-workflows.md":  {"sha256": "ea6eaf1d11bb6d663503017aabc18e4c82b9f1f0277c35fc41ca63dda26ae602", "bytes": 12418, "mode": "0o644"},
+          "references/javascript-applications.md":  {"sha256": "2e264fbbb39030affa692553e603f6a28bee0cc822456ebfded836936615fb0c", "bytes": 16246, "mode": "0o644"},
+          "references/native-and-artifacts.md":  {"sha256": "e68e645a6ce67f5d3379655d4afb2a283058929e0df3855e1a9a0f9948241890", "bytes": 67757, "mode": "0o644"},
+          "references/runtime-observation.md":  {"sha256": "ff7ecd3d76c264e641804e025f6ec35d1cfe8b8aba006b226061ed71842a3c12", "bytes": 13171, "mode": "0o644"}
+        },
+        "notice":  {"bytes": 1064, "sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b", "mode": "0o644"},
+        "comparison": "Compared with the exact npm 6.9.0 archive manifest, six of nine Skill files change. No Skill paths are added or removed. The npm 6.10.1 entry carries 18 more bytes than the corresponding Git-tag entry. Its eight references match the Git tag. The root MIT notice matches the 6.9.0 archive."
+      },
+      "disposition": "Retain the verified local npm source and current selections. The new npm archive is verified. Same-ID rollback and actual consumer acceptance are still unproved for 6.10.1."
     },
     "also_rechecked": "The Remotion default branch remains at the commit in /remotion_guarded_update_review_20261119/publisher, with the same pinned Skill subtree. Its existing removal authorization dependency remains.",
-    "boundary": "Metadata and exact current source readback only. No npm install, Skill execution, Manager write, model request or license redistribution."
+    "boundary": "The npm release archive was inspected in memory for integrity, exact package bytes, modes and notice. No npm install, Skill execution, Manager write, model request or license redistribution."
   },
   "additional_current_publisher_sources": {
     "observed_at_local": "2026-11-18T20:09:57+08:00",
