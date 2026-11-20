@@ -394,6 +394,17 @@ database remained at six local refs and zero target rows. This does not identify
 whether the single-instance path forwarded the launch or whether the startup
 callback ran. The launch receipt is retained.
 
+A distinct LaunchServices attempt used `open -n -g` with the exact isolated
+`HOME` and `CFFIXED_USER_HOME`, while disabling inherited Git and GitHub
+credentials. `open` returned zero, but no separate Manager process persisted
+through the 20-second observation window and no process held the fixture DB.
+The original CLI read the same six IDs and local source refs with zero Hermes
+targets before and after. The fixture DB digest and production readback are
+recorded in the [new launch receipt](../build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/desktop-default/isolated-desktop-new-instance-launch-20261120.json).
+This does not establish whether a transient process forwarded to the existing
+instance or whether the startup callback ran. The original production Manager
+remained the only process observed holding the production database.
+
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
