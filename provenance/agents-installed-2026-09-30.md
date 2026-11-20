@@ -511,10 +511,10 @@ The [signed private backup](skill-stack-doctor/skills-recovery-map-20261118.json
 contains the tested 271 IDs, 480 literal deployments and 2,962 package
 files. The original Manager committed and pushed the tested map from an
 isolated library. GitHub verified the signature and snapshot tag. The
-complete remote tree and all blob bytes matched the rehearsal. Production
-still points to the earlier local backup commit and retains the tested
-package and deployment state. Verify the original Manager merge before
-advancing the production backup pointer.
+complete remote tree and all blob bytes matched the rehearsal. The
+production backup now points to the same signed commit after a native
+fast-forward from the verified predecessor. The exact runtime projection,
+file manifest and empty preset placeholder all passed readback.
 
 The [flat Hermes layout candidate](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_flat_layout_candidate_20261120)
 used the original Manager CLI to deploy, withdraw, and redeploy all six IDs in

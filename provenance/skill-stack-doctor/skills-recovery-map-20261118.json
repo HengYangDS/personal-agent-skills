@@ -3432,10 +3432,14 @@
     "receipts_sha256": {
       "publication-rehearsal.json": "5e0d7a7db2eabfff14ed79dbab11bf5a8154540f78fe1ce8d363d6a534ecabe7",
       "private-remote-publication.json": "6bc7b3795d3374fc0610d6f3fd3da3460e14e14ebed9d1f0cdd1d14cce5a154c",
-      "private-remote-full-readback.json": "4418986055c8ea00d55a9b25aceb8fe775fe6a1512e58f3b74a193ba78da53b5"
+      "private-remote-full-readback.json": "4418986055c8ea00d55a9b25aceb8fe775fe6a1512e58f3b74a193ba78da53b5",
+      "native-dirty-pull-control.json": "025bc755a4591e64c1daeace2d249c02041f75c53fa0162922e4e1e94483a99c",
+      "native-clean-pull-control.json": "7187e660e3641d53078a219c929f70a7394909672df7bd792582978438d48446",
+      "production-native-fast-forward-readback.json": "ad95c713b2558d52a08a3a982338cc1cc316a8df67df48f8ee0a58054167d31b"
     },
     "readback": "GitHub verified the signature and exact tag. A full independent clone hit its deadline. A separate incremental Git fetch began with the verified parent, obtained the signed commit, and checked all 3261 tree paths against the recursive GitHub response. Both changed blobs were downloaded through the GitHub blob API. Full binary readback compared all 2974 distinct blobs and 82804797 bytes. All 2962 package hashes matched, including the generated leaf carried in the private recovery manifest.",
-    "boundary": "The original Manager published from the verified isolated library. The production worktree still uses the preceding backup HEAD. Native pull may commit dirty state before fetching. Verify the exact pull and recovery-map result in isolation before changing that pointer. Running Desktop and deferred account surfaces remain outside this publication acceptance."
+    "production_fast_forward": "The dirty-pull fixture produced an extra merge that dropped the empty preset placeholder. The clean-pull fixture kept the exact signed tree. In production the original Manager temporarily restored one predecessor package through its verified source, fast-forwarded to the exact signed backup through the independently verified local donor, and rebound the same package to its signed source with identical bytes. Final readback matched the entire 271-ID, 480-path runtime projection and all 2962 file records. The worktree was clean, with the original remote, device signing identity and empty preset placeholder preserved.",
+    "boundary": "The original Manager published from the verified isolated library and production subsequently adopted the exact signed tree. Running-session and deferred account stages retain their previous acceptance limits."
   },
-  "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Signed private backup publication and full remote readback passed. Qualify the native pull result before changing the production-local backup pointer."
+  "open_acceptance": "Signed private backup publication, full remote readback and exact production readback passed. Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Promote further source updates only with exact package and rollback acceptance."
 }
