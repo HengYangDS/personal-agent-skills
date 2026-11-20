@@ -450,6 +450,16 @@ stable adoption code also repoints matched path references to the physical
 library before replacing their source directories. Its behavior on the six
 categorized registrations still needs independent desktop readback.
 
+The [flat Hermes layout candidate](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_flat_layout_candidate_20261120)
+used the original Manager CLI to deploy, withdraw, and redeploy all six IDs in
+a fresh isolated database. The original Hermes reader and Dashboard content
+handler returned the exact entry bodies, refused all six while withdrawn, and
+returned the same bodies after restoration. The configured independent fixture
+skill remained visible. The core `/plan` command prevents auto-registration of
+that Skill's short slash name. The checks cover the isolated candidate layout.
+Changing the required six production paths or accepting their rollback needs a
+separate decision and cutover proof.
+
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
