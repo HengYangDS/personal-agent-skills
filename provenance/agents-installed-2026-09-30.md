@@ -16,14 +16,13 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 ### Facts and evidence
 
-The [20 November production readback](skill-stack-doctor/skills-recovery-map-20261118.json#exact_production_readback_with_revisions_20261120)
+The [20 November production readback](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_placement_replay_20261120)
 verified 271 Skill IDs, 2,970 package files and all 480 literal deployment
 links. All 270 earlier IDs and 479 exact paths remain registered, including
 all six categorized Hermes targets. Both disabled clients remain disabled.
-The private recovery map now includes the resolved Git source and both
-Manager-recorded revision fields for each of the 260 Git skills. These record
-the observed Manager state. Upstream ancestry and fresh restore are separate
-acceptance checks. The previous private map remains available by digest.
+Five Git bindings advanced to revisions with identical package subtree IDs.
+The private map retains the resolved source and both Manager-recorded
+revision fields for each of the 260 Git Skills.
 
 The [recorded Git revision comparison](skill-stack-doctor/skills-recovery-map-20261118.json#manager_recorded_git_revisions_comparison_20261120)
 checked all 260 Git packages against the captured Manager source revisions.
@@ -47,8 +46,8 @@ Code target. Its isolated fresh-database recovery passed with its original
 ID, restored local source binding and exact Claude Code target. The Manager
 automatic backup at `8fe42f2` is unsigned and retains the earlier 591-pair
 manifest. Its entire tree matches the remote. A disposable Manager library
-created and pushed a signed synthetic snapshot. Publication of the actual map
-remains gated by native recovery of all registered targets.
+created and pushed a signed synthetic snapshot. Exact source rebinding in
+the integrated fixture remains a prerequisite for publishing the actual map.
 
 The original Manager updated [manage-skills](manage-skills/lineage.json)
 from official `v1.43.4` to `v1.44.0`. The update replaced only `SKILL.md`
@@ -474,8 +473,18 @@ paths as symlinks. Restoring the five original import types through native
 snapshot restore and rebinding `creative-ideation` to the captured Git
 revision preserved all six rows and 43 exact files. The production package
 count and deployment rows matched before and after. The isolated application exited.
-Integrate this operation with the full recovery map and verify rollback of the
-categorized registrations before publication.
+
+The [integrated recovery rehearsal](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_placement_replay_20261120)
+registered those six paths on the full package fixture and deployed the
+remaining 474 paths through the original CLI. It restored both custom agent
+registrations and both disabled states. All 480 deployment rows and symlinks
+were withdrawn and then restored. Original startup normalizes temporary
+source refs to the library, so the six matching nested sources were
+prebound again before the second startup. The isolated Hermes reader and
+Dashboard content handler verified exact bodies, refusal and restoration
+for all six. All 2,970 files retained their bytes and modes, and the Hermes
+configuration returned byte for byte. Finish exact source rebinding on this
+same fixture before producing the signed Manager backup.
 
 The [flat Hermes layout candidate](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_flat_layout_candidate_20261120)
 used the original Manager CLI to deploy, withdraw, and redeploy all six IDs in
@@ -494,11 +503,10 @@ literal targets survived. All 90 production package trees also match the
 default-branch source commit, and all 78 recorded recovery revisions match
 their respective package trees. The new map was exercised in a fresh native
 fixture. It restored all 270 IDs, 473 exact deployment pairs and both disabled
-clients, preserving the complete package manifest. The six remaining Hermes
-pairs are the categorized paths above. Qualify a supported operation that
-registers those paths. On a fresh DB, reconcile omitted local and import refs with
-their destination owners and keep the retired source excluded. Then sign,
-publish and read back the exact tested map.
+clients, preserving the package manifest. The integrated rehearsal above
+supersedes that placement result. On the integrated fixture, reconcile
+omitted local and import refs with their destination owners while preserving
+the retired source's state. Then sign, publish and read back the exact tested map.
 
 Claude Code and Hermes still owe useful model tasks. Natural selection and
 running Desktop behavior remain unproved. The user deferred ChatGPT and
