@@ -3222,7 +3222,19 @@
       "production_readback": {"skill_ids": 271, "deployment_pairs": 480, "hermes_pairs": 135, "disabled_clients": ["gemini_cli", "github_copilot"], "library_head": "8fe42f2276d8c817e39f4a55942e708e489b23f3", "library_worktree_clean": true, "manager_pid": 47818},
       "result": "LaunchServices returned success, but no separate Manager process persisted and the startup callback was not observed. The post-launch CLI readback retained the six local source refs with zero Hermes target rows. No production write was issued by this attempt."
     },
-    "custody": "The default-layout fixture, five receipts and 58 CLI streams remain with the existing recovery owner. The retired external CLI working fixture is reconstructible from the recorded backup and original streams. The default-layout fixture is retained until an authorized isolated startup consumes it or a shipped operation supersedes it."
+    "git_snapshot_restore_control_20261120": {
+      "receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/git-restore-check/native-git-restore.json",
+      "sha256": "42ee23ac892d8c4e9e8a21542ae21f6d6cfdeda29cc5097622361159789eb6dc",
+      "input_backup": "8fe42f2276d8c817e39f4a55942e708e489b23f3",
+      "pair_comparison": {"historical": 591, "current_map": 480, "common": 479, "historical_only": 112, "current_only": 1},
+      "fixture_readback": {"skill_ids": 6, "staged_nested_hermes_paths": 6, "hermes_targets_before": 0, "hermes_targets_after": 0, "package_file_instances_preserved": 86, "native_command_streams": 16},
+      "result": "Original Manager 1.44.0 restored the entire historical deployment-targets.json byte for byte. Its subsequent index readback left the selected skill, source, tag, preset membership and target rows unchanged. Native rollback removed the restored file and preserved the checked rows, package bytes and modes. The six packages and their literal Hermes staging paths came from the recorded snapshot; the fixture did not replay the historical deployments or run the desktop backfill.",
+      "stable_restore_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/bin/skills-manager-cli.rs#L3688-L3691",
+      "stable_index_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/sync_metadata.rs#L162-L298",
+      "singleton_source": "https://github.com/tauri-apps/plugins-workspace/blob/single-instance-v2.4.0/plugins/single-instance/src/platform_impl/macos.rs#L19-L73",
+      "desktop_boundary": "The active Manager's Unix socket in /tmp is keyed by the app identifier. A different HOME on the same host leaves that socket shared. The authorized independent desktop check must verify the actual isolated database and original backfill before testing source restoration."
+    },
+    "custody": "The default-layout startup fixture and its receipts remain with the existing recovery owner until an authorized isolated startup consumes it or a shipped operation supersedes it. The Git restore control retains its receipt and original command streams under the same owner."
   },
   "open_acceptance": "Qualify running Desktop behavior through supported native surfaces. Keep the recorded Claude Code and Hermes task output limits. Deferred ChatGPT and Claude Desktop/Cowork journeys require authorized workspaces. Native signing and push passed in isolation with a synthetic manifest. The complete signed production map still requires isolated restoration of all 480 explicit pairs. Continue the outstanding primary-publisher and shared-reference checks."
 }

@@ -405,6 +405,17 @@ This does not establish whether a transient process forwarded to the existing
 instance or whether the startup callback ran. The original production Manager
 remained the only process observed holding the production database.
 
+The [isolated Git restore control](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_startup_prebind_20261120)
+restored the complete historical selection file byte for byte through Manager
+1.44.0 and then re-read its index. All six package IDs and 86 central and nested
+file instances kept their bytes and modes. The Manager still registered zero
+Hermes targets, and restoring the preimage removed the selection file without
+changing the checked rows or files. The historical file has 112 pairs absent
+from the current map and omits one current pair. Keep it as recovery evidence.
+The next registration check needs an authorized isolated desktop on which the
+original startup backfill can run. The live app holds the Tauri socket in `/tmp`,
+so another `HOME` on this host still encounters the same single-instance gate.
+
 The original Manager applied the private HTTPS default-branch binding for
 `frontend-ui-engineering` and restored the earlier
 SSH binding in isolation. The same ID, files, modes, tags, presets and six
