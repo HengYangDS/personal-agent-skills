@@ -246,6 +246,15 @@ refused its exact identifier on readback. This covers live gateway command
 resolution without submitting a model task. The running Desktop's input
 and withdrawal lifecycle remain separate acceptance.
 
+The [project trust lifecycle](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_project_trust_lifecycle_20261122)
+used a disposable project and one connection to its original isolated
+Hermes gateway. Native `skills untrust` removed the project Skill from the
+catalog and slash invocation returned `unsupported_command`. Native
+`skills trust` restored the same catalog entry and complete signed body on
+that connection. This provides a reversible project-scoped route for a
+Desktop test without changing the production library. The running Desktop's
+renderer and model turn were outside this trial.
+
 The original Manager promoted the reviewed `evidence-auditor` and
 `skill-stack-doctor` packages from signed
 [`2623686`](https://github.com/HengYangDS/personal-agent-skills/commit/262368616d3a0971c8dde6f8f71498b57476afa3).
