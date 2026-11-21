@@ -191,14 +191,26 @@ relative paths and read the complete entry from each of the six categorized
 paths. This proves Hermes reader access to staged copies. Manager still has
 473 registered fixture pairs.
 
-Production Manager PID 73175 still owns its database and single-instance
-socket. Resume the verified background first-instance startup in the prepared
-isolated HOME once both are free. Read back the six paths, restore their
-original source bindings, and check withdrawal, refusal and restoration against
-signed input `af9a95e`. Both upstream proposals remained open and unmerged at
-the check, [PR 554](https://github.com/xingkongliang/skills-manager/pull/554)
-and [PR 601](https://github.com/xingkongliang/skills-manager/pull/601).
-Running Desktop and account/workspace acceptance remain open.
+The production instance later released the database and desktop socket.
+The original Manager registered all six exact Hermes paths in the prepared
+isolated HOME, restored all five import types from their signed metadata,
+and rebound `creative-ideation` to its recorded Git revision.
+The [current recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#current_categorized_lifecycle_and_hermes_guard_20261121)
+records 271 IDs and exactly 479 target rows after restoration. The six
+withdrawn paths refused native reads and returned Dashboard 404 responses.
+Restoration returned the same bodies, source bindings, link paths, tags,
+presets, disabled states, all 2,950 package file records and modes, and the
+exact Hermes configuration. The core `/plan` command keeps its original
+precedence. The observed production database was unchanged.
+
+The default production Hermes profile now uses the original content lock
+for all 135 selected Manager packages and stages eligible Skill writes for
+approval. Native reader and slash-command checks passed on one flat and one
+categorized link. Both alias and canonical paths met the native refusal
+checks. The selected entry bytes, both native extra references and unrelated
+configuration were preserved. The lock covers the tested Hermes tools.
+Arbitrary foreground programs, running Desktop interactions and account
+workspaces retain separate acceptance.
 
 The [Planning With Files v3.29.0 release](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.0)
 at `c37abd73ff25f309a7b1b5991ef2149d5858bc49` retains the 28-file Codex
