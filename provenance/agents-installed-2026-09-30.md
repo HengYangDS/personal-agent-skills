@@ -42,14 +42,13 @@ current recovery-map target is therefore 271 IDs and 479 deployment pairs; the
 handoff's 270-ID baseline is historical for this updated scope.
 
 The current machine-local map is
-`build/runtime/work/skills-recovery-map-20261118/current-exact-recovery-map-20261121.json`
-with SHA-256 `bceeb19332846798fed4205ffa4d444d0230e87e6078cf33d44ca2edcafbd053`.
-It contains 271 IDs, 479 deployment pairs and 2,950 package-file records. Its
-semantic names, IDs, source identities, tags, presets and agent sets match the
-current native CLI list. The current package manifests for Remotion (132 files)
-and `evidence-auditor` (3 files) are recorded in the same evidence owner. The
-delta proof is
-`build/runtime/work/skills-recovery-map-20261118/current-map-delta-proof-20261121.json`.
+`build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.29.0-candidate-20261121/current-exact-recovery-map.json`
+with SHA-256 `0604fed1aed774b902090ea8b9f8ffd77f559c135181359d9ba86fdc729a104f`.
+It contains 271 IDs, 479 deployment pairs and 2,950 package-file records.
+All names, IDs, sources, tags, presets and agent sets matched the live Manager
+readback. The 186 other source revision advances matched their previous Git
+subtrees. The current Remotion source revision matched all 132 live file bodies
+and modes, correcting the old recovery reference.
 
 Six fresh `skills status` reads return `deployed: true` and the exact categorized
 target paths under the existing `hermes` key. `hermes config get --json
@@ -64,24 +63,23 @@ discovery for the other entries remains unverified.
 The fresh native `agents list` read shows Gemini CLI and GitHub Copilot as
 installed and disabled. Neither setting changed in this pass.
 
-The original Manager 1.44.0 Skills Library view shows zero pending updates. The
-latest stable release is [`v1.44.0`](https://github.com/xingkongliang/skills-manager/releases/tag/v1.44.0),
-matching the installed version. A fresh `skills check --all` result has no Git
-update candidates; the only exception is `local-mem0-memory` with
-`source_missing`. The earlier report of ten pending updates is not reproduced
-by this readback.
+The earlier same-day Manager 1.44.0 Skills Library view showed zero pending
+updates. A corresponding `skills check --all` found only the retired
+`local-mem0-memory` source missing. The latest stable release remains
+[`v1.44.0`](https://github.com/xingkongliang/skills-manager/releases/tag/v1.44.0),
+matching the installed version. The later Planning With Files update used an
+uncached check of that exact ID.
 
-At 15:02 CST, independent GitHub readback verified the signed private backup
-[`ac823ed4b98c70bf79018fc1896fa449697e8711`](https://github.com/HengYangDS/personal-agent-skills-library/commit/ac823ed4b98c70bf79018fc1896fa449697e8711)
-and snapshot tag `sm-v-20261121-070012-ac823ed`. Skills Manager 1.44.0 committed
-and pushed the verified map from an isolated checkout. The sole changed blob is
-`deployment-targets.json`. The previous blob remains available at parent
-`f4d285eb97e7f9c227574b67684d3f995edb5d57`. The remote tree and modes matched
-the isolated candidate.
-Independent fetch and readback matched all 2,970 distinct blobs and all 2,950
-package-file records, including one generated preimage carried in the map.
-The rehearsal, publication and readback receipts are in
-`build/runtime/work/skills-recovery-map-20261118/current-native-backup-publication-20261121/`.
+At 15:49 CST, independent GitHub readback verified the signed private backup
+[`07ff7f692357dbe2694d012b83cdb2614b57cb89`](https://github.com/HengYangDS/personal-agent-skills-library/commit/07ff7f692357dbe2694d012b83cdb2614b57cb89)
+and snapshot tag `sm-v-20261121-074801-07ff7f6`. Skills Manager 1.44.0 committed
+and pushed only the new `deployment-targets.json` from an isolated checkout.
+The automatic parent `7e150eb07b203d655c220c6c1bcc577fbd971acc` carries the ten
+Planning With Files content changes. The prior signed recovery commit is
+`ac823ed4b98c70bf79018fc1896fa449697e8711`. Independent fetch matched the
+complete remote tree, modes and all 2,970 distinct blobs. The resulting map
+matched 2,950 package-file records, including one generated preimage.
+The native receipts are in the candidate evidence directory's `signed-backup/`.
 
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
@@ -119,9 +117,10 @@ registered all six exact paths in a fresh database using the original Manager
 1.44.0. The [integrated replay](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_placement_replay_20261120)
 verified withdrawal, reader refusal and restoration, and the [source replay](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_source_replay_20261120)
 restored the original bindings. All 12 referenced integrated receipts matched
-their recorded hashes. All six complete package records match between the
-replayed 480-pair map and the current signed 479-pair map. The sole removed
-pair is `fireworks-tech-graph` for Claude Code. The same 161 deployed IDs retain
+their recorded hashes. All six package and deployment records match the
+replayed 480-pair map except the two recorded `creative-ideation` revisions,
+which advanced to an identical source subtree. The sole removed pair is
+`fireworks-tech-graph` for Claude Code. The same 161 deployed IDs retain
 their [source and role coverage](skill-stack-doctor/skills-recovery-map-20261118.json#deployed_source_role_coverage_20261119).
 
 The current signed snapshot still needs a complete isolated replay. The
@@ -135,17 +134,21 @@ The [Planning With Files v3.29.0 release](https://github.com/OthmanAdi/planning-
 at `c37abd73ff25f309a7b1b5991ef2149d5858bc49` retains the 28-file Codex
 package and root MIT notice, with no path or executable-mode changes from
 v3.28.1. The complete entry diff changes only the version, and the remaining
-nine changes affect scripts outside the in-use native-file workflow. The live
-Codex link and its v3.28.1 host entry still match the signed distribution.
+nine changes affect scripts outside the in-use native-file workflow.
 Original Manager 1.44.0 upgraded the isolated Git-bound ID to v3.29.0.
 One original Codex 0.171.0 app-server connection read all 28 candidate files,
 refused the withdrawn path, and read all files after restoration, rollback
 and reapply. The tag, empty preset membership, modes and exact Codex target
 survived. The lifecycle receipt and donor bundle are retained in
 `build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.29.0-candidate-20261121/`.
-The next operation is to publish the exact tested bytes through the existing
-source repository, then apply and verify the original Manager same-ID update.
-Model execution and running Desktop refresh remain outside this receipt.
+The exact candidate was published in signed
+[`2e3007688d6a97e1c88cf20a2d403dd53fba162e`](https://github.com/HengYangDS/personal-agent-skills/commit/2e3007688d6a97e1c88cf20a2d403dd53fba162e).
+The original Manager then updated ID `5adb16f7-1552-45ad-bc69-d5ebf43b7619`
+in production. Its default-branch source records that commit for both
+revisions, with the same `planning` tag, no preset, and the same Codex link.
+A fresh original Codex filesystem reader returned all 28 files at that
+production path. Model execution and running Desktop refresh remain outside
+this receipt.
 
 `agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
 backup view. The backup link and an exact `find` both returned
