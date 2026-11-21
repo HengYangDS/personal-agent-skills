@@ -219,10 +219,14 @@ The deployment alias and canonical package both returned all three package
 files and refused writes at the filesystem.
 
 The default production profile uses the local backend. Its deployed
-`manage-skills` invokes the original macOS Skills Manager CLI, a Mach-O binary
-that requires a host route outside the Linux terminal container. A default
-Docker cutover requires an original host execution route for that workflow
-within the proposed policy. An [isolated macOS trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_filesystem_fixture_20261121)
+`manage-skills` invokes the original macOS Skills Manager CLI. The
+[official Linux arm64 CLI trial](skill-stack-doctor/skills-recovery-map-20261118.json#manager_linux_readonly_library_20261122)
+returned native repository and Skill status with the isolated package
+library mounted read-only and a disposable writable Manager state directory.
+With the same state directory mounted read-only, repository status failed
+at database initialization. A production Docker cutover still needs an
+original execution route for authoritative Manager queries within the
+filesystem boundary. An [isolated macOS trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_filesystem_fixture_20261121)
 proved that the local Hermes terminal can run the original Manager's
 `repo status` under a filesystem restriction that denies writes at both
 package paths. Apple marks the tested `sandbox-exec` command deprecated.
@@ -234,9 +238,13 @@ used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
 catalog showed `evidence-auditor` enabled and locked. The original draft
 editor's background accessibility input did not enable Send. The unsent
-draft was closed and the original view restored. Model invocation and
-same-connection withdrawal, refusal and restoration remain open. ChatGPT
-and Claude Desktop/Cowork require specifically authorized workspaces.
+draft was closed and the original view restored. A
+[later accessibility check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_background_draft_20261122)
+found the running window. The project control opened an unsent tab whose
+editor already contained text of unverified ownership. The tab and text
+were left in place. Model invocation and same-connection withdrawal, refusal
+and restoration remain open. ChatGPT and Claude Desktop/Cowork require
+specifically authorized workspaces.
 
 The [running Hermes gateway check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_live_gateway_slash_readback_20261122)
 resolved both native slash commands from the live profile catalog and
