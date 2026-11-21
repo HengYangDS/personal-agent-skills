@@ -88,7 +88,7 @@ preserves that entry and corrects one reference example verified to split
 paths containing spaces. The corrected example hashes package files without
 following nested symlinks. The original Manager passed isolated update,
 rollback and reapply, then updated the production ID with all three deployed
-paths preserved. The pinned replay remains at signed input `07ff7f6`.
+paths preserved. The isolated replay now uses signed input `af9a95e`.
 
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
@@ -144,15 +144,26 @@ startup registration step. The fixture and native receipts are in
 The consumer-owned Birdview dependency link was omitted from the fixture
 to keep it isolated from the live dependency tree.
 
-Native no-force binding restored 259 of the 260 recorded Git sources.
+Native no-force binding restored 259 of the 260 recorded Git sources
+against the prior signed input.
 The pinned AI SDK donor was missing 18 objects needed by Git sparse checkout.
 Fetching those objects from the exact public commit and verifying each Git
 object ID let the original Manager bind the recorded revision. Both retained
 notices survived the native snapshot restoration. The `evidence-auditor`
 fixture bound the recorded Git revision against its original source files,
 then recovered the complete package from the pinned signed backup. The
-publisher path alone lacks the backed-up adaptation. Later production edits
-remain in the unsigned automatic backup and outside this rehearsal.
+publisher path alone lacked the backed-up adaptation at that revision.
+
+The original Manager then restored the three exact changed blobs from signed
+input `af9a95e` into the prepared fixture and verified forward restore,
+rollback and reapply. Native no-force binding advanced 187 source records,
+including the corrected `evidence-auditor` source, to the exact revisions in
+the current map. Final isolated readback matched 259 of 260 Git bindings and
+all 2,950 file records and modes, 271 IDs, tags, presets, both disabled
+clients and 473 registered targets. The six categorized inputs and their
+temporary local bindings survived. The new receipts are
+`native-latest-snapshot-transition.json` and
+`native-latest-source-revisions.json` in the same fixture.
 
 All six local and import references outside the categorized Hermes set are
 recovered. This includes the four live local paths, the original archive
