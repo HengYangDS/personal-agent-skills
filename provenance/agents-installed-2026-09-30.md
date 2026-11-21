@@ -143,23 +143,25 @@ startup registration step. The fixture and native receipts are in
 The consumer-owned Birdview dependency link was omitted from the fixture
 to keep it isolated from the live dependency tree.
 
-Native no-force binding restored the exact recorded coordinates and revisions
-of 257 Git entries. This includes 31 entries restored through the staged
-publisher-only snapshot. The full snapshot restored all 34 retained files at
-their recorded modes. The private fixture temporarily used Git checkout modes
-for two `codex-thread-messaging` files to satisfy the native content guard,
-then restored and verified both `0700` modes. The original CLI also rebound
-four exact local source paths. The retired `local-mem0-memory` source remains
-absent. Final readback matched the 2,950 package files and modes and 473
-registered targets. The receipts are in the same fixture.
+Native no-force binding restored 259 of the 260 recorded Git sources.
+The pinned AI SDK donor was missing 18 objects needed by Git sparse checkout.
+Fetching those objects from the exact public commit and verifying each Git
+object ID let the original Manager bind the recorded revision. Both retained
+notices survived the native snapshot restoration. The `evidence-auditor`
+fixture bound the recorded Git revision against its original source files,
+then recovered the complete package from the pinned signed backup. The
+publisher path alone lacks the backed-up adaptation. Later production edits
+remain in the unsigned automatic backup and outside this rehearsal.
 
-Three Git entries remain open. The original `ai-sdk` preflight timed out on
-both a prepared exact donor and the earlier shallow donor. The complete
-fixture was restored, including the retained notices. The signed
-`evidence-auditor` map names a source revision that lacks a backed-up
-reference file. The native startup step holds the temporary local source
-binding for `creative-ideation`. Recover the import bindings and retired
-local reference through the original Manager when validating the full input.
+All six local and import references outside the categorized Hermes set are
+recovered. This includes the four live local paths, the original archive
+import and the retired `local-mem0-memory` reference mapped to the fixture
+HOME. The Manager reports `source_missing` for that retired source. The
+production retired path remains absent. Final readback matched the 2,950
+file records and modes, 473 registered paths, original IDs, tags, presets
+and both disabled clients. Exact Git binding for `creative-ideation` and
+the five categorized import references follow their desktop registration.
+The native receipts remain in the same fixture.
 
 The production Manager still owns its database and single-instance socket.
 Resume the previously verified first-instance startup in the prepared
