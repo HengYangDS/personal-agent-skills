@@ -229,11 +229,14 @@ package paths. Apple marks the tested `sandbox-exec` command deprecated.
 The application has no App Sandbox entitlement, and a supported Hermes
 launcher integration remains unverified.
 
-The running Hermes Desktop exposes its native menu bar through the background
-driver. Its native New Window action activates the peer window when it
-appears. The task and withdrawal journey still requires an observable
-background window. ChatGPT and Claude Desktop/Cowork require specifically
-authorized workspaces.
+The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
+used the existing window in the `personal-agent-skills` workspace. Both
+Skill details returned their complete rendered Markdown bodies, and the
+catalog showed `evidence-auditor` enabled and locked. The original draft
+editor's background accessibility input did not enable Send. The unsent
+draft was closed and the original view restored. Model invocation and
+same-connection withdrawal, refusal and restoration remain open. ChatGPT
+and Claude Desktop/Cowork require specifically authorized workspaces.
 
 The original Manager promoted the reviewed `evidence-auditor` and
 `skill-stack-doctor` packages from signed
