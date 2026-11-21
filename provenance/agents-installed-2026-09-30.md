@@ -210,16 +210,22 @@ categorized link. Both alias and canonical paths met the native refusal
 checks. The selected entry bytes, both native extra references and unrelated
 configuration were preserved. The lock covers the tested Hermes tools.
 
-The [isolated Hermes Docker test](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_docker_readonly_fixture_20261121)
-used the native backend with explicit read-only mounts. The complete Skill and
-helper ran through a categorized alias. Both the alias and canonical path read
-all three files and refused write and create operations at the filesystem.
-The default production profile still uses the local backend. A Docker cutover
-would change all foreground tasks and requires compatibility proof for that
-profile. The running Hermes Desktop exposed no surface through the background
-driver. Its task and withdrawal journey still require an observable window.
-ChatGPT and Claude Desktop/Cowork still require specifically authorized
-workspaces.
+The [isolated Hermes Docker tests](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_docker_readonly_fixture_20261121)
+used the native backend with explicit read-only mounts. The real, signed
+`evidence-auditor` Skill and its full reference loaded through the native
+reader. The native terminal distinguished the Git commit blob, worktree file
+and deployed reference, then wrote a report to the disposable workspace.
+The deployment alias and canonical package both returned all three package
+files and refused writes at the filesystem.
+
+The default production profile uses the local backend. Its deployed
+`manage-skills` invokes the original macOS Skills Manager CLI, a Mach-O binary
+that requires a host route outside the Linux terminal container. A default
+Docker cutover requires an original host execution route for that workflow
+within the proposed policy. The running Hermes Desktop exposed no surface
+through the background driver. Its task and withdrawal journey still require
+an observable window. ChatGPT and Claude Desktop/Cowork still require
+specifically authorized workspaces.
 
 The original Manager promoted the reviewed `evidence-auditor` and
 `skill-stack-doctor` packages from signed
