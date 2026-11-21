@@ -282,7 +282,13 @@ the six categorized Hermes paths. The map carries one generated Python cache
 preimage and the exact modes for 223 files whose permissions Git cannot encode.
 The production checkout still had `f4c0fb8` at HEAD during readback. The
 production file and link match and the signed remote publication are verified.
-The production checkout's adoption of the signed commit remains unverified.
+The production checkout's adoption remains held. An
+[isolated dirty-pull rehearsal](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_recovery_dirty_pull_20261122)
+used the original Manager against the independently verified signed donor.
+The command returned success and preserved the four package files, but
+produced a different commit and tree. The empty preset placeholder and a
+synthetic stand-in for the owner-unknown temporary path disappeared.
+The production checkout and its original temporary file were preserved.
 
 Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes `f4664fc` native readers
 returned all five files from the two packages through the production deployment
