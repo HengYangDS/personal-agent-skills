@@ -220,11 +220,32 @@ same-ID update, rollback and reapply. Production kept both original IDs,
 all six affected links and all 479 registered paths. The existing publisher
 version of Fireworks was unchanged.
 
-The [new recovery candidate](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
+The [new recovery map](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
 matches 271 IDs, 479 registered paths and 2,951 file records in production.
 It adds one reference and updates three files across the two packages.
 Of the 188 changed source-revision records, only those two package subtrees
-changed. The candidate awaits isolated replay and native signed publication.
+changed. The original Manager applied, rolled back and reapplied the five-path
+delta in isolation. The final fixture readback matched all 260 Git bindings
+and restored the two temporary mode adjustments to `0700`.
+
+The original Manager published the tested map in signed
+[`6181cfc`](https://github.com/HengYangDS/personal-agent-skills-library/commit/6181cfc986f653d548e982795ba95a9737c6dbb7)
+with tag `sm-v-20261121-140401-6181cfc`. The
+[independent readback](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_recovery_publication_20261121)
+verified the GitHub signature, 4,069 recursive tree entries and modes, 2,971
+distinct blobs, the exact map bytes and the empty preset placeholder. All
+2,951 package file records and 479 literal targets matched production, including
+the six categorized Hermes paths. The map carries one generated Python cache
+preimage and the exact modes for 223 files whose permissions Git cannot encode.
+The production checkout still had `f4c0fb8` at HEAD during readback. The
+production file and link match and the signed remote publication are verified.
+The production checkout's adoption of the signed commit remains unverified.
+
+Fresh Codex 0.171.0 and Hermes `f4664fc` native readers returned all five files
+from the two packages through the production deployment paths. This covers
+complete reads. The accepted task receipts retain their recorded versions and
+surfaces. The new reads did not submit a model task or use an existing Desktop
+session.
 
 The [Planning With Files v3.29.0 release](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.0)
 at `c37abd73ff25f309a7b1b5991ef2149d5858bc49` retains the 28-file Codex
