@@ -31,17 +31,24 @@ the only library writer.
 
 The fresh native Manager `repo status` reports 271 Skill IDs. Summing the
 `deployed_to` arrays in the current `skills list --json` read yields 479 pairs.
-The 20 November receipt separately records 480 literal target links, so the
-one-pair difference between the two readings remains unreconciled. The added
-`owner-intent` local-source Skill (`4aa04164-d32b-421e-bb4d-66d0e1df449a`)
-accounts for the 271st ID and one Claude Code pair; its source belongs to another
-project and remains untouched. It does not by itself explain the pair-count
-difference.
+The 20 November remote map records 480 literal target links. Its only pair
+absent from the live Manager projection is `fireworks-tech-graph -> claude_code`:
+current `skills status` lists only Codex and Hermes, and the Claude Code target
+path is absent. The added `owner-intent` local-source Skill
+(`4aa04164-d32b-421e-bb4d-66d0e1df449a`) accounts for the 271st ID and one
+Claude Code pair; its source belongs to another project and remains untouched.
+The active 270-ID objective therefore conflicts with the exact current library.
+Do not delete or omit `owner-intent` merely to force the earlier count.
 
-Six fresh `skills status` reads return the categorized Hermes paths under the
-existing `hermes` key. The built-in agent still has one base `skills_dir` and no
-path override. `agents add-custom` creates a separate unique agent key, so it
-cannot reconstruct those per-Skill paths under `hermes`.
+Six fresh `skills status` reads return `deployed: true` and the exact categorized
+target paths under the existing `hermes` key. `hermes config get --json
+skills.external_dirs` also contains the six matching profile-relative entries;
+all six live links point into the central library and contain `SKILL.md`. The
+built-in Manager agent still has one base `skills_dir` and no global path
+override. `agents add-custom` creates a separate unique key, so it cannot
+reconstruct the current same-key rows. `hermes skills list --source all`
+displayed `nano-pdf`, `petdex` and `/plan` among these targets; live runtime
+discovery for the other entries remains unverified.
 
 The fresh native `agents list` read shows Gemini CLI and GitHub Copilot as
 installed and disabled. Neither setting changed in this pass.
@@ -55,14 +62,18 @@ by this readback.
 
 The current remote backup `main` is commit
 `79fa8e820bb427b4feaee68960a3b108ab526e3b`, tree
-`3f93544921e719de2c412ebf4d254a6071fc2995`. The local Manager backup checkout
-is clean at the same commit and tree. That commit has 3,248 tracked files, and
-the GitHub recursive tree contains 4,065 file-and-directory entries. All 271
-per-Skill records share the keys `enabled`, `path`, `path_key`, `schema_version`,
-`skill_id`, `source`, and `tags`; none contains deployment or target fields.
-GitHub reports the commit as `verified: false` with reason
-`unsigned`. This backup cannot restore the 479 listed pairs or the six
-categorized Hermes paths, and it does not meet the signed-backup requirement.
+`3f93544921e719de2c412ebf4d254a6071fc2995`. It is an `auto backup` commit from
+2026-11-21 09:04 CST and descends from the signed `412bcacae174cd351614edb7a593a090fd65985e`.
+The root `deployment-targets.json` blob is unchanged between those commits at
+`6c92089986e91a7a53616a8bb7544a9ed6010610`. It records 271 IDs, 480 literal
+pairs, all six categorized Hermes paths and both disabled-client states. Its
+only stale pair is `fireworks-tech-graph -> claude_code`. The 271 per-Skill
+records themselves omit deployment fields; that does not mean the root recovery
+map is absent. GitHub reports current `main` as `verified: false`, reason
+`unsigned`. The signed ancestor's complete 20 November remote readback proves
+that historical 271/480 snapshot, not the current 271/479 projection. Current
+`main` also predates the 09:25 CST Remotion update, so post-update package
+bytes and modes are not proven by either backup readback.
 
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
@@ -70,10 +81,10 @@ The live Manager copy of `fireworks-tech-graph`
 the `design` tag, no preset, and the CLI-declared Codex and Hermes pairs. Tag
 `v1.2.0` resolves to tag object `d7196e5347a27b7a9f24ededd5ca6dfe0885c6a1`
 and commit `ea534c2d2817d43e4c02fe0ea9f67dfced6dece3`. All 122 package files
-match that publisher subtree in bytes and modes.
-The UI card also displayed Claude Code as synced, which conflicts with the
-current CLI status. The documented command-palette shortcut did not open, so no
-detail view resolved that disagreement and no deployment was changed.
+match that publisher subtree in bytes and modes. Current native status confirms
+only Codex and Hermes deployments; the Claude Code target path is absent. The
+older UI card and recovery-map row were stale, and no deployment was changed in
+this pass.
 
 The live `evidence-auditor` package
 (`f4b5440e-ca9a-463e-830a-ba42c1640648`) retains source ref
@@ -88,16 +99,20 @@ native `Read File` tool once to audit this retrospective. The machine-local,
 redacted session export at
 `/Users/yheng/projects/personal-agent-skills/build/evidence/hermes-evidence-auditor-20261121.jsonl`
 has SHA-256 `f24fd5ed62ba041a8c331f5843675c8a9f9d4ebfc918eb488cc84b4a7e9d3c88`.
-The task found the 271/479 versus historical 271/480 discrepancy and the
-unsigned target-free backup. It did not test withdrawal, refusal, or restoration.
+The task found the 271/479 versus historical 271/480 discrepancy. Its
+target-free backup interpretation was based on the per-Skill records and missed
+the root `deployment-targets.json`; that map is present but stale by one pair,
+and the current automatic-backup commit is unsigned. The task did not test
+withdrawal, refusal, or restoration.
 
-The current blocker remains the original Manager's lack of same-key,
-per-Skill Hermes path recovery and deployment-row backup support. The six live
-paths remain intact. Do not publish the stale 270-ID map or alter `owner-intent`
-to fit its count. Resume publication only after a supported Manager release can
-restore the six registrations under `hermes` and the tested remote backup
-contains every explicit pair with a verified signature. Account/workspace and
-other consumer lifecycle acceptance remain unproved.
+The live six-path Hermes registrations and matching native `external_dirs`
+configuration are verified. Exact same-key restoration through a fresh Manager
+database remains unproved; the live configuration does not prove that Manager
+can recreate its target rows. The signed remote snapshot is complete for its
+historical 271/480 state, while current production is 271/479 and the current
+remote `main` is unsigned. Preserve `owner-intent` until its conflict with the
+270-ID objective is resolved. Account/workspace and other consumer lifecycle
+acceptance remain unproved.
 
 ### Facts and evidence
 
