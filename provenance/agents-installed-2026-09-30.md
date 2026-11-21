@@ -137,7 +137,15 @@ package and root MIT notice, with no path or executable-mode changes from
 v3.28.1. The complete entry diff changes only the version, and the remaining
 nine changes affect scripts outside the in-use native-file workflow. The live
 Codex link and its v3.28.1 host entry still match the signed distribution.
-Promotion of v3.29.0 awaits a same-ID lifecycle and rollback on that candidate.
+Original Manager 1.44.0 upgraded the isolated Git-bound ID to v3.29.0.
+One original Codex 0.171.0 app-server connection read all 28 candidate files,
+refused the withdrawn path, and read all files after restoration, rollback
+and reapply. The tag, empty preset membership, modes and exact Codex target
+survived. The lifecycle receipt and donor bundle are retained in
+`build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.29.0-candidate-20261121/`.
+The next operation is to publish the exact tested bytes through the existing
+source repository, then apply and verify the original Manager same-ID update.
+Model execution and running Desktop refresh remain outside this receipt.
 
 `agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
 backup view. The backup link and an exact `find` both returned
