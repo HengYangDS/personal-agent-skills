@@ -290,11 +290,13 @@ Restoring the deployment and attaching again returned both full file hashes.
 The session and model remained the same. The test used two non-persistent
 Docker settings and no model turn.
 
-The original Manager on macOS returns the authoritative selection. Its
-status commands updated the native database and lease metadata, so those
-queries need the host Manager's state access. The default-profile rollout
-still needs a supported route for that workflow and safe adoption by
-warm sessions.
+The original Manager on macOS returns the authoritative selection. The
+published 1.44.0 CLI initializes its writable store before dispatching
+status queries. Its startup opens SQLite with WAL, runs migrations and
+can reconcile library metadata. The installed CLI exposes no read-only
+startup switch. A default-profile rollout still needs a supported route
+for authoritative queries that keeps the Manager as sole library writer.
+[Release source check](skill-stack-doctor/skills-recovery-map-20261118.json#manager_cli_status_startup_20261122)
 
 Birdview rendered the signed package's architecture example through the
 original Hermes Docker backend with networking disabled. The first
@@ -311,9 +313,18 @@ turn before model invocation, and admitted a later turn after resumption.
 The test used an isolated gateway. The original workspace resolver
 selected a synthetic protected parent with automatic mounting enabled
 and omitted it with the setting disabled. A production Docker profile
-needs explicit writable roots disjoint from the protected paths and a
-verified transition for warm attachments. The production profile still
-uses the local backend. [Cutover controls](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_cutover_controls_20261122)
+needs explicit writable roots disjoint from the protected paths. The
+production profile still uses the local backend.
+[Cutover controls](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_cutover_controls_20261122)
+
+Two original Hermes gateway tests passed on the installed revision.
+A second connection attached to the idle fixture session and published
+the refreshed generation to the original viewer. Its next fenced action
+succeeded on the same connection. An attach during an in-flight turn
+kept the old policy. A new attachment refreshed it after completion.
+The tests exercised the native session authority in a disposable store.
+The production cutover and running Desktop renderer still need acceptance.
+[Viewer refresh receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_attached_viewer_refresh_20261122)
 
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
