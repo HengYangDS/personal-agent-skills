@@ -14,6 +14,91 @@ the preceding eight-outcome goal wholesale. Its complete preceding checkpoint,
 including the Scanner and MEMORY housekeeping acceptance, remains at signed
 [`d15d6edd1fc2c2293459bd68a268e772d66f3181`](https://github.com/HengYangDS/personal-agent-skills/blob/d15d6edd1fc2c2293459bd68a268e772d66f3181/provenance/agents-installed-2026-09-30.md#current-checkpoint).
 
+### 21 November resumed state
+
+The original Skills Manager 1.44.0 updated `remotion-best-practices` through its
+own desktop UI after the owner authorized the exact 19 guarded file removals.
+The confirmation listed the same 17 entries as
+`build/runtime/work/skills-recovery-map-20261118/source-public-check/remotion-6f55706-review-20261119/guarded-removals.json`;
+its four directory entries expand to those 19 files. The package retained ID
+`a057a7fb-32b6-4374-bd3c-a439e6b35590`, tag `media`, no preset membership and
+the Claude Code, Codex and Hermes deployments. Its 132 files match the selected
+repository package in bytes and per-file modes. The read-only checksum/mode
+comparison reported only a package-root directory-mode difference: `0700` in
+the repository and `0755` in the Manager library. The Manager UI now reports
+zero pending updates. `agent-desktop` 1.3.1 drove the UI; Skills Manager remains
+the only library writer.
+
+The fresh native Manager `repo status` reports 271 Skill IDs. Summing the
+`deployed_to` arrays in the current `skills list --json` read yields 479 pairs.
+The 20 November receipt separately records 480 literal target links, so the
+one-pair difference between the two readings remains unreconciled. The added
+`owner-intent` local-source Skill (`4aa04164-d32b-421e-bb4d-66d0e1df449a`)
+accounts for the 271st ID and one Claude Code pair; its source belongs to another
+project and remains untouched. It does not by itself explain the pair-count
+difference.
+
+Six fresh `skills status` reads return the categorized Hermes paths under the
+existing `hermes` key. The built-in agent still has one base `skills_dir` and no
+path override. `agents add-custom` creates a separate unique agent key, so it
+cannot reconstruct those per-Skill paths under `hermes`.
+
+The fresh native `agents list` read shows Gemini CLI and GitHub Copilot as
+installed and disabled. Neither setting changed in this pass.
+
+The original Manager 1.44.0 Skills Library view shows zero pending updates. The
+latest stable release is [`v1.44.0`](https://github.com/xingkongliang/skills-manager/releases/tag/v1.44.0),
+matching the installed version. A fresh `skills check --all` result has no Git
+update candidates; the only exception is `local-mem0-memory` with
+`source_missing`. The earlier report of ten pending updates is not reproduced
+by this readback.
+
+The current remote backup `main` is commit
+`79fa8e820bb427b4feaee68960a3b108ab526e3b`, tree
+`3f93544921e719de2c412ebf4d254a6071fc2995`. The local Manager backup checkout
+is clean at the same commit and tree. That commit has 3,248 tracked files, and
+the GitHub recursive tree contains 4,065 file-and-directory entries. All 271
+per-Skill records share the keys `enabled`, `path`, `path_key`, `schema_version`,
+`skill_id`, `source`, and `tags`; none contains deployment or target fields.
+GitHub reports the commit as `verified: false` with reason
+`unsigned`. This backup cannot restore the 479 listed pairs or the six
+categorized Hermes paths, and it does not meet the signed-backup requirement.
+
+The live Manager copy of `fireworks-tech-graph`
+(`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
+`https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph`,
+the `design` tag, no preset, and the CLI-declared Codex and Hermes pairs. Tag
+`v1.2.0` resolves to tag object `d7196e5347a27b7a9f24ededd5ca6dfe0885c6a1`
+and commit `ea534c2d2817d43e4c02fe0ea9f67dfced6dece3`. All 122 package files
+match that publisher subtree in bytes and modes.
+The UI card also displayed Claude Code as synced, which conflicts with the
+current CLI status. The documented command-palette shortcut did not open, so no
+detail view resolved that disagreement and no deployment was changed.
+
+The live `evidence-auditor` package
+(`f4b5440e-ca9a-463e-830a-ba42c1640648`) retains source ref
+`https://github.com/HengYangDS/personal-agent-skills.git`, the `testing-review`
+tag, no preset, and Claude Code, Codex, and Hermes pairs.
+Its two files match `skills/evidence-auditor` in bytes and modes. The
+`SKILL.md` SHA-256 is
+`96f274111504d479e020395f7d45220cc4fb11cc9a96a272381a0bbadefae79a`.
+
+A new Hermes CLI/TUI session explicitly invoked `evidence-auditor` and used its
+native `Read File` tool once to audit this retrospective. The machine-local,
+redacted session export at
+`/Users/yheng/projects/personal-agent-skills/build/evidence/hermes-evidence-auditor-20261121.jsonl`
+has SHA-256 `f24fd5ed62ba041a8c331f5843675c8a9f9d4ebfc918eb488cc84b4a7e9d3c88`.
+The task found the 271/479 versus historical 271/480 discrepancy and the
+unsigned target-free backup. It did not test withdrawal, refusal, or restoration.
+
+The current blocker remains the original Manager's lack of same-key,
+per-Skill Hermes path recovery and deployment-row backup support. The six live
+paths remain intact. Do not publish the stale 270-ID map or alter `owner-intent`
+to fit its count. Resume publication only after a supported Manager release can
+restore the six registrations under `hermes` and the tested remote backup
+contains every explicit pair with a verified signature. Account/workspace and
+other consumer lifecycle acceptance remain unproved.
+
 ### Facts and evidence
 
 The [20 November production readback](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_placement_replay_20261120)
@@ -124,11 +209,13 @@ held 17 removal entries covering 19 files. All 131 relative Markdown
 references resolved in the 132-file candidate. Native snapshots restored
 the exact 145-file preimage and 132-file candidate with the same ID and three
 targets. One Codex connection read both packages completely and refused the
-withdrawn reads before redeployment. Production remains on its previous
-package. The [isolated caption render](remotion-best-practices/native-current-maintenance-20261119/acceptance.json)
+withdrawn reads before redeployment. At the 19 November checkpoint, production
+remained on its previous package. The [isolated caption render](remotion-best-practices/native-current-maintenance-20261119/acceptance.json)
 passed with the 4.0.545 runtime. The receipt binds the locked inputs, render
 output, eight inspected frames and original setup and render logs.
-Production promotion awaits authorization for the exact 19 removals.
+Production promotion awaited authorization for the exact 19 removals at that
+checkpoint. The owner later authorized those files; the current Manager update
+is recorded above.
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
