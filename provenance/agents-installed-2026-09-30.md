@@ -290,20 +290,30 @@ Restoring the deployment and attaching again returned both full file hashes.
 The session and model remained the same. The test used two non-persistent
 Docker settings and no model turn.
 
-The tested projection excludes the production Manager database and the
-external Birdview runtime required for rendering. The original Manager
-on macOS still returns the authoritative selection. Its status commands
-updated the native database and lease metadata, so that query needs the
-host Manager's state access. A default-profile rollout still needs an
-accepted route for these operations and safe adoption by warm sessions.
+The original Manager on macOS returns the authoritative selection. Its
+status commands updated the native database and lease metadata, so those
+queries need the host Manager's state access. The default-profile rollout
+still needs a supported route for that workflow and safe adoption by
+warm sessions.
 
-The [Birdview preflight](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_birdview_linux_preflight_20261122)
-verified the Node.js Linux ARM64 release signature and matched all 218
-Birdview package files against the signed recovery map. The slim image
-lacked `libatomic.so.1`. The existing full Python image started the signed
-Node.js binary and Python 3.12.15 in a network-disabled container. The
-native render waited for host admission and returned contention before
-execution. The frozen inputs remain available for the first admitted run.
+Birdview rendered the signed package's architecture example through the
+original Hermes Docker backend with networking disabled. The first
+admitted run exposed a missing dependency in the read-only runtime
+mount. Restoring the npm lock's six verified dependency archives at the
+package's existing `node_modules` target let the original CLI validate
+six modules and five relationships and deliver a 260,154-byte HTML file.
+The receipt includes the HTML digest and verified container cleanup.
+The original CLI marked visual review and implementation verification
+unperformed. [Native renderer receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_birdview_linux_delivery_20261122)
+
+The original gateway pause let an in-flight turn finish, refused a new
+turn before model invocation, and admitted a later turn after resumption.
+The test used an isolated gateway. The original workspace resolver
+selected a synthetic protected parent with automatic mounting enabled
+and omitted it with the setting disabled. A production Docker profile
+needs explicit writable roots disjoint from the protected paths and a
+verified transition for warm attachments. The production profile still
+uses the local backend. [Cutover controls](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_cutover_controls_20261122)
 
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
