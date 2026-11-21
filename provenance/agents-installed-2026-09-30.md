@@ -42,11 +42,11 @@ current recovery-map target is therefore 271 IDs and 479 deployment pairs; the
 handoff's 270-ID baseline is historical for this updated scope.
 
 The current machine-local map is
-`build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.29.0-candidate-20261121/current-exact-recovery-map.json`
-with SHA-256 `0604fed1aed774b902090ea8b9f8ffd77f559c135181359d9ba86fdc729a104f`.
+`build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/current-map-after-evidence-auditor.json`
+with SHA-256 `1a1a6e7e80e07f5276f2b741bfc2d4db3c66f0de2d7f966069be03e0df7ea790`.
 It contains 271 IDs, 479 deployment pairs and 2,950 package-file records.
 All names, IDs, sources, tags, presets and agent sets matched the live Manager
-readback. The 186 other source revision advances matched their previous Git
+readback. The 187 other source revision advances matched their previous Git
 subtrees. The current Remotion source revision matched all 132 live file bodies
 and modes, correcting the old recovery reference.
 
@@ -70,24 +70,25 @@ updates. A corresponding `skills check --all` found only the retired
 matching the installed version. The later Planning With Files update used an
 uncached check of that exact ID.
 
-At 15:49 CST, independent GitHub readback verified the signed private backup
-[`07ff7f692357dbe2694d012b83cdb2614b57cb89`](https://github.com/HengYangDS/personal-agent-skills-library/commit/07ff7f692357dbe2694d012b83cdb2614b57cb89)
-and snapshot tag `sm-v-20261121-074801-07ff7f6`. Skills Manager 1.44.0 committed
-and pushed only the new `deployment-targets.json` from an isolated checkout.
-The automatic parent `7e150eb07b203d655c220c6c1bcc577fbd971acc` carries the ten
-Planning With Files content changes. The prior signed recovery commit is
-`ac823ed4b98c70bf79018fc1896fa449697e8711`. Independent fetch matched the
-complete remote tree, modes and all 2,970 distinct blobs. The resulting map
-matched 2,950 package-file records, including one generated preimage.
-The native receipts are in the candidate evidence directory's `signed-backup/`.
+At 18:29 CST, independent GitHub readback verified signed private backup
+[`af9a95e059e9217c89de4c69367569a575752836`](https://github.com/HengYangDS/personal-agent-skills-library/commit/af9a95e059e9217c89de4c69367569a575752836)
+and tag `sm-v-20261121-102756-af9a95e`. The original Manager committed only
+`deployment-targets.json` from an isolated checkout. Independent fetch
+matched all 2,970 distinct blobs and tree modes, and the verified backup
+also matched the 2,950 package-file records. Production adopted the signed
+commit through its background sync. The publication receipts are in the
+replay fixture's `evidence-auditor-signed-backup/`.
 
 The later Manager auto-backup
 [`694ca629f3500c72afa0e308d0607e721fab8975`](https://github.com/HengYangDS/personal-agent-skills-library/commit/694ca629f3500c72afa0e308d0607e721fab8975)
-is unsigned and now heads both the production checkout and the private remote.
-It captured changes to `evidence-auditor/SKILL.md` and
-`evidence-auditor/references/live-artifact-reverification.md` while retaining
-the previous `deployment-targets.json` blob. The edit author is unverified.
-The isolated replay continues against its pinned signed input `07ff7f6`.
+retains both original `evidence-auditor` edits with unverified authorship.
+Signed source
+[`bf0304c15fd2bb6edd72fe9b0d1e65ab9fd2fb22`](https://github.com/HengYangDS/personal-agent-skills/commit/bf0304c15fd2bb6edd72fe9b0d1e65ab9fd2fb22)
+preserves that entry and corrects one reference example verified to split
+paths containing spaces. The corrected example hashes package files without
+following nested symlinks. The original Manager passed isolated update,
+rollback and reapply, then updated the production ID with all three deployed
+paths preserved. The pinned replay remains at signed input `07ff7f6`.
 
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
@@ -131,7 +132,7 @@ which advanced to an identical source subtree. The sole removed pair is
 `fireworks-tech-graph` for Claude Code. The same 161 deployed IDs retain
 their [source and role coverage](skill-stack-doctor/skills-recovery-map-20261118.json#deployed_source_role_coverage_20261119).
 
-The current signed snapshot was cloned into a fresh database with Manager
+The prior signed snapshot `07ff7f6` was cloned into a fresh database with Manager
 1.44.0. The isolated readback matched all 271 IDs and native metadata blobs,
 2,950 package files and modes, tags and preset membership. The original CLI
 restored 13 consumer roots, including both custom registrations, and both
