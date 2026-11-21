@@ -79,7 +79,17 @@ also matched the 2,950 package-file records. Production adopted the signed
 commit through its background sync. The publication receipts are in the
 replay fixture's `evidence-auditor-signed-backup/`.
 
-The later Manager auto-backup
+Manager auto-backup
+[`f4c0fb8745d69685f11eba298883b923246edbf4`](https://github.com/HengYangDS/personal-agent-skills-library/commit/f4c0fb8745d69685f11eba298883b923246edbf4)
+was recorded at 19:08 CST and is the private remote's unsigned head. Its only
+changes from `af9a95e` were the two `evidence-auditor` text files. The unchanged
+deployment map blob still describes the signed input. Native Manager returned the
+same 271 IDs, 479 explicit pairs and both disabled clients. The new package
+bytes remain in production and in the auto-backup with unverified authorship.
+The [focused readback](skill-stack-doctor/skills-recovery-map-20261118.json#current_fixture_profile_and_production_delta_20261121)
+records the changed bytes and two reproducible Git-example errors.
+
+The earlier Manager auto-backup
 [`694ca629f3500c72afa0e308d0607e721fab8975`](https://github.com/HengYangDS/personal-agent-skills-library/commit/694ca629f3500c72afa0e308d0607e721fab8975)
 retains both original `evidence-auditor` edits with unverified authorship.
 Signed source
@@ -105,10 +115,10 @@ The live `evidence-auditor` package
 (`f4b5440e-ca9a-463e-830a-ba42c1640648`) retains source ref
 `https://github.com/HengYangDS/personal-agent-skills.git`, the `testing-review`
 tag, no preset, and Claude Code, Codex, and Hermes pairs.
-Its three files match the current Manager library in bytes and modes. The
-current `SKILL.md` SHA-256 is
+Its three files matched the 15:37 CST capture. The captured `SKILL.md` SHA-256 is
 `ea6780a43adbffda0555e98d80202a26ed5332e36d8af3d9dce037614e0d4bb6`, and the
-new `references/live-artifact-reverification.md` is included in the current map.
+reference was included in the capture. The signed `af9a95e` input contains
+the corrected `SKILL.md` SHA-256 `555e9a60e51c618d514139e35f4557495d0291660892c3da389bc38f6a4f82ec`.
 
 A new Hermes CLI/TUI session explicitly invoked `evidence-auditor` and used its
 native `Read File` tool once to audit this retrospective. The machine-local,
@@ -175,12 +185,18 @@ and both disabled clients. Exact Git binding for `creative-ideation` and
 the five categorized import references follow their desktop registration.
 The native receipts remain in the same fixture.
 
-The production Manager still owns its database and single-instance socket.
-Resume the previously verified first-instance startup in the prepared
-isolated HOME once both are free. Then read back the six registered paths,
-restore the original source bindings and verify withdrawal, refusal and
-restoration against the current 479-pair input. The proposed upstream routes
-remain [PR 554](https://github.com/xingkongliang/skills-manager/pull/554)
+The original Hermes config writer prepared the isolated profile for signed
+input `af9a95e` at mode `0600`. The native reader resolved all 135 configured
+relative paths and read the complete entry from each of the six categorized
+paths. This proves Hermes reader access to staged copies. Manager still has
+473 registered fixture pairs.
+
+Production Manager PID 73175 still owns its database and single-instance
+socket. Resume the verified background first-instance startup in the prepared
+isolated HOME once both are free. Read back the six paths, restore their
+original source bindings, and check withdrawal, refusal and restoration against
+signed input `af9a95e`. Both upstream proposals remained open and unmerged at
+the check, [PR 554](https://github.com/xingkongliang/skills-manager/pull/554)
 and [PR 601](https://github.com/xingkongliang/skills-manager/pull/601).
 Running Desktop and account/workspace acceptance remain open.
 
