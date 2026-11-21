@@ -279,12 +279,31 @@ hashes, sizes and modes through both paths. All 270 write opens failed with
 disposable library, the same container saw the full entry change and
 return after native Manager update and rollback under one ID.
 
+In the [withdrawal trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_docker_reattachment_20261122),
+an already-running container could still read the package after the Manager
+removed its host alias. Both the bind sourced from the alias and the bind
+sourced from the canonical directory retained the complete entry. In a
+separate native SessionAuthority fixture, a warm reopen retained the prior
+mounts. After the profile removed the withdrawn mounts, a new attachment
+to the same idle session made the actual Docker terminal refuse both paths.
+Restoring the deployment and attaching again returned both full file hashes.
+The session and model remained the same. The test used two non-persistent
+Docker settings and no model turn.
+
 The tested projection excludes the production Manager database and the
 external Birdview runtime required for rendering. The original Manager
 on macOS still returns the authoritative selection. Its status commands
 updated the native database and lease metadata, so that query needs the
 host Manager's state access. A default-profile rollout still needs an
-accepted route for these operations and safe adoption by existing sessions.
+accepted route for these operations and safe adoption by warm sessions.
+
+The [Birdview preflight](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_birdview_linux_preflight_20261122)
+verified the Node.js Linux ARM64 release signature and matched all 218
+Birdview package files against the signed recovery map. The slim image
+lacked `libatomic.so.1`. The existing full Python image started the signed
+Node.js binary and Python 3.12.15 in a network-disabled container. The
+native render waited for host admission and returned contention before
+execution. The frozen inputs remain available for the first admitted run.
 
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
