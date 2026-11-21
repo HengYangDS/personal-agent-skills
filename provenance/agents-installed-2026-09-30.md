@@ -326,6 +326,17 @@ The tests exercised the native session authority in a disposable store.
 The production cutover and running Desktop renderer still need acceptance.
 [Viewer refresh receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_attached_viewer_refresh_20261122)
 
+The running Hermes process has an off-screen main window. Agent-desktop
+can read its application menu and refuses the exact window as a target.
+The background provider returned a selected draft in accessibility and
+an existing conversation in the captured frame. The native New Window
+menu uses the activating reveal path. The renderer lifecycle still needs
+an addressable disposable draft. Glassbox's current publisher head changes
+CI and documentation only. Its catalog revision places the generated
+policy inside writable scratch, and the configured ancestor deny leaves
+scratch writable by design. Production remains on the local backend.
+[Native route review](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_route_review_20261122)
+
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
