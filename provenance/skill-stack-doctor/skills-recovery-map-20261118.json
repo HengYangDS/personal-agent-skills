@@ -3640,7 +3640,8 @@
       "native-reviewed-candidate-restrictive-mode-rebind.json": "5e0a33cb14261e610555a639990a2cf6f465e7aa5ce93e3b7db6e5cc97ceb525",
       "reviewed-signed-backup/native-publication.json": "0567d00a4930c8eea1a58d7d9c53800c9d2d5297d76c436711b3b6239ea84fc5",
       "reviewed-signed-backup/independent-remote-readback.json": "ee91b9bbb35f91fd844fccfc9e1075e8be4b4a3aeb6eeb5771e8de52980231d2",
-      "reviewed-packages-native-production-read.json": "27896709c2d715f81f6b9c5400f671001c1732daab01602b2d21cc60c44680e9"
+      "reviewed-packages-native-production-read.json": "27896709c2d715f81f6b9c5400f671001c1732daab01602b2d21cc60c44680e9",
+      "reviewed-packages-native-claude-production-read.json": "3f28af3eb4ac5ec869ebc4a981b0528c8527498a44c6c0f390dc5b15b82d52f5"
     },
     "backup": {
       "repository": "HengYangDS/personal-agent-skills-library",
@@ -3656,7 +3657,7 @@
     },
     "lifecycle": "Original Manager isolated apply, rollback and reapply matched all file records, modes, IDs and targets. Final native readback matched all 260 Git bindings, with two fixture-only mode adjustments restored to 0700.",
     "production": "The original Manager checked equality before push. Independent readback verified all 2,951 file records and modes and 479 literal symlink targets, including the six categorized Hermes paths. One generated cache preimage is embedded in the signed map. Production checkout HEAD was still f4c0fb8. The owner-unknown Manager temporary file was preserved.",
-    "native_reads": "Fresh Codex 0.171.0 and Hermes f4664fc native readers each returned all five files from the two reviewed packages through their production paths. The receipt covers complete reads without model or running Desktop acceptance."
+    "native_reads": "Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes f4664fc native readers each returned all five files from the two reviewed packages through their production paths. Claude Code refused the absolute alias from the Manager library cwd and succeeded with native relative reads at each deployed package root. The receipts cover complete reads without model or running Desktop acceptance."
   },
   "hermes_docker_readonly_fixture_20261121": {
     "receipt": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/native-hermes-docker-readonly-fixture.json",

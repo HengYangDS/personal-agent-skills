@@ -256,11 +256,11 @@ The production checkout still had `f4c0fb8` at HEAD during readback. The
 production file and link match and the signed remote publication are verified.
 The production checkout's adoption of the signed commit remains unverified.
 
-Fresh Codex 0.171.0 and Hermes `f4664fc` native readers returned all five files
-from the two packages through the production deployment paths. This covers
-complete reads. The accepted task receipts retain their recorded versions and
-surfaces. The new reads did not submit a model task or use an existing Desktop
-session.
+Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes `f4664fc` native readers
+returned all five files from the two packages through the production deployment
+paths. Claude Code used the original stream reader with each deployed package
+as its working directory. The accepted task receipts retain their recorded
+versions and surfaces. The new reads used no model or existing Desktop session.
 
 The [Planning With Files v3.29.0 release](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.0)
 at `c37abd73ff25f309a7b1b5991ef2149d5858bc49` retains the 28-file Codex
