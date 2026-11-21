@@ -238,6 +238,14 @@ draft was closed and the original view restored. Model invocation and
 same-connection withdrawal, refusal and restoration remain open. ChatGPT
 and Claude Desktop/Cowork require specifically authorized workspaces.
 
+The [running Hermes gateway check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_live_gateway_slash_readback_20261122)
+resolved both native slash commands from the live profile catalog and
+returned their complete signed entry bodies. The same connection refused an
+unknown command. The original gateway retired the temporary session and
+refused its exact identifier on readback. This covers live gateway command
+resolution without submitting a model task. The running Desktop's input
+and withdrawal lifecycle remain separate acceptance.
+
 The original Manager promoted the reviewed `evidence-auditor` and
 `skill-stack-doctor` packages from signed
 [`2623686`](https://github.com/HengYangDS/personal-agent-skills/commit/262368616d3a0971c8dde6f8f71498b57476afa3).
