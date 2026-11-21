@@ -246,6 +246,15 @@ refused its exact identifier on readback. This covers live gateway command
 resolution without submitting a model task. The running Desktop's input
 and withdrawal lifecycle remain separate acceptance.
 
+A [bounded live gateway task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_live_gateway_model_attempt_20261122)
+submitted the complete signed `evidence-auditor` body with synthetic evidence
+to the existing Hermes model route. Its session exposed zero tools. The
+gateway acknowledged the admission, but no completed answer was retrieved
+before the caller deadline. An initial retirement used a stale session
+generation. A fresh native resume returned current state, and the exact
+temporary session was deleted and refused on lookup. The task has no
+accepted answer.
+
 The [project trust lifecycle](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_project_trust_lifecycle_20261122)
 used a disposable project and one connection to its original isolated
 Hermes gateway. Native `skills untrust` removed the project Skill from the
