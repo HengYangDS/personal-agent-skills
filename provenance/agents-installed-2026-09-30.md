@@ -231,20 +231,37 @@ proved that the local Hermes terminal can run the original Manager's
 `repo status` under a filesystem restriction that denies writes at both
 package paths. Apple marks the tested `sandbox-exec` command deprecated.
 The application has no App Sandbox entitlement, and a supported Hermes
-launcher integration remains unverified.
+launcher integration remains unverified. The
+[Codex CLI sandbox trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_codex_macos_sandbox_20261122)
+qualified a maintained macOS launcher for a separate native Hermes process.
+The launcher let Hermes expand the full signed Skill and read its reference.
+Its real local terminal child could write an audit report to the workspace
+and received filesystem denials through the deployment link and canonical
+package paths. The installed macOS Manager executable ran in the sandbox.
+Authoritative Manager queries and adoption by the actual Hermes launcher
+remain open.
 
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
 catalog showed `evidence-auditor` enabled and locked. The original draft
 editor's background accessibility input did not enable Send. The unsent
-draft was closed and the original view restored. A
-[later accessibility check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_background_draft_20261122)
-found the running window. The project control opened an unsent tab whose
-editor already contained text of unverified ownership. The tab and text
-were left in place. Model invocation and same-connection withdrawal, refusal
-and restoration remain open. ChatGPT and Claude Desktop/Cowork require
-specifically authorized workspaces.
+draft was closed and the original view restored. A later check resolved
+the apparent draft text as the built-in Chinese placeholder.
+
+The [running Desktop model task](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_evidence_auditor_task_20261122)
+used the main new-session control and app-targeted paste. Native Send
+submitted `/evidence-auditor` with synthetic release evidence. The native
+export identifies Desktop creation and contains the full signed Skill
+entry body in the user turn. The completed answer distinguished the
+staging test, the earlier production baseline, and the deployment job's
+acceptance. It withheld the release claim pending the terminal job result
+and a production readback. The trial used one model call and zero tool
+calls. The original view was restored, the empty draft closed, and native
+deletion of the test session was verified by exact lookup refusal.
+Same-connection Skill withdrawal, refusal and restoration in Desktop
+remain open. ChatGPT and Claude Desktop/Cowork require specifically
+authorized workspaces.
 
 The [running Hermes gateway check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_live_gateway_slash_readback_20261122)
 resolved both native slash commands from the live profile catalog and
