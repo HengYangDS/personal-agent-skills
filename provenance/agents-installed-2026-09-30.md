@@ -209,8 +209,17 @@ approval. Native reader and slash-command checks passed on one flat and one
 categorized link. Both alias and canonical paths met the native refusal
 checks. The selected entry bytes, both native extra references and unrelated
 configuration were preserved. The lock covers the tested Hermes tools.
-Arbitrary foreground programs, running Desktop interactions and account
-workspaces retain separate acceptance.
+
+The [isolated Hermes Docker test](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_docker_readonly_fixture_20261121)
+used the native backend with explicit read-only mounts. The complete Skill and
+helper ran through a categorized alias. Both the alias and canonical path read
+all three files and refused write and create operations at the filesystem.
+The default production profile still uses the local backend. A Docker cutover
+would change all foreground tasks and requires compatibility proof for that
+profile. The running Hermes Desktop exposed no surface through the background
+driver. Its task and withdrawal journey still require an observable window.
+ChatGPT and Claude Desktop/Cowork still require specifically authorized
+workspaces.
 
 The original Manager promoted the reviewed `evidence-auditor` and
 `skill-stack-doctor` packages from signed
