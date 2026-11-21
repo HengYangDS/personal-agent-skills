@@ -123,10 +123,24 @@ which advanced to an identical source subtree. The sole removed pair is
 `fireworks-tech-graph` for Claude Code. The same 161 deployed IDs retain
 their [source and role coverage](skill-stack-doctor/skills-recovery-map-20261118.json#deployed_source_role_coverage_20261119).
 
-The current signed snapshot still needs a complete isolated replay. The
-verified startup method uses a separate first app instance with its own HOME.
-The existing production Manager holds its database. The two proposed upstream
-routes remain open in [PR 554](https://github.com/xingkongliang/skills-manager/pull/554)
+The current signed snapshot was cloned into a fresh database with Manager
+1.44.0. The isolated readback matched all 271 IDs and native metadata blobs,
+2,950 package files and modes, tags and preset membership. The original CLI
+restored 13 consumer roots, including both custom registrations, and both
+disabled states. It registered and verified all 473 non-categorized target
+paths. The six remaining Hermes destinations contain exact staged copies with
+temporary local source bindings on the original IDs. They are ready for the
+startup registration step. The fixture and four native receipts are in
+`build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/`.
+The consumer-owned Birdview dependency link was omitted from the fixture
+to keep it isolated from the live dependency tree.
+
+The production Manager still owns its database and single-instance socket.
+Resume the previously verified first-instance startup in the prepared
+isolated HOME once both are free. Then read back the six registered paths,
+restore the original source bindings and verify withdrawal, refusal and
+restoration against the current 479-pair input. The proposed upstream routes
+remain [PR 554](https://github.com/xingkongliang/skills-manager/pull/554)
 and [PR 601](https://github.com/xingkongliang/skills-manager/pull/601).
 Running Desktop and account/workspace acceptance remain open.
 
