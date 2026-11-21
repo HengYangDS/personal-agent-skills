@@ -271,6 +271,21 @@ The trial was rolled back and Glassbox was held from production. A replacement
 must protect its policy from the command process and support the existing
 Hermes session transition without a restart.
 
+The [native Docker production-path trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_docker_production_paths_20261122)
+used the signed backup map to mount 135 selected packages at their exact
+alias and canonical destinations. All 2,026 package files matched their
+hashes, sizes and modes through both paths. All 270 write opens failed with
+`EROFS`, and the isolated workspace accepted a report. In a separate
+disposable library, the same container saw the full entry change and
+return after native Manager update and rollback under one ID.
+
+The tested projection excludes the production Manager database and the
+external Birdview runtime required for rendering. The original Manager
+on macOS still returns the authoritative selection. Its status commands
+updated the native database and lease metadata, so that query needs the
+host Manager's state access. A default-profile rollout still needs an
+accepted route for these operations and safe adoption by existing sessions.
+
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
@@ -303,6 +318,9 @@ The subsequent agent-desktop 2.6 check with Accessibility granted saw the
 running app but returned no window or supported surface to address. The
 renderer lifecycle remains open until a background driver can bind an owned
 draft to the running window.
+Unified Computer Use exposed a window, but its accessibility tree selected
+the disposable draft while the window image showed the protected conversation.
+The check stopped before input.
 
 The [public Humanizer input](skill-stack-doctor/skills-recovery-map-20261118.json#humanizer_public_account_candidate_20261122)
 replaces the earlier v3.1.0 candidate for the deferred account tests
