@@ -245,6 +245,14 @@ namespace read-only caused database initialization to fail with SQLite
 error 14. The live database was outside the writable profile. Authoritative
 live queries and adoption by the actual Hermes launcher remain open.
 
+A [native session-policy trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_terminal_policy_resume_20261122)
+showed how a backend change propagates. New Desktop sessions took Docker.
+An existing session on its already-attached connection stayed on the local
+backend at the original generation. Only a new attachment to the same
+idle session committed the Docker policy and made the host-shell control
+refuse. A profile setting alone leaves warm attachments on their previous
+execution policy. Production is still on the local backend.
+
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
