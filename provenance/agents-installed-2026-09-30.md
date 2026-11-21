@@ -37,8 +37,19 @@ current `skills status` lists only Codex and Hermes, and the Claude Code target
 path is absent. The added `owner-intent` local-source Skill
 (`4aa04164-d32b-421e-bb4d-66d0e1df449a`) accounts for the 271st ID and one
 Claude Code pair; its source belongs to another project and remains untouched.
-The active 270-ID objective therefore conflicts with the exact current library.
-Do not delete or omit `owner-intent` merely to force the earlier count.
+At 2026-11-21 11:45 CST, the user confirmed retaining `owner-intent`. The
+current recovery-map target is therefore 271 IDs and 479 deployment pairs; the
+handoff's 270-ID baseline is historical for this updated scope.
+
+The current machine-local map is
+`build/runtime/work/skills-recovery-map-20261118/current-exact-recovery-map-20261121.json`
+with SHA-256 `bceeb19332846798fed4205ffa4d444d0230e87e6078cf33d44ca2edcafbd053`.
+It contains 271 IDs, 479 deployment pairs and 2,950 package-file records. Its
+semantic names, IDs, source identities, tags, presets and agent sets match the
+current native CLI list. The current package manifests for Remotion (132 files)
+and `evidence-auditor` (3 files) are recorded in the same evidence owner. The
+delta proof is
+`build/runtime/work/skills-recovery-map-20261118/current-map-delta-proof-20261121.json`.
 
 Six fresh `skills status` reads return `deployed: true` and the exact categorized
 target paths under the existing `hermes` key. `hermes config get --json
@@ -61,19 +72,13 @@ update candidates; the only exception is `local-mem0-memory` with
 by this readback.
 
 The current remote backup `main` is commit
-`79fa8e820bb427b4feaee68960a3b108ab526e3b`, tree
-`3f93544921e719de2c412ebf4d254a6071fc2995`. It is an `auto backup` commit from
-2026-11-21 09:04 CST and descends from the signed `412bcacae174cd351614edb7a593a090fd65985e`.
-The root `deployment-targets.json` blob is unchanged between those commits at
-`6c92089986e91a7a53616a8bb7544a9ed6010610`. It records 271 IDs, 480 literal
-pairs, all six categorized Hermes paths and both disabled-client states. Its
-only stale pair is `fireworks-tech-graph -> claude_code`. The 271 per-Skill
-records themselves omit deployment fields; that does not mean the root recovery
-map is absent. GitHub reports current `main` as `verified: false`, reason
-`unsigned`. The signed ancestor's complete 20 November remote readback proves
-that historical 271/480 snapshot, not the current 271/479 projection. Current
-`main` also predates the 09:25 CST Remotion update, so post-update package
-bytes and modes are not proven by either backup readback.
+`f4d285eb97e7f9c227574b67684d3f995edb5d57`, tree
+`dfaef4c7456a5f4857e17cbb52dd58452f3e385e`, an `auto backup` from
+2026-11-21 11:53 CST. It descends from the signed `412bcacae174cd351614edb7a593a090fd65985e`,
+but its root `deployment-targets.json` remains the older 271/480 map with the
+stale `fireworks-tech-graph -> claude_code` pair. The current automatic backup
+is unsigned. The current 271/479 map is held locally pending a supported native
+Manager snapshot operation that serializes this corrected target state.
 
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
@@ -90,9 +95,10 @@ The live `evidence-auditor` package
 (`f4b5440e-ca9a-463e-830a-ba42c1640648`) retains source ref
 `https://github.com/HengYangDS/personal-agent-skills.git`, the `testing-review`
 tag, no preset, and Claude Code, Codex, and Hermes pairs.
-Its two files match `skills/evidence-auditor` in bytes and modes. The
-`SKILL.md` SHA-256 is
-`96f274111504d479e020395f7d45220cc4fb11cc9a96a272381a0bbadefae79a`.
+Its three files match the current Manager library in bytes and modes. The
+current `SKILL.md` SHA-256 is
+`ea6780a43adbffda0555e98d80202a26ed5332e36d8af3d9dce037614e0d4bb6`, and the
+new `references/live-artifact-reverification.md` is included in the current map.
 
 A new Hermes CLI/TUI session explicitly invoked `evidence-auditor` and used its
 native `Read File` tool once to audit this retrospective. The machine-local,
@@ -110,9 +116,16 @@ configuration are verified. Exact same-key restoration through a fresh Manager
 database remains unproved; the live configuration does not prove that Manager
 can recreate its target rows. The signed remote snapshot is complete for its
 historical 271/480 state, while current production is 271/479 and the current
-remote `main` is unsigned. Preserve `owner-intent` until its conflict with the
-270-ID objective is resolved. Account/workspace and other consumer lifecycle
-acceptance remain unproved.
+remote `main` is unsigned. The user confirmed that `owner-intent` remains in
+the 271-ID target. Account/workspace and other consumer lifecycle acceptance
+remain unproved.
+
+`agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
+backup view. The backup link and an exact `find` both returned
+`APP_UNRESPONSIVE`/`kAXErrorInvalidUIElement` with `delivery: not_delivered`;
+no backup action was sent. The app process remains alive and the CLI/database
+state is unchanged. This leaves native Manager serialization of the corrected
+271/479 map and signed remote publication open.
 
 ### Facts and evidence
 
