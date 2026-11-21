@@ -253,6 +253,13 @@ idle session committed the Docker policy and made the host-shell control
 refuse. A profile setting alone leaves warm attachments on their previous
 execution policy. Production is still on the local backend.
 
+The [production-path probe](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_production_paths_sandbox_20261122)
+used the signed recovery map to select all 135 Hermes deployment links.
+A separate macOS sandbox read exact entry bytes and modes through each
+link and canonical path. It refused all 270 opens for writing. The probe
+could write to its own workspace, and the running Hermes processes were
+outside its sandbox.
+
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
@@ -277,6 +284,9 @@ remain open. The next
 found divergent window and accessibility selection, so it stopped before
 using the native Skill toggle. ChatGPT and Claude Desktop/Cowork require
 specifically authorized workspaces.
+The next background attempt closed the earlier draft, then encountered
+`elementHasNoFrame` at the test editor. It submitted nothing, and an
+unsent test tab remained visible to the background reader.
 
 The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
 exercised the Dashboard setter and original command handlers on one
