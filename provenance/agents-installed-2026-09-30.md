@@ -81,6 +81,14 @@ complete remote tree, modes and all 2,970 distinct blobs. The resulting map
 matched 2,950 package-file records, including one generated preimage.
 The native receipts are in the candidate evidence directory's `signed-backup/`.
 
+The later Manager auto-backup
+[`694ca629f3500c72afa0e308d0607e721fab8975`](https://github.com/HengYangDS/personal-agent-skills-library/commit/694ca629f3500c72afa0e308d0607e721fab8975)
+is unsigned and now heads both the production checkout and the private remote.
+It captured changes to `evidence-auditor/SKILL.md` and
+`evidence-auditor/references/live-artifact-reverification.md` while retaining
+the previous `deployment-targets.json` blob. The edit author is unverified.
+The isolated replay continues against its pinned signed input `07ff7f6`.
+
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
 `https://github.com/yizhiyanhua-ai/fireworks-tech-graph/tree/v1.2.0/skills/fireworks-tech-graph`,
@@ -130,10 +138,22 @@ restored 13 consumer roots, including both custom registrations, and both
 disabled states. It registered and verified all 473 non-categorized target
 paths. The six remaining Hermes destinations contain exact staged copies with
 temporary local source bindings on the original IDs. They are ready for the
-startup registration step. The fixture and four native receipts are in
+startup registration step. The fixture and native receipts are in
 `build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/`.
 The consumer-owned Birdview dependency link was omitted from the fixture
 to keep it isolated from the live dependency tree.
+
+Native no-force source binding restored 186 maintained and 39 external Git
+entries to the exact recorded source coordinates and revisions. Package bytes,
+modes and 473 registered placements were preserved. The receipts are
+`native-maintained-revisions.json` and `native-external-revisions.json` in the
+same fixture. The remaining 32 external entries carry retained files and need
+the previously demonstrated staged source-only snapshot and exact restoration.
+Two scripts in `codex-thread-messaging` require mode `0700`. The Git donor
+checks out `0755`, which triggers the native content guard. The older signed
+`evidence-auditor` record also has a source mismatch: its recorded revision
+lacks the reference file captured in the backup. Preserve the snapshots and
+resolve the source discrepancy before declaring either record reproducible.
 
 The production Manager still owns its database and single-instance socket.
 Resume the previously verified first-instance startup in the prepared
