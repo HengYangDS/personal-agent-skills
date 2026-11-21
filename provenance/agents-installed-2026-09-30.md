@@ -238,8 +238,12 @@ The launcher let Hermes expand the full signed Skill and read its reference.
 Its real local terminal child could write an audit report to the workspace
 and received filesystem denials through the deployment link and canonical
 package paths. The installed macOS Manager executable ran in the sandbox.
-Authoritative Manager queries and adoption by the actual Hermes launcher
-remain open.
+A [follow-up query trial](skill-stack-doctor/skills-recovery-map-20261118.json#manager_macos_sandbox_readonly_library_20261122)
+returned native repository and exact Skill status with a read-only package
+root and an exact writable, isolated Manager namespace. Making that
+namespace read-only caused database initialization to fail with SQLite
+error 14. The live database was outside the writable profile. Authoritative
+live queries and adoption by the actual Hermes launcher remain open.
 
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
@@ -260,8 +264,11 @@ and a production readback. The trial used one model call and zero tool
 calls. The original view was restored, the empty draft closed, and native
 deletion of the test session was verified by exact lookup refusal.
 Same-connection Skill withdrawal, refusal and restoration in Desktop
-remain open. ChatGPT and Claude Desktop/Cowork require specifically
-authorized workspaces.
+remain open. The next
+[background preflight](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_lifecycle_focus_20261122)
+found divergent window and accessibility selection, so it stopped before
+using the native Skill toggle. ChatGPT and Claude Desktop/Cowork require
+specifically authorized workspaces.
 
 The [running Hermes gateway check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_live_gateway_slash_readback_20261122)
 resolved both native slash commands from the live profile catalog and
