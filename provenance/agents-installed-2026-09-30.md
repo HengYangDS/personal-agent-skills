@@ -286,7 +286,14 @@ using the native Skill toggle. ChatGPT and Claude Desktop/Cowork require
 specifically authorized workspaces.
 The next background attempt closed the earlier draft, then encountered
 `elementHasNoFrame` at the test editor. It submitted nothing, and an
-unsent test tab remained visible to the background reader.
+unsent test tab remained visible to the background reader. The original
+composer focus shortcut also left that draft unfocused.
+
+The [public Humanizer input](skill-stack-doctor/skills-recovery-map-20261118.json#humanizer_public_account_candidate_20261122)
+replaces the earlier v3.1.0 candidate for the deferred account tests
+with all 15 publisher files from v4.0.0. The test ZIP was read back
+against the publisher tree and signed recovery map. Upload and actual
+use remain pending workspace authorization.
 
 The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
 exercised the Dashboard setter and original command handlers on one
