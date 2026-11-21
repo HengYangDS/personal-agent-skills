@@ -71,14 +71,17 @@ update candidates; the only exception is `local-mem0-memory` with
 `source_missing`. The earlier report of ten pending updates is not reproduced
 by this readback.
 
-The current remote backup `main` is commit
-`f4d285eb97e7f9c227574b67684d3f995edb5d57`, tree
-`dfaef4c7456a5f4857e17cbb52dd58452f3e385e`, an `auto backup` from
-2026-11-21 11:53 CST. It descends from the signed `412bcacae174cd351614edb7a593a090fd65985e`,
-but its root `deployment-targets.json` remains the older 271/480 map with the
-stale `fireworks-tech-graph -> claude_code` pair. The current automatic backup
-is unsigned. The current 271/479 map is held locally pending a supported native
-Manager snapshot operation that serializes this corrected target state.
+At 15:02 CST, independent GitHub readback verified the signed private backup
+[`ac823ed4b98c70bf79018fc1896fa449697e8711`](https://github.com/HengYangDS/personal-agent-skills-library/commit/ac823ed4b98c70bf79018fc1896fa449697e8711)
+and snapshot tag `sm-v-20261121-070012-ac823ed`. Skills Manager 1.44.0 committed
+and pushed the verified map from an isolated checkout. The sole changed blob is
+`deployment-targets.json`. The previous blob remains available at parent
+`f4d285eb97e7f9c227574b67684d3f995edb5d57`. The remote tree and modes matched
+the isolated candidate.
+Independent fetch and readback matched all 2,970 distinct blobs and all 2,950
+package-file records, including one generated preimage carried in the map.
+The rehearsal, publication and readback receipts are in
+`build/runtime/work/skills-recovery-map-20261118/current-native-backup-publication-20261121/`.
 
 The live Manager copy of `fireworks-tech-graph`
 (`253ba9b7-4558-4597-b5a3-07c27603d4c1`) retains source ref
@@ -107,25 +110,24 @@ redacted session export at
 has SHA-256 `f24fd5ed62ba041a8c331f5843675c8a9f9d4ebfc918eb488cc84b4a7e9d3c88`.
 The task found the 271/479 versus historical 271/480 discrepancy. Its
 target-free backup interpretation was based on the per-Skill records and missed
-the root `deployment-targets.json`; that map is present but stale by one pair,
-and the current automatic-backup commit is unsigned. The task did not test
-withdrawal, refusal, or restoration.
+the root `deployment-targets.json` in the unsigned predecessor. The task did not
+test withdrawal, refusal, or restoration.
 
 The live six-path Hermes registrations and matching native `external_dirs`
 configuration are verified. Exact same-key restoration through a fresh Manager
-database remains unproved; the live configuration does not prove that Manager
-can recreate its target rows. The signed remote snapshot is complete for its
-historical 271/480 state, while current production is 271/479 and the current
-remote `main` is unsigned. The user confirmed that `owner-intent` remains in
-the 271-ID target. Account/workspace and other consumer lifecycle acceptance
-remain unproved.
+database remains unproved on the current stable release, 1.44.0.
+[Upstream PR 601](https://github.com/xingkongliang/skills-manager/pull/601)
+remained open and unmerged at resumption. Account/workspace and other consumer
+lifecycle acceptance remain open.
 
 `agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
 backup view. The backup link and an exact `find` both returned
 `APP_UNRESPONSIVE`/`kAXErrorInvalidUIElement` with `delivery: not_delivered`;
-no backup action was sent. The app process remains alive and the CLI/database
-state is unchanged. This leaves native Manager serialization of the corrected
-271/479 map and signed remote publication open.
+no backup action was sent. The later CLI publication used an isolated Manager
+database. The running Manager then fast-forwarded the local backup to the
+signed commit in the background. Local readback matched the published map,
+reported a clean checkout with zero ahead and behind, and verified the same
+271 IDs, 479 symlink targets and both disabled clients.
 
 ### Facts and evidence
 
