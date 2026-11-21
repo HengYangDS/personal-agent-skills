@@ -270,6 +270,13 @@ found divergent window and accessibility selection, so it stopped before
 using the native Skill toggle. ChatGPT and Claude Desktop/Cowork require
 specifically authorized workspaces.
 
+The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
+exercised the Dashboard setter and original command handlers on one
+isolated WebSocket. The catalog and completion both lost the exact
+Skill after disable, and command dispatch refused it. Re-enable
+restored both lists and the complete signed directive. The running
+Desktop renderer remains the next acceptance surface for this path.
+
 The [running Hermes gateway check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_live_gateway_slash_readback_20261122)
 resolved both native slash commands from the live profile catalog and
 returned their complete signed entry bodies. The same connection refused an
