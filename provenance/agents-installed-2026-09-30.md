@@ -222,10 +222,18 @@ The default production profile uses the local backend. Its deployed
 `manage-skills` invokes the original macOS Skills Manager CLI, a Mach-O binary
 that requires a host route outside the Linux terminal container. A default
 Docker cutover requires an original host execution route for that workflow
-within the proposed policy. The running Hermes Desktop exposed no surface
-through the background driver. Its task and withdrawal journey still require
-an observable window. ChatGPT and Claude Desktop/Cowork still require
-specifically authorized workspaces.
+within the proposed policy. An [isolated macOS trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_filesystem_fixture_20261121)
+proved that the local Hermes terminal can run the original Manager's
+`repo status` under a filesystem restriction that denies writes at both
+package paths. Apple marks the tested `sandbox-exec` command deprecated.
+The application has no App Sandbox entitlement, and a supported Hermes
+launcher integration remains unverified.
+
+The running Hermes Desktop exposes its native menu bar through the background
+driver. Its native New Window action activates the peer window when it
+appears. The task and withdrawal journey still requires an observable
+background window. ChatGPT and Claude Desktop/Cowork require specifically
+authorized workspaces.
 
 The original Manager promoted the reviewed `evidence-auditor` and
 `skill-stack-doctor` packages from signed
