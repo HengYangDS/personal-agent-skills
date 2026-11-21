@@ -260,6 +260,17 @@ link and canonical path. It refused all 270 opens for writing. The probe
 could write to its own workspace, and the running Hermes processes were
 outside its sandbox.
 
+The [Glassbox trial](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_glassbox_fixture_20261122)
+used Hermes's native plugin installer at the signed catalog revision.
+All 11 self-checks passed. On the isolated profile, Hermes read both signed
+Skill entries and expanded their full slash directives. Its terminal read
+through flat and categorized links and their canonical paths. All four write
+opens were refused, and the workspace write passed. Source review found that
+the command process could write to the area holding its own confinement policy.
+The trial was rolled back and Glassbox was held from production. A replacement
+must protect its policy from the command process and support the existing
+Hermes session transition without a restart.
+
 The [running Hermes Desktop check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_desktop_skill_detail_20261121)
 used the existing window in the `personal-agent-skills` workspace. Both
 Skill details returned their complete rendered Markdown bodies, and the
@@ -288,6 +299,10 @@ The next background attempt closed the earlier draft, then encountered
 `elementHasNoFrame` at the test editor. It submitted nothing, and an
 unsent test tab remained visible to the background reader. The original
 composer focus shortcut also left that draft unfocused.
+The subsequent agent-desktop 2.6 check with Accessibility granted saw the
+running app but returned no window or supported surface to address. The
+renderer lifecycle remains open until a background driver can bind an owned
+draft to the running window.
 
 The [public Humanizer input](skill-stack-doctor/skills-recovery-map-20261118.json#humanizer_public_account_candidate_20261122)
 replaces the earlier v3.1.0 candidate for the deferred account tests
