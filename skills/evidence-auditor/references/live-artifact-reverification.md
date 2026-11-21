@@ -35,6 +35,22 @@ git rev-parse HEAD               # commit id
 If a receipt calls a 40-character hash a commit and `git cat-file -t` says
 tree, that is a wrong-kind reference, not an off-by-one.
 
+## Check reachability from the claimed ref
+
+Use exact object IDs or ref names. Check that the commit object is available,
+then check the specific ref named in the claim.
+
+```bash
+git cat-file -t "$REV"
+git merge-base --is-ancestor "$REV" "$TIP"
+git for-each-ref --contains "$REV" --format='%(refname)'
+```
+
+For the ancestry check, exit 0 means the commit is reachable from the supplied
+tip and exit 1 means it is outside that tip's history. A higher exit status
+means the check failed. The ref listing covers local refs. Verify the
+specific ref on the forge separately when publication is the claim.
+
 ## Staged, committed, published
 
 `git diff` compares worktree to index; `git status` compares index to HEAD. An
@@ -86,6 +102,26 @@ a content SHA-256 covers the content alone. Reproduce the flavour the receipt
 names before calling it wrong, and name the flavour you computed when you report
 one.
 
+## Compare inventory members
+
+`git ls-tree -r` lists descendant leaves by default, including symlinks and
+Git links. Add `-t` when directory entries matter. A count of distinct blobs
+deduplicates object IDs of entries with type `blob`. A manifest may describe a
+different path set because it excludes links or retains generated files.
+Name the filter and the source for each count.
+
+To compare two Git snapshots, use the raw diff. Each row carries the two modes
+and object IDs. A modified path may change its content, its mode, or both.
+
+```bash
+git diff --raw --no-abbrev --no-renames --no-ext-diff "$OLDER" "$NEWER" -- "$PACKAGE_PATH"
+```
+
+For a machine comparison with a manifest, use NUL-delimited Git output
+(`git ls-tree -rz` or `git diff --raw -z`) and compare the literal path sets.
+Then compare the file mode and digest on common paths. Capture each side
+against its exact snapshot or live readback.
+
 ## A deployed copy is not its source
 
 Auditing something a consumer loads means hashing what the consumer loads, not
@@ -120,6 +156,11 @@ or whether a release produced it — do not upgrade a timestamp to provenance. A
 the copy a session loaded at startup can be older than the copy on disk now:
 re-read the body before claiming what the instructions say, and name the digest
 you read.
+
+A pinned snapshot identifies the recovery input. To claim it matches the
+current installation, compare its package inventory, bytes and modes with
+fresh deployed reads. An older pin can remain valid for rollback after
+production moves on.
 
 ## After a patch
 

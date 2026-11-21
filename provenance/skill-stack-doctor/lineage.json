@@ -663,5 +663,14 @@
     "source_signed_publication": "8ea0972f6effa54df81e0cb538c96a5b6cd30f39",
     "native_library_backup": "c7eddb8a33f532ab707f3d1825fb3acfc33b9fe4",
     "all_IDs_and584_choices_preserved": true
+  },
+  "reviewed_hermes_changes_20261121": {
+    "matching_hermes_ledger_entries": ["2ab4650cc0f1", "f812fa8fd499"],
+    "scope": "Retain the existing procedure. Route Manager-specific snapshot validation to a compact reference and keep generic Git diagnostics in the evidence auditor.",
+    "original_preimage_manifest": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/held-hermes-review-preimages/manifest.json",
+    "original_preimage_manifest_sha256": "b671bcc6fd18bfe505427076edf684c616dceb76ee6e5ff437ed43765aaf1ac8",
+    "native_lifecycle": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/native-hermes-reviewed-candidate-lifecycle.json",
+    "native_lifecycle_sha256": "c6df50c658ebe8c2b5b250a2d57546e48317d50c594f10148ee43da2c4b5b984",
+    "verification": "Original Manager updated, rolled back and reapplied both packages with exact bytes, modes, fixture IDs and links. Production and running-client acceptance are subsequent checks."
   }
 }
