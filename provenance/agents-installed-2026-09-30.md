@@ -212,6 +212,20 @@ configuration were preserved. The lock covers the tested Hermes tools.
 Arbitrary foreground programs, running Desktop interactions and account
 workspaces retain separate acceptance.
 
+The original Manager promoted the reviewed `evidence-auditor` and
+`skill-stack-doctor` packages from signed
+[`2623686`](https://github.com/HengYangDS/personal-agent-skills/commit/262368616d3a0971c8dde6f8f71498b57476afa3).
+The exact production preimages were preserved. Both packages passed isolated
+same-ID update, rollback and reapply. Production kept both original IDs,
+all six affected links and all 479 registered paths. The existing publisher
+version of Fireworks was unchanged.
+
+The [new recovery candidate](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
+matches 271 IDs, 479 registered paths and 2,951 file records in production.
+It adds one reference and updates three files across the two packages.
+Of the 188 changed source-revision records, only those two package subtrees
+changed. The candidate awaits isolated replay and native signed publication.
+
 The [Planning With Files v3.29.0 release](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.0)
 at `c37abd73ff25f309a7b1b5991ef2149d5858bc49` retains the 28-file Codex
 package and root MIT notice, with no path or executable-mode changes from
