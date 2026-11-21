@@ -143,17 +143,23 @@ startup registration step. The fixture and native receipts are in
 The consumer-owned Birdview dependency link was omitted from the fixture
 to keep it isolated from the live dependency tree.
 
-Native no-force source binding restored 186 maintained and 39 external Git
-entries to the exact recorded source coordinates and revisions. Package bytes,
-modes and 473 registered placements were preserved. The receipts are
-`native-maintained-revisions.json` and `native-external-revisions.json` in the
-same fixture. The remaining 32 external entries carry retained files and need
-the previously demonstrated staged source-only snapshot and exact restoration.
-Two scripts in `codex-thread-messaging` require mode `0700`. The Git donor
-checks out `0755`, which triggers the native content guard. The older signed
-`evidence-auditor` record also has a source mismatch: its recorded revision
-lacks the reference file captured in the backup. Preserve the snapshots and
-resolve the source discrepancy before declaring either record reproducible.
+Native no-force binding restored the exact recorded coordinates and revisions
+of 257 Git entries. This includes 31 entries restored through the staged
+publisher-only snapshot. The full snapshot restored all 34 retained files at
+their recorded modes. The private fixture temporarily used Git checkout modes
+for two `codex-thread-messaging` files to satisfy the native content guard,
+then restored and verified both `0700` modes. The original CLI also rebound
+four exact local source paths. The retired `local-mem0-memory` source remains
+absent. Final readback matched the 2,950 package files and modes and 473
+registered targets. The receipts are in the same fixture.
+
+Three Git entries remain open. The original `ai-sdk` preflight timed out on
+both a prepared exact donor and the earlier shallow donor. The complete
+fixture was restored, including the retained notices. The signed
+`evidence-auditor` map names a source revision that lacks a backed-up
+reference file. The native startup step holds the temporary local source
+binding for `creative-ideation`. Recover the import bindings and retired
+local reference through the original Manager when validating the full input.
 
 The production Manager still owns its database and single-instance socket.
 Resume the previously verified first-instance startup in the prepared
