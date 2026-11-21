@@ -114,11 +114,30 @@ the root `deployment-targets.json` in the unsigned predecessor. The task did not
 test withdrawal, refusal, or restoration.
 
 The live six-path Hermes registrations and matching native `external_dirs`
-configuration are verified. Exact same-key restoration through a fresh Manager
-database remains unproved on the current stable release, 1.44.0.
-[Upstream PR 601](https://github.com/xingkongliang/skills-manager/pull/601)
-remained open and unmerged at resumption. Account/workspace and other consumer
-lifecycle acceptance remain open.
+configuration are verified. The [20 November isolated startup](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_categorized_startup_and_source_readback_20261120)
+registered all six exact paths in a fresh database using the original Manager
+1.44.0. The [integrated replay](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_placement_replay_20261120)
+verified withdrawal, reader refusal and restoration, and the [source replay](skill-stack-doctor/skills-recovery-map-20261118.json#integrated_native_source_replay_20261120)
+restored the original bindings. All 12 referenced integrated receipts matched
+their recorded hashes. All six complete package records match between the
+replayed 480-pair map and the current signed 479-pair map. The sole removed
+pair is `fireworks-tech-graph` for Claude Code. The same 161 deployed IDs retain
+their [source and role coverage](skill-stack-doctor/skills-recovery-map-20261118.json#deployed_source_role_coverage_20261119).
+
+The current signed snapshot still needs a complete isolated replay. The
+verified startup method uses a separate first app instance with its own HOME.
+The existing production Manager holds its database. The two proposed upstream
+routes remain open in [PR 554](https://github.com/xingkongliang/skills-manager/pull/554)
+and [PR 601](https://github.com/xingkongliang/skills-manager/pull/601).
+Running Desktop and account/workspace acceptance remain open.
+
+The [Planning With Files v3.29.0 release](https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.0)
+at `c37abd73ff25f309a7b1b5991ef2149d5858bc49` retains the 28-file Codex
+package and root MIT notice, with no path or executable-mode changes from
+v3.28.1. The complete entry diff changes only the version, and the remaining
+nine changes affect scripts outside the in-use native-file workflow. The live
+Codex link and its v3.28.1 host entry still match the signed distribution.
+Promotion of v3.29.0 awaits a same-ID lifecycle and rollback on that candidate.
 
 `agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
 backup view. The backup link and an exact `find` both returned
