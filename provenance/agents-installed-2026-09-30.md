@@ -337,11 +337,17 @@ and default Manager database paths, and the Docker socket. The native
 cleanup removed the container.
 [Quick Commands receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_manager_quick_commands_20261122)
 
-This qualifies an operator query on a disposable Manager library. The
-installed `manage-skills` still calls the host CLI from the model's
-workflow. Production adoption remains held while that workflow, disjoint
-writable mounts and the transition of existing attachments are unqualified
-together.
+An isolated Hermes turn received the complete signed `manage-skills`
+body and wrote a Codex deployment proposal to its Docker workspace. An
+operator checked the proposed pair with the host Manager's dry run and
+then invoked an exact-ID Quick Command. The original Manager deployed
+and withdrew the Codex link under the same ID, restoring the original
+Hermes-only selection. Both Skill spellings refused write opens and the
+container had no access to either Manager database. The test used a
+scripted loopback model and a fixed operation on a disposable library.
+Production still needs a supported operator route for the relevant
+operations and live validation under the managed terminal policy.
+[Manager handoff receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_manager_mutation_handoff_20261122)
 
 In a disposable GUI-source gateway session, the original Hermes Skill
 dispatcher supplied the complete signed `evidence-auditor` body to a
