@@ -408,6 +408,17 @@ withdrawal on the affected session before claiming it.
 [Managed policy draft and filesystem receipts](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_managed_cutover_draft_20261122)
 [Host MCP policy and reload receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_host_mcp_reload_20261122)
 
+A second isolated gateway test narrowed an already connected MCP server's
+tool allowlist. A single native reload advanced the session policy while
+both original tools stayed listed and callable. On the same idle
+connection, disabling the server and reloading removed both tools.
+Re-enabling it under the narrower allowlist registered one tool, and the
+other returned `Unknown tool`. Verify the actual catalog and calls during
+an operator cutover. This test covers server registration in the installed
+Hermes revision. The publisher describes whole-process isolation for
+confining the agent and its host-side plugins together.
+[MCP allowlist lifecycle receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_mcp_allowlist_lifecycle_20261122)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
