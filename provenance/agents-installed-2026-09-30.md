@@ -419,6 +419,19 @@ Hermes revision. The publisher describes whole-process isolation for
 confining the agent and its host-side plugins together.
 [MCP allowlist lifecycle receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_mcp_allowlist_lifecycle_20261122)
 
+The isolated profile reproduced a second withdrawal hazard for
+`humanizer`, `pdf` and `test-driven-development`. Removing the external
+references initially made all three reads fail. The startup seeding
+function then installed bundled packages with the same names and
+different bodies. A second journey kept those names disabled across
+seeding. All three native reads and slash lookups refused, and the reader
+still loaded 41 unrelated bundled Skills. Restoring the external
+references and reconciling the bundled copies before re-enabling returned
+the complete selected entries. The trial used the installed Hermes
+runtime against copies of signed packages and changed only its fixture
+profile.
+[Bundled fallback lifecycle receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_bundled_fallback_20261122)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
