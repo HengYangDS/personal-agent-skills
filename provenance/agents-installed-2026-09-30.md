@@ -332,8 +332,9 @@ results matched the original CLI. The read-only viewer received
 `permission_denied`, and supplied arguments left the fixed queries
 unchanged. The terminal read all three signed package files through both
 paths, received `EROFS` for both write opens, and wrote a report under
-`/workspace`. The container had no Manager executable, database or Docker
-socket. The native cleanup removed the container.
+`/workspace`. The container lacked the Manager executable, the fixture
+and default Manager database paths, and the Docker socket. The native
+cleanup removed the container.
 [Quick Commands receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_manager_quick_commands_20261122)
 
 This qualifies an operator query on a disposable Manager library. The
