@@ -394,12 +394,19 @@ directory. The workspace accepted a proposal.
 The production draft remains uninstalled. Noninteractive sudo requires a
 password. The pinned arm64 Hermes Desktop image has a published manifest
 and still needs runtime acceptance. The current profile also has four
-host-side MCP servers. Their authority and the Birdview runtime link must
-be accounted for in a production trial. Reconcile mount changes through the
-native owner after each deployment change and prove withdrawal on the
-affected session before claiming it.
+enabled host-process MCP servers. An isolated managed override disabled
+`browser_use` for new sessions, including config-bypass launches. A warm
+session initially kept its earlier policy. Native `reload.mcp` withdrew
+and restored the server on the same connection, with four, zero and four
+registered tools. The built-in browser and Skills toolsets remained
+selected. No browser or model task ran. The native reload reconciles
+servers at profile scope. Review the remaining host-process servers and
+the Birdview runtime link before a production trial. Reconcile mount
+changes through the native owner after each deployment change and prove
+withdrawal on the affected session before claiming it.
 [Stored launch policy and cutover preflight](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_stored_policy_inventory_20261122)
 [Managed policy draft and filesystem receipts](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_managed_cutover_draft_20261122)
+[Host MCP policy and reload receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_host_mcp_reload_20261122)
 
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
