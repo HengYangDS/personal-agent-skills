@@ -381,14 +381,25 @@ Eight stored working directories overlap the deployed or canonical Skills
 paths. There were zero queued, started or unknown admission targets and
 no nonterminal worker record at the snapshot.
 
-The default profile still uses the local backend. Turning off automatic
-host workspace mounting is necessary for the overlapping directories.
-The profile config alone leaves new troubleshooting launches on the local
-backend. The tested managed policy requires administrator access to install
-at the documented system location. Noninteractive sudo requires a password
-on this host. The Manager's writable state and the model's management route
-remain outside the qualified Docker boundary.
+The default profile still uses the local backend. An administrator-policy
+draft checked all 135 live alias targets against signed `6181cfc`. It
+defines 270 explicit read-only binds, disables automatic host workspace
+mounting and uses the existing, disjoint Hermes workspace for proposals.
+In a disposable profile, the native managed policy selected Docker on
+normal and config-bypass launches. Native `patch` and `write_file`
+received read-only filesystem errors through both path spellings. An
+absent bind source prevented container startup and created no host
+directory. The workspace accepted a proposal.
+
+The production draft remains uninstalled. Noninteractive sudo requires a
+password. The pinned arm64 Hermes Desktop image has a published manifest
+and still needs runtime acceptance. The current profile also has four
+host-side MCP servers. Their authority and the Birdview runtime link must
+be accounted for in a production trial. Reconcile mount changes through the
+native owner after each deployment change and prove withdrawal on the
+affected session before claiming it.
 [Stored launch policy and cutover preflight](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_stored_policy_inventory_20261122)
+[Managed policy draft and filesystem receipts](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_managed_cutover_draft_20261122)
 
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
