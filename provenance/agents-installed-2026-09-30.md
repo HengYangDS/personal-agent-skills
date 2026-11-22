@@ -354,8 +354,24 @@ was discarded through the native pending store. The package bytes and
 executable bits matched before and after.
 [Native code execution receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_code_boundary_20261122)
 
-The running Hermes process has an off-screen main window. Agent-desktop
-can read its application menu and refuses the exact window as a target.
+The native gateway rejected client-supplied backend fields at session
+creation. In a disposable profile configured for Docker, ordinary sessions
+refused the operator host-shell control. A new `ignore_user_config` session
+used the code-default local backend and reported Darwin. An administrator
+overlay applied Docker to new bypass sessions. Reattaching the previously
+created bypass session still left its local policy in force. The overlay
+was confined to the fixture.
+[Launch policy and live inventory](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_launch_policy_managed_scope_20261122)
+
+The live gateway exposed only the default profile. Both native live lists
+were empty. The profile summary still named an internal worker record, and
+the only enabled cron job used no agent. The original Desktop process had
+exited by this readback. The production Hermes profile still uses the local
+backend. A cutover needs a route for existing frozen sessions and the
+deployed Manager workflow.
+
+The preceding Hermes Desktop process had an off-screen main window.
+Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
 an existing conversation in the captured frame. The native New Window
 menu uses the activating reveal path. The renderer lifecycle still needs
