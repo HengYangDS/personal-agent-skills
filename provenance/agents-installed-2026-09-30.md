@@ -326,6 +326,22 @@ The tests exercised the native session authority in a disposable store.
 The production cutover and running Desktop renderer still need acceptance.
 [Viewer refresh receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_attached_viewer_refresh_20261122)
 
+Hermes Quick Commands ran two fixed Skills Manager queries on the host
+while the same isolated session used Docker for its terminal. Both
+results matched the original CLI. The read-only viewer received
+`permission_denied`, and supplied arguments left the fixed queries
+unchanged. The terminal read all three signed package files through both
+paths, received `EROFS` for both write opens, and wrote a report under
+`/workspace`. The container had no Manager executable, database or Docker
+socket. The native cleanup removed the container.
+[Quick Commands receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_manager_quick_commands_20261122)
+
+This qualifies an operator query on a disposable Manager library. The
+installed `manage-skills` still calls the host CLI from the model's
+workflow. Production adoption remains held while that workflow, disjoint
+writable mounts and the transition of existing attachments are unqualified
+together.
+
 The running Hermes process has an off-screen main window. Agent-desktop
 can read its application menu and refuses the exact window as a target.
 The background provider returned a selected draft in accessibility and
