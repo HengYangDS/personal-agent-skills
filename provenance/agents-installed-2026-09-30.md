@@ -365,10 +365,24 @@ was confined to the fixture.
 
 The live gateway exposed only the default profile. Both native live lists
 were empty. The profile summary still named an internal worker record, and
-the only enabled cron job used no agent. The original Desktop process had
-exited by this readback. The production Hermes profile still uses the local
-backend. A cutover needs a route for existing frozen sessions and the
-deployed Manager workflow.
+the only enabled cron job used no agent. The installed Hermes read-only
+persistence reader found 22 stored launch receipts, all on the local backend.
+Of these, 20 ended receipts and one archived receipt belong to sources
+that support refresh on a fresh attachment. The remaining receipt belongs
+to an ended Kanban run. None used the launch flag that skips profile
+configuration.
+Eight stored working directories overlap the deployed or canonical Skills
+paths. There were zero queued, started or unknown admission targets and
+no nonterminal worker record at the snapshot.
+
+The default profile still uses the local backend. Turning off automatic
+host workspace mounting is necessary for the overlapping directories.
+The profile config alone leaves new troubleshooting launches on the local
+backend. The tested managed policy requires administrator access to install
+at the documented system location. Noninteractive sudo requires a password
+on this host. The Manager's writable state and the model's management route
+remain outside the qualified Docker boundary.
+[Stored launch policy and cutover preflight](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_stored_policy_inventory_20261122)
 
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
@@ -425,7 +439,11 @@ personal ChatGPT workspace is Free. OpenAI lists native Skills for
 eligible Business, Enterprise, Healthcare and Edu workspaces. Claude
 Desktop remained on its existing Code session after the mode selection
 attempt. The user then stopped Computer Use on Claude Desktop.
-Both accounts' Skill libraries were left untouched.
+Anthropic documents Cowork on the web for eligible paid accounts and a
+personal Skill lifecycle under Customize. The isolated browser received
+HTTP 403 at the public entry, before it could identify an eligible account
+or workspace. The separately scoped Claude API Skills cannot be used to
+qualify this account lifecycle. No package was uploaded to either account.
 [Account preflight](skill-stack-doctor/skills-recovery-map-20261118.json#account_skill_preflight_20261122)
 
 The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
