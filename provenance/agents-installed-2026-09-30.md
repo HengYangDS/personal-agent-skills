@@ -343,6 +343,17 @@ workflow. Production adoption remains held while that workflow, disjoint
 writable mounts and the transition of existing attachments are unqualified
 together.
 
+In a disposable GUI-source gateway session, the original Hermes Skill
+dispatcher supplied the complete signed `evidence-auditor` body to a
+scripted loopback model. Its `execute_code` call ran in the native Docker
+kernel. Both path spellings returned all three signed files and refused
+write opens with `EROFS`. The cell wrote to the disposable workspace.
+In the same session policy, `skill_manage` refused a patch to the locked
+package. A separate proposal went to the profile's pending directory and
+was discarded through the native pending store. The package bytes and
+executable bits matched before and after.
+[Native code execution receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_code_boundary_20261122)
+
 The running Hermes process has an off-screen main window. Agent-desktop
 can read its application menu and refuses the exact window as a target.
 The background provider returned a selected draft in accessibility and
@@ -393,8 +404,13 @@ The check stopped before input.
 The [public Humanizer input](skill-stack-doctor/skills-recovery-map-20261118.json#humanizer_public_account_candidate_20261122)
 replaces the earlier v3.1.0 candidate for the deferred account tests
 with all 15 publisher files from v4.0.0. The test ZIP was read back
-against the publisher tree and signed recovery map. Upload and actual
-use remain pending workspace authorization.
+against the publisher tree and signed recovery map. The identified
+personal ChatGPT workspace is Free. OpenAI lists native Skills for
+eligible Business, Enterprise, Healthcare and Edu workspaces. Claude
+Desktop remained on its existing Code session after the mode selection
+attempt. The user then stopped Computer Use on Claude Desktop.
+Both accounts' Skill libraries were left untouched.
+[Account preflight](skill-stack-doctor/skills-recovery-map-20261118.json#account_skill_preflight_20261122)
 
 The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
 exercised the Dashboard setter and original command handlers on one
