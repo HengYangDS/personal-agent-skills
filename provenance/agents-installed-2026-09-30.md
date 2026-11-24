@@ -698,6 +698,16 @@ Reuse the separate gateway receipt for slash dispatch refusal and
 restoration. The native Desktop renderer still needs its own test.
 [Dashboard browser receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_browser_skill_toggle_20261124)
 
+The official Hermes Webapp v0.23.3 supplied a second browser surface with
+the Desktop workspace. In a disposable profile, the Capabilities detail
+returned the full 9,755-byte signed entry before withdrawal and after
+restoration. Its switch hid and restored the exact slash suggestion in the
+composer over one WebSocket. The withdrawn completion result was empty.
+Reuse the separate gateway receipt for actual dispatch refusal. The
+installed macOS Desktop still needs the same lifecycle in an addressable
+test window.
+[Webapp renderer receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_webapp_skill_completion_20261124)
+
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked
 its identity, terminated that launch, and confirmed its helpers were gone.
