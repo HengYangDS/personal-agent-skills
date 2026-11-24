@@ -1137,8 +1137,22 @@ dependency lock remained byte-identical. The earlier render
 tickets expired before admission. The restored fixture rendered successfully
 at 03:59 CST. The H.264 output contains 150 frames at 960 × 540 and 30 fps.
 Frame reads at 30, 90 and 144 returned all three expected captions verbatim.
-The production update and recovery map remain pending at this checkpoint.
-[Remotion 4.0.547 candidate receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+The original Manager then updated the same production ID from the
+[signed 4.0.547 distribution](https://github.com/HengYangDS/personal-agent-skills/commit/14d37e831fd3832f180d013c0c734170ba14282c).
+All 135 files matched the signed bytes, and the existing source, tag, preset
+state and three deployments matched the preimage. The original update wrote
+the package files with mode `0600`.
+
+The Manager restored both snapshot trees in an isolated library. The replay
+applied the recorded production mode to each of the 135 Remotion files.
+The exact map matches 271 metadata records, 3,350 file bodies and modes and
+479 deployment links in production. Its six categorized Hermes paths, one
+preset and two disabled clients match the accepted predecessor. The Manager
+published signed [`8a9ab2b`](https://github.com/HengYangDS/personal-agent-skills-library/commit/8a9ab2bc453f06d56d38870d42055e16d969705d).
+An independent fetch matched 4,543 tree entries and the complete bytes of
+3,364 distinct blobs. The operating checkout remains at `f4c0fb8`. Running
+consumer refresh remains open.
+[Remotion 4.0.547 receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit

@@ -5294,8 +5294,41 @@
           "release_condition":"Retain with the Remotion 4.0.547 source and runtime qualification."
         }
       },
-      "unproved": "Production update, recovery-map publication and running consumer refresh remain open as of this source qualification."
+      "unproved": "Running-session refresh and model use of the updated Remotion Skill remain unverified."
     },
-    "production": "All 132 installed files and modes still match the accepted repository package and its three links resolve to it. The fixture did not use the production database or change the live index or lock. This receipt qualifies the isolated package transition. Signed source promotion and the changed workflow's runtime acceptance remain open."
+    "production": {
+      "observed_at_cst": "2026-11-25 04:14 CST",
+      "signed_distribution": "14d37e831fd3832f180d013c0c734170ba14282c",
+      "distribution_tree": "783cb5f77c9a91d32f98369ce9616434aab4fc42",
+      "manager": "1.44.0",
+      "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+      "files": 135,
+      "mode": "0o600",
+      "added_files": 3,
+      "removed_files": 0,
+      "agents": ["claude_code", "codex", "hermes"],
+      "update_receipt_sha256": "5b4031dcf39c84a2b7f7747403811e95a9fcf9dfa51370b934b601e4aa162996",
+      "result": "The original Manager updated the signed distribution in place. All files matched the signed bytes. The tag, preset state, literal deployment links, HTTPS source and default branch matched the preimage. The native update wrote all package files with mode 0600."
+    },
+    "recovery": {
+      "commit": "8a9ab2bc453f06d56d38870d42055e16d969705d",
+      "tag": "sm-v-20261124-201003-8a9ab2b",
+      "parent": "585d02ba727697cd295938b14d2f5af59b07f523",
+      "tree": "4789af905bb3ee8c23c4329c9832aef8430a1e06",
+      "entries": 4543,
+      "distinct_blobs": 3364,
+      "complete_blob_stream_sha256": "e400189fb360689be79bbb472b19d0ead8552482f74e20e7d5e0083f6845171f",
+      "complete_blob_stream_bytes": 88696522,
+      "map_sha256": "c2b3fa51ad10eaa8671eecb99cb1caa12256b658d117f3e78d447d65885b9db8",
+      "ids": 271,
+      "targets": 479,
+      "files": 3350,
+      "categories": 6,
+      "forge_verified": true,
+      "restore_receipt_sha256": "95a5aed7253b5e6aeaf6502a06b5778f4a28a4d0f0f597677fb5870f2a0b7eb9",
+      "remote_readback_receipt_sha256": "b35945f093674d7306819fe3dd0979f99597a7f09d3762e2207d64213c128d64",
+      "production_checkout_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+      "scope": "The original Manager restored both exact snapshot trees in a fresh fixture. The changed package's 135 portable Git files took the 135 exact production modes from the recovered map. The remaining 270 Skill rows are identical to the accepted signed predecessor. Live readback matched all 271 metadata files, 3350 package files and modes, 479 literal deployment links, the six categorized Hermes paths, the preset and both disabled clients. The tested map and only the updated package changed in the signed Git tree. The live checkout has not adopted the signed commit."
+    }
   }
 }

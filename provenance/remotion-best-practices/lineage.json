@@ -2341,7 +2341,7 @@
     "preimage_files": 132,
     "candidate_introduced_files": 3
   },
-  "update_boundary": "4.0.547 is qualified in isolation. Production activation requires the original Manager same-ID update and file, source and deployment readback.",
+  "update_boundary": "The original Manager installed 4.0.547 from signed distribution 14d37e8 under the same ID. The exact production package modes are recorded in signed recovery snapshot 8a9ab2b. Running-session reload remains unverified.",
   "limits": [
     "Local package source is maintenance ownership, not a claim of original authorship.",
     "Native reader and file render acceptance is not running UI or all tasks."
@@ -2368,8 +2368,11 @@
     "source_recovery_map": "deployment-targets.json",
     "foreign_native_exceptions_preserved": true,
     "source_observation": "Original native Git type/ref/subpath/branch retained. Latest observed consumed distribution revision is separate from selected branch/pin.",
-    "latest_observed_distribution_revision": "b2a83f830a225c5727fe6f2f5e65445e4f88f535",
-    "current_consumer_read_evidence": "provenance/remotion-best-practices/native-current-maintenance-20261019/acceptance.json"
+    "latest_observed_distribution_revision": "14d37e831fd3832f180d013c0c734170ba14282c",
+    "current_consumer_read_evidence": "provenance/remotion-best-practices/native-current-maintenance-20261019/acceptance.json",
+    "production_matching_file_count": 135,
+    "production_file_mode": "0o600",
+    "recovery_map_commit": "8a9ab2bc453f06d56d38870d42055e16d969705d"
   },
   "full_source_replay": {
     "selected_files": 135,
