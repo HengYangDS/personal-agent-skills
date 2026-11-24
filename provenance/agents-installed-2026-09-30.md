@@ -461,6 +461,27 @@ fresh container with the same disposable profile. Production and the
 running Desktop renderer remain outside this proof.
 [Official image withdrawal receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_image_withdrawal_20261124)
 
+An invocation-only macOS permission profile then ran the installed Hermes
+runtime with the selected DMXAPI model and its original AIGW credential
+helper. The native proxy allowed the configured hostname and refused an
+unlisted hostname. HTTPS CONNECT preserved upstream certificate validation.
+The child read and verified all three selected evidence-auditor files
+through both live path spellings, refused both write opens, expanded the
+complete Skill entry and wrote a proposal in its separate workspace. One
+model call produced a correct synthetic audit and no tool calls. The
+process used a disposable Hermes data root and the installed interpreter.
+The supported production launcher, host tools and running gateway still
+require acceptance.
+[macOS model and write-boundary receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_scoped_proxy_task_20261124)
+
+At the 24 November production inventory, the original Manager still listed
+271 IDs and 479 explicit deployments. The existing Archify ID was now bound
+to publisher v3.3.0 and retained its five consumers. All 596 package files
+matched the signed publisher tree in Git blob identity and executable
+mode. The operator and same-ID rollback have yet to be established. The
+previously verified Manager backup at `6181cfc` predates this change.
+[Archify production readback](skill-stack-doctor/skills-recovery-map-20261118.json#archify_production_source_delta_20261124)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
