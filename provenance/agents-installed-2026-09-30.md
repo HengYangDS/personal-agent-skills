@@ -474,6 +474,23 @@ The supported production launcher, host tools and running gateway still
 require acceptance.
 [macOS model and write-boundary receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_scoped_proxy_task_20261124)
 
+The exact installed Hermes source then started an isolated gateway inside
+the same macOS permission boundary. The gateway reported the external
+supervisor launch mode, and the original client attached over loopback.
+A sandboxed client read all three evidence-auditor files through the live
+alias and canonical paths, refused both write opens, and wrote a proposal
+in the disposable workspace. In a separate fixture run against the exact
+installed revision, the same gateway session refused slash invocation
+after native config withdrawal and refresh. Restoration returned the
+complete 9,755-byte signed entry and the identical expanded directive.
+The fixture config returned byte-for-byte and both temporary sessions
+were deleted and refused on lookup. Standard source bootstrap requires
+a writable installer lock. The restricted installed runtime and native
+client worked in isolation. Production needs a bounded supervisor
+cutover that retains the installed runtime lifecycle, native host tools
+and original Manager operations without interrupting protected sessions.
+[Isolated gateway receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_supervised_gateway_20261124)
+
 At the 24 November production inventory, the original Manager still listed
 271 IDs and 479 explicit deployments. The existing Archify ID was now bound
 to publisher v3.3.0 and retained its five consumers. All 596 package files
@@ -486,7 +503,10 @@ in an isolated library. Both trees matched exactly. The same Archify ID,
 five fixture deployment paths, tag and preset state survived. All 596 restored
 files matched production in bytes and POSIX modes. The complete Archify CLI
 task through a fixture deployment produced a 173,548-byte HTML file and passed
-validation, delivery and output checks. Browser and visual acceptance remain open.
+validation, delivery and output checks. The original headless Chrome check on
+that exact file failed keyboard traversal for the Feedback control at both
+tested widths and in both themes. Visual review remains open.
+[Browser receipt](skill-stack-doctor/skills-recovery-map-20261118.json#archify_browser_check_20261124)
 
 The original Manager published the tested map in signed
 [`e49e5ef`](https://github.com/HengYangDS/personal-agent-skills-library/commit/e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880).
