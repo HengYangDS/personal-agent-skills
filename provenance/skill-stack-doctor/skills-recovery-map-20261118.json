@@ -1078,6 +1078,33 @@
       }
     }
   },
+  "manager_database_selection_20261125": {
+    "observed_at_cst": "2026-11-25 07:36 CST",
+    "source": "14495c992893cb7f63d1e2bf10d0934978624465",
+    "result": "Original Manager 1.44.0 used different database inodes for its configured invocation and an explicit --skills-root pointing to the same physical package directory. The revised Skill requires both path checks. The original Manager updated the existing production Git package at the signed source revision with its default branch, three deployments, tag, preset state and exact two-file package intact.",
+    "isolated_acceptance": "A disposable Git history carried the exact signed package trees through native same-ID update, rollback and reapply. A separate isolated original Manager and Claude Code SDK connection read the two full files across update, withdrawal, two refused reads, restoration, rollback and reapply. No model was called. The earlier direct donor fetch timed out, and the package-only donor completed the rehearsal.",
+    "recovery": {
+      "commit": "0cc0935d283fffa46a333ee5b98d7c51324cbf19",
+      "parent": "aacbc7fd8f80244a2fd55ed5e2c6bca693737686",
+      "tag": "sm-v-20261124-233359-0cc0935",
+      "tree": "5328860e6fe97b33cf2f608414c9f06e13f745b4",
+      "map_sha256": "8f742478235a917107955965680eed174542e90a569ce2cb057e91c247bb5335",
+      "entries": 4543,
+      "distinct_blobs": 3364,
+      "complete_blob_stream_bytes": 88712099,
+      "complete_blob_stream_sha256": "2c24d06c6e6a2f6bc474faf57bd52bd80785ad9bb393d52e6949f735e74af6e5",
+      "remote_readback_receipt_sha256": "790bf78b3c3c54b3ece19994f262858efdd921696fadb93c0c3e0138e568e45d",
+      "scope": "The original Manager restored both signed maps and the exact two-file Skill in isolation. The candidate changes one body and its source revision and matches 271 production metadata records, 3350 file bodies and POSIX modes and 479 literal targets. The original Manager published the signed commit and tag. The independent remote fetch matched the complete tree and all distinct blob bytes. The local operating checkout remains at f4c0fb8."
+    },
+    "archives": {
+      "release_condition": "Retain with the database selection correction and current recovery map until a successor takes custody.",
+      "selection": {"path": "build/evidence/manager-database-selection-20261125.zip", "bytes": 517, "entries": 1, "sha256": "51f8986ecfdf6fb37a500852ae3ca527de25bab0954017c92d7938d41f1f591b"},
+      "git_rollback": {"path": "build/evidence/skill-stack-doctor-manager-identity-git-20261125.zip", "bytes": 10054, "entries": 2, "sha256": "29a8a46e342c489ef4e64c6e09afc9b581893346802e1b0c0e0737cfe25d26b8"},
+      "native_reader": {"path": "build/evidence/skill-stack-doctor-manager-identity-final-20261125.zip", "bytes": 74506, "entries": 8, "sha256": "189f9c091f5e89f6bd5b98fb425601e955c4f10d16c8342ff7072fa6ac4bbb8b"},
+      "preimage": {"path": "build/evidence/skill-stack-doctor-manager-identity-preimage-20261125.zip", "bytes": 9853, "entries": 4, "sha256": "a01077751e9a8edf4bf531d40dcb6ac420d6a2597cb1bdb78e5003ee3cede109"},
+      "recovery": {"path": "build/evidence/skill-stack-doctor-manager-identity-recovery-20261125.zip", "bytes": 280014, "entries": 32, "sha256": "4375bebfd451389eff3e8268b3ac60a8dfdec3d1666dba180f0e0d850cb254fb"}
+    }
+  },
   "additional_current_publisher_sources": {
     "observed_at_local": "2026-11-18T20:09:57+08:00",
     "base_commit": "cc43c0ab2961f871d2c270bbc3ccc2014a28c8f0",

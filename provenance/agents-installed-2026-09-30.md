@@ -1521,6 +1521,21 @@ remote read matched 4,543 tree entries and all 3,364 distinct blob bodies.
 The operating checkout remains at `f4c0fb8`.
 [REA recovery and native acceptance](skill-stack-doctor/skills-recovery-map-20261118.json#rea_current_npm_source_readback_20261120)
 
+An isolated Manager 1.44.0 fixture returned the same package directory and
+different database files for its configured invocation and `--skills-root`.
+Skill Stack Doctor now requires both paths to match the intended library.
+The original Manager applied the signed correction to the existing ID and
+retained its three deployments. The isolated Git update and rollback
+preserved both package files and their modes. An isolated Claude Code
+connection also read both files across update, withdrawal and restoration.
+
+The Manager restored the predecessor and successor in isolation and
+published signed [`0cc0935`](https://github.com/HengYangDS/personal-agent-skills-library/commit/0cc0935d283fffa46a333ee5b98d7c51324cbf19).
+The candidate matched all 271 metadata records, 3,350 file bodies and modes,
+and 479 deployment links. Independent remote readback matched 4,543 tree
+entries and all 3,364 distinct blob bodies.
+[Database selection and recovery](skill-stack-doctor/skills-recovery-map-20261118.json#manager_database_selection_20261125)
+
 ### Unproved scope and next action
 
 The Manager owner must qualify exact categorized-target restoration on the
