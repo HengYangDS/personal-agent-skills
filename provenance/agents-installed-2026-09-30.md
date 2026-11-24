@@ -625,6 +625,18 @@ attach to the running gateway, but cold-start discovery still refuses the
 tested external launcher when the gateway is absent. Keep the isolated
 write-boundary evidence and hold production cutover.
 
+The subsequent cold-start test used the original client and two disposable
+LaunchAgents. Under the standard profile label, `ensure`, `attach --start`
+and `attach --recover` all refused the sandbox launcher with
+`service_identity_unverified`. The job never ran. Under a custom label,
+the client did not discover the stopped job and started a separate, direct
+Hermes child outside the sandbox. It timed out before readiness. The custom
+job never ran. Both fixtures were removed and the production gateway and
+Manager database retained their preflight identities. A supported cutover
+must preserve isolation through native client start and recovery as well as
+supervisor respawn.
+[Cold-start receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_cold_start_20261124)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and

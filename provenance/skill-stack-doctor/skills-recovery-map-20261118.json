@@ -4712,6 +4712,31 @@
     },
     "scope": "Read-only comparisons and native control identity query. The Manager was not started against production. No GUI operation, package upload, service change or production write was performed."
   },
+  "hermes_native_cold_start_20261124": {
+    "observed_at_utc": "2026-11-24T10:40:19Z",
+    "installed_client_revision": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "setup": "Temporary credential-free Hermes roots with independent locks and temporary files. Two LaunchAgent labels were registered from temporary plists with RunAtLoad false using the original Hermes osascript argument generator and a Codex sandbox command. No installed service definition was changed.",
+    "standard_profile_label": {
+      "commands": ["gateway ensure", "gateway attach --start", "gateway attach --recover"],
+      "each_exit": 7,
+      "each_reason": "service_identity_unverified",
+      "detail": "codex is not this install's Python or hermes launcher",
+      "plain_attach_exit_when_absent": 5,
+      "tickets_or_endpoints_obtained": false,
+      "launchd_runs": 0
+    },
+    "custom_label": {
+      "discovered_by_hermes_service_lookup": false,
+      "launchd_runs": 0,
+      "ensure_exit": 5,
+      "ensure_reason": "deadline",
+      "separate_detached_hermes_child_observed": true,
+      "child_launch_arguments_invoked_hermes_directly_without_sandbox": true,
+      "replacement_readiness_observed": false
+    },
+    "cleanup": "The postflight control detected one stopped custom test job still registered after the first cleanup attempt. Its launchd record identified the exact disposable profile. The exact label was booted out and a final check returned service absent. No fixture roots remained. Production gateway PID and start time, its config metadata and the Manager database metadata were unchanged.",
+    "next": "Use a launch arrangement that prevents automatic unconfined fallback and preserves the current model credential owner. Qualify native cold start, recovery and rollback before replacing the production gateway. The prior supervisor respawn and isolated model receipts retain their tested scope."
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",
