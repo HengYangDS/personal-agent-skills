@@ -5245,7 +5245,15 @@
         "result": "The original CLI returned exit 1 for the missing page, exit 0 without file changes for dry-run, and exit 0 after installing into CaptionFixture. The write set was src/Scene.tsx and src/basic-captions.element.tsx. The installed component matched the complete original. The caption dependency was already pinned and installed. The loopback server closed.",
         "receipt_sha256": "5616508b742e2de007b03bce3b8a7a7efc152030c8dbaa040346051f61ce5d8f"
       },
+      "dependency_install": {
+        "observed_at_cst": "2026-11-25 03:17 CST",
+        "input": "The same verified loopback payload and original 4.0.547 CLI in a separate disposable project. @remotion/captions was absent from the root dependency list and present transitively in the restored dependency tree. The dry run listed it as an incoming direct dependency and preserved the checked files.",
+        "offline_control": "With npm forced offline, the original CLI invoked its native npm install. The local tarball cache lacked package registry metadata, so npm returned ENOTCACHED. The temporary project was removed.",
+        "result": "With the same release and the public npm registry enabled in a separate fixture, the original CLI invoked npm i --save-exact --ignore-scripts for @remotion/captions@4.0.547 and completed. The direct declaration and lock resolution were both 4.0.547 and the lock retained registry integrity. The installed component matched the complete publisher bytes. The fixture and loopback server were removed. The queued render's five input digests were unchanged.",
+        "cli_output_sha256": "a99c553fbad296ac3de0ebe452f8eae585fdf8404ba3dde36d43b86e43107fd4"
+      },
       "render": "ETHOS host admission waited 180 seconds and then 480 seconds, ending at 02:48:45 and 02:57:29 CST. Neither ticket admitted the headless child. Both tickets were absent on the final check, and no video or render receipt existed.",
+      "render_resume": "The locked fixture was restored from the verified archive and the five render inputs matched their recorded digests. A single original CLI render entered the host queue at 03:02:41 CST with an 85-second child deadline. At 03:19 CST, ticket PID 41726 was still waiting and no render output existed.",
       "archive": {
         "path": "build/evidence/remotion-elements-4.0.547-20261125.zip",
         "sha256": "e943c387b8053dc1f4ccf891206f83994fe70c7aa97fdf2fb512a4dbf2f84a40",
@@ -5254,7 +5262,7 @@
         "consumer": "4.0.547 package and Elements render acceptance",
         "release_condition": "Release when the source and rollback owner has accepted and retained its successor render evidence."
       },
-      "unproved": "A successful fetch and installation from the live publisher page, dependency installation by Elements itself, and a useful rendered output. Rehydrate the locked fixture from the verified archive and enter one render when host admission can take it."
+      "unproved": "A successful fetch and installation from the live publisher page and a useful rendered output. Inspect the queued render's terminal receipt and, on success, verify the video and caption frames."
     },
     "production": "All 132 installed files and modes still match the accepted repository package and its three links resolve to it. The fixture did not use the production database or change the live index or lock. This receipt qualifies the isolated package transition. Signed source promotion and the changed workflow's runtime acceptance remain open."
   }
