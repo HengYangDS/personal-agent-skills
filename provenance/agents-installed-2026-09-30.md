@@ -1194,6 +1194,13 @@ positioned clips. The broader trial reached the caller's time limit before a
 final answer. The two results establish native use with output limits.
 [Claude Code task receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
+Hermes read the full entry and two references in isolation. The selected
+Anthropic Messages route stopped at the native dependency gate. The host
+admission wait expired before the fixture install started. Both test
+sessions were exported and removed. Hermes model use of this version
+remains open.
+[Hermes task preflight](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
 [`8ba4113`](https://github.com/HengYangDS/personal-agent-skills/commit/8ba4113e5954f38a4790ff599aedb6dca5ac97bb).

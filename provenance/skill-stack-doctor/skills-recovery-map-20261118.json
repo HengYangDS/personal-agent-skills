@@ -5410,6 +5410,17 @@
         "release_condition": "Retain both archives with the Remotion 4.0.547 model evidence."
       }
     },
+    "hermes_native_task_preflight": {
+      "observed_at_cst": "2026-11-25 05:44 CST",
+      "result": "The original reader returned the complete signed entry and two task references and refused an out-of-package read. The gateway CLI refused the command-line time budget. With the budget moved to the native profile, the first invocation used a fixture missing the selected transport and got an empty stream. The corrected Anthropic Messages route reached the native dependency gate. The disposable profile held only the all extra, while the existing runtime also selects anthropic and wecom. Host admission expired before the isolated dependency install started. No Hermes model-task acceptance. Both exact fixture sessions were exported, deleted and refused on lookup.",
+      "archive": {
+        "path": "build/evidence/remotion-4.0.547-hermes-native-preflight-20261125.zip",
+        "sha256": "f7c7379ef11a3622f96cb30f03d034f8f30cb861aec095c3f3432d00cd0421a5",
+        "bytes": 19565,
+        "entries": 24,
+        "release_condition": "Retain with the next Hermes task or its resolved dependency evidence."
+      }
+    },
     "recovery": {
       "commit": "8a9ab2bc453f06d56d38870d42055e16d969705d",
       "tag": "sm-v-20261124-201003-8a9ab2b",
