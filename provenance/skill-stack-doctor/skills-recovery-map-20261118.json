@@ -5280,7 +5280,21 @@
         "consumer": "4.0.547 package and Elements render acceptance",
         "release_condition": "Release when the source and rollback owner has accepted and retained its successor render evidence."
       },
-      "unproved": "The useful rendered output remains pending. Inspect the queued render's terminal receipt and, on success, verify the video and caption frames."
+      "render_acceptance": {
+        "finished_at_cst": "2026-11-25 03:59:11 CST",
+        "admission_ticket_exited": true,
+        "exit": 0,
+        "video": {"codec":"h264","width":960,"height":540,"fps":30,"frames":150,"seconds":5,"sha256":"706338a4a90b128bb74c653fb9dd372769a4e466b4fbe6292947035d5ec63e3c"},
+        "verified_caption_frames": {"30":"Simple captions,\nready for every video.","90":"No animation,\njust clear text.","144":"Easy to read,\nand easy to customize."},
+        "archive": {
+          "path":"build/evidence/remotion-elements-4.0.547-caption-render-20261125.zip",
+          "sha256":"793965ede68a6a2056f0b1e904507bda75e2ec63a694dedbcabd2352146e9094",
+          "bytes":252044,
+          "entries":10,
+          "release_condition":"Retain with the Remotion 4.0.547 source and runtime qualification."
+        }
+      },
+      "unproved": "Production update, recovery-map publication and running consumer refresh remain open as of this source qualification."
     },
     "production": "All 132 installed files and modes still match the accepted repository package and its three links resolve to it. The fixture did not use the production database or change the live index or lock. This receipt qualifies the isolated package transition. Signed source promotion and the changed workflow's runtime acceptance remain open."
   }

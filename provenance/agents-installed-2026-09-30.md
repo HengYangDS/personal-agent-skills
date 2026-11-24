@@ -1134,9 +1134,10 @@ original CLI fetched the official page, passed dry-run and installed the
 exact live payload in a disposable project. The payload differs from the
 publisher Markdown and pinned render component by one final newline. The
 dependency lock remained byte-identical. The earlier render
-tickets expired before admission. A render of the restored fixture entered
-the host queue at 03:02 CST. The rendered result and production promotion
-remain open. Production retains 4.0.545 and its three deployments.
+tickets expired before admission. The restored fixture rendered successfully
+at 03:59 CST. The H.264 output contains 150 frames at 960 × 540 and 30 fps.
+Frame reads at 30, 90 and 144 returned all three expected captions verbatim.
+The production update and recovery map remain pending at this checkpoint.
 [Remotion 4.0.547 candidate receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
