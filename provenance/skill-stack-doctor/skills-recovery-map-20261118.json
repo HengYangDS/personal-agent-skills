@@ -5198,5 +5198,46 @@
       "empty_destination": "Schedules relocation of the current library tree, including its existing checkout, for the next launch.",
       "scope": "Released implementation and its existing save-entry regression reviewed. No application launch, configuration write or migration was attempted."
     }
+  },
+  "remotion_elements_candidate_20261125": {
+    "observed_at_cst": "2026-11-25 02:35 CST",
+    "publisher": {
+      "default_branch": "main",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "commit_signed": false,
+      "package_tree": "769fbbcce0d6ec89de602ca8da0c90fcec58bd67",
+      "version": "4.0.547",
+      "publisher_package_files": 133,
+      "modified": 17,
+      "added": 3,
+      "removed": 0,
+      "git_mode_changes": 0,
+      "path_diff_sha256": "102925d060b338b04de356e2987d66e1280a902eb7f846ad232926e041e7191a"
+    },
+    "fixture": {
+      "manager": "1.44.0",
+      "package_id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
+      "source_preimage": "Git archive of skills/remotion-best-practices at signed 55408ad. The original Manager cloned the retained package history bundle from the previous Remotion receipt.",
+      "candidate": "All 133 publisher files. The root entry uses the existing host header and guidance with the 4.0.547 version before the complete new publisher body. Retain the byte-identical full Remotion license and update the existing source notice to the new ref and version.",
+      "candidate_manifest_sha256": "42c8f0874992c91f4b6824ab412bf8e1f241eaa2412b9bbc4849cb7b109f70da",
+      "manifest_encoding": "Python json.dumps sort_keys=True over package-relative paths mapped to pairs of SHA-256 and integer POSIX mode.",
+      "checked_dot_relative_markdown_links": 73,
+      "unresolved_dot_relative_markdown_links": 0,
+      "candidate_files": 135,
+      "preimage_files": 132,
+      "target_agents": ["claude_code", "codex", "hermes"],
+      "tag": "media",
+      "preset_ids": [],
+      "withdrawn_filesystem_read_refusals": 6,
+      "result": "The first source preview refused a file URL. The successful run used the original HTTPS source ref with an invocation-only Git rewrite to the isolated donor. No-force binding of the complete prior content passed. Native update, explicit withdrawal and redeployment, same-ID rollback and native reapply passed without held removals. Rollback removed only the three verified candidate additions and empty candidate directories in the fixture. All package bytes, modes, IDs and literal links matched each applicable preimage. The temporary home and library were removed."
+    },
+    "elements": {
+      "entry": "https://www.remotion.dev/elements/captions/basic-captions/",
+      "public_preflight_status": 403,
+      "pinned_runtime_source": "https://github.com/remotion-dev/remotion/tree/4955ebc1ba196dd186446153cc5060e229386bcc/packages/docs/elements/captions/basic-captions",
+      "license_sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
+      "unproved": "Native Elements installation and useful rendered output. The pinned runtime source contains the matching publisher component and tests and can serve a separate fixture. The live publisher URL returned 403 before the original CLI was run."
+    },
+    "production": "All 132 installed files and modes still match the accepted repository package and its three links resolve to it. The fixture did not use the production database or change the live index or lock. This receipt qualifies the isolated package transition. Signed source promotion and the changed workflow's runtime acceptance remain open."
   }
 }

@@ -1111,6 +1111,23 @@ Production promotion awaited authorization for the exact 19 removals at that
 checkpoint. The owner later authorized those files; the current Manager update
 is recorded above.
 
+On 25 November, the Remotion publisher's default branch advanced to the
+untagged 4.0.547 Skill. Its complete subtree contains 133 files, with three
+additions, 17 changed files, and no removals or changed modes. The 135-file
+candidate retains the existing host instructions, full runtime license and
+source notice. Original Manager 1.44.0 updated the same ID in isolation,
+withdrew and restored all three links, rolled back to the 132-file preimage,
+and reapplied the candidate. Package bytes, modes, tag, preset membership and
+literal links matched in each applicable phase. The withdrawn filesystem
+paths refused all six reads. The fixture was removed.
+
+The new Elements workflow imports component source and can install
+dependencies. The publisher's exact Basic Captions page returned HTTP 403
+to the bounded public preflight. The original install and rendered result
+remain open. Production stays on the accepted 4.0.545 package and three
+deployments pending that qualification and signed distribution.
+[Remotion 4.0.547 candidate receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
 [`8ba4113`](https://github.com/HengYangDS/personal-agent-skills/commit/8ba4113e5954f38a4790ff599aedb6dca5ac97bb).
