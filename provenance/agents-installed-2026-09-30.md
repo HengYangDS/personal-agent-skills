@@ -765,6 +765,18 @@ for a localized test. The host's installed window still requires its own
 lifecycle evidence.
 [macOS guest receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_guest_native_window_20261125)
 
+On the follow-up, the bundled CLI confirmed the fixture gateway was
+ready before the signed macOS app opened. The same window displayed
+the full 9,605-byte Markdown body of `evidence-auditor`, disabled its
+exact slash suggestion, and displayed the refusal when the command
+was submitted. Two native command requests returned
+`unsupported_command` on one connection. Re-enabling the Skill
+returned the same body and suggestion. No model prompt was sent.
+The fixture gateway, image, launcher links and guest files were
+removed. The host's installed Hermes Desktop remains a separate
+acceptance surface.
+[macOS guest lifecycle receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_guest_lifecycle_20261125)
+
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked
 its identity, terminated that launch, and confirmed its helpers were gone.

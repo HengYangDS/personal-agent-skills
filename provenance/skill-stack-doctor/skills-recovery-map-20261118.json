@@ -5097,5 +5097,33 @@
       "native-macos-locale-run.log": "7de9efa4508fe541823f29ae3d5fdefa9d736d0a2afa876102d007c0aa6cce6b",
       "guest-cleanup.log": "0179dbc85fc58fd77062eda2145615099148436fb99fd736755f8995851a2422"
     }
+  },
+  "hermes_macos_guest_lifecycle_20261125": {
+    "completed_at_utc": "2026-11-24T17:26:45Z",
+    "artifact_and_input": "#/hermes_macos_guest_native_window_20261125",
+    "surface": "The same signed macOS DMG ran in the existing Parallels guest under its GUI account with fresh Hermes and Electron state. The original bundled CLI reported the gateway ready before app launch. The Playwright fixture used the Chinese Capabilities search control. The model endpoint was fixture loopback and no production credentials were supplied.",
+    "native_body": {
+      "source_entry_bytes": 9755,
+      "rendered_body_bytes": 9605,
+      "initial_and_restored_sha256": "3f0dec90092c110b6c8e4be3732c8583f74ee56254b7a83b0503b80f05113b4e"
+    },
+    "journey": "One packaged native window displayed the complete Markdown body and exact slash suggestion. The native switch disabled the Skill and the composer displayed no matches. The literal withdrawn slash command returned the visible unsupported_command result. Re-enabling restored the identical body and exact slash suggestion.",
+    "gateway": {
+      "websocket_count": 1,
+      "withdrawn_requests": ["slash.exec", "command.dispatch"],
+      "both_error_code": 4001,
+      "both_verdict": "unsupported_command",
+      "submitted_model_prompts": 0
+    },
+    "cleanup": "The bundled CLI stopped the fixture gateway, and the native tool ejected the DMG. Independent checks found no owned process, mount, canary links, guest fixture directory or ETHOS ticket. No host Hermes Desktop or Claude Desktop action occurred.",
+    "limits": "This is actual native macOS guest UI acceptance for the temporary profile. The installed host Hermes Desktop, its running profile, the production write boundary and both account lifecycles require separate evidence.",
+    "receipt_root": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-macos-guest-cycle-20261125",
+    "receipts_sha256": {
+      "native-run.log": "4ad618f824c35ef2e3743682228317668a11eb2f567738b4c47b678701d29b86",
+      "native-run.sh": "ffae8306af0332fae1ed65c2b9aecfd02853d171fe7c9f24aee3f6fb554dfcc4",
+      "native-journey.mjs": "c2462ed703b7e06e45eafbe89c467ab0654dac91f0d605272d46c3e9d62d724e",
+      "download.log": "7a772d9d7e0242fe4144fe69f3923e0b15724a7aba4f7092243c858b23ccb09b",
+      "cleanup.log": "6aaa5a5b7782b6b8d1ef112f7ff4a77c435b40c64055286e2279699dd12edd8d"
+    }
   }
 }
