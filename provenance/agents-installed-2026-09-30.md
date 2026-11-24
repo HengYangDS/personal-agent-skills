@@ -1123,16 +1123,20 @@ paths refused all six reads. The fixture was removed.
 
 The new Elements workflow imports component source and can install
 dependencies. The publisher's exact Basic Captions page returned HTTP 403
-to the bounded public preflight. The original 4.0.547 CLI then accepted a
+to the first public preflight. The original 4.0.547 CLI first accepted a
 loopback payload built from the pinned publisher component and caption props
 with the released Studio Protocol. The missing-page control refused, the
 dry run preserved files, and installation wrote the original component and
 updated the selected composition without changing its dependency lock. A
 separate fixture without a direct caption dependency verified that Elements
-invokes npm and records the exact 4.0.547 dependency. The earlier render
+invokes npm and records the exact 4.0.547 dependency. At 03:53 CST, the
+original CLI fetched the official page, passed dry-run and installed the
+exact live payload in a disposable project. The payload differs from the
+publisher Markdown and pinned render component by one final newline. The
+dependency lock remained byte-identical. The earlier render
 tickets expired before admission. A render of the restored fixture entered
-the host queue at 03:02 CST. The public page, rendered result, and production
-promotion remain open. Production retains 4.0.545 and its three deployments.
+the host queue at 03:02 CST. The rendered result and production promotion
+remain open. Production retains 4.0.545 and its three deployments.
 [Remotion 4.0.547 candidate receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from

@@ -5234,6 +5234,24 @@
     "elements": {
       "entry": "https://www.remotion.dev/elements/captions/basic-captions/",
       "public_preflight_status": 403,
+      "public_install_20261125": {
+        "observed_at_cst": "2026-11-25 03:53 CST",
+        "original_cli": "4.0.547",
+        "original_page_status": 200,
+        "publisher_markdown": "https://www.remotion.dev/elements/captions/basic-captions.md",
+        "publisher_markdown_sha256": "370cc988b6696aed8fbb8f8ad0134ed1044c01066c206236499357aca345e5d8",
+        "publisher_payload_source_sha256": "7ed982c740df69e51f702caaf0246b542949e1e89b399f1c454ce54f98e823ac",
+        "installed_source_bytes": 2345,
+        "result": "The original CLI fetched the publisher HTML and both dry-run and install exited zero. The preview preserved every checked file. Installation wrote only the composition and the component. The installed component matched the live payload byte-for-byte. The published Markdown, pinned repository component and render input contain the same source with one additional final newline. The dependency lock stayed unchanged.",
+        "archive": {
+          "path": "build/evidence/remotion-elements-4.0.547-public-install-20261125.zip",
+          "sha256": "66f042fb3012e2be0bb89fb87cc7c5537fa75610eca6731d518656f31bf21946",
+          "bytes": 52080,
+          "entries": 12,
+          "release_condition": "Retain with the Remotion 4.0.547 source and runtime qualification."
+        },
+        "receipt_sha256": "9175a91cf64ee3c8810da23565e43db39afc2651c547c3d3a375343267f86e66"
+      },
       "pinned_runtime_source": "https://github.com/remotion-dev/remotion/tree/4955ebc1ba196dd186446153cc5060e229386bcc/packages/docs/elements/captions/basic-captions",
       "license_sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
       "isolated_native_install": {
@@ -5262,7 +5280,7 @@
         "consumer": "4.0.547 package and Elements render acceptance",
         "release_condition": "Release when the source and rollback owner has accepted and retained its successor render evidence."
       },
-      "unproved": "A successful fetch and installation from the live publisher page and a useful rendered output. Inspect the queued render's terminal receipt and, on success, verify the video and caption frames."
+      "unproved": "The useful rendered output remains pending. Inspect the queued render's terminal receipt and, on success, verify the video and caption frames."
     },
     "production": "All 132 installed files and modes still match the accepted repository package and its three links resolve to it. The fixture did not use the production database or change the live index or lock. This receipt qualifies the isolated package transition. Signed source promotion and the changed workflow's runtime acceptance remain open."
   }
