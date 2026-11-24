@@ -560,7 +560,7 @@ files matched production in bytes and POSIX modes. The complete Archify CLI
 task through a fixture deployment produced a 173,548-byte HTML file and passed
 validation, delivery and output checks. The original headless Chrome check on
 that exact file failed keyboard traversal for the Feedback control at both
-tested widths and in both themes. Visual review remains open.
+tested widths and in both themes.
 [Browser receipt](skill-stack-doctor/skills-recovery-map-20261118.json#archify_browser_check_20261124)
 
 An independent keyboard check on the unchanged HTML reached Feedback on
@@ -571,6 +571,15 @@ Tab presses. A separate run with the checker's key events reached Feedback
 on the 24th press. Preserve the original checker failure as evidence of its
 traversal limit. This control did not require a change to the installed package.
 [Keyboard readback](skill-stack-doctor/skills-recovery-map-20261118.json#archify_feedback_keyboard_readback_20261124)
+
+I reviewed four headless captures of the same historical HTML, in light and
+dark mode at 1440 × 900 and 2048 × 1320 CSS pixels. The visible text and
+tables had no horizontal clipping or overlap. At 1440 × 900 the sources and
+footer sit below the first viewport. At 2048 × 1320 both are fully visible.
+The HTML digest matches the earlier browser receipt. This review covers
+that sample at the four tested settings. The automated failure is retained
+and screen-reader behavior remains untested.
+[Visual receipt](skill-stack-doctor/skills-recovery-map-20261118.json#archify_visual_sample_20261124)
 
 The original Manager published the tested map in signed
 [`e49e5ef`](https://github.com/HengYangDS/personal-agent-skills-library/commit/e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880).
@@ -662,6 +671,14 @@ and dispatch refused it. Re-enabling returned the same complete directive.
 This qualifies the remote backend with an isolated profile. The running
 Desktop renderer and production model route still need acceptance.
 [Remote backend receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_container_remote_skill_lifecycle_20261124)
+
+Calling the Hermes Desktop executable with `--version` unexpectedly
+launched the app. Normal quit and SIGTERM did not end the process. I checked
+its identity, terminated that launch, and confirmed its helpers were gone.
+The production gateway retained its PID and start time. This probe yielded
+no Desktop acceptance. Read future version metadata from the application
+bundle. The Claude Desktop app was not operated.
+[Launch probe](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_version_probe_20261124)
 
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
