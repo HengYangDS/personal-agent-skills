@@ -563,6 +563,15 @@ that exact file failed keyboard traversal for the Feedback control at both
 tested widths and in both themes. Visual review remains open.
 [Browser receipt](skill-stack-doctor/skills-recovery-map-20261118.json#archify_browser_check_20261124)
 
+An independent keyboard check on the unchanged HTML reached Feedback on
+the 24th Tab at both widths in light and dark mode. The 2 px focus outline
+appeared, Enter opened the menu, Tab entered it, and Escape closed it and
+returned focus. The original checker identifies 20 controls and budgets 23
+Tab presses. A separate run with the checker's key events reached Feedback
+on the 24th press. Preserve the original checker failure as evidence of its
+traversal limit. This control did not require a change to the installed package.
+[Keyboard readback](skill-stack-doctor/skills-recovery-map-20261118.json#archify_feedback_keyboard_readback_20261124)
+
 The original Manager published the tested map in signed
 [`e49e5ef`](https://github.com/HengYangDS/personal-agent-skills-library/commit/e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880).
 An independent fetch verified the commit and tag, all 4,534 tree entries and modes,
@@ -595,6 +604,15 @@ autostash both on and off. The fixture kept its files and commit. Production
 has matching untracked Archify paths, so a merge engine switch alone has no
 qualified route to the signed commit.
 [Manager path review](skill-stack-doctor/skills-recovery-map-20261118.json#manager_temporary_file_and_merge_review_20261124)
+
+The published Manager's desktop re-clone replaces matching top-level content
+from the remote and checks equivalence without POSIX modes. The signed tree
+contains the empty preset marker and the literal Birdview runtime link. Of
+the 3,344 live files, 223 have permissions the signed Git modes cannot
+reproduce, and one generated cache file is stored in the map only. A bare
+re-clone therefore cannot recover the inventoried on-disk state. The signed
+map and original isolated replay remain the recovery inputs.
+[Re-clone source and tree review](skill-stack-doctor/skills-recovery-map-20261118.json#manager_reclone_exact_state_preflight_20261124)
 
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed

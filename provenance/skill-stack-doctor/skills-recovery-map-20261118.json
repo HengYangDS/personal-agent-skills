@@ -4731,6 +4731,19 @@
     },
     "next": "Qualify a supported Manager operation that adopts the exact signed history, preserves the preset placeholder and leaves the live package and deployment projection intact. No production merge preference, metadata, library or service was changed by this review."
   },
+  "manager_reclone_exact_state_preflight_20261124": {
+    "observed_at_utc": "2026-11-24T10:26:43Z",
+    "manager_published_source": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+    "signed_snapshot": "e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880",
+    "remote_tree_entries": 4534,
+    "checked_package_file_modes": 3344,
+    "file_modes_not_preserved_by_git_tree": 223,
+    "mode_mappings": ["0600 to 100644", "0664 to 100644", "0700 to 100755"],
+    "file_recovered_from_map_only": "gh-address-comments/scripts/__pycache__/fetch_comments.cpython-315.pyc",
+    "signed_tree_contains_empty_preset_marker": true,
+    "signed_tree_contains_matching_birdview_symlink": true,
+    "result": "The original desktop re-clone comparison ignores POSIX permission bits and compiled Python artifacts. After cloning it copies only missing top-level names from the old library. The signed map retains the information needed for recovery, but the re-clone operation alone does not apply it. This source and tree review performed no production or fixture Manager re-clone."
+  },
   "archify_browser_check_20261124": {
     "observed_at_utc": "2026-11-24T07:47:42Z",
     "publisher_tag": "v3.3.0",
@@ -4743,6 +4756,24 @@
     "scope": "This is an automated check on the exact retained artifact, which reproduces a historical 3.2.0 maintenance scenario. It does not establish production Archify task completion, root cause or visual review. Earlier deterministic output and signed backup fidelity receipts remain valid on their tested surfaces.",
     "receipt": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/archify-v33-lifecycle.hq2zpbcv/native-consumer/source-choice.browser-check.json",
     "sha256": "c74cf8933f0fafead36f040ede6461e6c56d15e41ba3dae31ff5e9b4df253ce4"
+  },
+  "archify_feedback_keyboard_readback_20261124": {
+    "observed_at_utc": "2026-11-24T10:26:43Z",
+    "predecessor": "#/archify_browser_check_20261124",
+    "artifact_sha256": "a06db57fcdf8d85b5b88796cf8476c1420cd500b5aadfb783f42dc91aec0a838",
+    "chrome": "158.0.8127.89",
+    "playwright": "1.65.2",
+    "viewports": [[1280, 900], [1440, 900]],
+    "themes": ["light", "dark"],
+    "all_four_combinations": {
+      "feedback_reached_on_tab": 24,
+      "focus_visible_outline": "2px solid",
+      "enter_opened_menu": true,
+      "next_tab_entered_menu": true,
+      "escape_closed_menu_and_restored_focus": true
+    },
+    "key_event_control": "At 1280 by 900 in light mode, the native check's CDP key-event shape also reached Feedback on Tab 24. The native checker identified 20 controls and its loop stops after 23 Tab presses. A fresh context with that bound did not reach Feedback using either CDP or Playwright keyboard events.",
+    "scope": "Exact retained HTML, headless Chrome, network requests blocked and no programmatic focus. This verifies the Feedback keyboard interaction and explains the prior bound. The original complete browser-check receipt is preserved, and visual, screen-reader and wider product review remain outside this check. No publisher source or installed package was changed."
   },
   "open_acceptance": "The original Docker backend proved complete bytes, modes and write-open refusal for all 135 selected production packages through both path spellings. A new idle attachment replaced withdrawn mounts and restored access on the same session with both persistence settings off. The original gateway tests qualified propagation back to an already attached viewer and preservation of a busy turn. An isolated administrator overlay applied Docker to new profile-bypass sessions, while an existing bypass session kept its frozen local policy even after a new attach. No such bypass receipt was found on the live default profile. Birdview rendering passed with lock-verified dependencies. Fixed operator Quick Commands returned original Manager status in an isolated Docker-backed session. A separate native viewer turn loaded the complete signed Skill into a scripted loopback model and exercised execute_code in the original Docker kernel. The published Manager CLI initializes writable application state on status queries. The new isolated operator handoff completed a fixed, previewed Codex deployment and rollback with the original Manager. An isolated managed-policy rehearsal selects exact package mounts, refuses Hermes file mutations through the alias and canonical paths, and writes proposals to the disjoint workspace. The isolated gateway withdrew and restored host browser_use. For an already connected server it took withdrawal and subsequent narrower registration to enforce the changed MCP allowlist. For three same-name bundled Skills the isolated profile also needed a targeted native disable across startup seeding to keep withdrawal effective. The official whole-process image now passed isolated read, slash and write-boundary checks with the selected canonical root. The exact model and authentication worked in a separately launched macOS fixture. The exact source started a restricted isolated gateway and passed same-session native withdrawal and full restoration. A separate isolated LaunchAgent respawned the exact restricted gateway after exit 75 and resumed the original test session with identical full Skill expansion and both path write denials. A subsequent isolated restricted gateway used the original AIGW key command and selected model for one successful audit. The native full CONNECT proxy allowed only the selected provider host and the test session was deleted with lookup refusal. The original installed launcher also started a separate restricted gateway from an already committed disposable dependency environment. Its Quick Commands passed Birdview doctor through both live path spellings and original Manager status in a writable disposable state namespace. The v0.23.4 original launcher also passed a combined restricted model, Birdview and disposable Manager status journey after native optional dependency preparation. Hermes's managed-service identity check refused the Codex sandbox launcher. Production startup after a new dependency publication, supported service adoption, necessary host tool scope, Manager operator writes and protected-session cutover remain open. Archify automated browser acceptance failed on the Feedback keyboard target. The original Manager replayed and published the Archify delta as signed e49e5ef. The complete remote tree and bytes matched; adoption in the dirty production checkout remains held. The isolated gateway qualified pause and resumption for new-turn admission. Running Hermes Desktop detail, explicit model task and live gateway slash readback passed on their tested surfaces. Isolated project trust and Dashboard toggle qualified backend withdrawal, refusal and restoration. The running Desktop lifecycle remains open. The identified ChatGPT personal Free workspace lacks native Skills eligibility. The user stopped Computer Use on Claude Desktop, and the isolated Cowork web preflight established no authorized workspace. The public Humanizer input remains ready for both outstanding account journeys."
 }
