@@ -637,6 +637,23 @@ must preserve isolation through native client start and recovery as well as
 supervisor respawn.
 [Cold-start receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_cold_start_20261124)
 
+The Hermes v0.23.4 plugin API lets a plugin take over a profile and makes
+the host refuse local execution while the plugin owns it. The corresponding
+Nous Research OpenShell plugin is still on its beta branch. Its installer
+excludes macOS, and the normal switch refuses the default profile. Its
+documented foreground mode for that profile leaves the host refusal inactive.
+
+The already qualified official v0.23.3 ARM64 image passed a different
+cold-start route. The original client inside the container started and
+recovered the gateway through its s6 service. Plain attachment refused
+while the service was down. The read-only test projection still returned
+the full `evidence-auditor` entry after recovery and refused write opens
+through its deployment alias and canonical path. The fixture ran offline
+and was removed. This qualifies container-side startup and recovery. The
+current AIGW Keychain credential route and production consumer handoff are
+still unproved for that container.
+[Profile ownership and container receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_external_profile_owner_and_container_cold_start_20261124)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and

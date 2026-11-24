@@ -4737,6 +4737,37 @@
     "cleanup": "The postflight control detected one stopped custom test job still registered after the first cleanup attempt. Its launchd record identified the exact disposable profile. The exact label was booted out and a final check returned service absent. No fixture roots remained. Production gateway PID and start time, its config metadata and the Manager database metadata were unchanged.",
     "next": "Use a launch arrangement that prevents automatic unconfined fallback and preserves the current model credential owner. Qualify native cold start, recovery and rollback before replacing the production gateway. The prior supervisor respawn and isolated model receipts retain their tested scope."
   },
+  "hermes_external_profile_owner_and_container_cold_start_20261124": {
+    "observed_at_utc": "2026-11-24T11:03:48Z",
+    "plugin_ownership": {
+      "stable_hermes": "v0.23.4",
+      "host_refusal_api": "https://github.com/NousResearch/hermes-agent/pull/156725",
+      "desktop_routing_api": "https://github.com/NousResearch/hermes-agent/pull/156727",
+      "official_consumer": "https://github.com/NousResearch/hermes-nvidia/tree/7af4acee32dac60a3f30b28fca5e82c83c30b015/openshell",
+      "result": "The official OpenShell consumer was available on feat/openshell, absent from the complete default-branch tree and had no release or tag. The installer refuses Darwin. The switch refuses the default profile, and the documented foreground serve does not register the marker that stops the host from running that profile. No plugin was installed and no production marker was written."
+    },
+    "container": {
+      "published_release": "v0.23.3",
+      "image": "docker.io/nousresearch/hermes-agent@sha256:2b8806377f7ad0b56176a79800515fe6b4a6e545c26b45f4ef402afd4155d00c",
+      "projection_and_config": "#/hermes_official_image_20261124",
+      "fixture": "The official entrypoint booted the default s6 slot down with sleep infinity as its foreground command. Only a fresh disposable /opt/data was writable. The two signed fixture path projections were mounted read-only. The container had no network, production state, Docker socket or provider credential.",
+      "client": "Original hermes gateway commands, run inside the image with HERMES_HOME=/opt/data, --json and --timeout 15. Ticket values and endpoint details were discarded.",
+      "steps": [
+        {"command": "attach", "exit": 5, "state": "absent", "ticket": false},
+        {"command": "attach --start", "exit": 0, "state": "ready", "ticket": true, "s6_gateway_pid": 241},
+        {"command": "attach after gateway stop", "exit": 5, "state": "absent", "ticket": false},
+        {"command": "attach --recover", "exit": 0, "state": "ready", "ticket": true, "s6_gateway_pid": 396},
+        {"command": "ensure after gateway stop", "exit": 0, "state": "ready", "ticket": false, "s6_gateway_pid": 539}
+      ],
+      "post_recovery": {
+        "skill": "evidence-auditor/SKILL.md",
+        "sha256": "66c48d2ebf47b55af30496ccd977a74f19324c23769757643e67055c9dab3183",
+        "write_open_refusals": {"deployment_alias": "EROFS", "canonical": "EROFS"}
+      },
+      "cleanup": "The exact disposable container and data root were removed. A label lookup found no remaining fixture container. The production gateway retained its PID and start time. No production Manager database holder was observed."
+    },
+    "next": "Use the native container lifecycle evidence when a supported inference route retains the existing AIGW Keychain credential owner. Then qualify the exact production consumer handoff and Desktop lifecycle in an authorized window. This trial issued no model call or Desktop operation."
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",
