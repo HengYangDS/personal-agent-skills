@@ -4712,6 +4712,25 @@
     },
     "scope": "Read-only comparisons and native control identity query. The Manager was not started against production. No GUI operation, package upload, service change or production write was performed."
   },
+  "manager_temporary_file_and_merge_review_20261124": {
+    "observed_at_utc": "2026-11-24T10:16:00Z",
+    "manager_version": "1.44.0",
+    "manager_published_source": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+    "temporary_metadata": {
+      "classification": "Manager atomic-write residue as defined by atomic_write_json and remove_tmp_metadata_files in the published release. It was untracked and had no observed open holder.",
+      "bytes": 372,
+      "byte_and_mode_equal_to_canonical_record": true,
+      "removed": false
+    },
+    "system_merge_control": {
+      "scope": "Disposable Git repository with one current tracked file and one colliding untracked file, both byte-identical to the incoming version. The production Manager was not invoked.",
+      "merge_autostash_off_exit": 1,
+      "merge_autostash_on_exit": 1,
+      "refusal": "Untracked working tree files would be overwritten by merge.",
+      "head_and_both_files_preserved_in_both_cases": true
+    },
+    "next": "Qualify a supported Manager operation that adopts the exact signed history, preserves the preset placeholder and leaves the live package and deployment projection intact. No production merge preference, metadata, library or service was changed by this review."
+  },
   "archify_browser_check_20261124": {
     "observed_at_utc": "2026-11-24T07:47:42Z",
     "publisher_tag": "v3.3.0",

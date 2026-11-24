@@ -584,6 +584,18 @@ the shared metadata directory with the remote copy. Keep the live checkout
 until the Manager can adopt the signed tree and preserve the extra file.
 [Production readback](skill-stack-doctor/skills-recovery-map-20261118.json#production_readback_after_external_hermes_restart_20261124)
 
+I later verified that the temporary file has the same 372 bytes and mode as
+its current metadata record. Published Manager 1.44.0 generates this filename
+when writing metadata atomically and clears such files before a backup commit.
+The existing file contains no unique data. The empty preset placeholder and
+exact signed history still need a safe adoption path. The optional system Git
+merge mode reaches a different obstacle: a disposable Git fixture refused an
+incoming path already present as an untracked file with identical bytes, with
+autostash both on and off. The fixture kept its files and commit. Production
+has matching untracked Archify paths, so a merge engine switch alone has no
+qualified route to the signed commit.
+[Manager path review](skill-stack-doctor/skills-recovery-map-20261118.json#manager_temporary_file_and_merge_review_20261124)
+
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
 the service identity verifier. The active profile still used `local` with 137
