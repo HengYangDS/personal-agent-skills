@@ -702,6 +702,18 @@ host-side refusal for the default profile. Production still needs a
 supported plugin that owns both the marker and the isolated backend.
 [Default-profile refusal](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_default_profile_external_owner_test_20261124)
 
+The original Dashboard editor saved a change to a locked Skill on a
+writable fixture even with Skill write approval enabled. The editor is
+an operator surface. With the same package mounted read-only, the
+authenticated route returned all 9,755 entry bytes and rejected Save
+with HTTP 500 when configured through either the alias or canonical
+root. The auth-free control returned 401. All three package bodies and
+modes were preserved in both read-only cases, and the writable control
+was restored. The v0.23.4 source retains this distinction between agent
+approval and operator editing. Include the authenticated editor in
+production cutover acceptance and keep Manager as the library writer.
+[Editor write-boundary receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_authenticated_editor_write_boundary_20261125)
+
 The original web Dashboard on the same image passed an isolated browser
 test. Headless Chrome signed in with a disposable Dashboard account.
 The Skills editor returned the complete 9,755-byte signed entry. The

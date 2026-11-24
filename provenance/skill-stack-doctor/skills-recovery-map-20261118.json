@@ -5125,5 +5125,33 @@
       "download.log": "7a772d9d7e0242fe4144fe69f3923e0b15724a7aba4f7092243c858b23ccb09b",
       "cleanup.log": "6aaa5a5b7782b6b8d1ef112f7ff4a77c435b40c64055286e2279699dd12edd8d"
     }
+  },
+  "hermes_authenticated_editor_write_boundary_20261125": {
+    "observed_at_utc": "2026-11-24T17:36:45Z",
+    "image": "#/hermes_external_profile_owner_and_container_cold_start_20261124/container",
+    "input": "The three evidence-auditor files from signed source 262368616d3a0971c8dde6f8f71498b57476afa3, extracted into disposable 0600 fixture files.",
+    "execution": "Three disposable, unprivileged ARM64 containers used the official image with network disabled. Its original Dashboard application handled HTTP requests in process. The native token provider authenticated the fixture caller. Each profile kept the native lock and Skill write approval enabled. The two readonly cases configured the same fixture package once through the profile deployment symlink and once through the canonical parent. The original resolver selected the canonical file in both cases.",
+    "results": {
+      "unauthenticated_get": 401,
+      "authenticated_get": 200,
+      "entry_bytes": 9755,
+      "save_with_writable_mount": 200,
+      "save_with_readonly_mount_via_alias": 500,
+      "save_with_readonly_mount_via_canonical_root": 500,
+      "read_only_package_files_and_modes_preserved": 3,
+      "writable_control_restored": true
+    },
+    "installed_source_check": "The released v0.23.4 and installed 8a4047bda61e56f880609423fd352688b54cfb2b match in both the Dashboard route and Skill editor implementation. From v0.23.3 to v0.23.4 the Skill tool changes in that file are description-budget and schema changes. These are source observations, while the request results are from the official v0.23.3 image.",
+    "cleanup_and_limit": "The first fixture setup exited before a request because the original app had already created the skills directory. After correcting the fixture, all three cases ran. The copies and containers were removed after exact byte, mode, and ownership checks. This run exercised synthetic paths and the authenticated editor, without a model, account, production library write, or host Desktop operation. Production containment and cutover remain open.",
+    "receipt_root": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-editor-boundary-20261125",
+    "receipts_sha256": {
+      "probe.py": "0ec8a12a5f0a795cac0a1fcd728bf1015f464a233a678b9658f7f53407c2a026",
+      "writable.log": "ba26284940a7c712f4ca173646d1495e21a2bcd330043e343165283d12080a44",
+      "alias.log": "44311d94b4d3e82ba01a4d297459ea24fa690ade9a5b5bd1d67329d958c4efec",
+      "canonical.log": "ffd9547f2a21e83b450f487d77faf5760d88611b952836e1b91b05f6054baee6",
+      "probe-before-home-fix.py": "f9ab24f6c2423165d80b9a4ee052a6748a46fb1d5bc8d80220ef643a9ae3f10c",
+      "setup-refusal.log": "4da713e9e26fb4b0a43a9d0d7bed9927d11258a10f0392aa15de0f2e755ad56e",
+      "cleanup.log": "1a9bad06a92d49d8c02eda9d618fee51c18bd3b120d4370245662700b7e6b48b"
+    }
   }
 }
