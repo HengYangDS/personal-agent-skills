@@ -447,6 +447,20 @@ for the selected model and a deployment transaction that withdraws both views
 without exposing unselected packages.
 [Official image qualification](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_image_20261124)
 
+The official image also passed a two-package withdrawal and restoration
+with the original Manager. Compose bound each selected canonical package
+read-only at its original path and exposed the literal deployment symlinks
+through a separate read-only bind. The withdrawn Humanizer was absent from
+both paths and the native reader and slash dispatch refused its disabled
+name. The Dashboard content handler could still read the same-name bundled
+fallback. Native curator archive moved that bundled copy out of discovery
+and prevented reseeding. The handler returned 404 and 43 other bundled
+entries remained. Restoring the same Manager ID and mount before enabling
+returned all 15 files and the original slash content. Each stage started a
+fresh container with the same disposable profile. Production and the
+running Desktop renderer remain outside this proof.
+[Official image withdrawal receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_image_withdrawal_20261124)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
