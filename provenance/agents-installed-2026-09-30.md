@@ -1176,9 +1176,15 @@ two-clip caption task. Thirteen native reads returned exact signed bytes
 across 12 distinct package files. The answer supplied the exact preview and
 installation commands, shared timing for video and captions in each clip,
 editable inline captions and checks for the final export. The task ran with
-the configured AIGW route in a read-only sandbox. Running-session refresh
-for this version remains open.
-[Codex model task receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+the configured AIGW route in a read-only sandbox.
+
+One isolated Codex 0.172.0 app-server connection read all 132 predecessor
+files and all 135 successor files after the original Manager updated the
+fixture. The forced catalog refresh omitted the withdrawn Skill. Two reads
+through its deployment path refused. Redeployment restored the same
+fixture ID, catalog entry and all 135 bodies on the same connection.
+Refresh in the user's running Desktop remains open.
+[Codex model and refresh receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit

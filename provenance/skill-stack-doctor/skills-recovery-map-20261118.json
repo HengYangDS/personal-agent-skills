@@ -5327,7 +5327,7 @@
           "release_condition":"Retain with the Remotion 4.0.547 source and runtime qualification."
         }
       },
-      "unproved": "Running-session refresh remains unverified. The isolated Codex model task has a separate receipt below."
+      "unproved": "Refresh inside a running Desktop session remains unverified. The isolated Codex model and warm app-server tests have separate receipts below."
     },
     "production": {
       "observed_at_cst": "2026-11-25 04:14 CST",
@@ -5372,6 +5372,21 @@
         "bytes": 29754,
         "entries": 5,
         "release_condition": "Retain with the Remotion 4.0.547 model acceptance."
+      }
+    },
+    "codex_warm_app_server": {
+      "observed_at_cst": "2026-11-25 05:16 CST",
+      "consumer": "Original Codex 0.172.0 app-server, one isolated stdio connection",
+      "manager": "Original Skills Manager 1.44.0, isolated user and library",
+      "input_binding": "Complete signed distributions 55408ad and 14d37e8. The disposable package used a local source, and the Manager preserved its same fixture ID and deployment path across the update and restoration.",
+      "result": "Native skills/list with forceReload and fs/readFile returned all 132 predecessor files and all 135 successor files on the same connection. After Manager withdrawal, the forced catalog refresh omitted the Skill and two reads through its exact alias refused. Redeployment on that connection restored the catalog and all 135 bodies. An unforced list after the update also listed the path. The complete trace contains 410 matched requests and responses and a single initialize. The native process exited zero. The outer caller's immediate process-group assertion did not record absence. A postflight independently found no matching app-server process or open file under the fixture.",
+      "scope": "Isolated no-model transport and catalog acceptance. No active user thread, Desktop renderer or production library was used.",
+      "archive": {
+        "path": "build/evidence/remotion-4.0.547-codex-warm-refresh-20261125.zip",
+        "sha256": "045e96bf5aa7507c8d61062764a46c13ef4bdf97d61d721142a4d7b698dcdec0",
+        "bytes": 631417,
+        "entries": 5,
+        "release_condition": "Retain with the Remotion 4.0.547 warm native acceptance."
       }
     },
     "recovery": {
