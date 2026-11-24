@@ -1199,12 +1199,13 @@ Manager update. Withdrawal removed the catalog entry and both requested reads
 refused. Redeployment restored the same fixture ID and all 135 files.
 [Claude Code task and refresh receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
-Hermes read the full entry and two references in isolation. The selected
-Anthropic Messages route stopped at the native dependency gate. The host
-admission wait expired before the fixture install started. Both test
-sessions were exported and removed. Hermes model use of this version
-remains open.
-[Hermes task preflight](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+Hermes automatically selected the same signed package in one isolated
+model task after the original package manager installed all required tools
+and Python extras. The complete session export matched the Skill entry and
+both requested references. The answer gave the exact commands, clip-local
+timing, the condition for `from`, and the inline arrays needed for Studio
+edits. The fixture session was removed and an exact lookup refused.
+[Hermes dependency and model receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
