@@ -999,5 +999,17 @@
     "isolated_lifecycle_sha256": "0814baa90ad246acdc573ceca04abd4816db994de2941a39fbd6b63917182bd6",
     "isolated_rollback_bundle": "build/runtime/work/skills-recovery-map-20261118/source-public-check/planning-with-files-v3.29.0-candidate-20261121/isolated-source-history.bundle",
     "isolated_rollback_bundle_sha256": "302386ff9d744fb5e171860a121e6d3ae10f0d79b3f02b842320dc05b9973340"
+  },
+  "stable_source_review_20261124": {
+    "release": "v3.29.1",
+    "release_url": "https://github.com/OthmanAdi/planning-with-files/releases/tag/v3.29.1",
+    "publisher_commit": "02cdda06fd378ef3287f8ef0d35fec4395040605",
+    "publisher_tree": "f68f33ebde13eee890b0894a380049d48132c457",
+    "publisher_entry_sha256": "9bc12415f63ca5472b8887bfb633f181148b59d86bdf761fdd2b08fab2d2d414",
+    "comparison_base": "/stable_source_review_20261121",
+    "comparison": "The complete Codex subtree and root MIT notice contain 28 files. All paths and Git modes match. The only changed bytes set SKILL.md metadata.version to 3.29.1.",
+    "retained_signed_distribution": "2e3007688d6a97e1c88cf20a2d403dd53fba162e",
+    "live_readback": "All 28 production package files match the retained distribution in bytes and POSIX modes. The original Manager reports the same package ID, planning tag, empty preset membership and Codex-only deployment.",
+    "decision": "Retain v3.29.0. Reopen same-ID update and rollback when the publisher changes content used by the selected Codex package."
   }
 }
