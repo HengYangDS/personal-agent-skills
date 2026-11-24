@@ -5389,6 +5389,27 @@
         "release_condition": "Retain with the Remotion 4.0.547 warm native acceptance."
       }
     },
+    "claude_code_model_task": {
+      "observed_at_cst": "2026-11-25 05:28 CST",
+      "consumer": "Original Claude Code 2.1.331 and Agent SDK 0.3.285, disposable project and config, no session persistence",
+      "model": "claude-opus-5-5-cc",
+      "effort": "xhigh",
+      "preflight": "The same SDK query resolved the existing AIGW helper, listed the single selected skill, returned the complete entry and both target references, and refused a read outside the project. All 135 fixture files matched the signed 14d37e8 distribution. Only Read and Skill were offered to the model.",
+      "result": "The narrower task automatically invoked Remotion Best Practices. Native injection included the full entry body. Read returned both complete references. The success result had zero permission denials and gave the exact preview and install commands, shared clip timing and inline caption-editing instructions.",
+      "limits": "The answer missed the 160-word cap, returning 181 whitespace-delimited words, and left the `from` prop unqualified for TransitionSeries.Sequence. The package limits `from` to independently positioned Sequence components. This records task use with output defects. No running Desktop refresh or Claude account Skill was exercised.",
+      "earlier_control": {
+        "result": "The broader task selected the same full entry and made nine reference reads. The caller stopped it at 105 seconds before a terminal answer.",
+        "archive": "build/evidence/remotion-4.0.547-claude-code-deadline-20261125.zip",
+        "sha256": "20035c707b2578faeed7ac326b9889781524b3ab97649c1ddc6f797fa7f1d159"
+      },
+      "archive": {
+        "path": "build/evidence/remotion-4.0.547-claude-code-model-task-20261125.zip",
+        "sha256": "4b0a47c02054672f396c80e6b98e69d2c22515f22147b27a0aebe182c13db83e",
+        "bytes": 16531,
+        "entries": 7,
+        "release_condition": "Retain both archives with the Remotion 4.0.547 model evidence."
+      }
+    },
     "recovery": {
       "commit": "8a9ab2bc453f06d56d38870d42055e16d969705d",
       "tag": "sm-v-20261124-201003-8a9ab2b",
