@@ -672,6 +672,16 @@ This qualifies the remote backend with an isolated profile. The running
 Desktop renderer and production model route still need acceptance.
 [Remote backend receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_container_remote_skill_lifecycle_20261124)
 
+The original web Dashboard on the same image passed an isolated browser
+test. Headless Chrome signed in with a disposable Dashboard account.
+The Skills editor returned the complete 9,755-byte signed entry. The
+browser control disabled and re-enabled it, and the displayed state
+survived a page reload in both phases. All three package files kept their
+bytes and modes. The supported management page used `hermes dashboard`.
+Reuse the separate gateway receipt for slash dispatch refusal and
+restoration. The native Desktop renderer still needs its own test.
+[Dashboard browser receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_browser_skill_toggle_20261124)
+
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked
 its identity, terminated that launch, and confirmed its helpers were gone.

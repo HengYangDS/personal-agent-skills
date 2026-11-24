@@ -4872,5 +4872,25 @@
       "unchanged": true
     },
     "scope": "No renderer lifecycle test or Claude Desktop operation. Inspect bundle metadata for future version checks."
+  },
+  "hermes_dashboard_browser_skill_toggle_20261124": {
+    "observed_at_utc": "2026-11-24T12:23:03Z",
+    "image_and_package_origin": "#/hermes_official_container_remote_skill_lifecycle_20261124",
+    "package_manifest": "#/archify_recovery_publication_20261124/backup",
+    "listener": "Original hermes dashboard --isolated --host 0.0.0.0 --port 9119 --no-open --skip-build. The container published the port only to host loopback. The browser blocked requests to other origins.",
+    "client": "Headless Chrome 158.0.8127.89 with installed Playwright 1.65.2 and a fresh browser context. The native password form authenticated a disposable Dashboard account and returned to /skills.",
+    "full_editor_read": {
+      "name": "evidence-auditor",
+      "bytes": 9755,
+      "sha256": "66c48d2ebf47b55af30496ccd977a74f19324c23769757643e67055c9dab3183",
+      "exact_signed_entry": true
+    },
+    "toggle": [
+      {"enabled": false, "http_status": 200, "persisted_after_reload": true},
+      {"enabled": true, "http_status": 200, "persisted_after_reload": true}
+    ],
+    "preservation": "All three package files in the read-only fixture and production library matched the signed file bytes and POSIX modes before and after. The fixture container and data root were removed. The production gateway retained its PID and start time.",
+    "first_attempt": "The hermes serve browser trial timed out waiting for the management control. It sent no Skill toggle and the owned fixture was removed. The successful control used the documented hermes dashboard management entrypoint and explicit password form submission.",
+    "scope": "Authenticated web management UI only. The backend command lifecycle is covered by the linked earlier receipt. This browser check issued no chat dispatch, model prompt, native Desktop operation or account-workspace change."
   }
 }
