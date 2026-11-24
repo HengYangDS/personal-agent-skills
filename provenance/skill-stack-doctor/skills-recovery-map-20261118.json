@@ -5327,7 +5327,7 @@
           "release_condition":"Retain with the Remotion 4.0.547 source and runtime qualification."
         }
       },
-      "unproved": "Running-session refresh and model use of the updated Remotion Skill remain unverified."
+      "unproved": "Running-session refresh remains unverified. The isolated Codex model task has a separate receipt below."
     },
     "production": {
       "observed_at_cst": "2026-11-25 04:14 CST",
@@ -5353,6 +5353,25 @@
           "entries": 7,
           "bytes": 8411
         }
+      }
+    },
+    "codex_native_model_task": {
+      "observed_at_cst": "2026-11-25 05:05 CST",
+      "consumer": "Original Codex CLI 0.172.0, read-only sandbox, ephemeral session",
+      "model": "gpt-6.2-sol-cdx",
+      "provider": "aigw",
+      "effort": "xhigh",
+      "task": "Given a public Basic Captions page and an existing two-clip project, design the npm preview and installation, clip-local timing, Studio source write-back and export checks. The input did not name the Skill or use a Skill invocation marker.",
+      "input_binding": "The project-local fixture contained all 135 files. Each file matched the signed 14d37e8 distribution and the production alias in bytes. The fixture and production files had mode 0600. The existing AIGW credential helper was referenced without copying credentials or sessions, and the isolated execution state was removed.",
+      "result": "Codex selected Remotion Best Practices and made 13 successful read-only calls across 12 distinct package files. Each complete response matched the signed bytes. The answer gave both exact CLI commands, the generated files and sample placement, a shared timing parent per clip, inline caption arrays for source write-back and specific exported-frame checks. It ran no installation, render or app operation. The turn completed and the process group exited. The model catalog refresh returned two decoding warnings before the task completed.",
+      "usage": {"input_tokens": 164981, "cached_input_tokens": 108160, "output_tokens": 2592, "reasoning_output_tokens": 1338},
+      "scope": "One isolated, automatically selected Codex model task on the new package version. Running-session refresh, Studio edits, and model-task behavior for this version in other products remain separate.",
+      "archive": {
+        "path": "build/evidence/remotion-4.0.547-codex-native-task-20261125.zip",
+        "sha256": "b1a3293671b4a379cf985b72002e4f7c73c3d09600517af8971a6d053f8ceac0",
+        "bytes": 29754,
+        "entries": 5,
+        "release_condition": "Retain with the Remotion 4.0.547 model acceptance."
       }
     },
     "recovery": {
