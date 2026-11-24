@@ -432,6 +432,21 @@ runtime against copies of signed packages and changed only its fixture
 profile.
 [Bundled fallback lifecycle receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_bundled_fallback_20261122)
 
+The publisher's Linux ARM64 Hermes v0.23.3 image started with its original
+entrypoint and dropped to an unprivileged user. With a regular-directory
+projection containing only the 135 selected packages, it checked all 2,026
+files through both the literal deployment links and the canonical paths.
+Both views refused all 270 write opens. Native `skill_view` returned the five
+test entries and their Markdown references in full, `/evidence-auditor`
+expanded the complete entry, and the disposable workspace accepted a proposal.
+Per-package external roots made the slash loader look up `.` across all 135
+roots. The symlink-only parent fixed slash lookup but let startup seed
+same-name bundled copies. The regular-directory projection resolved both
+issues in isolation. Production still needs an authenticated inference path
+for the selected model and a deployment transaction that withdraws both views
+without exposing unselected packages.
+[Official image qualification](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_image_20261124)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
