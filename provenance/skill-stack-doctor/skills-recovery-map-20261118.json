@@ -5410,6 +5410,21 @@
         "release_condition": "Retain both archives with the Remotion 4.0.547 model evidence."
       }
     },
+    "claude_code_warm_sdk": {
+      "observed_at_cst": "2026-11-25 05:58 CST",
+      "consumer": "Original Claude Code 2.1.331 and Agent SDK 0.3.285 on one isolated connection",
+      "manager": "Original Skills Manager 1.44.0, isolated library and Claude Code deployment",
+      "input_binding": "Complete signed distributions 55408ad and 14d37e8. The Manager updated a local fixture source in place and kept the same fixture ID.",
+      "result": "Native reloadSkills and readFile returned all 132 predecessor files and all 135 successor files. On the same connection after withdrawal, the catalog omitted the Skill and two reads through the deployment path returned null. Redeployment restored that ID, the catalog and all 135 files. An independent comparison matched every returned body to the appropriate signed input. All native Manager commands exited zero and the fixture had no open file holders after exit.",
+      "scope": "One isolated no-model connection. The test used the Claude Code SDK and exercised no account Skill or Desktop application.",
+      "archive": {
+        "path": "build/evidence/remotion-4.0.547-claude-code-refresh-20261125.zip",
+        "sha256": "a6f332a343f5393c33a1b8ddeaf72acbe08e72016f9adf47a572935647351faf",
+        "bytes": 627439,
+        "entries": 6,
+        "release_condition": "Retain with the Remotion 4.0.547 warm native acceptance."
+      }
+    },
     "hermes_native_task_preflight": {
       "observed_at_cst": "2026-11-25 05:44 CST",
       "result": "The original reader returned the complete signed entry and two task references and refused an out-of-package read. The gateway CLI refused the command-line time budget. With the budget moved to the native profile, the first invocation used a fixture missing the selected transport and got an empty stream. The corrected Anthropic Messages route reached the native dependency gate. The disposable profile held only the all extra, while the existing runtime also selects anthropic and wecom. Host admission expired before the isolated dependency install started. No Hermes model-task acceptance. Both exact fixture sessions were exported, deleted and refused on lookup.",

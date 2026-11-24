@@ -1192,7 +1192,12 @@ correct installation commands and clip-local caption edits. The answer
 exceeded its word limit and omitted the condition on `from` for independently
 positioned clips. The broader trial reached the caller's time limit before a
 final answer. The two results establish native use with output limits.
-[Claude Code task receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+
+On one isolated Claude Code 2.1.331 SDK connection, native refresh and reads
+returned all 132 predecessor files and all 135 successor files after the
+Manager update. Withdrawal removed the catalog entry and both requested reads
+refused. Redeployment restored the same fixture ID and all 135 files.
+[Claude Code task and refresh receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 Hermes read the full entry and two references in isolation. The selected
 Anthropic Messages route stopped at the native dependency gate. The host
