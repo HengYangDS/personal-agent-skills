@@ -4676,6 +4676,42 @@
       "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-v0234-preinstalled-combined.gateway.log": "5e122f1355c2fb562849378bce3e90677b51770a627e9d4c6d4cad74c95bcef7"
     }
   },
+  "production_readback_after_external_hermes_restart_20261124": {
+    "observed_at_utc": "2026-11-24T10:09:00Z",
+    "recovery": {
+      "remote_head": "e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880",
+      "remote_signature_verified": true,
+      "map_sha256": "6ccdde0b8a22c4e77cdb057e3fae70801b3aba1332519bf955d7ad0c0a666b38",
+      "matched_live_package_files_and_posix_modes": 3344,
+      "matched_live_manager_metadata_files": 271,
+      "matched_literal_deployment_links": 479,
+      "categorized_hermes_paths": 6,
+      "native_birdview_runtime_link_present": true,
+      "local_empty_preset_placeholder_present": true,
+      "local_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+      "commits_to_remote": 2,
+      "untracked_live_paths_absent_from_signed_tree": 1,
+      "database_holders_observed": 0,
+      "next": "Adopt the signed tree after an original Manager operation proves preservation of the owner-unknown metadata temporary file and the existing preset placeholder. Reuse the independent complete remote readback and the isolated dirty-pull receipt that recorded both losses."
+    },
+    "hermes": {
+      "previous_gateway_pid": 65918,
+      "replacement_gateway_pid": 52656,
+      "replacement_started_at_utc": "2026-11-24T10:01:24Z",
+      "replacement_revision": "8a4047bda61e56f880609423fd352688b54cfb2b",
+      "published_base_revision": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "service_identity_verifier_differs_from_published_base": false,
+      "production_backend": "local",
+      "external_reference_count": 137,
+      "native_control_socket_state": "ready",
+      "messaging_runtime_state": "degraded",
+      "weixin_error_code": "weixin_missing_token",
+      "api_server_state": "disconnected",
+      "restart_attribution": "Observed outside this session. Initiator not independently established.",
+      "next": "Prove a supported cold start that retains the process write boundary and current credential owner, then qualify a bounded production handoff with the Hermes service owner. The supported Desktop remote connection requires its own admitted backend and authenticated workspace."
+    },
+    "scope": "Read-only comparisons and native control identity query. The Manager was not started against production. No GUI operation, package upload, service change or production write was performed."
+  },
   "archify_browser_check_20261124": {
     "observed_at_utc": "2026-11-24T07:47:42Z",
     "publisher_tag": "v3.3.0",

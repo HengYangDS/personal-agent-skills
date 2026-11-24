@@ -573,6 +573,28 @@ checkout remains at `f4c0fb8`. The earlier isolated pull lost the placeholder an
 an unowned path, so production adoption remains held.
 [Archify replay and publication](skill-stack-doctor/skills-recovery-map-20261118.json#archify_recovery_publication_20261124)
 
+At 18:09 CST I verified the published recovery map's digest against `e49e5ef`
+and compared it with the live paths. All 3,344 file bodies and POSIX modes,
+271 Manager metadata files and 479 literal deployment links matched. The
+Birdview runtime link and empty preset placeholder were present. The local
+backup checkout was two commits behind. Its untracked metadata temporary
+file was absent from the signed tree and its owner remains unknown. The native
+object pull commits dirty state before merging. The native re-clone replaces
+the shared metadata directory with the remote copy. Keep the live checkout
+until the Manager can adopt the signed tree and preserve the extra file.
+[Production readback](skill-stack-doctor/skills-recovery-map-20261118.json#production_readback_after_external_hermes_restart_20261124)
+
+During the check, another process replaced the production Hermes gateway at
+18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
+the service identity verifier. The active profile still used `local` with 137
+external references. The original control socket reported the replacement
+ready for local clients. Messaging status separately reported a missing
+Weixin token and a disconnected API server. No Manager database holder was
+observed. This session made no production writes. A new native reader can
+attach to the running gateway, but cold-start discovery still refuses the
+tested external launcher when the gateway is absent. Keep the isolated
+write-boundary evidence and hold production cutover.
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
