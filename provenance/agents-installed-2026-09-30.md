@@ -491,6 +491,22 @@ cutover that retains the installed runtime lifecycle, native host tools
 and original Manager operations without interrupting protected sessions.
 [Isolated gateway receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_supervised_gateway_20261124)
 
+A disposable macOS LaunchAgent then restarted the exact Hermes gateway
+under the restricted launcher. Hermes drained and exited with status 75.
+Launchd recorded the exit and started a new PID and gateway instance. The
+original client resumed the saved test session and expanded the same
+complete 9,755-byte Skill body. Under the relaunched permission profile,
+a separate child read all three package files through both live path
+spellings, received two write-open refusals and saved its proposal outside
+the library. I deleted the test session, verified lookup refusal and
+unloaded the LaunchAgent. The production gateway retained its PID and start
+time. The standalone Codex launcher stalled in this trial, so the successful
+fixture used the already-installed Codex CLI bundled with ChatGPT. This
+qualifies launchd respawn and saved-session reattachment. An upgrade-safe
+production launcher, actual model and host-tool use under that gateway, and
+protected-session cutover remain open.
+[LaunchAgent restart receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_launchd_respawn_20261124)
+
 At the 24 November production inventory, the original Manager still listed
 271 IDs and 479 explicit deployments. The existing Archify ID was now bound
 to publisher v3.3.0 and retained its five consumers. All 596 package files
