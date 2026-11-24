@@ -623,6 +623,12 @@ re-clone therefore cannot recover the inventoried on-disk state. The signed
 map and original isolated replay remain the recovery inputs.
 [Re-clone source and tree review](skill-stack-doctor/skills-recovery-map-20261118.json#manager_reclone_exact_state_preflight_20261124)
 
+Manager 1.44.0's snapshot restore saves a safety snapshot, applies the tagged
+tree and records any resulting changes as a new commit on the current branch.
+The next production adoption trial needs a native operation that takes the
+signed revision and preserves the exact live paths and modes.
+[Released snapshot restore](https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/git_backup.rs#L871)
+
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
 the service identity verifier. The active profile still used `local` with 137
@@ -762,6 +768,12 @@ or workspace. The separately scoped Claude API Skills cannot be used to
 qualify this account lifecycle. No package was uploaded to either account.
 [Account preflight](skill-stack-doctor/skills-recovery-map-20261118.json#account_skill_preflight_20261122)
 
+On 24 November an isolated browser again received a security challenge and
+HTTP 403 at the public Claude entry. The tab was closed before account
+discovery. The public support pages still describe the same workspace
+requirements. The verified Humanizer ZIP remains ready for an eligible,
+specifically authorized workspace. This continuation used only the web entry.
+
 The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
 exercised the Dashboard setter and original command handlers on one
 isolated WebSocket. The catalog and completion both lost the exact
@@ -855,6 +867,12 @@ revisions, with the same `planning` tag, no preset, and the same Codex link.
 A fresh original Codex filesystem reader returned all 28 files at that
 production path. Model execution and running Desktop refresh remain outside
 this receipt.
+
+The 24 November review compared the complete v3.29.1 Codex subtree and MIT
+notice. The release changed only the entry's version field. Production
+retains the signed v3.29.0 package. Review a new candidate when its publisher
+changes content used by the Codex package.
+[Planning With Files lineage](planning-with-files/lineage.json)
 
 `agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
 backup view. The backup link and an exact `find` both returned
