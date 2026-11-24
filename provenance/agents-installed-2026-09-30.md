@@ -530,6 +530,22 @@ startup across dependency changes, required host tool scope, Manager writes and
 protected-session cutover still need acceptance.
 [Installed launcher and host tools receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_installed_launcher_tools_20261124)
 
+The Hermes source checkout advanced to published v0.23.4 during the next
+trial. The release moves dependency locks and leases out of generation
+directories. I restricted writes to those stable paths and disposable
+profile state. The first ready gateway passed both fixed commands, but
+inference stopped because its dependency set lacked `anthropic` and
+`wecom`. The original package manager prepared the matching extras in
+an isolated dependency root before a second startup. In one gateway
+session, the original launcher then passed Birdview's `doctor` via the
+Hermes deployment link, the original Manager's disposable-library status
+query and one authenticated model turn with the full 9,755-byte Skill
+entry. The audit identified the minimum evidence for the stated endpoint.
+The session and both disposable roots were retired. Hermes's native
+service verifier refused the proposed LaunchAgent because its outer
+sandbox executable was Codex. The standing production process was unchanged.
+[v0.23.4 combined gateway receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_v0234_combined_sandbox_gateway_20261124)
+
 At the 24 November production inventory, the original Manager still listed
 271 IDs and 479 explicit deployments. The existing Archify ID was now bound
 to publisher v3.3.0 and retained its five consumers. All 596 package files
