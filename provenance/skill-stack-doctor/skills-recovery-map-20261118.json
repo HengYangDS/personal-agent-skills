@@ -4932,5 +4932,19 @@
     "cleanup": "Closed the browser context and removed the verified fixture container, its data, package copy and disposable password. The production Hermes gateway retained its process identity. No Manager command or Claude Desktop interaction occurred.",
     "receipt": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/desktop-webapp-20261124/renderer-result.json",
     "receipt_sha256": "d065f19d5cd1bc1f56049960f09d2149c0023adcf6f115e5f0983eb31c7dc9eb"
+  },
+  "hermes_macos_desktop_background_launch_20261124": {
+    "driver": "agent-desktop 1.3.1",
+    "client": "Installed macOS Hermes.app, with a disposable Hermes home, separate Electron data and an authenticated loopback remote gateway backed by the original v0.23.3 image.",
+    "first_launch": "The driver refused before delivery. AppKit reported an incomplete application_name for an unrelated active process, and the application inventory did not stabilize. The foreground matched preflight and Hermes Desktop did not start.",
+    "second_launch": "The unrelated process exited on its own. The next launch used the driver's default non-activating mode and opened an accessible Hermes window. Hermes took the foreground before the launch returned. The original foreground identity was not observed again at cleanup.",
+    "implementation": "The installed main-window reveal uses Electron BrowserWindow.show() even though agent-desktop asks Launch Services not to activate it.",
+    "cleanup": "The launch was the only Desktop action. SIGTERM stopped the owned Hermes process and its helpers. Both disposable gateways, data directories and session tokens were removed. The production gateway retained its original process identity. The trial used only Hermes Desktop and its test gateway.",
+    "next": "Qualify the native Desktop lifecycle only after a supported isolated launch can keep the current foreground and expose its own app window. The completed Webapp journey remains evidence for the browser surface.",
+    "receipts": {
+      "directory": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/native-desktop-background-20261124",
+      "launch-refusal.json": "5127e1f3e8ded16586bff7e52888f0d6c1404dc5d84512a6e06026e94b004258",
+      "foreground-change.json": "d3f41d9bf3eb8cf7d3156ff2d6e9a328ef5c93b69fb20a35e5482d2013455939"
+    }
   }
 }

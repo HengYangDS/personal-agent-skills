@@ -708,6 +708,16 @@ installed macOS Desktop still needs the same lifecycle in an addressable
 test window.
 [Webapp renderer receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_webapp_skill_completion_20261124)
 
+Agent-desktop 1.3.1 first refused to launch the isolated Hermes client
+because AppKit returned an incomplete record for another process. After that
+process exited, the non-activating launch opened an accessible window.
+Hermes took the foreground before the launch returned. The installed window
+reveal calls Electron's activating `show()`. I stopped the isolated client,
+confirmed its helpers had exited and removed the two temporary gateways.
+The foreground was still different from preflight at cleanup. A supported launch
+that preserves the foreground is still needed for the native lifecycle.
+[Native Desktop launch receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_desktop_background_launch_20261124)
+
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked
 its identity, terminated that launch, and confirmed its helpers were gone.
