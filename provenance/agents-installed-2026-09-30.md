@@ -513,11 +513,22 @@ unlisted host and blocked direct access. A second isolated gateway expanded
 the full signed Skill entry and used the original AIGW credential helper and
 selected model for one synthetic audit. The answer withheld the deployment
 claim pending terminal job success and a fresh production readback. The turn
-took 14.92 seconds and called no tools. I deleted the test session and verified
-lookup refusal before retiring the fixture. An upgrade-safe production
-launcher, host tools, the Birdview runtime link, Manager operator actions
-and protected-session cutover remain open.
+took 14.92 seconds and called no tools. Its proposed check of every production
+instance or region exceeded the supplied scope. I deleted the test session and
+verified lookup refusal before retiring the fixture.
 [Restricted gateway model receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_gateway_model_task_20261124)
+
+The original installed Hermes launcher started another restricted gateway with
+automatic dependency installation disabled, a committed disposable dependency
+environment and write access to its native lock and lease paths. With external
+network access denied, native Quick Commands passed Birdview's `doctor` through
+both live path spellings and returned the original Manager's status for an empty
+disposable library. The Manager query initialized writable fixture state.
+The native session was deleted and refused on lookup. Hermes exited and left
+one unlocked fixture lease, which its native lease cleanup removed. Production
+startup across dependency changes, required host tool scope, Manager writes and
+protected-session cutover still need acceptance.
+[Installed launcher and host tools receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_installed_launcher_tools_20261124)
 
 At the 24 November production inventory, the original Manager still listed
 271 IDs and 479 explicit deployments. The existing Archify ID was now bound
