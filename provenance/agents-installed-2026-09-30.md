@@ -1532,6 +1532,9 @@ The installed Hermes reader, using a disposable profile and the actual
 production alias, returned both complete files and refused a read outside
 the package. The returned bytes matched the signed source and both deployed
 files kept mode `0644`.
+A fresh Codex app-server discovered the Skill and returned both complete
+files through the actual Codex deployment alias. Both bodies matched the
+signed source and the server exited normally.
 
 The Manager restored the predecessor and successor in isolation and
 published signed [`0cc0935`](https://github.com/HengYangDS/personal-agent-skills-library/commit/0cc0935d283fffa46a333ee5b98d7c51324cbf19).
