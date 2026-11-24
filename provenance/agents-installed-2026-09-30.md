@@ -751,6 +751,20 @@ before re-enabling the Skill. Reuse the first run for restoration. The
 second container and its host queue ticket were absent after the run.
 [Linux packaged Desktop refusal receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_linux_packaged_desktop_withdrawn_dispatch_20261125)
 
+The signed macOS sibling of the Linux diagnostic package opened in the
+existing Parallels macOS guest, without launching Hermes Desktop on the
+host. The first window was blocked by its connection overlay while the
+bundled gateway started. After the bundled CLI reported the same gateway
+ready, a second window opened Capabilities in Chinese. The test searched
+for the English label and stopped before a Skill read or toggle. A
+localized test reached its host queue deadline without starting. I
+stopped the fixture gateway with its own CLI, ejected its read-only
+image, and verified the three generated launcher links and fixture
+directory were absent. The guest now provides a viable native window
+for a localized test. The host's installed window still requires its own
+lifecycle evidence.
+[macOS guest receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_guest_native_window_20261125)
+
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked
 its identity, terminated that launch, and confirmed its helpers were gone.

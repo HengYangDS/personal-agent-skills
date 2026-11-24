@@ -5067,5 +5067,35 @@
       "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-native-desktop-20261124/native-refusal-run.log": "1f224f8294d6d31d391dc984a1e364637192cf80d78b02dfccc5999e3b3bf23e",
       "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-native-desktop-20261124/native-refusal-control.mjs": "fe4e1aa43b9a3a08a4363125709bbea6f0411437530aea712fb08456cb10c8d9"
     }
+  },
+  "hermes_macos_guest_native_window_20261125": {
+    "artifact": {
+      "publisher_handoff": "https://hermes-assets.nousresearch.com/releases/tag/canary.20261124T064706Z-v0.23.3/handoff-darwin-arm64.json",
+      "commit": "b9b36c933759e536e0f280f67c85f976488b5178",
+      "dmg_bytes": 948138204,
+      "dmg_sha256": "fa1fc4232bf261f500bbbf95e716af4902667b5ee1adf00b105eb8d639f85662",
+      "bundle_id": "com.nousresearch.hermes-bundled-canary",
+      "verified_developer_team": "763K57MW7Z",
+      "desktop_source_tree": "a0d9a605de6510cef725923591141de7abb93db8"
+    },
+    "surface": "Existing Parallels ARM64 macOS 27.0.1 guest, with host shared folders, shared profile and clipboard disabled. The DMG was mounted read-only and opened under the guest's existing GUI account with disposable Hermes and Electron state, no production credentials and a loopback-only fixture model endpoint. The guest retained its ordinary network configuration. A Playwright fixture drove only the signed Hermes app window.",
+    "result": "The first packaged window rendered but the connection overlay blocked Capabilities. The bundled gateway became ready and its own CLI attached to the fixture profile. A second window reached the native Capabilities catalog in Chinese. The caller selected an English-only search label, so it timed out before reading or toggling the Skill. A localized follow-up reached the ETHOS queue deadline before running.",
+    "cleanup": "The first image eject reported busy. The original bundled gateway stop ended both owned processes. Independent checks confirmed the mount, three exact canary launcher links, temporary guest directory, and own ETHOS tickets were absent. No host Hermes Desktop was launched by the trial and neither the production shared library nor Claude Desktop was operated.",
+    "limits": "This proves a signed native macOS guest window and catalog access after attachment. Complete body read, withdrawal, invocation refusal and restoration were not reached. The guest does not qualify the host-installed or running Hermes Desktop lifecycle.",
+    "receipt_root": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-macos-guest-20261125",
+    "receipts_sha256": {
+      "handoff-darwin-arm64.json": "c0c2f8ab34561780bccb1be3d45056b856b3278d5b11572b05c1ab147121fd80",
+      "signed-input.tar.gz": "391015798c11fa1f83e4832870c0ba4fb41b22c99963d87d7526b8b91f6228bb",
+      "guest-journey.sh": "3c48397e72c38c11c03621b506810c3b2059eb5a26fa276b39e90dac41faeb4c",
+      "native-guest-journey.mjs": "43c221231f47b242edf69fe63bb452c04c47f28d5af3343e16121d62af5bc562",
+      "native-guest-ready-journey.mjs": "36ab2f30620ee289d41733d9b9111a04fd3df94d5fa70a6e65187af5f3697bf1",
+      "native-guest-locale-journey.mjs": "c2462ed703b7e06e45eafbe89c467ab0654dac91f0d605272d46c3e9d62d724e",
+      "guest-desktop-selection.log": "46cc53ad358b49770d87e8835521ed0d0d5a850216cdd5329fdc458bcb6eca6e",
+      "guest-gateway-selection.log": "5d231897111730bdf6c5e031510b523ba3e5315069042c0e652cbf1157277e73",
+      "native-macos-run.log": "209a5102176bed3cdbe245733a6774fd123b5b731e1a456f4a9f67f7f4bf3895",
+      "native-macos-ready-run.log": "e7524a1a3454ee0db42f049b2644419de254e1decd9d8ad720a970e4c015aa55",
+      "native-macos-locale-run.log": "7de9efa4508fe541823f29ae3d5fdefa9d736d0a2afa876102d007c0aa6cce6b",
+      "guest-cleanup.log": "0179dbc85fc58fd77062eda2145615099148436fb99fd736755f8995851a2422"
+    }
   }
 }
