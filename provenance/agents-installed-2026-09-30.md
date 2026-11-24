@@ -1205,7 +1205,13 @@ and Python extras. The complete session export matched the Skill entry and
 both requested references. The answer gave the exact commands, clip-local
 timing, the condition for `from`, and the inline arrays needed for Studio
 edits. The fixture session was removed and an exact lookup refused.
-[Hermes dependency and model receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
+
+On one isolated Hermes gateway session, the original Manager updated the same
+fixture ID. Refresh returned the complete new entry in slash expansion.
+With the deployment and profile reference withdrawn, the same request refused
+with `unsupported_command`. Manager redeployment, profile restoration and
+refresh returned the full successor. The running Desktop remains unverified.
+[Hermes model and refresh receipts](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
 signed distribution commit
