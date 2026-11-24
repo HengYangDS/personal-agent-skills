@@ -1141,7 +1141,8 @@ The original Manager then updated the same production ID from the
 [signed 4.0.547 distribution](https://github.com/HengYangDS/personal-agent-skills/commit/14d37e831fd3832f180d013c0c734170ba14282c).
 All 135 files matched the signed bytes, and the existing source, tag, preset
 state and three deployments matched the preimage. The original update wrote
-the package files with mode `0600`.
+the package files with mode `0600`. Fresh native Codex, Claude Code and Hermes
+readers returned all 135 signed files through their production aliases.
 
 The Manager restored both snapshot trees in an isolated library. The replay
 applied the recorded production mode to each of the 135 Remotion files.

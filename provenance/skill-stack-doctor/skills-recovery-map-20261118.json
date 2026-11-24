@@ -5308,7 +5308,19 @@
       "removed_files": 0,
       "agents": ["claude_code", "codex", "hermes"],
       "update_receipt_sha256": "5b4031dcf39c84a2b7f7747403811e95a9fcf9dfa51370b934b601e4aa162996",
-      "result": "The original Manager updated the signed distribution in place. All files matched the signed bytes. The tag, preset state, literal deployment links, HTTPS source and default branch matched the preimage. The native update wrote all package files with mode 0600."
+      "result": "The original Manager updated the signed distribution in place. All files matched the signed bytes. The tag, preset state, literal deployment links, HTTPS source and default branch matched the preimage. The native update wrote all package files with mode 0600.",
+      "consumer_readback": {
+        "codex": "Codex 0.172.0 discovered the package and returned all 135 files through the production alias over a fresh original app-server connection.",
+        "claude_code": "Claude Code 2.1.331 and Agent SDK 0.3.285 discovered the package with the isolated user's native settings enabled and returned all 135 files through the sidebar read API. The first fixture disabled all settings and did not discover user Skills.",
+        "hermes": "The original skill_view handler from the installed revision returned all 135 files through the production alias with an isolated profile and the installed dependencies.",
+        "scope": "Fresh original readers returned the exact signed bytes. No model turn or running Desktop refresh was exercised.",
+        "archive": {
+          "path": "build/evidence/remotion-elements-4.0.547-native-reads-20261125.zip",
+          "sha256": "f4d2f7e1a8611e62baa8f2b398be9b0cdb6c2ed7d6fefd54bd2c811539e8ac28",
+          "entries": 7,
+          "bytes": 8411
+        }
+      }
     },
     "recovery": {
       "commit": "8a9ab2bc453f06d56d38870d42055e16d969705d",
@@ -5328,6 +5340,12 @@
       "restore_receipt_sha256": "95a5aed7253b5e6aeaf6502a06b5778f4a28a4d0f0f597677fb5870f2a0b7eb9",
       "remote_readback_receipt_sha256": "b35945f093674d7306819fe3dd0979f99597a7f09d3762e2207d64213c128d64",
       "production_checkout_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+      "local_receipt_archive": {
+        "path": "build/evidence/remotion-elements-4.0.547-recovery-20261125.zip",
+        "sha256": "88f5334544df8419035f8b5f5ce7f4d28e5bb6165de7872148cc2186fe228ec4",
+        "entries": 30,
+        "bytes": 281243
+      },
       "scope": "The original Manager restored both exact snapshot trees in a fresh fixture. The changed package's 135 portable Git files took the 135 exact production modes from the recovered map. The remaining 270 Skill rows are identical to the accepted signed predecessor. Live readback matched all 271 metadata files, 3350 package files and modes, 479 literal deployment links, the six categorized Hermes paths, the preset and both disabled clients. The tested map and only the updated package changed in the signed Git tree. The live checkout has not adopted the signed commit."
     }
   }
