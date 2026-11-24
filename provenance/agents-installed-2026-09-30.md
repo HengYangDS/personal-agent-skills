@@ -1191,7 +1191,13 @@ read both requested references in full. The narrower task returned the
 correct installation commands and clip-local caption edits. The answer
 exceeded its word limit and omitted the condition on `from` for independently
 positioned clips. The broader trial reached the caller's time limit before a
-final answer. The two results establish native use with output limits.
+final answer. In a separate timing task, Claude Code read the full caption
+guide and correctly limited `from` to independently positioned clips. It
+explained the shared timing controls and inline caption arrays for Studio.
+Its 96-word paragraph exceeded the 85-word limit. With the delivery split
+into two specified bullets, a further isolated task returned the correct
+timing and editing instructions in 82 words. Claude Code selected the Skill
+and read both caption references in full.
 
 On one isolated Claude Code 2.1.331 SDK connection, native refresh and reads
 returned all 132 predecessor files and all 135 successor files after the
