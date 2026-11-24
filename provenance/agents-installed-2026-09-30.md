@@ -672,6 +672,16 @@ This qualifies the remote backend with an isolated profile. The running
 Desktop renderer and production model route still need acceptance.
 [Remote backend receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_container_remote_skill_lifecycle_20261124)
 
+The installed Hermes revision also refused to run a disposable default
+profile after its public plugin API marked the profile as externally owned.
+`ensure` and all three attachment modes refused before producing an endpoint
+or ticket. The original `gateway run` command exited 78 and named the marker
+owner. Another owner could not clear the marker. Clearing it as the owner
+returned the fixture to its previous stopped state. This qualifies the
+host-side refusal for the default profile. Production still needs a
+supported plugin that owns both the marker and the isolated backend.
+[Default-profile refusal](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_default_profile_external_owner_test_20261124)
+
 The original web Dashboard on the same image passed an isolated browser
 test. Headless Chrome signed in with a disposable Dashboard account.
 The Skills editor returned the complete 9,755-byte signed entry. The
