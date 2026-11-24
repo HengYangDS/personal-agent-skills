@@ -5153,5 +5153,31 @@
       "setup-refusal.log": "4da713e9e26fb4b0a43a9d0d7bed9927d11258a10f0392aa15de0f2e755ad56e",
       "cleanup.log": "1a9bad06a92d49d8c02eda9d618fee51c18bd3b120d4370245662700b7e6b48b"
     }
+  },
+  "manager_exact_checkout_preflight_20261125": {
+    "observed_at_cst": "2026-11-25 02:09:59 CST",
+    "signed_target": "#/archify_v331_recovery_20261124/backup",
+    "production_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+    "target_descendant_commits": 3,
+    "changed_git_paths": 529,
+    "added_git_paths": 412,
+    "added_paths_already_untracked_with_exact_bytes": 412,
+    "dry_run": {
+      "git_version": "2.56.1",
+      "inputs": "Independently fetched signed Git objects, a disposable byte-identical copy of the production index, and the live worktree as a read-only input to git read-tree --dry-run.",
+      "two_tree_merge_exit": 128,
+      "first_refusal": "Entry '.skills-manager/skills/8e457245-adb8-46fc-9d1a-7f32136804dc.json' not uptodate. Cannot merge.",
+      "refused_record_matches_signed_target": true,
+      "forced_tree_preview_exit": 0,
+      "forced_tree_preview_limit": "The preview checks the requested tree operation. It does not establish retention of local entries, POSIX modes, presets, links or the exact original history after the Manager's forward restore."
+    },
+    "mode_check": {
+      "live_files_with_modes_not_expressed_by_git_tree": {"0600": 3, "0664": 218, "0700": 2},
+      "mode_sensitive_files_touched_in_signed_range": 0,
+      "map_only_generated_files_touched_in_signed_range": 0,
+      "native_empty_preset_marker_present": true
+    },
+    "native_implementation": "Manager 1.44.0's default object engine writes metadata from its store and commits a dirty tree before testing ancestry. Its optional system engine uses system Git merge. Its snapshot restore applies a forced checkout and saves any resulting changes as a forward commit. Re-clone compares file contents and links without the full POSIX modes.",
+    "result": "The temporary index was unchanged by both dry runs and removed. The production HEAD and index bytes, physical database and lock metadata, local map and preset marker matched their preimages. Neither holder check found a process using the production database or lock. Use signed 585d02b for recovery pending a supported native checkout adoption that preserves exact modes."
   }
 }
