@@ -662,6 +662,14 @@ its old checkout. Use the signed map for recovery pending a native operation
 that preserves the indexed and live state.
 [Checkout preflight](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
 
+After the Remotion update, the comparison with signed `8a9ab2b` covers 551
+changed paths. Of these, 534 already match in live bytes and Git mode, 16
+deletions are already absent, and only `deployment-targets.json` differs.
+The updates include 21 Remotion files whose production mode is `0600`.
+Any checkout adoption that rewrites those paths needs to preserve that mode.
+Manager's two upstream line-ending fixes leave the dirty-file case intact.
+[Current adoption preflight](skill-stack-doctor/skills-recovery-map-20261118.json#current_production_boundary_preflight_20261125)
+
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
 the service identity verifier. The active profile still used `local` with 137
@@ -732,6 +740,15 @@ was restored. The v0.23.4 source retains this distinction between agent
 approval and operator editing. Include the authenticated editor in
 production cutover acceptance and keep Manager as the library writer.
 [Editor write-boundary receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_authenticated_editor_write_boundary_20261125)
+
+A read-only check after the Remotion update resolved all 135 Manager Skills
+on the installed default profile and matched every entry with signed
+`8a9ab2b`. The installed Hermes path guard returned a refusal for every
+deployment alias and canonical `SKILL.md` path. `creative-ideation` and
+`agent-merge-conflict-arbiter` use the canonical directory names `ideation`
+and `merge-reconciler` for their locks. The default profile still configures
+the local terminal backend. Whole-process protection and cutover remain open.
+[Current protection preflight](skill-stack-doctor/skills-recovery-map-20261118.json#current_production_boundary_preflight_20261125)
 
 The original web Dashboard on the same image passed an isolated browser
 test. Headless Chrome signed in with a disposable Dashboard account.

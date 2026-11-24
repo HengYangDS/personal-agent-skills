@@ -5199,6 +5199,39 @@
       "scope": "Released implementation and its existing save-entry regression reviewed. No application launch, configuration write or migration was attempted."
     }
   },
+  "current_production_boundary_preflight_20261125": {
+    "observed_at_cst": "2026-11-25 04:52 CST",
+    "manager_checkout": {
+      "live_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+      "signed_target": "#/remotion_elements_candidate_20261125/recovery",
+      "commits_ahead_of_live": 4,
+      "changed_paths": 551,
+      "paths_matching_live_bytes_and_git_modes": 534,
+      "signed_deletions_already_absent": 16,
+      "incoming_additions_already_untracked_with_exact_bytes": 416,
+      "differing_live_path": "deployment-targets.json",
+      "metadata_temporary_paths_outside_delta": 1,
+      "package_files_with_non_git_modes": 358,
+      "changed_paths_with_non_git_modes": 21,
+      "changed_non_git_mode": "0600 on the Remotion package changes",
+      "upstream_auto_backup_commit": "53f351b13423091b4f4b848a4b7dfdf3d4d9b9af",
+      "upstream_merge_commit": "e1a17b47cf744dd6ff051b2a5f160c1cc7622da7",
+      "source_review": "Both upstream changes handle a Git commit reporting nothing to commit once line endings are normalized. A real dirty tree follows the existing backup and merge path. The released Manager remains 1.44.0.",
+      "method": "Compared the local HEAD with the complete remote Git tree, then checked the changed paths against the live bytes, Git modes and recorded POSIX modes. The earlier two-tree dry run remains the merge control. This check made no live index, database or package writes."
+    },
+    "hermes": {
+      "installed_revision": "8a4047bda61e56f880609423fd352688b54cfb2b",
+      "profile": "default",
+      "terminal_backend": "local",
+      "write_approval": true,
+      "configured_and_resolved_external_roots": 137,
+      "signed_manager_entries_with_native_path_lock": 135,
+      "literal_alias_path_guard_refusals": 135,
+      "canonical_path_guard_refusals": 135,
+      "canonical_lock_names": {"creative-ideation": "ideation", "agent-merge-conflict-arbiter": "merge-reconciler"},
+      "scope": "A separate process read the installed configuration and native path guards. No filesystem write probe, running gateway command, Desktop operation or model call. The authenticated editor and the launchd source retain their existing ownership limits."
+    }
+  },
   "remotion_elements_candidate_20261125": {
     "observed_at_cst": "2026-11-25 02:35 CST",
     "publisher": {
