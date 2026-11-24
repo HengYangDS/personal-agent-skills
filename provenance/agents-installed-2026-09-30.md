@@ -738,9 +738,18 @@ macOS v0.23.4 source tree. One packaged Electron window rendered the
 complete 9,605-byte Markdown body of the signed `evidence-auditor` entry
 before and after restoration. The native switch hid and restored the
 composer's exact slash suggestion. The trial submitted zero prompts and
-removed the test container. Reuse the separate gateway receipt for dispatch
-refusal. The installed macOS window lifecycle remains open.
+removed the test container. The installed macOS window lifecycle remains
+open.
 [Linux packaged Desktop receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_linux_packaged_desktop_skill_lifecycle_20261124)
+
+A second offline run submitted the withdrawn `/evidence-auditor` command
+from the packaged Linux window. The gateway returned `unsupported_command`
+for both `slash.exec` and `command.dispatch` on the same connection. The
+window displayed the refusal and no model prompt was sent. The controller
+timed out because its predicate omitted the native error code. It exited
+before re-enabling the Skill. Reuse the first run for restoration. The
+second container and its host queue ticket were absent after the run.
+[Linux packaged Desktop refusal receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_linux_packaged_desktop_withdrawn_dispatch_20261125)
 
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked

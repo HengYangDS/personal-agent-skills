@@ -5039,5 +5039,33 @@
       "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-native-desktop-20261124/native-skill-journey.mjs": "cf6358457eeb4dbf26e47e62db6060b24a1caa6eb4fe47244ff22c47fad77140",
       "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-native-desktop-20261124/run-linux-native.sh": "db5cf1d58426427bb9d8f7bb8a6fd7a96192fbe0f58c6c2ce01e30921f529ea6"
     }
+  },
+  "hermes_linux_packaged_desktop_withdrawn_dispatch_20261125": {
+    "completed_at_utc": "2026-11-24T16:04:15Z",
+    "artifact_and_input": "#/hermes_linux_packaged_desktop_skill_lifecycle_20261124",
+    "execution": "The publisher AppImage ran in a separate ETHOS-admitted ARM64 container with a private X11 display, networking disabled, no published ports and no host credentials. The controller disabled the signed fixture Skill via its native switch, checked that its exact suggestion was absent, and submitted the literal /evidence-auditor from the composer.",
+    "gateway_replies": [
+      {
+        "socket": 1,
+        "method": "slash.exec",
+        "code": 4001,
+        "verdict": "unsupported_command"
+      },
+      {
+        "socket": 1,
+        "method": "command.dispatch",
+        "code": 4001,
+        "verdict": "unsupported_command"
+      }
+    ],
+    "visible_result": "/evidence-auditor·error: unsupported_command",
+    "submitted_model_prompts": 0,
+    "controller": "The driver waited for a human-readable unknown-command string that included the skill name. Both correlated native error messages contained only unsupported_command. The driver's predicate timed out, and it exited 1 before restoration. The raw gateway replies and the captured visible result were checked independently from the unchanged log.",
+    "cleanup": "Electron exited 0. The exact labeled container and ETHOS ticket were absent after the run. The production Hermes gateway retained its process identity. No Manager command or Claude Desktop interaction occurred.",
+    "limits": "Linux diagnostic AppImage only. Reuse the separately accepted Linux fixture for complete body and restoration. This run does not establish one-window withdrawal, refusal and restoration on installed macOS Hermes Desktop.",
+    "receipts_sha256": {
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-native-desktop-20261124/native-refusal-run.log": "1f224f8294d6d31d391dc984a1e364637192cf80d78b02dfccc5999e3b3bf23e",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-native-desktop-20261124/native-refusal-control.mjs": "fe4e1aa43b9a3a08a4363125709bbea6f0411437530aea712fb08456cb10c8d9"
+    }
   }
 }
