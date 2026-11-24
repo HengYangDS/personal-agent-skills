@@ -654,6 +654,15 @@ current AIGW Keychain credential route and production consumer handoff are
 still unproved for that container.
 [Profile ownership and container receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_external_profile_owner_and_container_cold_start_20261124)
 
+The same official image served its native remote backend on a host loopback
+port. It refused an unauthenticated Skill request and returned the complete
+9,755-byte `evidence-auditor` entry to an authenticated client. On one
+WebSocket, the native toggle removed the Skill from catalog and completion,
+and dispatch refused it. Re-enabling returned the same complete directive.
+This qualifies the remote backend with an isolated profile. The running
+Desktop renderer and production model route still need acceptance.
+[Remote backend receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_container_remote_skill_lifecycle_20261124)
+
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
 The background provider returned a selected draft in accessibility and
