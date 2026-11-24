@@ -1044,7 +1044,39 @@
       "disposition": "Retain the verified local npm source and current selections. The new npm archive is verified. Same-ID rollback and actual consumer acceptance are still unproved for 6.10.1."
     },
     "also_rechecked": "The Remotion default branch remains at the commit in /remotion_guarded_update_review_20261119/publisher, with the same pinned Skill subtree. Its existing removal authorization dependency remains.",
-    "boundary": "The npm release archive was inspected in memory for integrity, exact package bytes, modes and notice. No npm install, Skill execution, Manager write, model request or license redistribution."
+    "boundary": "The npm release archive was inspected in memory for integrity, exact package bytes, modes and notice. No npm install, Skill execution, Manager write, model request or license redistribution.",
+    "isolated_6_10_1_qualification": {
+      "observed_at_cst": "2026-11-25 07:12 CST",
+      "source": "The existing npm installation matches all nine files and the root MIT notice in the earlier archive. Both npm registry signatures verify the recorded tarball integrity. GitHub verifies the tagged source commit 8bb01b5. The npm and Git entry bodies retain the recorded 18-byte difference. Six package files changed, with the same paths and mode 0644.",
+      "manager": "Original Manager 1.44.0 preserved the fixture ID, tag, preset state and both links across update, withdrawal, restoration, rollback and reapply. A separate rehearsal updated from the forward-only npm source and restored the exact predecessor with a previewed project import of the saved preimage. The rollback preserved the original source binding, and native update reapplied the candidate. The temporary project was unregistered.",
+      "consumers": "An isolated Claude Code 2.1.331 SDK connection read all nine files before and after update, refused two withdrawn reads, and read all nine restored files. An isolated Codex 0.172.0 connection read all nine candidate files, refused two withdrawn reads and read all nine restored files. The Codex server exited zero. The immediate holder probe returned a hit, and the independent postflight found the exact temporary root and its processes absent.",
+      "task": "Claude Code automatically selected the full entry, read the complete evidence workflow guide and answered a synthetic comparison task in four bullets. The answer distinguished the retained source ID from the summary ID, identified the exported bundle as the recovery source and treated the unobserved symbol as unknown in incomplete evidence. Only Skill and Read ran. This qualifies guidance use in the isolated CLI.",
+      "production": "The installed original Manager selected the active production database by its configured default root and updated the existing ID from the verified npm source. No file removal was reported. All nine files matched, and the two links, engineering tag, empty preset membership and native source binding matched the preimage. The physical checkout remains at f4c0fb8.",
+      "recovery": {
+        "commit": "aacbc7fd8f80244a2fd55ed5e2c6bca693737686",
+        "parent": "8a9ab2bc453f06d56d38870d42055e16d969705d",
+        "tag": "sm-v-20261124-230315-aacbc7f",
+        "tree": "2145b2a702dc5bfe796d73b504a3c54be42e9ea8",
+        "entries": 4543,
+        "distinct_blobs": 3364,
+        "complete_blob_stream_bytes": 88711485,
+        "complete_blob_stream_sha256": "a5ca82b4eef370dfea08826df7c6ff10e75a932967c9df7ed68c27a53b473b37",
+        "map_sha256": "c430163a89467b3405e5f91dedfb5205a9350e07da544946eaff61bf54341fc5",
+        "production_update_sha256": "75e57a00893d5cbde9ff4dcedeeca3f8110a33d8f912ddcd8bf8db31fdc8b648",
+        "remote_readback_receipt_sha256": "30c5fa2b988e6b9d7b9c8da65f6a8362447358f909391553e6e5ea5ed426d644",
+        "scope": "Native restore recovered both signed maps and all nine REA package files with mode 0644. The other 270 Skill rows were identical to the predecessor. Production matched all 271 metadata records, 3350 file bodies and POSIX modes, and 479 literal deployment paths. The original Manager published the signed commit and snapshot tag. The independent remote fetch matched the complete tree and all distinct blob bytes. The map's captured_at_utc came from the predecessor. This receipt records the current production observation. The operating checkout and Desktop lifecycle remain separate."
+      },
+      "archives": {
+        "release_condition": "Retain with the current REA recovery map and native acceptance until a successor takes custody.",
+        "manager": {"path": "build/evidence/rea-6.10.1-manager-lifecycle-20261125.zip", "bytes": 83499, "entries": 2, "sha256": "f53fa0c81629f4e885d573f6abe47f82f02743a0a7b27c9edddf061c99298417"},
+        "rollback": {"path": "build/evidence/rea-6.10.1-native-production-rollback-route-20261125.zip", "bytes": 1586, "entries": 2, "sha256": "fdb42500435502b444912dd33500de6704650547e213c6acaf37b88f152860e7"},
+        "claude_code": {"path": "build/evidence/rea-6.10.1-claude-code-read-20261125.zip", "bytes": 401149, "entries": 7, "sha256": "ef8d86910ed4b0ff16f04e4b4ee49ef76e36d95bbe3b75d489d13307d158e9f7"},
+        "codex": {"path": "build/evidence/rea-6.10.1-codex-read-20261125.zip", "bytes": 269599, "entries": 3, "sha256": "99c44b091ae5d6358a95b4f159480fa743754e17bf7ba3537ab8cad6405ca334"},
+        "task": {"path": "build/evidence/rea-6.10.1-claude-code-evidence-task-20261125.zip", "bytes": 33149, "entries": 6, "sha256": "08e24584bd6e4c5823521821d8f04b40f41fe3c51f0b5ece44fd581030ddab6f"},
+        "preimage": {"path": "build/evidence/rea-6.9.0-production-preimage-20261125.zip", "bytes": 92678, "entries": 12, "sha256": "04267accf9a4b77c89b196e89c130bdf8f99ae41598c62794100336e5cd30606"},
+        "recovery": {"path": "build/evidence/rea-6.10.1-signed-recovery-20261125.zip", "bytes": 235595, "entries": 19, "sha256": "99eaeeb66c52b9824e3eda10ab7f901a7ab26b14ba7a46839ab6192f15762616"}
+      }
+    }
   },
   "additional_current_publisher_sources": {
     "observed_at_local": "2026-11-18T20:09:57+08:00",

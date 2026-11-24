@@ -1501,13 +1501,25 @@ changes scripts or file modes. Compare those effects and the original entrypoint
 before considering an update.
 
 Hindsight and OpenMontage both match their native sources and passed exact
-local-source rebinding in isolation. The [current REA readback](skill-stack-doctor/skills-recovery-map-20261118.json#rea_current_npm_source_readback_20261120)
-verified all nine production files and both deployment links against the
-installed npm 6.9.0 source and the verified npm archive manifest. The MIT
-notice remains at the npm package root. The original 6.10.1 npm archive
-passed registry integrity verification. Compared with the 6.9.0 npm archive,
-six of nine Skill files changed and the root MIT notice matched. Keep the
-current binding pending same-ID rollback and actual consumer acceptance.
+local-source rebinding in isolation. On 25 November, the original Manager
+updated `reverse-engineer-anything` in place from the installed REA 6.10.1
+npm source. Two registry signatures verified its archive integrity. Six of
+nine files changed, and all nine retained mode `0644`. The matching MIT
+notice remains at the npm package root. The Manager retained the ID,
+`engineering` tag, empty preset membership and both deployments. The
+isolated rollback restored the saved 6.9.0 preimage using the original
+Manager while preserving the npm source binding. Codex and Claude Code
+returned all candidate files, refused withdrawn reads and read the restored
+package on their respective isolated connections. Claude Code used the full
+Skill and evidence guide in a synthetic evidence-review task.
+
+The Manager restored both signed maps in an isolated library and published
+[`aacbc7f`](https://github.com/HengYangDS/personal-agent-skills-library/commit/aacbc7fd8f80244a2fd55ed5e2c6bca693737686).
+The new map matched 271 production metadata records, 3,350 file bodies
+and modes, and 479 literal deployment paths. The complete independent
+remote read matched 4,543 tree entries and all 3,364 distinct blob bodies.
+The operating checkout remains at `f4c0fb8`.
+[REA recovery and native acceptance](skill-stack-doctor/skills-recovery-map-20261118.json#rea_current_npm_source_readback_20261120)
 
 ### Unproved scope and next action
 
