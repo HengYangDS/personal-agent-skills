@@ -502,10 +502,22 @@ the library. I deleted the test session, verified lookup refusal and
 unloaded the LaunchAgent. The production gateway retained its PID and start
 time. The standalone Codex launcher stalled in this trial, so the successful
 fixture used the already-installed Codex CLI bundled with ChatGPT. This
-qualifies launchd respawn and saved-session reattachment. An upgrade-safe
-production launcher, actual model and host-tool use under that gateway, and
-protected-session cutover remain open.
+qualifies launchd respawn and saved-session reattachment.
 [LaunchAgent restart receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_launchd_respawn_20261124)
+
+The first model turn from an isolated restricted gateway stopped at proxy
+CONNECT 403. The same options also failed a curl control on Homebrew Codex
+0.172.0. With the version's `network.mode` and `network.domains` fields,
+the proxy allowed the exact provider hostname with verified TLS, refused an
+unlisted host and blocked direct access. A second isolated gateway expanded
+the full signed Skill entry and used the original AIGW credential helper and
+selected model for one synthetic audit. The answer withheld the deployment
+claim pending terminal job success and a fresh production readback. The turn
+took 14.92 seconds and called no tools. I deleted the test session and verified
+lookup refusal before retiring the fixture. An upgrade-safe production
+launcher, host tools, the Birdview runtime link, Manager operator actions
+and protected-session cutover remain open.
+[Restricted gateway model receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_gateway_model_task_20261124)
 
 At the 24 November production inventory, the original Manager still listed
 271 IDs and 479 explicit deployments. The existing Archify ID was now bound

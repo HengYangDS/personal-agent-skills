@@ -4494,6 +4494,74 @@
     "receipt": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/launchd-restart-receipt.json",
     "sha256": "42a74fe6a2f638ea14cabaa9f4fcef48618a40a407f75b1d740903f2edd982e9"
   },
+  "hermes_macos_gateway_model_task_20261124": {
+    "observed_at_utc": "2026-11-24T08:39:43Z",
+    "hermes_revision": "f4664fcea64bd5cd9dbfa1b8e310bb5aee228a14",
+    "codex_cli": "Homebrew 0.172.0",
+    "transport_profile": "Named profile extending :read-only, disposable root writable, native proxy with mode=\"full\" and domains={\"www.dmxapi.cn\"=\"allow\"}. No credential broker was configured.",
+    "transport_control": {
+      "allowlisted_connect": 200,
+      "allowlisted_https": 200,
+      "tls_verify_result": 0,
+      "unlisted_connect": 403,
+      "direct_connection_curl_exit": 6
+    },
+    "failure_preimage": "The bundled CLI 0.171.0-alpha.13.2 trial used proxy_mode and allowed_domains. A direct curl control with those fields on 0.172.0 also returned CONNECT 403. The isolated gateway expanded the full Skill and submitted a turn, but its proxy refused CONNECT before any upstream HTTP response. The client timed out and interrupt returned stale_generation. The gateway exited and the fixture root was removed. Native deletion of that session was not confirmed.",
+    "caller_preflight_refusal": "The first correction generated invalid nested TOML braces. Its required transport preflight failed before launch or model submission, and its fixture was removed.",
+    "gateway_pid": 56180,
+    "provider": "aigw-dmxapi-anthropic",
+    "model": "claude-opus-5-5-cc",
+    "configured_reasoning": "xhigh",
+    "native_key_command_preserved": true,
+    "provider_api_max_attempts": 1,
+    "provider_auto_recovery_cycles": 0,
+    "complete_entry_bytes": 9755,
+    "complete_entry_sha256": "66c48d2ebf47b55af30496ccd977a74f19324c23769757643e67055c9dab3183",
+    "task": "Audit this synthetic deployment in 120 words or fewer, with no tools. The claim is that build 31cc serves production. The only evidence is: a unit-test pass for 31cc, a response from production still identifying 30bb, and an accepted deployment request for 31cc with job 19 still pending. State what the three facts establish and the exact evidence needed to accept the claim.",
+    "terminal_status": "complete",
+    "wall_seconds": 14.92,
+    "answer": "Verdict: the claim is not established, and the current evidence contradicts it.\n\nWhat each fact establishes:\n- Unit-test pass: 31cc passes those tests. It says nothing about where 31cc runs.\n- Production response naming 30bb: production was serving 30bb when queried. This directly contradicts the claim.\n- Accepted request with job 19 pending: deployment of 31cc was requested but not completed.\n\nEvidence needed to accept the claim:\n1. Job 19 status showing it completed successfully, with no failed, held or partial steps.\n2. A fresh production request, made after that completion, returning 31cc from every production instance or region, not just one sample.\n\nUntil then, the accurate statement is: \"31cc passes unit tests; deployment requested; production serves 30bb.\"",
+    "native_usage": {
+      "model": "claude-opus-5-5-cc",
+      "input": 124,
+      "output": 1424,
+      "reasoning": 0,
+      "prompt": 4588,
+      "completion": 1424,
+      "total": 6012,
+      "calls": 1,
+      "context_used": 4588,
+      "context_max": 1000000,
+      "context_percent": 0,
+      "context_source": "provider_usage",
+      "context_estimated": false,
+      "compressions": 0,
+      "avg_latency_s": 14.5,
+      "avg_tps": 98.3,
+      "active_subagents": 0
+    },
+    "tool_events": [],
+    "test_session_deleted_and_lookup_refused": true,
+    "fixture_gateway_exited": true,
+    "fixture_removed": true,
+    "production_gateway_unchanged": {
+      "pid": 65918,
+      "parent_pid": 65913,
+      "started_cst": "2026-11-22T12:20:09+08:00"
+    },
+    "boundary": "The gateway used the installed interpreter and unmodified Hermes source with an isolated profile. The model received a synthetic task and the complete signed entry expanded by the native Skill command. Access to all package files through both live path spellings and refusal of writes were qualified in the separate linked fixture; they were not rerun with inference. The successful turn did not require interruption. Upgrade-safe production startup, host tools, the Birdview runtime link, the original Manager operator path and production cutover remain open.",
+    "receipts_sha256": {
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-probe.py": "b27fca12941b926b56ab02becf84e391458890b49c7c8eacafabdc97ed3bc37c",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw.stdout": "37d0f146f2a1a4173a653d30550337331a6b9452236b86cbf5d275fcf8d84079",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw.stderr": "82eecb1e943b323207d732e4220999ab3dfd1d3e9e1db3852d072b8c5a06c3b1",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-native.log": "6d121f2a0776ab1d77bfd6359c23cf1e8811e2e51aca1acca31f6ab82b28c02a",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-verified-transport.stderr": "4d259c7e27d73e54523d0b02b1a8bb70d3ddaecd654c85cccfd4414bedf8a1df",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-verified-transport-v2-probe.py": "eb36d0051b564c8529996beab97f0c414092808554912c34be415d3e8fbc7c5d",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-verified-transport-v2.stdout": "7adee3d284afd19e620b0a79ba34464e418ec4acd04aed88ee1ee0397134cc3c",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-verified-transport-v2.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-native-gateway-boundary-20261124/gateway-aigw-verified-transport-native.log": "2fd9efa27bcd5467a22a85c4cb6b47cf553986407a5d4548ead3fe86c862c517"
+    }
+  },
   "archify_browser_check_20261124": {
     "observed_at_utc": "2026-11-24T07:47:42Z",
     "publisher_tag": "v3.3.0",
@@ -4507,5 +4575,5 @@
     "receipt": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/archify-v33-lifecycle.hq2zpbcv/native-consumer/source-choice.browser-check.json",
     "sha256": "c74cf8933f0fafead36f040ede6461e6c56d15e41ba3dae31ff5e9b4df253ce4"
   },
-  "open_acceptance": "The original Docker backend proved complete bytes, modes and write-open refusal for all 135 selected production packages through both path spellings. A new idle attachment replaced withdrawn mounts and restored access on the same session with both persistence settings off. The original gateway tests qualified propagation back to an already attached viewer and preservation of a busy turn. An isolated administrator overlay applied Docker to new profile-bypass sessions, while an existing bypass session kept its frozen local policy even after a new attach. No such bypass receipt was found on the live default profile. Birdview rendering passed with lock-verified dependencies. Fixed operator Quick Commands returned original Manager status in an isolated Docker-backed session. A separate native viewer turn loaded the complete signed Skill into a scripted loopback model and exercised execute_code in the original Docker kernel. The published Manager CLI initializes writable application state on status queries. The new isolated operator handoff completed a fixed, previewed Codex deployment and rollback with the original Manager. An isolated managed-policy rehearsal selects exact package mounts, refuses Hermes file mutations through the alias and canonical paths, and writes proposals to the disjoint workspace. The isolated gateway withdrew and restored host browser_use. For an already connected server it took withdrawal and subsequent narrower registration to enforce the changed MCP allowlist. For three same-name bundled Skills the isolated profile also needed a targeted native disable across startup seeding to keep withdrawal effective. The official whole-process image now passed isolated read, slash and write-boundary checks with the selected canonical root. The exact model and authentication worked in a separately launched macOS fixture. The exact source started a restricted isolated gateway and passed same-session native withdrawal and full restoration. A separate isolated LaunchAgent respawned the exact restricted gateway after exit 75 and resumed the original test session with identical full Skill expansion and both path write denials. Production still needs an upgrade-safe launcher and protected-session cutover, exact model and host tool use in that gateway, original Manager operator actions and the Birdview runtime link. Archify automated browser acceptance failed on the Feedback keyboard target. The original Manager replayed and published the Archify delta as signed e49e5ef. The complete remote tree and bytes matched; adoption in the dirty production checkout remains held. The isolated gateway qualified pause and resumption for new-turn admission. Running Hermes Desktop detail, explicit model task and live gateway slash readback passed on their tested surfaces. Isolated project trust and Dashboard toggle qualified backend withdrawal, refusal and restoration. The running Desktop lifecycle remains open. The identified ChatGPT personal Free workspace lacks native Skills eligibility. The user stopped Computer Use on Claude Desktop, and the isolated Cowork web preflight established no authorized workspace. The public Humanizer input remains ready for both outstanding account journeys."
+  "open_acceptance": "The original Docker backend proved complete bytes, modes and write-open refusal for all 135 selected production packages through both path spellings. A new idle attachment replaced withdrawn mounts and restored access on the same session with both persistence settings off. The original gateway tests qualified propagation back to an already attached viewer and preservation of a busy turn. An isolated administrator overlay applied Docker to new profile-bypass sessions, while an existing bypass session kept its frozen local policy even after a new attach. No such bypass receipt was found on the live default profile. Birdview rendering passed with lock-verified dependencies. Fixed operator Quick Commands returned original Manager status in an isolated Docker-backed session. A separate native viewer turn loaded the complete signed Skill into a scripted loopback model and exercised execute_code in the original Docker kernel. The published Manager CLI initializes writable application state on status queries. The new isolated operator handoff completed a fixed, previewed Codex deployment and rollback with the original Manager. An isolated managed-policy rehearsal selects exact package mounts, refuses Hermes file mutations through the alias and canonical paths, and writes proposals to the disjoint workspace. The isolated gateway withdrew and restored host browser_use. For an already connected server it took withdrawal and subsequent narrower registration to enforce the changed MCP allowlist. For three same-name bundled Skills the isolated profile also needed a targeted native disable across startup seeding to keep withdrawal effective. The official whole-process image now passed isolated read, slash and write-boundary checks with the selected canonical root. The exact model and authentication worked in a separately launched macOS fixture. The exact source started a restricted isolated gateway and passed same-session native withdrawal and full restoration. A separate isolated LaunchAgent respawned the exact restricted gateway after exit 75 and resumed the original test session with identical full Skill expansion and both path write denials. A subsequent isolated restricted gateway used the original AIGW key command and selected model for one successful audit. The native full CONNECT proxy allowed only the selected provider host and the test session was deleted with lookup refusal. Production still needs an upgrade-safe launcher and protected-session cutover, exact host tool use under that policy, original Manager operator actions and the Birdview runtime link. Archify automated browser acceptance failed on the Feedback keyboard target. The original Manager replayed and published the Archify delta as signed e49e5ef. The complete remote tree and bytes matched; adoption in the dirty production checkout remains held. The isolated gateway qualified pause and resumption for new-turn admission. Running Hermes Desktop detail, explicit model task and live gateway slash readback passed on their tested surfaces. Isolated project trust and Dashboard toggle qualified backend withdrawal, refusal and restoration. The running Desktop lifecycle remains open. The identified ChatGPT personal Free workspace lacks native Skills eligibility. The user stopped Computer Use on Claude Desktop, and the isolated Cowork web preflight established no authorized workspace. The public Humanizer input remains ready for both outstanding account journeys."
 }
