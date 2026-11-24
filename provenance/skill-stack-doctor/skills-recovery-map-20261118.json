@@ -5236,7 +5236,25 @@
       "public_preflight_status": 403,
       "pinned_runtime_source": "https://github.com/remotion-dev/remotion/tree/4955ebc1ba196dd186446153cc5060e229386bcc/packages/docs/elements/captions/basic-captions",
       "license_sha256": "53e92b6560f26f9d913a8ac97e4861e013c99ee9164fa0b11c25d8a02672fc09",
-      "unproved": "Native Elements installation and useful rendered output. The pinned runtime source contains the matching publisher component and tests and can serve a separate fixture. The live publisher URL returned 403 before the original CLI was run."
+      "isolated_native_install": {
+        "runtime": "Original published @remotion/cli, @remotion/captions, @remotion/studio-protocol and remotion 4.0.547, with React 19.2.3. The isolated npm install disabled lifecycle scripts. The first invocation failed before dependency resolution because user and global config both named /dev/null. A distinct empty fixture global config corrected it.",
+        "inputs": "Byte-exact publisher Basic Captions component and initial-props source at 4955ebc. Using the installed Studio Protocol, a caller-owned loopback page supplied those inputs with the matching publisher definition fields. The loopback page is a test input separate from the live 403 page.",
+        "payload_sha256": "35cb7e76b6b622943c789bd2726e50bd1da884a6c0b835d8306b2fa21284ec18",
+        "installed_component_sha256": "9eea5ad2c975f5b21885d4f137165b351f6adeab114857ae52daf6a0484ba716",
+        "unchanged_lock_sha256": "7728e4c71f252a362eae6179b4fa9af20c25829e7ff2ebf014fd44b084c0ea61",
+        "result": "The original CLI returned exit 1 for the missing page, exit 0 without file changes for dry-run, and exit 0 after installing into CaptionFixture. The write set was src/Scene.tsx and src/basic-captions.element.tsx. The installed component matched the complete original. The caption dependency was already pinned and installed. The loopback server closed.",
+        "receipt_sha256": "5616508b742e2de007b03bce3b8a7a7efc152030c8dbaa040346051f61ce5d8f"
+      },
+      "render": "ETHOS host admission waited 180 seconds and then 480 seconds, ending at 02:48:45 and 02:57:29 CST. Neither ticket admitted the headless child. Both tickets were absent on the final check, and no video or render receipt existed.",
+      "archive": {
+        "path": "build/evidence/remotion-elements-4.0.547-20261125.zip",
+        "sha256": "e943c387b8053dc1f4ccf891206f83994fe70c7aa97fdf2fb512a4dbf2f84a40",
+        "bytes": 38334,
+        "entries": 13,
+        "consumer": "4.0.547 package and Elements render acceptance",
+        "release_condition": "Release when the source and rollback owner has accepted and retained its successor render evidence."
+      },
+      "unproved": "A successful fetch and installation from the live publisher page, dependency installation by Elements itself, and a useful rendered output. Rehydrate the locked fixture from the verified archive and enter one render when host admission can take it."
     },
     "production": "All 132 installed files and modes still match the accepted repository package and its three links resolve to it. The fixture did not use the production database or change the live index or lock. This receipt qualifies the isolated package transition. Signed source promotion and the changed workflow's runtime acceptance remain open."
   }

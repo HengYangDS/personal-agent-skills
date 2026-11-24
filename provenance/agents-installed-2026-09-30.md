@@ -1123,9 +1123,14 @@ paths refused all six reads. The fixture was removed.
 
 The new Elements workflow imports component source and can install
 dependencies. The publisher's exact Basic Captions page returned HTTP 403
-to the bounded public preflight. The original install and rendered result
-remain open. Production stays on the accepted 4.0.545 package and three
-deployments pending that qualification and signed distribution.
+to the bounded public preflight. The original 4.0.547 CLI then accepted a
+loopback payload built from the pinned publisher component and caption props
+with the released Studio Protocol. The missing-page control refused, the
+dry run preserved files, and installation wrote the original component and
+updated the selected composition without changing its dependency lock. Both
+render tickets expired before admission. The public page, rendered result,
+and production promotion remain open. Production retains 4.0.545 and its
+three deployments.
 [Remotion 4.0.547 candidate receipt](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_elements_candidate_20261125)
 
 The original Manager updated `planning-with-files` to stable v3.28.1 from
