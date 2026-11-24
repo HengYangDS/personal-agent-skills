@@ -66,14 +66,14 @@ not automatic Skill triggering, running-session availability or every template a
 
 Read the complete installed `manage-skills/SKILL.md` before a package change. Run its resolver and use the printed executable. An incomplete App-published stamp/binary pair returns `BRIDGE_BROKEN`: stop rather than selecting a different binary.
 
-Resolve one actual managed Skill link to its canonical package parent. Pass that physical directory as `--skills-root`; require `repo status.skills_dir` to resolve to the same location. The parent library and the external state namespace are not the package root.
+For the app's configured library, follow the [Manager database and package-root checks](skills/skill-stack-doctor/SKILL.md#workflow) before using these examples.
 
-On the current host, the verified resolver and physical root are shown below. Resolve them again on another destination; do not copy this username into portable behavior.
+These examples use the executable resolved on this host. Run the resolver again on another destination.
 
 ```bash
-/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json repo status
-/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json agents list
-/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json skills show technical-writing-architect
+/Users/yheng/.skills-manager/bin/skills-manager-cli --json repo status
+/Users/yheng/.skills-manager/bin/skills-manager-cli --json agents list
+/Users/yheng/.skills-manager/bin/skills-manager-cli --json skills show technical-writing-architect
 ```
 
 These operations read native metadata and the selected full Markdown body; they do not deploy a package. Parse `--json`, nonzero exit codes and structured stderr. Do not infer content availability from a link alone.
@@ -146,7 +146,7 @@ Keep installation, preset membership and deployment separate. Presets organize r
 Filter the original catalog by the actual Agent and task, then read the selected complete entry and its required resources:
 
 ```bash
-/Users/yheng/.skills-manager/bin/skills-manager-cli --skills-root /Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills --json skills list --deployed-to codex --tag writing
+/Users/yheng/.skills-manager/bin/skills-manager-cli --json skills list --deployed-to codex --tag writing
 ```
 
 Use the relevant native Agent key from `agents list`. Tags classify work; they do not deploy or rate quality. The current native filter and complete-read journey is linked from [Facts](provenance/agents-installed-2026-09-30.md#facts).
