@@ -1528,6 +1528,10 @@ The original Manager applied the signed correction to the existing ID and
 retained its three deployments. The isolated Git update and rollback
 preserved both package files and their modes. An isolated Claude Code
 connection also read both files across update, withdrawal and restoration.
+The installed Hermes reader, using a disposable profile and the actual
+production alias, returned both complete files and refused a read outside
+the package. The returned bytes matched the signed source and both deployed
+files kept mode `0644`.
 
 The Manager restored the predecessor and successor in isolation and
 published signed [`0cc0935`](https://github.com/HengYangDS/personal-agent-skills-library/commit/0cc0935d283fffa46a333ee5b98d7c51324cbf19).

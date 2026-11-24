@@ -1083,6 +1083,16 @@
     "source": "14495c992893cb7f63d1e2bf10d0934978624465",
     "result": "Original Manager 1.44.0 used different database inodes for its configured invocation and an explicit --skills-root pointing to the same physical package directory. The revised Skill requires both path checks. The original Manager updated the existing production Git package at the signed source revision with its default branch, three deployments, tag, preset state and exact two-file package intact.",
     "isolated_acceptance": "A disposable Git history carried the exact signed package trees through native same-ID update, rollback and reapply. A separate isolated original Manager and Claude Code SDK connection read the two full files across update, withdrawal, two refused reads, restoration, rollback and reapply. No model was called. The earlier direct donor fetch timed out, and the package-only donor completed the rehearsal.",
+    "hermes_readback": {
+      "observed_at": "2026-11-25T07:44:26+08:00",
+      "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+      "scope": "Original skill_view used the actual production alias from a disposable profile with the installed committed dependencies. Both native bodies matched the signed source and production bytes. Both deployed files had mode 0644. The reader refused traversal outside the package. No model, running-session refresh or live configuration change was involved.",
+      "receipt": {
+        "path": "build/evidence/skill-stack-doctor-manager-identity-hermes-20261125.json",
+        "bytes": 23774,
+        "sha256": "d90cd8d8d72654220b874d858c736f2e1544c0fdd658aacc91bbce158b5a5619"
+      }
+    },
     "recovery": {
       "commit": "0cc0935d283fffa46a333ee5b98d7c51324cbf19",
       "parent": "aacbc7fd8f80244a2fd55ed5e2c6bca693737686",
