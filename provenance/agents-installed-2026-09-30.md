@@ -478,9 +478,25 @@ At the 24 November production inventory, the original Manager still listed
 271 IDs and 479 explicit deployments. The existing Archify ID was now bound
 to publisher v3.3.0 and retained its five consumers. All 596 package files
 matched the signed publisher tree in Git blob identity and executable
-mode. The operator and same-ID rollback have yet to be established. The
-previously verified Manager backup at `6181cfc` predates this change.
+mode. The initiating operator remains unidentified.
 [Archify production readback](skill-stack-doctor/skills-recovery-map-20261118.json#archify_production_source_delta_20261124)
+
+The original Manager restored the signed v3.2.0 tree and reapplied v3.3.0
+in an isolated library. Both trees matched exactly. The same Archify ID,
+five fixture deployment paths, tag and preset state survived. All 596 restored
+files matched production in bytes and POSIX modes. The complete Archify CLI
+task through a fixture deployment produced a 173,548-byte HTML file and passed
+validation, delivery and output checks. Browser and visual acceptance remain open.
+
+The original Manager published the tested map in signed
+[`e49e5ef`](https://github.com/HengYangDS/personal-agent-skills-library/commit/e49e5ef61a9cb9bbcf5af217f21127b0d9a0b880).
+An independent fetch verified the commit and tag, all 4,534 tree entries and modes,
+and all 3,359 distinct Git blobs. The map contains 271 IDs, 479 exact targets,
+six categorized Hermes paths and 3,344 package-file records. The new snapshot
+retains the empty preset placeholder and both disabled agents. The production
+checkout remains at `f4c0fb8`. The earlier isolated pull lost the placeholder and
+an unowned path, so production adoption remains held.
+[Archify replay and publication](skill-stack-doctor/skills-recovery-map-20261118.json#archify_recovery_publication_20261124)
 
 The preceding Hermes Desktop process had an off-screen main window.
 Agent-desktop could read its application menu and refused the exact window as a target.
