@@ -5162,6 +5162,7 @@
     "changed_git_paths": 529,
     "added_git_paths": 412,
     "added_paths_already_untracked_with_exact_bytes": 412,
+    "rename_detection": "The initial counts use Git's default rename detection. Disabling it counts both endpoints of the detected Archify locale rename.",
     "dry_run": {
       "git_version": "2.56.1",
       "inputs": "Independently fetched signed Git objects, a disposable byte-identical copy of the production index, and the live worktree as a read-only input to git read-tree --dry-run.",
@@ -5178,6 +5179,24 @@
       "native_empty_preset_marker_present": true
     },
     "native_implementation": "Manager 1.44.0's default object engine writes metadata from its store and commits a dirty tree before testing ancestry. Its optional system engine uses system Git merge. Its snapshot restore applies a forced checkout and saves any resulting changes as a forward commit. Re-clone compares file contents and links without the full POSIX modes.",
-    "result": "The temporary index was unchanged by both dry runs and removed. The production HEAD and index bytes, physical database and lock metadata, local map and preset marker matched their preimages. Neither holder check found a process using the production database or lock. Use signed 585d02b for recovery pending a supported native checkout adoption that preserves exact modes."
+    "result": "The temporary index was unchanged by both dry runs and removed. The production HEAD and index bytes, physical database and lock metadata, local map and preset marker matched their preimages. Neither holder check found a process using the production database or lock. Use signed 585d02b for recovery pending a supported native checkout adoption that preserves exact modes.",
+    "physical_path_readback": {
+      "observed_at_cst": "2026-11-25 02:21 CST",
+      "changed_paths_without_rename_detection": 530,
+      "matching_live_bytes_and_git_modes": 513,
+      "matching_signed_deletions": 16,
+      "incoming_additions_already_present_untracked": 413,
+      "remaining_different_path": "deployment-targets.json",
+      "dirty_paths_outside_signed_range": 1,
+      "outside_path_classification": "The same Manager metadata temporary file previously retained in the production preimage.",
+      "scope": "Compare all changed physical paths against the independently fetched signed tree. No Manager or system Git write was issued against production."
+    },
+    "native_path_setting": {
+      "release_revision": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
+      "source": "https://github.com/xingkongliang/skills-manager/blob/172ba80bf2fba235be32a5ee508c7e2556a1da8c/src-tauri/src/core/central_repo.rs#L423",
+      "populated_destination": "REPO_TARGET_NOT_EMPTY",
+      "empty_destination": "Schedules relocation of the current library tree, including its existing checkout, for the next launch.",
+      "scope": "Released implementation and its existing save-entry regression reviewed. No application launch, configuration write or migration was attempted."
+    }
   }
 }

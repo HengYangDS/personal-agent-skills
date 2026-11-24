@@ -644,17 +644,22 @@ signed revision and preserves the exact live paths and modes.
 [Released snapshot restore](https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/git_backup.rs#L871)
 
 The 25 November checkout preflight compared `f4c0fb8` with signed `585d02b`.
-All 412 incoming additions already exist as untracked files with matching
-bytes. A read-only system Git dry run with a temporary copy of the production
-index refused the first changed Archify metadata record. Its live bytes
+With rename detection disabled, 513 of the 530 changed paths have the exact
+signed bytes and Git modes, and all 16 signed deletions are already absent.
+Only `deployment-targets.json` differs. The 513 matches include all 413 paths
+currently untracked that the signed tree adds. A system Git dry run with a
+temporary copy of the production index refused the first changed Archify
+metadata record. Its live bytes
 already match `585d02b`. The default Manager engine would first commit the
 dirty state on the local branch. Its optional system engine faces the
 worktree conflict demonstrated in the dry run. All 223 package files with
 POSIX modes that the Git tree cannot represent lie outside the signed commit
 range's changed paths. They still need preservation if an operation replaces
-the full checkout. The existing preset marker is present. Use the signed
-map for recovery and keep native checkout adoption open until an original
-Manager operation can preserve the indexed and live state.
+the full checkout. The existing preset marker is present. Manager 1.44.0's
+library path setting rejects a populated destination at save time. Moving to
+an empty destination relocates the current library on next launch, including
+its old checkout. Use the signed map for recovery pending a native operation
+that preserves the indexed and live state.
 [Checkout preflight](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
 
 During the check, another process replaced the production Hermes gateway at
