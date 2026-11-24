@@ -623,6 +623,20 @@ re-clone therefore cannot recover the inventoried on-disk state. The signed
 map and original isolated replay remain the recovery inputs.
 [Re-clone source and tree review](skill-stack-doctor/skills-recovery-map-20261118.json#manager_reclone_exact_state_preflight_20261124)
 
+At 23:08 CST the live Archify package matched all 599 files and Git modes
+from the publisher's verified v3.3.1 commit. The original Manager replayed
+the v3.3.0 and v3.3.1 snapshot trees in isolation, retaining the same ID,
+tag, preset state and five deployment paths. The recovery rehearsal applied
+the recorded POSIX modes after the Manager restored the files with its
+restrictive defaults. The original CLI finalized the publisher's checkout
+ledger architecture example and passed its four gates, including the browser
+check. The Manager published signed [`585d02b`](https://github.com/HengYangDS/personal-agent-skills-library/commit/585d02ba727697cd295938b14d2f5af59b07f523).
+An independent clone matched all 4,537 tree entries and 3,362 distinct blobs.
+The new map matches 271 metadata records, 3,347 file bodies and modes, and
+479 live links. The operator who updated the live package remains unknown.
+The production checkout still points to `f4c0fb8`.
+[Archify v3.3.1 recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#archify_v331_recovery_20261124)
+
 Manager 1.44.0's snapshot restore saves a safety snapshot, applies the tagged
 tree and records any resulting changes as a new commit on the current branch.
 The next production adoption trial needs a native operation that takes the
@@ -717,6 +731,16 @@ confirmed its helpers had exited and removed the two temporary gateways.
 The foreground was still different from preflight at cleanup. A supported launch
 that preserves the foreground is still needed for the native lifecycle.
 [Native Desktop launch receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_desktop_background_launch_20261124)
+
+The publisher's Linux ARM64 diagnostic AppImage ran in an offline container
+with a private display. Its Desktop source tree matches the installed
+macOS v0.23.4 source tree. One packaged Electron window rendered the
+complete 9,605-byte Markdown body of the signed `evidence-auditor` entry
+before and after restoration. The native switch hid and restored the
+composer's exact slash suggestion. The trial submitted zero prompts and
+removed the test container. Reuse the separate gateway receipt for dispatch
+refusal. The installed macOS window lifecycle remains open.
+[Linux packaged Desktop receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_linux_packaged_desktop_skill_lifecycle_20261124)
 
 Calling the Hermes Desktop executable with `--version` unexpectedly
 launched the app. Normal quit and SIGTERM did not end the process. I checked
