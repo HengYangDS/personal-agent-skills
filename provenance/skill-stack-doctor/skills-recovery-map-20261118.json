@@ -5336,6 +5336,34 @@
     "production_dependency": "The live default gateway was still manually launched. The documented external-owner contract requires stopping that gateway before marking its profile. Production must also bind the write policy to every relevant host entry. This trial used no production session, Skill, model or account.",
     "receipt": {"path": "build/evidence/hermes-dashboard-native-socket-20261125.json", "bytes": 1241, "sha256": "b454704a8d424cd3360e37339bbe9c7718357103dd375f40b9a7ca965276f6a8"}
   },
+  "hermes_gateway_private_listener_skill_editor_20261125": {
+    "observed_at_cst": "2026-11-25 18:21 CST",
+    "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "scope": "Original gateway loopback session listener started via start_gateway_api using the installed Hermes runtime and a disposable single-profile home. The fixture set webapp.enabled=false and used only a generated test credential.",
+    "route": "GET and PUT /api/skills/content",
+    "complete_restored_bytes": 100,
+    "dashboard_loaded_after_request": true,
+    "dashboard_loaded_before_request": false,
+    "fixture_removed": true,
+    "initial_mode": "0600",
+    "loopback": true,
+    "probe_sha256": "b214898c271f5ec8f31c86a48a10045f6f3a1435ca1457acb315805d6c71e776",
+    "process_group_absent": true,
+    "restored_mode": "0600",
+    "sha256": "b269033c8f6f66a2489c336b410e546b404511d188d9c42e00163a569cd5dfeb",
+    "standalone_dashboard_launched": false,
+    "statuses": {
+      "read": 200,
+      "readback": 200,
+      "restore": 200,
+      "save": 200,
+      "unauthenticated_save": 401
+    },
+    "webapp_enabled": false,
+    "caller_correction": "The initial probe omitted an os import and stopped before opening the listener. The corrected probe completed the HTTP journey.",
+    "production_observation": "The native Dashboard status and backend migration report found no standalone Dashboard or serve process. The default gateway had webapp.enabled=false and retained its 24 November 18:01:24 CST start time and private loopback listener. The fixture made no request to that listener.",
+    "cutover_acceptance": "Include authenticated reads and Save denial on the gateway's private listener, alongside the standalone Dashboard and the protected agent tools. Reuse the earlier isolated Dashboard and agent receipts."
+  },
   "hermes_native_proposal_lifecycle_20261125": {
     "observed_at_cst": "2026-11-25 10:09:57 CST",
     "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",

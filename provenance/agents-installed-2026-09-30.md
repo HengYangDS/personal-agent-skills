@@ -830,6 +830,16 @@ each case. The package kept mode `0600`. The listener ended and the native
 API cleared both fixture ownership markers.
 [Native Dashboard listener receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_native_socket_20261125)
 
+The installed runtime also exposed the authenticated Skills editor on the
+gateway's private loopback session listener with the Webapp disabled and
+no standalone Dashboard process. In the isolated HTTP fixture, the first
+request loaded the editor. Unauthenticated Save returned 401. Authenticated
+Read, Save, readback and Restore returned 200, and the complete 100-byte
+file returned at mode `0600`. The live default gateway retained its private
+listener and original start time. Include its authenticated editor in
+production write-denial acceptance.
+[Private gateway listener receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_gateway_private_listener_skill_editor_20261125)
+
 In an isolated profile, Hermes saved a Skill patch proposal outside the
 read-only library. A fresh process listed the same proposal and showed its
 complete diff. The filesystem denied approval, leaving the proposal
