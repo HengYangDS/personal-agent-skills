@@ -1242,6 +1242,16 @@ The result records actual usage for each stage. Both disposable sessions
 were deleted and exact lookup refused.
 [Native combined result](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_native_combined_20261125)
 
+Original Manager 1.44.0 subsequently updated both candidates under their
+isolated IDs. Codex read the full entries over one connection and Hermes
+read them in the isolated profile. Both refused the withdrawn entries and
+returned the original bytes after restoration, rollback and reapply. Native
+no-force binding also selected signed v1.14.3, restored signed v1.13.8 and
+reapplied v1.14.3 under the same fixture IDs. The original Apache-2.0 notice
+matches in both publisher releases. The production read verified 12 targets
+per package and both v1.13.8 bindings.
+[Isolated lifecycle and signed tag round trip](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_manager_lifecycle_20261125)
+
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update
 replaced four files and preserved both notices, the original ID and both

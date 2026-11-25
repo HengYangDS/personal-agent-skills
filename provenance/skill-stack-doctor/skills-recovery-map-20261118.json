@@ -2580,6 +2580,128 @@
       "entries": 9
     }
   },
+  "open_code_review_1143_manager_lifecycle_20261125": {
+    "observed_at_utc": "2026-11-25T05:31:53.728149+00:00",
+    "manager_version": "1.44.0",
+    "publisher_revisions": {
+      "predecessor": "4236c871fe8130aa840a2a1c0922f469e87e0416",
+      "candidate": "f6379f71edba1e59dbc056e8f455df1f84396498"
+    },
+    "isolated_consumers": "Native Codex app-server over one stdio connection and original Hermes full reader with an isolated profile.",
+    "isolated_transitions": [
+      "predecessor",
+      "updated",
+      "withdrawn",
+      "restored",
+      "rollback",
+      "reapplied"
+    ],
+    "git_source_round_trip": {
+      "open-code-review": {
+        "candidate": {
+          "resolved_revision": "f6379f71edba1e59dbc056e8f455df1f84396498",
+          "selected_tag": "v1.14.3",
+          "preview_content_changed": false,
+          "body_inode_and_mode_preserved": true
+        },
+        "restored_predecessor": {
+          "resolved_revision": "4236c871fe8130aa840a2a1c0922f469e87e0416",
+          "selected_tag": "v1.13.8",
+          "preview_content_changed": false,
+          "body_inode_and_mode_preserved": true
+        },
+        "reapplied_candidate": {
+          "resolved_revision": "f6379f71edba1e59dbc056e8f455df1f84396498",
+          "selected_tag": "v1.14.3",
+          "preview_content_changed": false,
+          "body_inode_and_mode_preserved": true
+        },
+        "same_id": true
+      },
+      "open-code-review-delegate": {
+        "candidate": {
+          "resolved_revision": "f6379f71edba1e59dbc056e8f455df1f84396498",
+          "selected_tag": "v1.14.3",
+          "preview_content_changed": false,
+          "body_inode_and_mode_preserved": true
+        },
+        "restored_predecessor": {
+          "resolved_revision": "4236c871fe8130aa840a2a1c0922f469e87e0416",
+          "selected_tag": "v1.13.8",
+          "preview_content_changed": false,
+          "body_inode_and_mode_preserved": true
+        },
+        "reapplied_candidate": {
+          "resolved_revision": "f6379f71edba1e59dbc056e8f455df1f84396498",
+          "selected_tag": "v1.14.3",
+          "preview_content_changed": false,
+          "body_inode_and_mode_preserved": true
+        },
+        "same_id": true
+      }
+    },
+    "production_retained": {
+      "open-code-review": {
+        "id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+        "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.13.8/plugins/open-code-review/skills/open-code-review",
+        "tags": [
+          "testing-review"
+        ],
+        "presets": [],
+        "paths": [
+          "/Users/yheng/.codex/skills/open-code-review",
+          "/Users/yheng/.cursor/skills/open-code-review",
+          "/Users/yheng/.config/opencode/skills/open-code-review",
+          "/Users/yheng/.hermes/skills/open-code-review",
+          "/Users/yheng/.qwen/skills/open-code-review",
+          "/Users/yheng/.omp/agent/skills/open-code-review",
+          "/Users/yheng/.junie/skills/open-code-review",
+          "/Users/yheng/.qoder/skills/open-code-review",
+          "/Users/yheng/.trae-cn/skills/open-code-review",
+          "/Users/yheng/.workbuddy/skills/open-code-review",
+          "/Users/yheng/Library/Application Support/JetBrains/Codex/skills/open-code-review",
+          "/Users/yheng/.config/muse/skills/open-code-review"
+        ],
+        "sha256": "916934dc1626090d63ef8bd213b7513df24fe7d2a6f2d6d2dfe7b3de8210b778",
+        "mode": "0644"
+      },
+      "open-code-review-delegate": {
+        "id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+        "source_ref": "https://github.com/alibaba/open-code-review/tree/v1.13.8/plugins/open-code-review/skills/open-code-review-delegate",
+        "tags": [
+          "testing-review"
+        ],
+        "presets": [],
+        "paths": [
+          "/Users/yheng/.codex/skills/open-code-review-delegate",
+          "/Users/yheng/.cursor/skills/open-code-review-delegate",
+          "/Users/yheng/.config/opencode/skills/open-code-review-delegate",
+          "/Users/yheng/.hermes/skills/open-code-review-delegate",
+          "/Users/yheng/.qwen/skills/open-code-review-delegate",
+          "/Users/yheng/.omp/agent/skills/open-code-review-delegate",
+          "/Users/yheng/.junie/skills/open-code-review-delegate",
+          "/Users/yheng/.qoder/skills/open-code-review-delegate",
+          "/Users/yheng/.trae-cn/skills/open-code-review-delegate",
+          "/Users/yheng/.workbuddy/skills/open-code-review-delegate",
+          "/Users/yheng/Library/Application Support/JetBrains/Codex/skills/open-code-review-delegate",
+          "/Users/yheng/.config/muse/skills/open-code-review-delegate"
+        ],
+        "sha256": "26b5badb00381839f0b25e6cdb5bad4a44dbb10b58fd49ebafd697fda461628f",
+        "mode": "0644"
+      }
+    },
+    "gateway_owner": "52656 52650 Tue Nov 24 18:01:24 2026",
+    "disposition": "The complete signed publisher candidates passed the isolated same-ID lifecycle and original Git tag rebind. Both production pins retain their approved v1.13.8 bindings. The delegated commit review still needs an explicit target-revision rule when the checkout differs. The native 1.14.3 combined workflow is qualified on its separate fixture.",
+    "scope": "Two one-file upstream packages. Original Apache-2.0 license is preserved with both captures. This evidence covers the isolated Codex and Hermes readers, plus current production link/file readback. It does not qualify running app use or an effectful production cutover.",
+    "archive": {
+      "path": "build/evidence/open-code-review-1.14.3-manager-lifecycle-20261125.zip",
+      "bytes": 32605,
+      "sha256": "39c2f3acad675321d4ff227ee7f2bbe1d62c77f2bf687ddda156f9bb9aae1a8c",
+      "entries": 11
+    },
+    "rule_selection_evidence": "#/open_code_review_1143_source_and_rule_review_20261125",
+    "combined_review_evidence": "#/open_code_review_1143_native_combined_20261125"
+  },
   "open_code_review_1143_native_combined_20261125": {
     "observed_on": "2026-11-25",
     "consumer": "Homebrew Open Code Review 1.14.3 on macOS ARM64",
@@ -2642,7 +2764,7 @@
     },
     "cleanup": "Native session deletion and lookup refusal confirmed separately for both owned sessions. The evidence ZIP contains both results and original traces.",
     "previous_source_and_rule_review": "#/open_code_review_1143_source_and_rule_review_20261125",
-    "disposition": "This run qualifies native combined review and analysis for one committed synthetic file. Keep both user-selected v1.13.8 Skill pins pending complete candidate lifecycle acceptance and an exact-revision default for delegation.",
+    "disposition": "This run qualifies native combined review and analysis for one committed synthetic file. The isolated candidate lifecycle is recorded separately. The production bindings retain their selected v1.13.8 tags. Delegated historical review still needs an explicit target-revision rule file.",
     "archive": {
       "path": "build/evidence/open-code-review-1.14.3-combined-20261125.zip",
       "bytes": 54359,
