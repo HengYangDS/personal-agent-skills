@@ -696,11 +696,15 @@ their recorded bytes and modes, along with all 271 metadata records.
 The merge imported the signed map and dropped the empty preset
 placeholder. Restoring the same snapshot through Manager returned the
 complete signed tree, including the placeholder, with a clean checkout.
-The final local tip is three commits ahead of the signed input. Manager's
-automatic backup can push a clean branch that is ahead, so the two-step
-sequence is held from production while it would supersede the verified
-remote tip. The isolated run did not qualify live cached source fields
-or target registrations.
+The restore also produced a verified signature with the existing maintainer
+signing configuration. Its two intermediate trees differ from the signed
+input only at the already published older map and the preset placeholder,
+respectively. The final local tip is three commits ahead of the signed
+input. Manager's automatic backup can push that clean branch together with
+its intermediate safety snapshot. GitHub reported the backup branch as
+unprotected. The private repository's current plan refused the branch
+rules query. The sequence remains isolated pending live source and target
+registration proof and control over publication of the intermediate history.
 [Native pull and restore](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
 
 During the check, another process replaced the production Hermes gateway at

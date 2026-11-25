@@ -6498,6 +6498,16 @@
       },
       "automatic_backup": "Released auto_backup.rs checks status.ahead > 0 when deciding to push even if no working-tree commit was needed. A production adoption through this sequence would leave a local branch eligible to advance the signed backup on the next enabled backup round.",
       "automatic_backup_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/auto_backup.rs#L293-L303",
+      "signed_restore_followup": {
+        "observed_at": "2026-11-25T19:36:51+08:00",
+        "restore_commit": "03c8bd44a3465a0c79039be613f1777b86274fa4",
+        "tree": "ae263b94e347417d5e28822fafb1cae21df74529",
+        "commit_signature": "Original Manager restore under the existing maintainer Git signing configuration produced a locally verified signature. No fixture ref was pushed to the private backup.",
+        "intermediate_history": "Exactly three additional commits. The pre-merge snapshot differs from bf13211 only in deployment-targets.json, whose bytes match the previously published f4c0fb8 file. The merge tree differs only in the missing .skills-manager/scenario-skills/.gitkeep. The signed restore tree matches bf13211 exactly. All 3359 package byte and mode records and 271 metadata files matched. The fixture was removed.",
+        "backup_ref_controls": "The forge reported protected=false for private main and returned HTTP 403 for both branch rules and rulesets on the current plan. Published Manager code pushes missing sm-v snapshot refs as well as the ahead branch. An ordinary push would include the safety snapshot the restore creates on the intermediate merge.",
+        "restore_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/git_backup.rs#L871-L915",
+        "push_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/git_backup.rs#L604-L641"
+      },
       "caller_correction": "The first copied-worktree pull exited zero. Its postflight used a value instead of the after-inventory map to test path membership and stopped on the removed directory. The corrected readback included a fresh copy and the additional original snapshot restore.",
       "disposition": "The checkout comparison qualified exact tree and permission recovery in isolation. Keep production adoption held until the native path preserves the verified backup tip and the current production registrations and effective source fields. Production checkout, index, database metadata and worktree matched their preimages. There were no production database or repository-lock holders at either boundary. The fixture root was removed."
     }
