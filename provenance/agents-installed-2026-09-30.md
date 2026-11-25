@@ -1372,6 +1372,14 @@ native records, 3,351 files and 479 explicit deployment paths. The independent
 remote read matched 4,546 tree entries and all 3,364 distinct blobs.
 [Addy 0.6.18 receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_test_driven_development_0618_20261125)
 
+In the same release, `doubt-driven-development` and
+`performance-optimization` resolve their full publisher references inside
+their own packages. Both retain the MIT notice. Isolated Manager update,
+withdrawal, restoration and rollback preserved each fixture ID, Git
+selection, tag and literal link. The original Hermes reader returned the
+complete entry and references and refused them during withdrawal.
+[Reference package receipts](skill-stack-doctor/skills-recovery-map-20261118.json#addy_reference_packages_0618_20261125)
+
 The original Manager updated `frontend-ui-engineering` to the complete Addy
 0.6.17 entry from signed distribution commit
 [`9ebc8b1`](https://github.com/HengYangDS/personal-agent-skills/commit/9ebc8b1de97cdb108b5ca128398c983e57a83cba).
