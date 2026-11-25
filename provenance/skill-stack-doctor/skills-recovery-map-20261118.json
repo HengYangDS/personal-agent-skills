@@ -2597,6 +2597,30 @@
       "sha256": "65f0886ac8d80907ddf533a732985b290a33e2b2372284898844d2f36a6fd152"
     }
   },
+  "open_code_review_delegate_1143_production_20261125": {
+    "skill_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+    "source": {"commit": "d4b79326813a157cbbb58356470c10ba57ba97f0", "tag": "skills-source-open-code-review-delegate-1.14.3-target-checkout", "tag_object": "381e079424488ae4f0a911bfff2157d717f811ea", "forge_verified": true, "lineage": "../open-code-review-delegate/lineage.json#/target_revision_adaptation_20261125"},
+    "workflow_check": "Native OCR resolved the committed target rule for commit and default-target range modes, the explicit rule when selected by the caller, and the dirty rule in workspace mode. The test retained the dirty checkout and removed only the temporary worktree. Applying and reversing the published patch reproduced both complete files.",
+    "production": "Original Manager 1.44.0 used the existing package ID, the complete staged source and a no-force binding to the signed tag. In the isolated inverse it restored the complete v1.13.8 entry, original publisher ref, metadata and 0644 mode. The production ID, tag, preset membership, 12 literal targets, Git HEAD and index survived.",
+    "readers": "Fresh Codex and original Hermes reader returned all 12,245 bytes through their deployment paths. The Hermes disposable profile emitted its outside-profile source notice. Fresh Qwen ACP content refresh resolved the exact deployed path and matched the complete bytes. No existing renderer, model turn or protected session was changed.",
+    "recovery": {
+      "predecessor": "aae3427660be540860c75bf8e3765be6fb848429",
+      "commit": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+      "tag": "sm-v-20261125-081850-bf13211",
+      "tree": "ae263b94e347417d5e28822fafb1cae21df74529",
+      "map_sha256": "10a535c4d99f5a2fe7bf67676d96c4b7d46d335a3456b60f574d9d5b520a4998",
+      "manager_restored_both_exact_trees_in_isolation": true,
+      "skill_ids": 271,
+      "target_rows": 479,
+      "package_files": 3359,
+      "tree_entries": 4562,
+      "distinct_blobs": 3365,
+      "complete_blob_stream_bytes": 88738271,
+      "complete_blob_stream_sha256": "edb1c64961d2a3b34109debf70797d237cb0310c4ddcf4e55207db929417e326",
+      "forge_verified": true
+    },
+    "archive": {"path": "build/evidence/open-code-review-delegate-1.14.3-production-recovery-20261125.zip", "bytes": 20501, "sha256": "65304601443da78297177a5c9ec6e8821e5f26698542ef8dc2063b09063fb9f6", "entries": 18, "release_condition": "Retain the complete original Manager and reader receipts and differential bundle through verified successor custody."}
+  },
   "open_code_review_1143_production_20261125": {
     "skill_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
     "publisher": {"tag": "v1.14.3", "commit": "f6379f71edba1e59dbc056e8f455df1f84396498", "commit_verified": true, "tag_object_signed": false, "package_blob": "936f9540c608706621cc7a8b106c150af397a922", "root_notice_preserved_at": "../open-code-review/LICENSE"},
