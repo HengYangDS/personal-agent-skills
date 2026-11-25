@@ -4355,7 +4355,8 @@
       "api_sharing_boundary": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview#cross-surface-availability",
       "result": "An isolated browser tab visited the public Claude entry point and received HTTP 403. It identified no account or workspace and was closed. The Claude Desktop app was not operated during this check. Anthropic documents Cowork on the web and personal Skill controls in Customize. The Claude API has an independently scoped Skill library."
     },
-    "effects": "Both account Skill libraries were left untouched. The verified complete public Humanizer ZIP remains available for an eligible authorized surface."
+    "effects": "Both account Skill libraries were left untouched. The verified complete public Humanizer ZIP remains available for an eligible authorized surface.",
+    "documentation_check_20261125": "Public guidance confirms native ChatGPT Skills on eligible Business, Enterprise, Healthcare and Edu workspaces subject to settings. Ordinary Claude account Skills also support Free accounts with code execution enabled. Cowork needs a paid plan, with additional surface-specific eligibility. The Claude API library is separate. No authenticated account was queried in this check. Computer Use on Claude Desktop remains excluded by the user."
   },
   "hermes_launch_policy_managed_scope_20261122": {
     "hermes_revision": "f4664fcea64bd5cd9dbfa1b8e310bb5aee228a14",
@@ -5249,6 +5250,13 @@
       "editor_scope": "The installed web server mounts the Skills routes without a surface-policy dependency. The Save handler calls the edit helper directly. Its agent approval and lock settings do not govern authenticated Save. Reuse the accepted isolated Save control and filesystem denial receipts. Production still needs a supported launch and handoff path that enforces the filesystem boundary for both the gateway and authenticated editor."
     },
     "production_dependency": "The documented local-control client contract reserves pause-for-update for Hermes internals. Its verified behavior explains the idle transfer primitive but does not establish an externally supported macOS production handoff. Production also needs a supported profile owner and filesystem enforcement for authenticated editor paths.",
+    "session_handoff_source_check_20261125": {
+      "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+      "source": "gateway/session_handoff.py",
+      "result": "The installed /handoff queues a settled session's platform routing change on the existing profile owner and the gateway watcher applies it. The production gateway retained PID 52656 and its 24 November 18:01:24 CST start time.",
+      "upstream_takeover": "https://github.com/NousResearch/hermes-agent/pull/155123",
+      "upstream_takeover_state": "open"
+    },
     "receipt": {"path": "build/evidence/hermes-native-idle-handoff-20261125.json", "bytes": 792, "sha256": "0316a5189ab58a7da7cf97c4eb010a0965073f7f92ff76e7ad7d7d1e8900ad27"}
   },
   "hermes_dashboard_profile_ownership_20261125": {
@@ -5363,7 +5371,13 @@
             "input": "Private filesystem copy of the actual f4c0fb8 working tree, independently verified against production before the isolated write. Original Manager 1.44.0 used a fresh external database, the existing Default preset and four disposable aliases matching the deployed agent keys.",
             "result": "The original Manager applied the complete signed 0.6.18 package and bound its precise signed source on the same ID. The inverse update refused the single added reference directory. In isolation, removing its only hash- and mode-verified leaf and the two empty directories let the original same-ID update restore 0.6.13. After the no-force publisher rebind and notice restoration, native check reported up_to_date. All 4,565 inventoried paths matched in bytes, file and directory modes or literal link targets. The four deployment links, Default preset, Git HEAD, index bytes and dirty worktree status matched.",
             "production_boundary": "The published 0.6.13 Git subtree omits the package's preserved MIT notice. With that notice present, the native no-force source preview reports content_changed=true. The effective inverse passed in the disposable library by temporarily moving the notice and restoring it immediately after binding. Full snapshot restore would first commit the dirty checkout. Production promotion and candidate backup publication remain held pending a native inverse that preserves the complete notice and operating checkout.",
-            "archive": {"path": "build/evidence/addy-0618-incremental-package-inverse-20261125.zip", "bytes": 4919, "sha256": "daa428b8909cac83345ef5ba787af9997d9d245d3abcb387d1f26ec84246232c", "entries": 2, "release_condition": "Retain the only complete package-only inverse receipt and test procedure until superseded by a qualified production-capable recovery path."}
+            "archive": {"path": "build/evidence/addy-0618-incremental-package-inverse-20261125.zip", "bytes": 4919, "sha256": "daa428b8909cac83345ef5ba787af9997d9d245d3abcb387d1f26ec84246232c", "entries": 2, "release_condition": "Retain the only complete package-only inverse receipt and test procedure until superseded by a qualified production-capable recovery path."},
+            "released_route_review_20261125": {
+              "manager_release": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.44.0",
+              "maintainer_decision": "https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267",
+              "current_backup": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+              "result": "The released source rebind gates on the complete package hash. Its restore command captures dirty work in a commit and reindex preserves the prior resolved URL and revision fields. The maintainer closed support for ancestor notices as not planned. The original 0.6.13 publisher subpath still contains only SKILL.md. The live entry and MIT notice match the two signed backup file rows and both have mode 0644. Preserve the existing publisher binding until an inverse keeps the notice in place. A complete redistributed predecessor would change that binding."
+            }
           }
         }
       }

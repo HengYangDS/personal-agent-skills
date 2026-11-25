@@ -779,6 +779,11 @@ gateway to a protected supervisor. An exited job from the disposable Remotion
 test was matched to its archived receipt and removed. The production gateway
 and its launch job retained their process identities.
 
+The installed gateway's `/handoff` moves a settled session's message route to
+a configured platform. The gateway watcher handles the request on the same
+owner. Production still needs a supported transfer to the protected supervisor.
+[Source and upstream takeover status](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_idle_handoff_20261125)
+
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is
 an operator surface. With the same package mounted read-only, the
@@ -980,6 +985,12 @@ HTTP 403 at the public entry, before it could identify an eligible account
 or workspace. The separately scoped Claude API Skills cannot be used to
 qualify this account lifecycle. No package was uploaded to either account.
 [Account preflight](skill-stack-doctor/skills-recovery-map-20261118.json#account_skill_preflight_20261122)
+
+The 25 November documentation check confirmed that Claude's ordinary
+account Skills are available on Free with code execution enabled.
+Cowork requires a paid plan, with separate web availability by plan.
+Account acceptance requires a specifically authorized workspace on the
+eligible surface. The user excluded Computer Use on Claude Desktop.
 
 On 24 November an isolated browser again received a security challenge and
 HTTP 403 at the public Claude entry. The tab was closed before account
@@ -1252,6 +1263,11 @@ raw publisher subtree. Manager 1.44.0 refuses that no-force source binding
 with the notice in place. Its full snapshot restore would first commit the
 dirty checkout. Production remains at 0.6.13 and the signed backup candidate
 is held pending a native inverse that preserves the notice and checkout.
+The Manager maintainer closed ancestor-notice support as not planned and
+directs publishers to ship the license inside the Skill folder. The exact
+upstream 0.6.13 folder still omits that file. A rollback to a complete
+redistribution would change the existing publisher binding.
+[Maintainer decision](https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267)
 
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
