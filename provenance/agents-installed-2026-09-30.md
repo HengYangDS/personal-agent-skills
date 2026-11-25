@@ -772,6 +772,13 @@ request. The tested control verb belongs to the Hermes updater. The public
 gateway client contract does not expose it for a production handoff.
 [Idle handoff receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_idle_handoff_20261125)
 
+The live default gateway reports manual ownership. Its parent is the original
+one-off macOS LaunchAgent, which launches the gateway with a manual identity
+and has no automatic restart policy. Its existing job cannot hand the running
+gateway to a protected supervisor. An exited job from the disposable Remotion
+test was matched to its archived receipt and removed. The production gateway
+and its launch job retained their process identities.
+
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is
 an operator surface. With the same package mounted read-only, the
