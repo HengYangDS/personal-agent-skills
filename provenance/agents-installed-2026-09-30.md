@@ -1124,6 +1124,16 @@ retains the signed v3.29.0 package. Review a new candidate when its publisher
 changes content used by the Codex package.
 [Planning With Files lineage](planning-with-files/lineage.json)
 
+Codex 0.172.0 selected the retained v3.29.0 Skill during a synthetic task
+that resumed an existing library-hours plan. Its native reads returned the
+complete Skill, project requirements and the three existing plan files.
+It updated those three files, completed scope review, put fixture validation
+in progress and left the publication preview pending. The shared pointer,
+other plan, input files and all 28 package files retained their bytes. The
+read-only Git directory refused temporary index creation by the incidental
+status command. The ephemeral task completed and its process group exited.
+[Native planning task](skill-stack-doctor/skills-recovery-map-20261118.json#planning_with_files_native_model_task_20261125)
+
 `agent-desktop` 1.3.1 connected to the existing Manager PID 73175 and opened its
 backup view. The backup link and an exact `find` both returned
 `APP_UNRESPONSIVE`/`kAXErrorInvalidUIElement` with `delivery: not_delivered`;
@@ -1212,6 +1222,15 @@ uncommitted project rule with `--from main`, with `--to HEAD`, and with
 provider configuration. Keep both installed packages on their recorded pins
 until the delegate instructions match the released runtime and native model
 review has its own provider acceptance.
+
+The 25 November review of Open Code Review v1.14.3 found changes to both
+selected plugin entries. Its installed CLI advertises combined Review and
+Analysis for committed ranges. On the new binary, a no-model check against
+a synthetic commit still resolved the dirty checkout rule by default.
+Selecting the rule file from the target commit returned the intended rule.
+Keep both v1.13.8 package pins while the new native combined workflow and
+the delegated exact-revision rule contract remain unqualified for promotion.
+[Open Code Review 1.14.3 source and rule checks](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_source_and_rule_review_20261125)
 
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update
