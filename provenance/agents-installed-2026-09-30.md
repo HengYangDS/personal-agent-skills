@@ -1596,6 +1596,16 @@ passed, and the session row and creation receipt were absent on readback.
 The existing gateway kept its start time. No model turn ran.
 [Host gateway receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_gateway_categorized_skills_20261125)
 
+On the same installed revision, a separate disposable gateway preselected
+`software-development/plan` and ran one synthetic planning turn with
+the existing Hermes model. It saved the requested complete plan inside
+the fixture. The only input file retained its bytes. The macOS sandbox
+read the full Skill through both path spellings and refused both write
+opens. The ordinary session export omitted the API-time preload block.
+The earlier running-gateway receipt supplies the complete preload evidence.
+This turn supplies the isolated useful task and filesystem boundary.
+[Protected plan task receipt](skill-stack-doctor/skills-recovery-map-20261118.json#plan_protected_task_20261125)
+
 The original Manager updated `security-and-hardening` from signed
 [`5c43174`](https://github.com/HengYangDS/personal-agent-skills/commit/5c4317414d891752b87b0dc5d88460e94511fb8f).
 The complete Addy 0.6.18 entry uses its package-local checklist. The reference

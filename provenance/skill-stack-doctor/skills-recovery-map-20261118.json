@@ -5999,7 +5999,14 @@
       "receipt": {"path": "build/evidence/hermes-live-plan-frozen-receipt-20261125.json", "bytes": 1382, "sha256": "b27ca05d6d9dc7fc2ba4d62d14aec96258d6f298ecc39c83c327bdbc909841f6"},
       "limits": "Complete native preload on the running gateway. No model submission, execution of the Skill, withdrawal of the deployment, change to an existing session, write to a Skill, or Desktop interaction."
     },
-    "cleanup": "Both owned sessions exported with zero messages, then native deletion and exact-ID not_found. Both temporary workspaces were removed and the gateway retained its original owner.",
+    "plan_protected_task_20261125": {
+      "scope": "One original Hermes model turn in a disposable macOS sandbox, on the installed revision and existing provider, with the actual categorized package selected as software-development/plan. The earlier running-gateway receipt independently verifies all preload bytes on that installed revision.",
+      "result": "The isolated gateway listed only the four file tools. The same installed model completed the turn and wrote a 3,685-byte implementation plan at the exact requested workspace path. The synthetic input remained byte-identical and the plan covers the old text, intended edit and exact new contents. The sandbox read all 8,903 source bytes at both deployed and canonical paths and refused both write opens with EPERM. Native deletion and subsequent exact session lookup refusal passed.",
+      "separate_evidence": "The full preload was inspected in the earlier production gateway fixture, before that session ran a turn. This task's ordinary export omits API-time ephemeral prompt blocks, as the installed session worker source specifies. The caller retired the exact model session after the export assertion, so its own creation receipt and complete export were not retained. The archived completion event and file establish the protected task outcome.",
+      "control": "The first launch refused before inference when the caller omitted explicit rendezvous environment propagation. The second reached an unwritable AF_UNIX socket fallback. A short private profile root passed the original startup without --force or --replace, and only that launch admitted a model call. The gateway and both private roots were retired. The existing production gateway retained its process and start time.",
+      "archive": {"path": "build/evidence/hermes-categorized-plan-protected-task-20261125.zip", "bytes": 12778, "sha256": "0cdc7e0a370cb1dde3aa720c32e53b8381580f76c541af9dd9f37ca0853e3643", "entries": 11, "release_condition": "Retain the exact public test input and plan, completion record and startup controls until a later verified receipt takes custody."}
+    },
+    "cleanup": "Both owned live-gateway sessions exported with zero messages, then native deletion and exact-ID not_found. Both temporary workspaces were removed and the gateway retained its original owner.",
     "host_desktop": {
       "window": false,
       "bundle_entry_sha256": "4b340127cefd7274fd7f1775bba3e7b5e092e39045ec681bba5df26c639e6f7b",
