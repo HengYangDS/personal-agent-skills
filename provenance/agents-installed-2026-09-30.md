@@ -707,6 +707,14 @@ rules query. The sequence remains isolated pending live source and target
 registration proof and control over publication of the intermediate history.
 [Native pull and restore](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
 
+At 21:10 CST the installed and latest stable Manager were both v1.44.0.
+I reviewed the upstream CLI and backup changes in
+[#684](https://github.com/xingkongliang/skills-manager/pull/684). They share
+more backup operations between the CLI and desktop and retain the existing
+snapshot restore and clone behavior. They add no operation for adopting the
+signed tip while preserving the live paths and modes. The private remote
+still pointed to signed `5c8809f` and the operating checkout to `f4c0fb8`.
+
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
 the service identity verifier. The active profile still used `local` with 137
@@ -1543,6 +1551,17 @@ the [coverage reconciliation](skill-stack-doctor/skills-recovery-map-20261118.js
 accounts for all 161 deployed Skills and 480 explicit deployments. This is
 source and role coverage. Pending updates and consumer acceptance keep their
 existing individual dependencies.
+
+On 25 November I compared the 19 November classification baseline with the
+map from signed `5c8809f`. The same 161 deployed IDs retain their names,
+tags and preset memberships. One literal deployment was removed, the
+Claude Code link for Fireworks Tech Graph. Of the 161 packages, 26 changed
+file manifests and five of those changed source bindings. A fresh original
+Manager read matched the signed map's 271 IDs, 479 agent selections and both
+disabled clients. Comparing the source revisions recorded on 21 November
+found 91 revision-only changes whose exact Git package trees still match.
+Reuse their existing classifications and source reviews.
+[Classification delta](skill-stack-doctor/skills-recovery-map-20261118.json#deployed_source_role_delta_20261125)
 
 The [Remotion candidate](skill-stack-doctor/skills-recovery-map-20261118.json#remotion_guarded_update_review_20261119)
 uses the untagged publisher commit declaring 4.0.545. The original Manager

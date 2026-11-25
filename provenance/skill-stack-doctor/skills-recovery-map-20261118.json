@@ -3570,6 +3570,47 @@
     ],
     "boundary": "Source and role classification covers the current deployed set. It does not establish latest primary-publisher versions for every maintained copy, promote any pending candidate or resolve the six categorized Hermes registrations."
   },
+  "deployed_source_role_delta_20261125": {
+    "observed_at_utc": "2026-11-25T13:10:47Z",
+    "classification": "/deployed_source_role_coverage_20261119",
+    "comparison_baseline": "/exact_current_map_with_owner_intent_20261119",
+    "signed_map": "/planning_with_files_live_source_map_20261125/recovery",
+    "native_catalog": {
+      "manager_version": "1.44.0",
+      "package_ids": 271,
+      "deployed_ids": 161,
+      "explicit_selections": 479,
+      "disabled_installed_agents": ["gemini_cli", "github_copilot"],
+      "matched": "All IDs, names, enabled states, tags, preset memberships, agent selections and the active preset match the signed map in two matching native catalog reads. No holder was reported for the resolved production database or lock after the read."
+    },
+    "delta": {
+      "deployed_ids_unchanged": 161,
+      "changed_names_physical_names_enabled_tags_or_preset_memberships": 0,
+      "changed_literal_deployment_rows": {"removed": [{"skill": "fireworks-tech-graph", "agent": "claude_code"}], "added": []},
+      "changed_file_manifests": [
+        "answer-me-with-html", "archify", "ci-cd-and-automation", "constraint-driven-development",
+        "data-lineage", "debugging-and-error-recovery", "diagram-design", "documentation-and-adrs",
+        "doubt-driven-development", "evidence-auditor", "fireworks-tech-graph", "frontend-ui-engineering",
+        "manage-skills", "migration-buddy", "open-code-review", "open-code-review-delegate",
+        "performance-optimization", "planning-with-files", "refactor-lens", "remotion-best-practices",
+        "reverse-engineer-anything", "security-and-hardening", "shipping-and-launch", "skill-stack-doctor",
+        "spec-driven-development", "test-driven-development"
+      ],
+      "changed_source_bindings": ["answer-me-with-html", "archify", "manage-skills", "open-code-review", "open-code-review-delegate"],
+      "preserved": ["active_preset_id", "presets", "disabled_clients", "hermes_categorized_paths"]
+    },
+    "revision_only_control": {
+      "comparison_base_map_sha256": "1a1a6e7e80e07f5276f2b741bfc2d4db3c66f0de2d7f966069be03e0df7ea790",
+      "all_changed_cached_source_records": 105,
+      "also_changed_file_manifest_or_binding": 14,
+      "equal_file_manifest_and_binding": 91,
+      "equal_git_package_trees": [
+        {"from": "18cdeb21b7afff74cf15e02e0a89d99096da8d83", "to": "b67b51791dbc98c51499fecceeef27a83b7daf8f", "packages": 90},
+        {"from": "4a1824a8015923ff6e4ba50ea3a3b393b91fdfa5", "to": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c", "packages": 1}
+      ]
+    },
+    "disposition": "Reuse existing classification and package acceptance where the source subtree, binding and installed manifest are unchanged. Apply the existing package-specific receipts and holds to changed packages. This comparison covers the signed recovery records and native catalog projection, without repeating package or consumer acceptance."
+  },
   "manage_skills_live_update_20261119": {
     "observed_at_utc": "2026-11-19T15:36:02.876220+00:00",
     "manager_version": "1.44.0",
