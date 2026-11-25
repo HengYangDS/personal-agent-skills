@@ -1363,6 +1363,13 @@ bundles the complete matching guide. An isolated original Manager update,
 withdrawal, restoration and guarded rollback retained the fixture ID and
 literal target. Hermes returned the complete entry and guide through the
 deployment and refused both reads after withdrawal.
+The original Manager then applied the signed source to the existing
+production ID with all four deployments preserved. Fresh Codex and Hermes
+readers returned the package entry and guide through the active links.
+The original Manager restored the predecessor and successor snapshots in
+isolation and published the signed successor. Its recovery map matches 271
+native records, 3,351 files and 479 explicit deployment paths. The independent
+remote read matched 4,546 tree entries and all 3,364 distinct blobs.
 [Addy 0.6.18 receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_test_driven_development_0618_20261125)
 
 The original Manager updated `frontend-ui-engineering` to the complete Addy
