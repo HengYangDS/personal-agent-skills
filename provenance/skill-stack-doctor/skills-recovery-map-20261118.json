@@ -1678,6 +1678,14 @@
     "fixture_rollback_receipt": "build/runtime/work/skills-recovery-map-20261118/emil-native-rollback-wnpivpdy/native-rollback-receipt.json",
     "fixture_rollback_receipt_sha256": "ce1fe89555429856a289af59a0197f51ec21ca29601e6a12609ac7f68959d26d",
     "fixture_rollback_scope": "Native snapshot restore from a simulated publisher after-image recovered all ten original IDs and 25 original files with exact bytes and modes in isolation. No live rollback or running-session refresh was executed.",
+    "current_readback_20261125": {
+      "signed_backup": "5c8809fbc210644a2db93cc5da96713119fae8d2",
+      "publisher_default_branch_commit_unchanged_and_forge_verified": true,
+      "https_default_branch_bindings": 10,
+      "matched_package_blobs_and_modes": 15,
+      "matched_literal_deployment_links": 38,
+      "original_root_notice_and_native_rollback_receipt_digests_matched": true
+    },
     "remote_backup": {
       "commit": "41cb1276d6c81c0db344499d21f3756340598c76",
       "tree": "050c939e0618ceff6318b0f63be5df5812c6ad06",
@@ -2624,6 +2632,16 @@
     "same_signed_package_tree": "9d6b4e937167e329f42834d2439728a7210e217f",
     "package_files_matched_in_bytes_and_modes": 28,
     "verified_live_records": {"source_rows": 271, "targets": 479, "target_mode": "symlink"},
+    "isolated_native_source_rebind": {
+      "fresh_clone": "The logical HTTPS URL and subpath loaded from Manager metadata. The resolved URL and both revision fields were empty.",
+      "snapshot_restore": "After a native rebind to the predecessor, restoring the new snapshot returned its exact tree and map bytes while the database retained the two predecessor revisions.",
+      "result": "Original Manager set-source preview and apply, without force, restored the resolved HTTPS URL and both exact successor revisions using an invocation-only donor at the signed default-branch head. The logical URL, null branch and subpath matched. All 28 file bodies, modes and inodes and the original native metadata matched the preimage. The working tree was clean.",
+      "receipt": {
+        "path": "build/evidence/manager-planning-source-cache-restore-20261125.json",
+        "bytes": 1640,
+        "sha256": "4974c44f5c3c12db7ac7f32a8ce30b5a570d3a322a88b7b0aad72c1e3759f139"
+      }
+    },
     "scope": "The production database was opened immutable and read-only for the exact source and target fields. The two revisions were the sole differences from the signed map. The backup update changed only those two map fields. The installed package, registry and operating checkout retained their preimages.",
     "recovery": {
       "predecessor": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",

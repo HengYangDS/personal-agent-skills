@@ -1489,6 +1489,16 @@ versions and their exact Git trees. An independent remote clone matched all
 points to `f4c0fb8`.
 [Source and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#planning_with_files_live_source_map_20261125)
 
+A fresh Manager clone left the resolved URL and both Planning With Files
+revision fields empty. After binding the predecessor, restoring the new
+snapshot left both database revisions at the predecessor value. A native
+no-force source rebind then restored the three fields from the signed map.
+An invocation-only Git donor supplied the exact signed default-branch head.
+The stored HTTPS URL and null branch were verified, and all 28 files kept
+their bytes, modes and inodes. This qualifies the changed source record in
+isolation. The integrated replay remains the evidence for the deployment rows.
+[Native source restoration](skill-stack-doctor/skills-recovery-map-20261118.json#planning_with_files_live_source_map_20261125)
+
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update
 replaced four files and preserved both notices, the original ID and both
@@ -1983,6 +1993,11 @@ selections match the preceding inventory. The six categorized Hermes targets
 and both disabled integrations were verified again. The
 [update receipt](skill-stack-doctor/skills-recovery-map-20261118.json#emil_live_update_20261119)
 binds the current local recovery map and the isolated rollback evidence.
+
+The 25 November check found the same verified publisher revision on its
+default branch. All 15 installed files and 38 literal deployment links match
+signed backup `5c8809f`. The publisher's root MIT notice and the existing
+native rollback receipt matched their recorded digests.
 
 Manager automatic backup `41cb127` contains the ten package updates. GitHub
 readback matched the full 4,044-entry local Git tree. The automatic commit is
