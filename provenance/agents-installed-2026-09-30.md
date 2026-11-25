@@ -1315,9 +1315,24 @@ The native delegate commands also selected the committed rule for
 `src/counter.go` when both preview and rule lookup ran in a detached Git
 worktree at the target revision. This passed for an exact commit and an
 explicit range. The separate dirty checkout retained its changes. The
-publisher's current instructions still allow rule resolution from the
-caller’s checkout, so the v1.13.8 production bindings remain selected.
+publisher's current delegate instructions still allow rule resolution from
+the caller’s checkout, so the delegate package stays at v1.13.8.
 [Detached target rule receipt](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_detached_target_rule_20261125)
+
+The original Manager updated the ordinary Open Code Review Skill to v1.14.3
+from the verified publisher commit. The version retained its ID, tag, preset
+membership and 12 literal targets. The exact isolated inverse restored the
+v1.13.8 publisher binding and complete entry at mode `0644`. Fresh Codex and
+Hermes returned all 14,780 bytes. The original Qwen ACP connection refreshed
+its catalog and resolved the deployment path to the same complete entry.
+Running windows were outside these consumer checks. Manager published signed
+[`aae3427`](https://github.com/HengYangDS/personal-agent-skills-library/commit/aae3427660be540860c75bf8e3765be6fb848429).
+The map matches 271 Skill records, 479 literal links and 3,359 package files
+and modes. An independent clone matched all 4,562 tree entries and 3,365
+distinct blobs. The prepared incremental-implementation bundle still uses
+`c2c3854` as its parent. Its map must be applied to a current predecessor and
+reverified before any later promotion.
+[Production recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_production_20261125)
 
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update

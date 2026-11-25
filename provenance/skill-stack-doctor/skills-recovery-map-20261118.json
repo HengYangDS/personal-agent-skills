@@ -2597,6 +2597,31 @@
       "sha256": "65f0886ac8d80907ddf533a732985b290a33e2b2372284898844d2f36a6fd152"
     }
   },
+  "open_code_review_1143_production_20261125": {
+    "skill_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+    "publisher": {"tag": "v1.14.3", "commit": "f6379f71edba1e59dbc056e8f455df1f84396498", "commit_verified": true, "tag_object_signed": false, "package_blob": "936f9540c608706621cc7a8b106c150af397a922", "root_notice_preserved_at": "../open-code-review/LICENSE"},
+    "accepted_lifecycle": "#/open_code_review_1143_manager_lifecycle_20261125",
+    "accepted_combined_task": "#/open_code_review_1143_native_combined_20261125",
+    "production": "Original Manager 1.44.0 updated the ordinary Skill on the same ID and set the original publisher URL at v1.14.3 without force. The exact-ID fixture restored the v1.13.8 source, metadata, complete entry and mode 0644, then reapplied v1.14.3. Production kept its tag, memberships, 12 literal targets, Git HEAD and index. The delegate package remains at v1.13.8.",
+    "readers": "Fresh Codex app-server listed the exact Skill and read the complete 14,780-byte entry through its deployed alias. The original isolated Hermes viewer returned the same bytes through its actual alias and emitted the expected outside-profile source notice. Fresh Qwen ACP 0.28.4 applied its content refresh, resolved the original alias, and used no active session or model. Running-client and model coverage remain at their earlier tested surfaces.",
+    "recovery": {
+      "predecessor": "c2c385493f1d7d37635edf4a7ec5c8b378d4f994",
+      "commit": "aae3427660be540860c75bf8e3765be6fb848429",
+      "tag": "sm-v-20261125-075527-aae3427",
+      "tree": "4bc3d40b4616145f3245062b0a98bb7e0f092ffe",
+      "map_sha256": "1c0e7ffcb9d8b08fb3df50c45218f43172a8353af9d07073a6249a92a2624adc",
+      "manager_restored_both_exact_trees_in_isolation": true,
+      "skill_ids": 271,
+      "target_rows": 479,
+      "package_files": 3359,
+      "tree_entries": 4562,
+      "distinct_blobs": 3365,
+      "complete_blob_stream_bytes": 88735099,
+      "complete_blob_stream_sha256": "50b704f98ed2f1d6d793dde66042ec210bb70df6bb91e5bf77704051236670fb",
+      "forge_verified": true
+    },
+    "archive": {"path": "build/evidence/open-code-review-1.14.3-production-recovery-20261125.zip", "bytes": 19994, "sha256": "59c7a2d8e72942069f9e1f9de7023089d43147e92c0365e93cd7ee5fdf7de85d", "entries": 17, "release_condition": "Retain the complete original Manager receipts and differential recovery bundle through verified successor custody."}
+  },
   "open_code_review_1143_manager_lifecycle_20261125": {
     "observed_at_utc": "2026-11-25T05:31:53.728149+00:00",
     "manager_version": "1.44.0",
