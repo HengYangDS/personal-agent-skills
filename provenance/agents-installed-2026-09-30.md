@@ -1014,6 +1014,15 @@ produced a different commit and tree. The empty preset placeholder and a
 synthetic stand-in for the owner-unknown temporary path disappeared.
 The production checkout and its original temporary file were preserved.
 
+The original Manager 1.44.0 later fast-forwarded a clean isolated checkout
+to the exact remote commit with all package bytes and its Skill ID intact.
+It changed the updated file from mode `0600` to `0644`. The unchanged
+file retained `0600`. In the current signed recovery range, 21 Remotion
+files have updated Git entries and require `0600`, which the live files
+still have. Local adoption requires a supported operation that preserves
+these permissions as well as the signed history.
+[Fast-forward mode receipt](skill-stack-doctor/skills-recovery-map-20261118.json#manager_clean_pull_mode_readback_20261125)
+
 Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes `f4664fc` native readers
 returned all five files from the two packages through the production deployment
 paths. Claude Code used the original stream reader with each deployed package

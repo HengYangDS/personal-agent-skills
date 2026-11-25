@@ -5349,6 +5349,18 @@
       "scope": "Released implementation and its existing save-entry regression reviewed. No application launch, configuration write or migration was attempted."
     }
   },
+  "manager_clean_pull_mode_readback_20261125": {
+    "observed_at_cst": "2026-11-25 09:10:53 CST",
+    "manager_version": "1.44.0",
+    "isolated_result": "Using its default object merge and a local donor, original Manager git pull returned zero and fast-forwarded a clean receiver to the exact donor commit. The package retained its Skill ID and all successor bytes. The changed file moved from mode 0600 to 0644. Its unchanged sibling kept mode 0600. Both Manager fixture roots were removed.",
+    "current_signed_recovery": "#/manager_database_selection_20261125/recovery",
+    "production_result": "Verified the current signed remote main, recursive tree and exact map blob. Compared local HEAD and remote blob object IDs and Git modes. The 557 differing blob paths include 539 regular package files in the signed map. All 539 matched the live file bytes and POSIX modes. Twenty-one paths in remotion-best-practices require 0600. The local HEAD and status were identical before and after the comparison.",
+    "disposition": "Preserve the current production checkout pending a supported Manager operation that retains exact permissions and signed history. Reuse the previously accepted complete recovery rehearsal and remote byte verification.",
+    "receipts": {
+      "isolated": {"path": "build/evidence/manager-clean-pull-mode-20261125.json", "bytes": 1578, "sha256": "ae0ef0b250df621e4bc198b9850752877f19d28e83190bf736b450e246af9350"},
+      "production": {"path": "build/evidence/manager-current-checkout-modes-20261125.json", "bytes": 2225, "sha256": "457883f6eaf9a3635c4b679546ac8747bb27274e7ff98dcc33ec336eb992ac9e"}
+    }
+  },
   "current_production_boundary_preflight_20261125": {
     "observed_at_cst": "2026-11-25 04:52 CST",
     "manager_checkout": {
