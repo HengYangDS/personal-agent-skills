@@ -210,6 +210,14 @@ categorized link. Both alias and canonical paths met the native refusal
 checks. The selected entry bytes, both native extra references and unrelated
 configuration were preserved. The lock covers the tested Hermes tools.
 
+The 25 November check matched all 135 original Manager selections to the
+literal aliases in signed recovery map `bf13211`. The installed Hermes
+path guard refused each entry through both its alias and canonical path.
+The two distinct display names use the lock keys `ideation` and
+`merge-reconciler`. Native approval remains enabled. Dashboard and
+filesystem protection still depend on the production gateway cutover.
+[Default-profile guard receipt](skill-stack-doctor/skills-recovery-map-20261118.json#current_categorized_lifecycle_and_hermes_guard_20261121)
+
 The [isolated Hermes Docker tests](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_docker_readonly_fixture_20261121)
 used the native backend with explicit read-only mounts. The real, signed
 `evidence-auditor` Skill and its full reference loaded through the native
