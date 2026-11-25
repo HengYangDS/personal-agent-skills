@@ -1505,11 +1505,13 @@ The running default Hermes gateway returned the complete native slash expansion
 for five categorized deployments in one disposable session. Their returned
 directories resolved to the signed package paths. The sixth deployed package,
 `software-development/plan`, read in full through the installed native reader.
-The same gateway accepted that exact preload selector in a second disposable
-session. Its command catalog assigns `/plan` to the built-in command. The
-session response exposes the selector and does not expose the frozen prompt
-body. Both sessions exported with zero messages and were deleted. Exact-ID
-lookup then refused both. The existing gateway kept its start time.
+The command catalog assigns `/plan` to the built-in command. A follow-up
+used the original read-only persistence reader for one new disposable
+session on the same gateway. Its creation receipt contained the complete
+normalized 8,902-byte Skill entry in the native activation block. The
+session exported with zero messages. Native deletion and exact lookup refusal
+passed, and the session row and creation receipt were absent on readback.
+The existing gateway kept its start time. No model turn ran.
 [Host gateway receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_running_gateway_categorized_skills_20261125)
 
 The original Manager updated `security-and-hardening` from signed
