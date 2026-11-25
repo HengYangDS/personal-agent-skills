@@ -1443,6 +1443,23 @@ package files match production. Independent readback matched all 4,560
 tree entries and 3,364 distinct blobs.
 [Launch packaging and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_shipping_checklists_0618_20261125)
 
+The original Manager updated `security-and-hardening` from signed
+[`5c43174`](https://github.com/HengYangDS/personal-agent-skills/commit/5c4317414d891752b87b0dc5d88460e94511fb8f).
+The complete Addy 0.6.18 entry uses its package-local checklist. The reference
+labels the OWASP 2025 table correctly. The publisher's original reference and
+MIT notice are preserved. An isolated Manager and Hermes run verified withdrawal,
+refusal, restoration and same-ID rollback. The production update kept its
+HTTPS default-branch binding, tag, preset membership and four literal links.
+Fresh Codex, Hermes and OpenCode debug readers returned all four files.
+Cursor's deployment link and file contents matched.
+
+The original Manager published the tested recovery map as signed
+[`c2c3854`](https://github.com/HengYangDS/personal-agent-skills-library/commit/c2c385493f1d7d37635edf4a7ec5c8b378d4f994).
+The map matches 271 production IDs, 479 explicit targets and 3,359 package
+files. An independent fetch matched all 4,562 tree entries and 3,365 distinct
+blob bodies.
+[Hardening deployment and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_security_checklist_0618_20261125)
+
 The original Manager updated `debugging-and-error-recovery` from signed
 distribution commit
 [`c022e8d`](https://github.com/HengYangDS/personal-agent-skills/commit/c022e8de4c648054855876a7767e80a0b56903a0).

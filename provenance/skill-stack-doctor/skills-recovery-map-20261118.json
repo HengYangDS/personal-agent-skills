@@ -5174,6 +5174,51 @@
       "release_condition": "Retain until a verified successor takes custody."
     }
   },
+  "addy_security_checklist_0618_20261125": {
+    "source": "5c4317414d891752b87b0dc5d88460e94511fb8f",
+    "publisher_release": "0.6.18",
+    "isolated": {
+      "path": "build/evidence/addy-0618-security-native-lifecycle-20261125.json",
+      "bytes": 4210,
+      "sha256": "b04748eb82d4ff6512f8ddc00a00c2bf242efa46dbafaaddf45f6678ada7eb1a"
+    },
+    "disposition": "The complete publisher entry uses the package-local checklist. The publisher's MIT notice and unmodified hardening reference are preserved. A reversible one-line correction labels the reference table OWASP 2025.",
+    "production": {
+      "id": "ed2f5c4d-53dc-4e2b-b0d4-f763a3293dc7",
+      "source_branch": null,
+      "targets": [
+        "codex",
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "result": "Original Manager applied the signed distribution to the same ID and preserved the HTTPS default-branch source, security tag, empty preset membership and four literal target links. An error in the caller's post-update assertion was corrected with read-only verification. There was one update invocation.",
+      "readers": "Complete native bodies through Codex and Hermes readers and the OpenCode debug filesystem reader. Cursor confirms its literal deployment link and files. No model, cloud actions, GUI or running-session refresh."
+    },
+    "recovery": {
+      "commit": "c2c385493f1d7d37635edf4a7ec5c8b378d4f994",
+      "tag": "sm-v-20261125-043247-c2c3854",
+      "tree": "15bef09d3b855852bf42b6ce343d31dc2e4a00c1",
+      "entries": 4562,
+      "distinct_blobs": 3365,
+      "complete_blob_stream_bytes": 88732852,
+      "complete_blob_stream_sha256": "a356bab56d43441dea5da4d3d962b20e48a0e0cf3cd1f6da39855cd6c8aa6f5e",
+      "map_sha256": "327e59e0779728df8a303a5215de6d8bf9fcc0e77e87be63c9a6b086703e76dc",
+      "forge_verified": true,
+      "skill_ids": 271,
+      "target_rows": 479,
+      "package_files": 3359,
+      "predecessor": "b7249baaf26d1d105164f80dc4fba4b30cedf31f",
+      "scope": "Original Manager restored both signed snapshot trees in isolation and published the tested successor. The full package file sets, bodies, modes, native metadata, literal links and disabled clients matched production. Independent fetch verified the signed commit, tag, complete tree and each distinct blob."
+    },
+    "archive": {
+      "path": "build/evidence/addy-0618-security-recovery-20261125.zip",
+      "bytes": 2457,
+      "sha256": "4db1305124e1df1b8722bba578910b89a2557e4d49913ffe7d3f7a19a796405d",
+      "entries": 5,
+      "release_condition": "Retain until a verified successor takes custody."
+    }
+  },
   "addy_shipping_checklists_0618_20261125": {
     "source": "9877d83e511a0637c1362096ac9186ab8448741e",
     "publisher_release": "0.6.18",
