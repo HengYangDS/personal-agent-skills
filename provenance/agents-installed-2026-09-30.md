@@ -1486,6 +1486,19 @@ The OpenSpec adaptation uses the existing project change, capability spec
 and tasks paths. Native Vercel help, actionlint and isolated OpenSpec strict
 validation passed. Running sessions and actual Vercel rollback remain untested.
 
+The original Manager updated `ci-cd-and-automation` again from signed
+[`ea7064f`](https://github.com/HengYangDS/personal-agent-skills/commit/ea7064fe6c1feef10493b5591f51b454a31c4bd2).
+Addy 0.6.18 advances the Actions examples to v6. The complete original,
+MIT notice and reversible Vercel rollback adaptation are retained. The
+isolated original Manager passed the same-ID update, withdrawal, refusal,
+restoration and rollback. Codex, Hermes and OpenCode's debug reader
+returned both production files. The four deployment links stayed intact.
+The Manager restored both snapshot trees before production promotion and
+published the tested successor. Independent readback matched 4,551 tree
+entries and all 3,364 distinct blobs. The operating checkout remains at its
+existing head. No hosted workflow or running Desktop was exercised.
+[CI source and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_ci_actions_0618_20261125)
+
 The original Manager updated `documentation-and-adrs` from signed
 [`f710653`](https://github.com/HengYangDS/personal-agent-skills/commit/f7106539e4b7a57f09ea0ccf475a0c1398c24a1f).
 The adaptation uses Git history to locate changes for review and checks the

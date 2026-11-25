@@ -5043,6 +5043,48 @@
       "archive": {"path": "build/evidence/addy-0618-two-reference-packages-recovery-20261125.zip", "bytes": 4105, "sha256": "66906ace25eb326e3022ce130f6685f20edaf2564fd7e550af3981d2edd2b828", "entries": 8, "release_condition": "Retain with this recovery batch until a verified successor takes custody."}
     }
   },
+  "addy_ci_actions_0618_20261125": {
+    "observed_at_cst": "2026-11-25 11:52 CST",
+    "source": "ea7064fe6c1feef10493b5591f51b454a31c4bd2",
+    "publisher_release": "0.6.18",
+    "isolated": {
+      "path": "build/evidence/addy-0618-ci-native-lifecycle-20261125.json",
+      "bytes": 2581,
+      "sha256": "604c2277378bb10f9d961c3a4e4c55fab19f11373d0a980ede041f2bffa27e0c"
+    },
+    "production": {
+      "id": "fc8caecf-682a-48ba-934a-9934d163c081",
+      "source_branch": null,
+      "targets": [
+        "codex",
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "result": "Original Manager applied the signed CI sample update to the existing ID. Its HTTPS/default-branch source, operations tag, empty preset membership and four literal links were preserved. Native metadata and the production checkout stayed unchanged.",
+      "readers": "Fresh Codex app-server and Hermes skill_view, plus the OpenCode debug filesystem reader, returned both complete files. The Cursor deployment link and files matched. No model turn, hosted workflow or running Desktop refresh."
+    },
+    "recovery": {
+      "commit": "bb97b8edd319dbb441cc01b80e5d898898060f8b",
+      "tag": "sm-v-20261125-034605-bb97b8e",
+      "tree": "46df3a6241dffaf27fd7624cc526d72f2ad046de",
+      "entries": 4551,
+      "distinct_blobs": 3364,
+      "complete_blob_stream_bytes": 88713728,
+      "complete_blob_stream_sha256": "e887403a966ca0e39bf18c6666a616484f0ff787276021125ccbc348cc1a3bac",
+      "map_sha256": "624e3463a302c864e2111548deb57f0189a7c3bea8ea1aa2b5f60c55377873dc",
+      "forge_verified": true,
+      "predecessor": "f3c07f3fab4f42adcdf28849770638bd937db489",
+      "scope": "Original Manager restored both exact snapshot trees in isolation and published the tested signed successor. The map matched 271 live records, 479 targets and 3353 package files and modes. An independent fetch matched the complete remote tree and every distinct blob body."
+    },
+    "archive": {
+      "path": "build/evidence/addy-0618-ci-recovery-20261125.zip",
+      "bytes": 2272,
+      "sha256": "6299661648a17b142f1b49f3e37802565988a0ced4042bd91e236c68431572a1",
+      "entries": 5,
+      "release_condition": "Retain until a verified successor takes custody."
+    }
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",
