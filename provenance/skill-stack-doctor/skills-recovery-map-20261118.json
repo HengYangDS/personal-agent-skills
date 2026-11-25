@@ -6464,6 +6464,42 @@
       "method": "Fetch signed main into a disposable Git object store with the existing operating object database as a read-only alternate. Set the disposable HEAD and index to the signed target, then compare git status against the production worktree with optional locks disabled. Compare every changed package path with the exact signed map mode. The preview excludes Git-ignored data.",
       "caller_corrections": "The first disposable store lacked the operating base commit. Resolve it through the existing read-only object alternate. A second probe compared status with no HEAD in the disposable store, which classified every indexed file as added. Set the disposable HEAD to the same signed revision as its index before interpreting the status.",
       "production_boundary": "The operating HEAD, index bytes, database size and mtime, and full Git status matched before and after. No process held the physical Manager database or lock in the follow-up. Manager 1.44.0's default pull still commits dirty state before checking history, and the system merge and snapshot restore have the existing worktree and mode limits. The preview qualifies the Git comparison only. Adopt through a supported native operation preserving modes, local custody and already verified remote history."
+    },
+    "native_dirty_pull_and_restore_20261125": {
+      "observed_at": "2026-11-25T19:31:07+08:00",
+      "manager_version": "1.44.0",
+      "scope": "Original CLI with a fresh isolated database, a production checkout copy matched across all 4565 paths outside .git, the existing Default preset, and a local donor independently fetched from the private remote. No production Manager command ran.",
+      "operating_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+      "verified_input": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+      "pull": {
+        "exit_code": 0,
+        "head": "61e51adf66bf60ee64bd4d813ac522a2898f7e85",
+        "tree": "d0036a7e5feeba60a67c1500da2aa11cd0a291ef",
+        "parents": ["c001c0378229969f48aa05544934a677cb151272", "bf132114ece39c58a3deb9d34f2ec19dc04f9111"],
+        "ahead_of_verified_input": 2,
+        "sole_tree_delta": "Deleted .skills-manager/scenario-skills/.gitkeep",
+        "map_matches_signed_bytes": true,
+        "matched_package_file_bytes_and_modes": 3359,
+        "matched_package_metadata_files": 271
+      },
+      "restore": {
+        "snapshot": "sm-v-20261125-081850-bf13211",
+        "head": "e5a86542d1fc63152a81522aefcca5c6fef7fa82",
+        "tree": "ae263b94e347417d5e28822fafb1cae21df74529",
+        "signed_input_is_ancestor": true,
+        "ahead_of_verified_input": 3,
+        "placeholder_restored": true,
+        "clean_after_native_catalog_and_preset_reads": true,
+        "skill_ids": 271,
+        "presets": 1,
+        "tag_and_membership_sets_match": true,
+        "worktree_delta_from_preimage": "Updated deployment-targets.json to the exact signed blob and removed the duplicate temporary metadata file. All other inventoried paths, full bytes, POSIX modes, and literal worktree links matched.",
+        "limits": "The fixture did not qualify the live database's cached resolved source fields or consumer target registrations."
+      },
+      "automatic_backup": "Released auto_backup.rs checks status.ahead > 0 when deciding to push even if no working-tree commit was needed. A production adoption through this sequence would leave a local branch eligible to advance the signed backup on the next enabled backup round.",
+      "automatic_backup_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/auto_backup.rs#L293-L303",
+      "caller_correction": "The first copied-worktree pull exited zero. Its postflight used a value instead of the after-inventory map to test path membership and stopped on the removed directory. The corrected readback included a fresh copy and the additional original snapshot restore.",
+      "disposition": "The checkout comparison qualified exact tree and permission recovery in isolation. Keep production adoption held until the native path preserves the verified backup tip and the current production registrations and effective source fields. Production checkout, index, database metadata and worktree matched their preimages. There were no production database or repository-lock holders at either boundary. The fixture root was removed."
     }
   },
   "manager_clean_pull_mode_readback_20261125": {

@@ -690,6 +690,19 @@ preimages. The remaining operation needs a native Manager path that adopts
 the verified tree without rewriting package paths or altering permissions.
 [Signed-tree index comparison](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
 
+In a copy of all 4,565 operating paths outside `.git`, the original
+Manager pulled signed `bf13211` and kept all 3,359 package files at
+their recorded bytes and modes, along with all 271 metadata records.
+The merge imported the signed map and dropped the empty preset
+placeholder. Restoring the same snapshot through Manager returned the
+complete signed tree, including the placeholder, with a clean checkout.
+The final local tip is three commits ahead of the signed input. Manager's
+automatic backup can push a clean branch that is ahead, so the two-step
+sequence is held from production while it would supersede the verified
+remote tip. The isolated run did not qualify live cached source fields
+or target registrations.
+[Native pull and restore](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
+
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
 the service identity verifier. The active profile still used `local` with 137
