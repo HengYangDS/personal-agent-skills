@@ -884,6 +884,17 @@ Production acceptance still needs a supported gateway handoff and the same
 read and write-denial checks on the live listener.
 [Private gateway listener receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_gateway_private_listener_skill_editor_20261125)
 
+Two isolated private listeners tested the documented file-tool safe root and
+package-managed mode. In the first fixture the native file guard refused the
+Skill path outside the safe root. In the second the installed runtime
+confirmed managed mode. Both authenticated editor requests saved a change,
+read it back and restored the original bytes and mode. These settings leave
+the authenticated editor writable. The native backend migration preview had
+no actions on this host, and the multiplex preview found only the running
+default profile. Production still requires the qualified filesystem boundary
+and a supported gateway handoff.
+[Native settings and migration preview](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_private_editor_native_policy_20261125)
+
 In an isolated profile, Hermes saved a Skill patch proposal outside the
 read-only library. A fresh process listed the same proposal and showed its
 complete diff. The filesystem denied approval, leaving the proposal
