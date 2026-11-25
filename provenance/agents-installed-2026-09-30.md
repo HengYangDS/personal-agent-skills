@@ -1226,6 +1226,14 @@ notice. A no-force dry run against the real upstream pin still reported a
 content difference because its package subtree omits the retained
 repository-root notice. The production source remains at its recorded pin.
 
+The native snapshot follow-up restored the original package, MIT notice,
+`0644` modes, source metadata and four deployment links under the exact ID
+in isolation. Reapplying the candidate also restored its complete tree.
+The next native update check still used the previously resolved Git URL.
+Changing only a tag in that disposable previous remote changed the check
+result even though the recorded source had already returned to the
+publisher. The effective update route remains unqualified for promotion.
+
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
 The selected Archify and Fireworks tags remain the latest stable releases.
