@@ -5464,6 +5464,80 @@
     "production_dependency": "This qualifies the proposal lifecycle. Production still needs a supported launch owner for the running profile and authenticated editor paths. Keep the existing production content locks in place.",
     "receipt": {"path": "build/evidence/hermes-native-proposal-lifecycle-20261125.json", "bytes": 3077, "sha256": "25921df4ef43a8974dd29e17b29389afc082c673a01b24c17595418b16507fa3"}
   },
+  "gpt_image_2_style_library_default_branch_delta_20261125": {
+    "observed_at_cst": "2026-11-25 19:01 CST",
+    "comparison": {
+      "active_targets": [
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "baseline_commit": "af24cae98d95cc308260b1d637fb1227f9a6e5ca",
+      "baseline_commit_forge_signed": false,
+      "branch": null,
+      "candidate_commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
+      "candidate_commit_forge_signed": true,
+      "changed": {
+        "bin/install.mjs": {
+          "mode": "0755",
+          "new": "ec0029e288901d6ad5f3cdf9e0579e7204a1de2c",
+          "new_bytes": 3002,
+          "new_sha256": "c9784f7067dc60fb7a9a1b0c925d33dee4c9959b6073cc115b5c10c96e87f2a6",
+          "old": "d53abffc0ae35830d29f6cd40589612019e2e179"
+        }
+      },
+      "license_blob": "5470a1c5d15a236acdd32d4fa1c489b3bd1b160d",
+      "production_files": 7,
+      "production_recovery": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+      "publisher_files": 6,
+      "repository": "freestylefly/awesome-gpt-image-2",
+      "skill_id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
+      "source": "https://github.com/freestylefly/awesome-gpt-image-2.git",
+      "subpath": "agents/skills/gpt-image-2-style-library"
+    },
+    "native_guard": {
+      "default_preset_identical": true,
+      "fixture": "isolated",
+      "fixture_removed": true,
+      "manager": "1.44.0",
+      "metadata_identical": true,
+      "native_check_status": "unknown",
+      "native_update": {
+        "error": null,
+        "held_back_removals": [
+          "library: LICENSE.freestylefly"
+        ],
+        "name": "gpt-image-2-style-library",
+        "refreshed": false,
+        "skill_id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
+        "source_type": "git"
+      },
+      "production_recovery": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+      "retained_deployment_agents": [
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "skill_id": "a5c6f257-cb4d-4846-99ee-c144db3ad086",
+      "source": {
+        "branch": null,
+        "ref": "https://github.com/freestylefly/awesome-gpt-image-2.git",
+        "subpath": "agents/skills/gpt-image-2-style-library",
+        "type": "git"
+      },
+      "unchanged_files_and_inodes": 7
+    },
+    "scope": "Direct HTTPS sources on the recorded default branch or an explicit main/master branch. Compared the other 32 package rows for branch movement, and 102 in-use maintained-distribution subtrees at their recorded revisions and repository HEAD. The monitored stable release tags still reported the previously reviewed versions.",
+    "installer_delta": "The only changed package file is the standalone installer. For Claude Code it now prefers CLAUDE_CONFIG_DIR, then CLAUDE_HOME, then the default directory. The Skill instructions, UI metadata, style reference, image, package manifest and publisher root MIT notice match.",
+    "decision": "Retain the current package and its default-branch binding. The update guard protects LICENSE.freestylefly. The changed installer targets a consumer with no deployment for this Skill and is outside the original Manager workflow.",
+    "local_reproduction_archive": {
+      "path": "build/evidence/gpt-image-2-style-library-notice-guard-20261125.zip",
+      "bytes": 6324,
+      "sha256": "4da2d567a6c822d82e25f7ff7c33f068a5aa48c02dac10389175c2d582d6a9c3",
+      "entries": 3,
+      "release_condition": "Retain through the next signed package change or verified transfer to durable custody."
+    }
+  },
   "addy_direct_pins_0618_20261125": {
     "publisher_release": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.18",
     "unsigned_tag_object": "d9d6bd2d91d1b9ab47d6e874890fc0a7c4d69706",

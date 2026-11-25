@@ -1264,6 +1264,18 @@ root notices and 30 deployment links. Six explicit Addy `0.6.13` pins are
 retained. Three of their entries differ in `0.6.17`. The upstream MIT notice
 for `observability-integrator` remains at the publisher repository root.
 
+Among 33 in-use direct Git bindings on the checked floating branches, only
+`gpt-image-2-style-library` had a newer source revision. Another 102 in-use
+maintained subtrees matched their recorded source contents and modes. In
+the changed package, signed `0999cbf` modifies only the standalone
+installer's Claude Code directory selection. The installed Skill has three
+Manager deployments, for Cursor, Hermes and OpenCode. The publisher's MIT
+license stays at the repository root. In isolation, the original Manager
+listed `library: LICENSE.freestylefly` as the sole guarded removal and
+kept all seven files, modes, the ID, links and preset. Keep the current
+HTTPS default-branch source and deployed package.
+[Publisher delta and native guard](skill-stack-doctor/skills-recovery-map-20261118.json#gpt_image_2_style_library_default_branch_delta_20261125)
+
 The Addy 0.6.18 review found five changed packages among those six pins.
 All five match the complete package subtrees at the release's signed parent
 and preserve the MIT notice. The original Manager and Hermes passed the
