@@ -1386,9 +1386,15 @@ Manager published signed
 [`bf13211`](https://github.com/HengYangDS/personal-agent-skills-library/commit/bf132114ece39c58a3deb9d34f2ec19dc04f9111).
 The tested map covers 271 Skill records, 479 literal links and 3,359 package
 files and modes. Independent readback matched 4,562 tree entries and 3,365
-distinct blobs. The prepared incremental-implementation bundle still uses
-`c2c3854` as its parent. Before any later promotion, rebuild its map on the
-current predecessor and qualify its production inverse.
+distinct blobs. The original Manager rebuilt the isolated
+`incremental-implementation` candidate on `bf13211` and restored both exact
+Git trees. The new candidate preserves both Open Code Review packages and
+all other map rows. The first restore used a restrictive process umask and
+returned the predecessor entry at `0600`. The signed map specified `0644`,
+which was restored and verified in the fixture. The candidate remains in
+a verified local bundle pending a production inverse that preserves the
+MIT notice, original source binding and operating checkout.
+[Rebased recovery rehearsal](skill-stack-doctor/skills-recovery-map-20261118.json#addy_direct_pins_0618_20261125)
 [Delegate production receipt](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_delegate_1143_production_20261125)
 
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
