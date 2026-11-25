@@ -1228,9 +1228,19 @@ selected plugin entries. Its installed CLI advertises combined Review and
 Analysis for committed ranges. On the new binary, a no-model check against
 a synthetic commit still resolved the dirty checkout rule by default.
 Selecting the rule file from the target commit returned the intended rule.
-Keep both v1.13.8 package pins while the new native combined workflow and
-the delegated exact-revision rule contract remain unqualified for promotion.
+Both v1.13.8 package pins remain selected. The exact-revision default in
+delegation still needs resolution before promotion.
 [Open Code Review 1.14.3 source and rule checks](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_source_and_rule_review_20261125)
+
+A separate native 1.14.3 run combined Review and Analysis on one synthetic
+commit. Review completed its single selected file and found the off-by-one
+change at line 3. Analysis submitted an accepted, complete result that
+explained the due-date regression and its unchanged boundary cases. The first
+run's separate token limits stopped both stages. The second run used bounded
+limits of 60,000 tokens per stage after inspecting the native diagnostics.
+The result records actual usage for each stage. Both disposable sessions
+were deleted and exact lookup refused.
+[Native combined result](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_native_combined_20261125)
 
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update

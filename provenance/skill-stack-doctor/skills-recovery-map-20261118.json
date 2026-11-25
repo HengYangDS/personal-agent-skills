@@ -2580,6 +2580,76 @@
       "entries": 9
     }
   },
+  "open_code_review_1143_native_combined_20261125": {
+    "observed_on": "2026-11-25",
+    "consumer": "Homebrew Open Code Review 1.14.3 on macOS ARM64",
+    "candidate": "f6379f71edba1e59dbc056e8f455df1f84396498",
+    "provider": "Existing OCR ucloud Anthropic route. The disposable client invoked the configured AIGW credential command against its original store.",
+    "input": "One synthetic commit replaces <= 0 with < 0 in the renewal-banner predicate. No private source was submitted.",
+    "first_attempt": {
+      "exit": 1,
+      "elapsed_s": 28.355,
+      "review_status": "failed",
+      "selected": 1,
+      "completed": 0,
+      "failed": 1,
+      "review_usage": {
+        "total_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "analysis_status": "failed",
+      "analysis_declared_completion": "unknown",
+      "analysis_submission_accepted": false,
+      "analysis_usage": {
+        "total_tokens": 26482,
+        "input_tokens": 23967,
+        "output_tokens": 2515,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 23955
+      },
+      "analysis_stop": "token_budget",
+      "initial_budget_per_stage": 16000
+    },
+    "qualified_attempt": {
+      "exit": 0,
+      "elapsed_s": 35.911,
+      "review_status": "complete",
+      "selected": 1,
+      "completed": 1,
+      "failed": 0,
+      "review_usage": {
+        "total_tokens": 23683,
+        "input_tokens": 22856,
+        "output_tokens": 827,
+        "cache_read_tokens": 14874,
+        "cache_write_tokens": 7970
+      },
+      "analysis_status": "completed",
+      "analysis_declared_completion": "complete",
+      "analysis_submission_accepted": true,
+      "analysis_usage": {
+        "total_tokens": 50393,
+        "input_tokens": 47197,
+        "output_tokens": 3196,
+        "cache_read_tokens": 41804,
+        "cache_write_tokens": 5373
+      },
+      "analysis_stop": "none",
+      "changed_budget_per_stage": 60000,
+      "diagnosis": "The only differing input class is the due date: warned(0) changes from true to false; positive and negative controls keep their values.",
+      "limits": "The finding labels this fixture critical and speculates about downstream patrons and fines. Those are not production evidence. Only the exact boundary regression and the combined output/coverage are accepted."
+    },
+    "cleanup": "Native session deletion and lookup refusal confirmed separately for both owned sessions. The evidence ZIP contains both results and original traces.",
+    "previous_source_and_rule_review": "#/open_code_review_1143_source_and_rule_review_20261125",
+    "disposition": "This run qualifies native combined review and analysis for one committed synthetic file. Keep both user-selected v1.13.8 Skill pins pending complete candidate lifecycle acceptance and an exact-revision default for delegation.",
+    "archive": {
+      "path": "build/evidence/open-code-review-1.14.3-combined-20261125.zip",
+      "bytes": 54359,
+      "sha256": "82d85f06c9481231f9b587b9d2b9ee6971f4cbdc237f63c075c0505118cfc531",
+      "entries": 26
+    }
+  },
   "open_code_review_1143_source_and_rule_review_20261125": {
     "runtime": "open-code-review 1.14.3 darwin/arm64",
     "publisher_candidate": "f6379f71edba1e59dbc056e8f455df1f84396498",
