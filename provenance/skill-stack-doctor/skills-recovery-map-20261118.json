@@ -5388,6 +5388,16 @@
     "scope": "One isolated Manager library with a fixture ID and one fixture deployment. The HTTPS binding was verified through a local donor carrying the signed revision, without live credentials. No production pull or library change. The observed production checkout remains dirty. Exact checkout adoption and its rollback still require a supported Manager route.",
     "receipt": {"path": "build/evidence/manager-same-id-permission-repair-20261125.json", "bytes": 1084, "sha256": "cba120a1778f9939b5a1409667ab8ffe5742bf4d0d805197992a15ee67a327e1"}
   },
+  "manager_mode_repair_boundaries_20261125": {
+    "observed_at_cst": "2026-11-25 09:56:05 CST",
+    "manager_version": "1.44.0",
+    "fixture_result": "An identical-body local install changed a regular file from 0644 to 0664 in place. It removed the existing dependency symlink and preserved the external runtime bytes. The inverse local install restored the original file mode and native record. The link remained absent. A second fixture installed an identical-body 0700 executable beside the existing 0755 package under a suffixed path with a new ID. The original package was unchanged. Both controls used disposable state and were removed.",
+    "current_signed_recovery": "#/manager_database_selection_20261125/recovery",
+    "full_reclone_mode_counts": {"0664": 218, "0600": 138, "0700": 2},
+    "affected_package_counts": {"birdview": 218, "agent-workstation-status": 1, "codex-thread-messaging": 2, "remotion-best-practices": 135, "terminal-sense": 1, "communication-preferences": 1},
+    "production_dependency": "For a full re-clone, qualify mode restoration without replacing Birdview's separately owned runtime link or allocating new Skill IDs. The signed map also retains one generated Python leaf outside the Git tree. The Remotion repair remains qualified at its own scope. Production did not use either fixture operation.",
+    "receipt": {"path": "build/evidence/manager-mode-repair-boundaries-20261125.json", "bytes": 757, "sha256": "d42f31046f05dda6aa63e8a870d5a0b9f4ab9e80d839dc3e14ae6e6b5ee1674d"}
+  },
   "current_production_boundary_preflight_20261125": {
     "observed_at_cst": "2026-11-25 04:52 CST",
     "manager_checkout": {

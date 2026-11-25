@@ -1050,6 +1050,16 @@ qualifies the permission repair after checkout. The dirty production
 checkout still needs a supported path to the signed commit.
 [Same-ID permission repair receipt](skill-stack-doctor/skills-recovery-map-20261118.json#manager_same_id_permission_repair_20261125)
 
+Two further isolated installs established the limits of that repair. A
+`0664` file kept its ID but the package lost its existing dependency
+symlink. An otherwise identical `0700` executable installed beside the
+`0755` original with a new ID. The signed map has 358 files across six
+packages whose modes a full re-clone cannot reproduce. These include
+Birdview's 218 files and both restricted executables in
+`codex-thread-messaging`. A complete adoption must preserve the derived
+runtime link and existing IDs as well as the signed commit.
+[Permission repair limits](skill-stack-doctor/skills-recovery-map-20261118.json#manager_mode_repair_boundaries_20261125)
+
 Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes `f4664fc` native readers
 returned all five files from the two packages through the production deployment
 paths. Claude Code used the original stream reader with each deployed package
