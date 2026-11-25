@@ -1355,6 +1355,16 @@ open for the two shared checklists. The stable security entry uses OWASP
 The stable frontend entry keeps WCAG 2.1 AA while the new checklist specifies
 2.2 AA. The shipping contrast check retains the same normal-text threshold.
 
+Addy 0.6.18 moves these checklists into their consuming packages. The
+frontend entry still names WCAG 2.1 AA, and the bundled checklist still
+specifies 2.2 AA. The promotion hold remains. The separate
+`test-driven-development` change replaces one relative reference path and
+bundles the complete matching guide. An isolated original Manager update,
+withdrawal, restoration and guarded rollback retained the fixture ID and
+literal target. Hermes returned the complete entry and guide through the
+deployment and refused both reads after withdrawal.
+[Addy 0.6.18 receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_test_driven_development_0618_20261125)
+
 The original Manager updated `frontend-ui-engineering` to the complete Addy
 0.6.17 entry from signed distribution commit
 [`9ebc8b1`](https://github.com/HengYangDS/personal-agent-skills/commit/9ebc8b1de97cdb108b5ca128398c983e57a83cba).
