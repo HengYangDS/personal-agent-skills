@@ -1218,6 +1218,14 @@ derived from the deployment aliases. The shared references remain available
 from the canonical library. All six pins are retained.
 [Addy direct-pin review](skill-stack-doctor/skills-recovery-map-20261118.json#addy_direct_pins_0618_20261125)
 
+For `incremental-implementation`, a complete signed Git donor passed the
+same-ID lifecycle at the exact production mode `0644`. A separate named Git
+binding also preserved the candidate's files and literal links without
+force. The inverse restored the predecessor package, including its MIT
+notice. A no-force dry run against the real upstream pin still reported a
+content difference because its package subtree omits the retained
+repository-root notice. The production source remains at its recorded pin.
+
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
 The selected Archify and Fireworks tags remain the latest stable releases.
