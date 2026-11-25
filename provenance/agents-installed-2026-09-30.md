@@ -765,6 +765,13 @@ cleared the fixture marker after the job and both gateway processes ended.
 The test did not adopt a production profile owner.
 [Supervised profile ownership receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_launchd_profile_owner_replay_20261125)
 
+On the live gateway's exact Hermes revision, a disposable gateway deferred
+its exit until a running managed turn finished. Its replacement resumed
+the same session and returned the completed receipt without replaying the
+request. The tested control verb belongs to the Hermes updater. The public
+gateway client contract does not expose it for a production handoff.
+[Idle handoff receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_idle_handoff_20261125)
+
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is
 an operator surface. With the same package mounted read-only, the
