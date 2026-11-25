@@ -1378,6 +1378,13 @@ their own packages. Both retain the MIT notice. Isolated Manager update,
 withdrawal, restoration and rollback preserved each fixture ID, Git
 selection, tag and literal link. The original Hermes reader returned the
 complete entry and references and refused them during withdrawal.
+The original Manager updated both production IDs from signed source and
+kept the HTTPS bindings, their existing branch selections and all nine
+deployment links. Fresh Codex and Hermes readers returned the complete
+entries and references. The original Manager replayed both snapshots in
+isolation and published the successor. Its map matches 271 native records,
+3,353 files and 479 explicit paths. Independent readback matched 4,551
+tree entries and all 3,364 distinct blobs.
 [Reference package receipts](skill-stack-doctor/skills-recovery-map-20261118.json#addy_reference_packages_0618_20261125)
 
 The original Manager updated `frontend-ui-engineering` to the complete Addy
