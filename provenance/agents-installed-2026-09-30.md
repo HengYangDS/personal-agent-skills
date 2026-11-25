@@ -1238,8 +1238,14 @@ publisher revision after temporarily staging the preserved MIT notice
 outside the fixture library. After restoring the notice, the original
 upstream check returned up to date. The small fixture omitted the
 production Default preset definition, and Manager generated one during
-that last bind. Full recovery with the existing preset and signed
-candidate publication still need acceptance before production promotion.
+that last bind. With the real preset definition, the same-ID inverse
+restored the complete predecessor and its effective upstream lookup with
+a clean isolated checkout. The signed distribution contains the original
+entry, package-local reference and full MIT notice. Original Manager
+resolved the signed tag and signed a candidate backup in a disposable clone.
+It restored both exact Git trees. Production still uses 0.6.13. The prepared
+backup is retained for promotion after the live rollback path accounts for
+the current operating checkout and mixed file modes.
 
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.

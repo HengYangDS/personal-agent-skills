@@ -5295,6 +5295,20 @@
           "default_preset_sha256": "ceb9ed8c0ac18e8c50139de8f61698428c0fc335c01dd64f5ccd42a014f06a67",
           "result": "The isolated repeat included the exact existing Default definition. Original Manager retained the sole empty preset and all four links through snapshot restore and no-force exact upstream rebinding. With the license restored, the original uncached check returned up_to_date. The complete predecessor tree, exact metadata and both file modes matched and the worktree remained clean. No extra preset was generated.",
           "archive": {"path": "build/evidence/addy-0618-incremental-existing-preset-20261125.zip", "bytes": 6750, "sha256": "20f0b3215e7d9e5c5a7b0bda5e21fe20c42632e09289f33d65f75a8d1f31cd6b", "entries": 5, "release_condition": "Retain through production admission and recovery verification for this signed package."}
+        },
+        "signed_source_and_prepared_recovery": {
+          "distribution_commit": "6d39206cbd3e0d86c41b2b69e42080121ea6bcc7",
+          "distribution_tag": "skills-source-incremental-implementation-0.6.18",
+          "distribution_tag_object": "0561bfec6bb870a243522be5ba22ce0765899360",
+          "distribution_verification": "GitHub verified the signed commit and tag. Exact bytes of all five changed repository files matched. Original Manager resolved the signed named ref in a disposable namespace over invocation-local SSH transport. The complete postimage gave a no-force content_changed=false preview before the native rebind.",
+          "candidate_backup_commit": "9d763cdea1ab8ac8df4dd534d2dd2282d55cca97",
+          "candidate_backup_tag": "sm-v-20261125-065425-9d763cd",
+          "candidate_tree": "b032d5dcaa72510b9df4734dd5298cea0e22d4a4",
+          "candidate_map_sha256": "cff81aba84d56d25aac533368f755423b42eb1b32ba08aff47a61047757db8aa",
+          "candidate_recovery": "Original Manager cloned the signed predecessor, reindexed its 271 IDs and existing preset, updated the selected ID, and signed the candidate snapshot. It restored both exact Git trees in the isolated clone. The changed package's file bodies, modes and native metadata matched in both directions. The existing integrated replay is reused for unchanged package and deployment rows.",
+          "production_preimage": "All 271 live metadata records, 3359 file bodies and modes, and 479 literal links match signed c2c3854. The operating checkout remains f4c0fb8. The candidate changes only the selected Skill metadata, entry, new reference and recovery map, retaining the existing preset, categorized paths and disabled choices.",
+          "publication_boundary": "The signed source is published. The backup candidate is held in a verified differential Git bundle that requires signed c2c3854. It is not the production backup head. The production package and its direct pin are unchanged. Before production promotion, the live rollback must preserve the current mixed POSIX modes and operating checkout across the source transition.",
+          "archive": {"path": "build/evidence/addy-0618-incremental-prepared-recovery-20261125.zip", "bytes": 9342, "sha256": "e02646d3c2490137999acf644a049bc1062765f260c9e84f84930068a7b195e5", "entries": 7, "release_condition": "Retain the signed unpublished candidate through production promotion and independent backup readback, or explicit supersession."}
         }
       }
     }
