@@ -128,5 +128,15 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree; ID, tags and deployments unchanged.",
     "supersedes": "distribution_source (this repository's mirror), removed in 8c8543d. Earlier publisher and notice facts remain history."
+  },
+  "signed_candidate_20261125": {
+    "publisher_release": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.18",
+    "verified_publisher_commit": "5695183d6b0aa4b1573498273fe45288b22442e1",
+    "publisher_release_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "complete_candidate_subpath": "skills/incremental-implementation",
+    "contents": "The complete publisher Skill subtree is byte-identical to the corresponding signed parent and official tag. The complete publisher root MIT license is kept beside SKILL.md because the original Manager imports only the selected subtree. No publisher procedure or reference was modified.",
+    "distribution_ref": "skills-source-incremental-implementation-0.6.18",
+    "production_source_at_qualification": "https://github.com/addyosmani/agent-skills.git at explicit 0.6.13, with the installed MIT notice and four deployment links",
+    "rollback_evidence": "../skill-stack-doctor/skills-recovery-map-20261118.json#/addy_direct_pins_0618_20261125/incremental_native_snapshot_followup/effective_source_control"
   }
 }
