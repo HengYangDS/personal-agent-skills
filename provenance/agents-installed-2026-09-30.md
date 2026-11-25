@@ -1971,6 +1971,14 @@ and 479 deployment links. Independent remote readback matched 4,543 tree
 entries and all 3,364 distinct blob bodies.
 [Database selection and recovery](skill-stack-doctor/skills-recovery-map-20261118.json#manager_database_selection_20261125)
 
+Claude Code 2.1.332 used that exact signed Skill in an isolated audit.
+The native Skill tool expanded its complete procedure. The model read the
+full snapshot reference and synthetic input, selected the database under
+the active Library Location, and identified the evidence missing from the
+Desktop claim. The run used only Skill and Read with session persistence
+disabled.
+[Claude Code audit receipt](skill-stack-doctor/skills-recovery-map-20261118.json#manager_database_selection_20261125)
+
 ### Unproved scope and next action
 
 The Manager owner must qualify exact categorized-target restoration on the

@@ -1103,6 +1103,20 @@
         "sha256": "cc0f762c12583574a50a8e990ed5e84c941c426a60dc58842d7bd53d75d4b8e4"
       }
     },
+    "claude_code_explicit_audit": {
+      "observed_at_cst": "2026-11-25 17:21 CST",
+      "runtime": "Claude Code 2.1.332 with original Agent SDK 0.3.285",
+      "scope": "One explicit synthetic audit in a disposable native project using both exact files from signed 14495c9, independently matched to the real Claude deployment. The existing helper, model and effort were selected through the SDK. Only Skill and Read were available. The native reader matched both complete package files and the case input in preflight and refused the outside control.",
+      "result": "The native Skill invocation expanded all 19482 procedure bytes after frontmatter and boundary whitespace normalization. Native Read returned the complete reference and case. The answer identified the 22 live rows by the database under the active library location and specified exact deployment tuple comparisons and same-connection Desktop evidence. No production Manager operation ran. The isolated no-persistence state had no session transcript at closeout.",
+      "usage": {"elapsed_ms": 27122, "native_turns": 5, "uncached_input_tokens": 6, "cache_read_input_tokens": 18062, "cache_creation_input_tokens": 13406, "output_tokens": 2434},
+      "archive": {
+        "path": "build/evidence/skill-stack-doctor-claude-audit-20261125.zip",
+        "bytes": 33347,
+        "sha256": "8418be68219f9c7a3a6fb06edd9e5083536dac2ae4f8a2bcf94295c5c20e2eb8",
+        "entries": 10,
+        "release_condition": "Retain the complete synthetic input, native events and result for this exact source and consumer."
+      }
+    },
     "recovery": {
       "commit": "0cc0935d283fffa46a333ee5b98d7c51324cbf19",
       "parent": "aacbc7fd8f80244a2fd55ed5e2c6bca693737686",
