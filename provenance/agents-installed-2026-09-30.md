@@ -786,6 +786,15 @@ request path as well as gateway startup and agent tool writes. The trial
 exercised the application and its middleware in process.
 [Dashboard profile ownership receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_profile_ownership_20261125)
 
+The installed Codex macOS sandbox then confined the original Dashboard
+application in an isolated workspace. Two marked fixture profiles referenced
+one complete Skill through the deployment alias and canonical path. Both
+authenticated reads returned the complete entry. Both Save requests failed,
+and repeat reads returned the original bytes and mode. The workspace accepted
+a proposal. A production launch owner still needs to bind this filesystem
+policy to every applicable host entry.
+[macOS Dashboard sandbox receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_dashboard_sandbox_20261125)
+
 A read-only check after the Remotion update resolved all 135 Manager Skills
 on the installed default profile and matched every entry with signed
 `8a9ab2b`. The installed Hermes path guard returned a refusal for every
