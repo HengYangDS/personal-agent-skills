@@ -757,6 +757,14 @@ refused both writes again. The production supervisor, profile ownership
 and running Desktop remain open.
 [Protected remote and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_protected_remote_aigw_recovery_20261125)
 
+A disposable LaunchAgent then restarted the protected remote gateway with
+the default profile marked as externally owned. The local CLI refused the
+marked home. The remote resumed the same test session after the restart,
+returned the complete Skill, and refused both write opens. The original API
+cleared the fixture marker after the job and both gateway processes ended.
+The test did not adopt a production profile owner.
+[Supervised profile ownership receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_launchd_profile_owner_replay_20261125)
+
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is
 an operator surface. With the same package mounted read-only, the
