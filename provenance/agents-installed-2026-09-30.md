@@ -906,7 +906,10 @@ launched the app. Normal quit and SIGTERM did not end the process. I checked
 its identity, terminated that launch, and confirmed its helpers were gone.
 The production gateway retained its PID and start time. This probe yielded
 no Desktop acceptance. Read future version metadata from the application
-bundle. The Claude Desktop app was not operated.
+bundle. A repeated executable probe opened the installed app again. Only
+that process was terminated. Both bundle version fields then returned
+`0.0.0`, so a release claim also needs the installation or publisher record.
+The Claude Desktop app was not operated.
 [Launch probe](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_version_probe_20261124)
 
 The preceding Hermes Desktop process had an off-screen main window.
@@ -1381,7 +1384,9 @@ complete entry and references and refused them during withdrawal.
 The original Manager updated both production IDs from signed source and
 kept the HTTPS bindings, their existing branch selections and all nine
 deployment links. Fresh Codex and Hermes readers returned the complete
-entries and references. The original Manager replayed both snapshots in
+entries and references. Claude Code discovered `performance-optimization`
+and read all four files through its deployed alias in a disposable config.
+The original Manager replayed both snapshots in
 isolation and published the successor. Its map matches 271 native records,
 3,353 files and 479 explicit paths. Independent readback matched 4,551
 tree entries and all 3,364 distinct blobs.
