@@ -5398,6 +5398,13 @@
     "production_dependency": "For a full re-clone, qualify mode restoration without replacing Birdview's separately owned runtime link or allocating new Skill IDs. The signed map also retains one generated Python leaf outside the Git tree. The Remotion repair remains qualified at its own scope. Production did not use either fixture operation.",
     "receipt": {"path": "build/evidence/manager-mode-repair-boundaries-20261125.json", "bytes": 757, "sha256": "d42f31046f05dda6aa63e8a870d5a0b9f4ab9e80d839dc3e14ae6e6b5ee1674d"}
   },
+  "manager_native_pull_umask_20261125": {
+    "observed_at_cst": "2026-11-25 09:59:40 CST",
+    "manager_version": "1.44.0",
+    "result": "Original Manager git pull used the default object merge and inherited umask 0077 in a disposable receiver. It adopted the exact donor commit and bytes and left Git clean. An updated 0600 file retained its mode, a separate updated 0644 file became 0600, an updated 0755 executable became 0700, and an unchanged 0664 file retained its mode. The isolated roots were removed.",
+    "scope": "A process-only mask controls the mode of newly written files. The current signed range contains both ordinary and restrictive modes. The control did not change production or qualify exact checkout adoption.",
+    "receipt": {"path": "build/evidence/manager-native-pull-umask-20261125.json", "bytes": 614, "sha256": "16a78c7fe32989ada967d6aa84fa16e6163f5f489b638ab8377b3a8ec972a77e"}
+  },
   "current_production_boundary_preflight_20261125": {
     "observed_at_cst": "2026-11-25 04:52 CST",
     "manager_checkout": {

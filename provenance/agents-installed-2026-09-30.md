@@ -1060,6 +1060,14 @@ Birdview's 218 files and both restricted executables in
 runtime link and existing IDs as well as the signed commit.
 [Permission repair limits](skill-stack-doctor/skills-recovery-map-20261118.json#manager_mode_repair_boundaries_20261125)
 
+An isolated native pull with process umask `0077` retained `0600` on
+one updated file and also narrowed a separate updated file from `0644`
+to `0600`. The updated executable moved from `0755` to `0700`. A
+file outside the checkout delta stayed at `0664`. The signed recovery
+range contains both `0600` and `0644` files, so a single process mask
+cannot preserve the required modes on its own.
+[Pull with restrictive umask](skill-stack-doctor/skills-recovery-map-20261118.json#manager_native_pull_umask_20261125)
+
 Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes `f4664fc` native readers
 returned all five files from the two packages through the production deployment
 paths. Claude Code used the original stream reader with each deployed package
