@@ -1040,6 +1040,16 @@ still have. Local adoption requires a supported operation that preserves
 these permissions as well as the signed history.
 [Fast-forward mode receipt](skill-stack-doctor/skills-recovery-map-20261118.json#manager_clean_pull_mode_readback_20261125)
 
+The original Manager restored the complete Remotion package to mode
+`0600` in an isolated library. A byte-identical local install reused the
+Skill ID. A no-force source bind then restored the original HTTPS URL,
+default branch and recorded signed revision. The package retained all
+135 files, its tag, preset membership and literal deployment link.
+The Git commit and metadata bytes were unchanged after the bind. This
+qualifies the permission repair after checkout. The dirty production
+checkout still needs a supported path to the signed commit.
+[Same-ID permission repair receipt](skill-stack-doctor/skills-recovery-map-20261118.json#manager_same_id_permission_repair_20261125)
+
 Fresh Codex 0.171.0, Claude Code 2.1.330 and Hermes `f4664fc` native readers
 returned all five files from the two packages through the production deployment
 paths. Claude Code used the original stream reader with each deployed package

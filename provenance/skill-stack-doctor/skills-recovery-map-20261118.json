@@ -5379,6 +5379,15 @@
       "production": {"path": "build/evidence/manager-current-checkout-modes-20261125.json", "bytes": 2225, "sha256": "457883f6eaf9a3635c4b679546ac8747bb27274e7ff98dcc33ec336eb992ac9e"}
     }
   },
+  "manager_same_id_permission_repair_20261125": {
+    "observed_at_cst": "2026-11-25 09:42:46 CST",
+    "manager_version": "1.44.0",
+    "signed_recovery": "#/manager_database_selection_20261125/recovery",
+    "distribution_commit": "14d37e831fd3832f180d013c0c734170ba14282c",
+    "result": "The original Manager installed the complete byte-identical 135-file Remotion package at mode 0600 from the signed source and recovery map. The receiver initially held the same package at Git checkout modes. The local install reused the same ID and central path and preserved the fixture tag, preset and literal deployment link. The original no-force set-source preview and apply returned content_changed=false, the same HTTPS URL and default branch, and the exact recorded revision through a process-local pinned donor. The native metadata bytes and fixture HEAD matched their preimages and the worktree was clean.",
+    "scope": "One isolated Manager library with a fixture ID and one fixture deployment. The HTTPS binding was verified through a local donor carrying the signed revision, without live credentials. No production pull or library change. The observed production checkout remains dirty. Exact checkout adoption and its rollback still require a supported Manager route.",
+    "receipt": {"path": "build/evidence/manager-same-id-permission-repair-20261125.json", "bytes": 1084, "sha256": "cba120a1778f9939b5a1409667ab8ffe5742bf4d0d805197992a15ee67a327e1"}
+  },
   "current_production_boundary_preflight_20261125": {
     "observed_at_cst": "2026-11-25 04:52 CST",
     "manager_checkout": {
