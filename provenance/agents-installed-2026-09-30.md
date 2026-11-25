@@ -803,6 +803,13 @@ each case. The package kept mode `0600`. The listener ended and the native
 API cleared both fixture ownership markers.
 [Native Dashboard listener receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_native_socket_20261125)
 
+In an isolated profile, Hermes saved a Skill patch proposal outside the
+read-only library. A fresh process listed the same proposal and showed its
+complete diff. The filesystem denied approval, leaving the proposal
+available for review. The native reject command removed it. The Skill
+retained its bytes, mode and deployment link throughout.
+[Native proposal receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_proposal_lifecycle_20261125)
+
 A read-only check after the Remotion update resolved all 135 Manager Skills
 on the installed default profile and matched every entry with signed
 `8a9ab2b`. The installed Hermes path guard returned a refusal for every
