@@ -5085,6 +5085,53 @@
       "release_condition": "Retain until a verified successor takes custody."
     }
   },
+  "addy_floor_guard_0618_20261125": {
+    "source": "6570f1b53dba82a6d717b64a2ee3ae856d090be7",
+    "publisher_release": "0.6.18",
+    "isolated": {
+      "path": "build/evidence/addy-0618-floor-native-lifecycle-20261125.json",
+      "bytes": 4170,
+      "sha256": "ec11d2555f4ee44c07a0be98cc0a22eb67845b6fc7ef581d04886b277c6ce107"
+    },
+    "synthetic_controls": {
+      "path": "build/evidence/addy-0618-constraint-floor-guard-control-20261125.json",
+      "bytes": 678,
+      "sha256": "44b3bf26e81cc31fb51d8fa881c3294a9c1b9c3d31517b01bc46d20524c0125b"
+    },
+    "review": "Independent whole-change readback matched the official blob, host package and both test receipts. Git-quoted paths retain the existing parser limitation.",
+    "production": {
+      "id": "bd3991db-6fd3-4831-b1b7-d9175a61e327",
+      "source_branch": null,
+      "targets": [
+        "codex",
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "result": "Original Manager updated the existing ID from signed source, preserving its HTTPS default-branch binding, engineering tag, empty preset membership, native metadata and all four literal links. Only the complete floor-guard reference changed.",
+      "readers": "Fresh Codex app-server, Hermes skill_view and OpenCode debug file read returned all four package files. Cursor verification covers the literal link and files. No model turn or running Desktop operation."
+    },
+    "recovery": {
+      "commit": "45abe170a6e66618a1ace85164505eb42cd44ee5",
+      "tag": "sm-v-20261125-040310-45abe17",
+      "tree": "1cc13807cb4d8bb3c0aea229eeca8e7ca0ff0d32",
+      "entries": 4551,
+      "distinct_blobs": 3364,
+      "complete_blob_stream_bytes": 88714820,
+      "complete_blob_stream_sha256": "c8dbab1b20d932747bc7658fe796401e864a4394e19c2fd491dae14ee5e17990",
+      "map_sha256": "64a9267d2e9684ba64bc28ffa64f93ea801635b82b21983aca89a1e1a36f41e9",
+      "forge_verified": true,
+      "predecessor": "bb97b8edd319dbb441cc01b80e5d898898060f8b",
+      "scope": "Original Manager restored both snapshot trees in isolation and published the exact tested successor. The candidate matched 271 live package records, 479 targets and all 3353 package files and modes. An independent fetch matched the complete tree and all distinct blob bodies."
+    },
+    "archive": {
+      "path": "build/evidence/addy-0618-floor-guard-recovery-20261125.zip",
+      "bytes": 2386,
+      "sha256": "4d9a4aff06f1362fefd1f585494027009eb0ed1fae282d81e55b422039489dad",
+      "entries": 5,
+      "release_condition": "Retain until a verified successor takes custody."
+    }
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",

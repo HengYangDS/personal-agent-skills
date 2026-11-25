@@ -1519,6 +1519,21 @@ notice, helper and four deployment links were verified. Codex, Hermes and
 OpenCode's filesystem debug reader returned all four deployed files. Cursor
 coverage is limited to the link and its bytes.
 
+Addy 0.6.18 updates the complete floor-guard reference in
+`constraint-driven-development`. The old reference printed two synthetic
+matched lines. The new reference returned their rule and exact locations,
+including a path with spaces. The clean, finding and unavailable cases kept
+exit codes 0, 1 and 2. The original Manager passed same-ID update, withdrawal,
+refusal, restoration and rollback in isolation, then applied signed
+[`6570f1b`](https://github.com/HengYangDS/personal-agent-skills/commit/6570f1b53dba82a6d717b64a2ee3ae856d090be7).
+The existing entry adaptation, helper, notice and four links were preserved.
+Codex, Hermes and OpenCode's debug reader returned all four production files.
+The native Manager published the tested recovery tree after restoring both
+versions in isolation. Independent readback matched all 4,551 tree entries
+and 3,364 distinct blobs. The reference still has the existing limitation
+with paths that Git emits in quoted form.
+[Floor-guard update and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_floor_guard_0618_20261125)
+
 The [19 November publisher comparison](skill-stack-doctor/skills-recovery-map-20261118.json#in_use_primary_publisher_review_20261119)
 verified eight deployed packages. Seven retain their documented source and
 packaging. The original Manager updated `diagram-design` from the official
