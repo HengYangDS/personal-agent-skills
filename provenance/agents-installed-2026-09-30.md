@@ -962,6 +962,13 @@ The foreground was still different from preflight at cleanup. A supported launch
 that preserves the foreground is still needed for the native lifecycle.
 [Native Desktop launch receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_desktop_background_launch_20261124)
 
+The installed source and upstream main still match at both Electron window
+entry files. The primary window uses the activating reveal. The separate
+non-activating path is for an existing window or an overlay. The exact
+bundle ID returned no running application on 25 November. Continue the
+host-window lifecycle when an addressable window is available.
+[Window entry check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_background_entry_20261125)
+
 The publisher's Linux ARM64 diagnostic AppImage ran in an offline container
 with a private display. Its Desktop source tree matches the installed
 macOS v0.23.4 source tree. One packaged Electron window rendered the
@@ -1094,6 +1101,16 @@ complete public input and exact workspace are verified. The Humanizer ZIP is
 an optional fixture. Local Manager updates require no account upload.
 [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 · [Claude Skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+Anthropic's public `brand-guidelines` is a second candidate for the
+no-upload Claude journey. Both files in its signed source tree match,
+including the complete instructions and Apache 2.0 license. Claude's
+directory documents Add, per-user disable and re-enable. Whether the
+authorized Cowork workspace offers this exact package remains unverified.
+For ChatGPT, use a public shared Skill only when its complete downloadable
+package matches the intended input and the exact account has a reversible
+per-user withdrawal control. Workspace deletion is permanent.
+[Public package and account controls](skill-stack-doctor/skills-recovery-map-20261118.json#account_skill_no_upload_candidates_20261125)
 
 On 24 November an isolated browser again received a security challenge and
 HTTP 403 at the public Claude entry. The tab was closed before account

@@ -4529,6 +4529,31 @@
     "documentation_check_20261125": "Public guidance confirms native ChatGPT Skills on eligible Business, Enterprise, Healthcare and Edu workspaces subject to settings. Ordinary Claude account Skills also support Free accounts with code execution enabled. Cowork needs a paid plan, with additional surface-specific eligibility. The Claude API library is separate. No authenticated account was queried in this check. Computer Use on Claude Desktop remains excluded by the user.",
     "native_input_route_20261125": "Use a documented account-native install or enable action with a suitable public Skill whose complete input can be verified. OpenAI documents install from Shared with me or Shared by workspace. Anthropic documents built-in and directory Skills with per-user toggles. The actual use, withdrawal or refusal, and restoration must pass on the specifically authorized target. Humanizer is a prepared optional fixture. Local Manager maintenance has no account upload step."
   },
+  "account_skill_no_upload_candidates_20261125": {
+    "observed_date": "2026-11-25",
+    "earlier_account_preflight": "/account_skill_preflight_20261122",
+    "claude": {
+      "directory_controls": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory",
+      "cowork_availability": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+      "candidate": {
+        "name": "brand-guidelines",
+        "source": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/brand-guidelines",
+        "commit_forge_verified": true,
+        "tree": "1dc8bd3584b80568edae7da16382363e24ecf0f0",
+        "files": [
+          {"path": "SKILL.md", "bytes": 2235, "git_mode": "100644", "git_blob": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59", "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"},
+          {"path": "LICENSE.txt", "bytes": 11345, "git_mode": "100644", "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9", "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"}
+        ],
+        "available_in_target_workspace": "Unverified. The public help article does not enumerate individual directory items."
+      },
+      "acceptance": "If the exact authorized Cowork workspace offers the candidate, match the complete package first. In the same workspace use a fictional slide styling brief with no preloaded palette. Verify native selection and useful output against the entry, including contrasting text, headings, body fonts and fallback and non-text accents. Disable through the personal directory control, verify the same native selection is unavailable, and re-enable and verify the complete input and selection return. Restore the initial personal setting after the test."
+    },
+    "chatgpt": {
+      "publisher_docs": "https://help.openai.com/en/articles/20001066-skills-in-chatgpt",
+      "acceptance": "Select an already shared public Skill in the specifically authorized eligible workspace. Verify the complete native download against its fixed source and confirm a reversible per-user withdrawal control before installing or using it. Workspace deletion is documented as permanent and does not qualify the reversible control."
+    },
+    "scope": "Public documentation and complete Claude candidate source only. No authenticated account check, upload, installation, toggle, job, or model inference. The two account lifecycles remain open."
+  },
   "hermes_launch_policy_managed_scope_20261122": {
     "hermes_revision": "f4664fcea64bd5cd9dbfa1b8e310bb5aee228a14",
     "fixture_root": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/hermes-launch-policy.6i3yntxz",
@@ -6321,6 +6346,19 @@
       "launch-refusal.json": "5127e1f3e8ded16586bff7e52888f0d6c1404dc5d84512a6e06026e94b004258",
       "foreground-change.json": "d3f41d9bf3eb8cf7d3156ff2d6e9a328ef5c93b69fb20a35e5482d2013455939"
     }
+  },
+  "hermes_desktop_background_entry_20261125": {
+    "observed_date": "2026-11-25",
+    "installed_source": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "upstream_main_and_installed_git_blobs": {
+      "apps/desktop/electron/main.ts": "33bdfc0f2045c67f1b68647f0f763f8bd430eed5",
+      "apps/desktop/electron/window-reveal.ts": "654969e7f71fbc124dc538f277c05a95323c9374"
+    },
+    "entry": "The app-ready handler creates the primary window before installing the application menu. Its reveal callback uses the original default BrowserWindow.show. The separate showInactive use is for an existing-window raise or overlay.",
+    "background_inventory": "agent-desktop 2.6 list-apps for the exact installed bundle identifier com.nousresearch.hermes returned no app.",
+    "prior_native_launch": "/hermes_macos_desktop_background_launch_20261124",
+    "accepted_guest": "/hermes_macos_guest_lifecycle_20261125",
+    "decision": "Reuse the native macOS guest acceptance. The host test needs an addressable existing window or a supported launch that preserves foreground. The installed app was not started."
   },
   "archify_v331_recovery_20261124": {
     "observed_at_utc": "2026-11-24T15:25:29Z",
