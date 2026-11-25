@@ -5362,7 +5362,53 @@
     "webapp_enabled": false,
     "caller_correction": "The initial probe omitted an os import and stopped before opening the listener. The corrected probe completed the HTTP journey.",
     "production_observation": "The native Dashboard status and backend migration report found no standalone Dashboard or serve process. The default gateway had webapp.enabled=false and retained its 24 November 18:01:24 CST start time and private loopback listener. The fixture made no request to that listener.",
-    "cutover_acceptance": "Include authenticated reads and Save denial on the gateway's private listener, alongside the standalone Dashboard and the protected agent tools. Reuse the earlier isolated Dashboard and agent receipts."
+    "cutover_acceptance": "Include authenticated reads and Save denial on the gateway's private listener, alongside the standalone Dashboard and the protected agent tools. Reuse the earlier isolated Dashboard and agent receipts.",
+    "filesystem_control": {
+      "observed_at_cst": "2026-11-25 18:26 CST",
+      "launcher": "Codex CLI 0.172.0 sandbox with a named workspace permission profile, loopback binding and workspace-only write access.",
+      "statuses_order": [
+        "unauthenticated_save",
+        "authenticated_read",
+        "authenticated_save",
+        "authenticated_readback"
+      ],
+      "result": "The original gateway listener returned each complete Skill and refused authenticated Save through both external-root selections. Write opens failed for the literal deployment alias and both resolved package paths. Each package retained its complete bytes and mode. The disposable workspace accepted a proposal.",
+      "dashboard_loaded_after_request": true,
+      "dashboard_loaded_before_request": false,
+      "fixture_removed": true,
+      "loopback": true,
+      "packages": [
+        {
+          "bytes": 90,
+          "mode": "0600",
+          "selection": "deployment_alias",
+          "sha256": "dca2c9a05e2007c944203f944c5a22df31e85f455d40059d1d1e999b4890a071",
+          "statuses": [
+            401,
+            200,
+            500,
+            200
+          ]
+        },
+        {
+          "bytes": 94,
+          "mode": "0600",
+          "selection": "canonical_root",
+          "sha256": "8d5464d2264402afc16b53f77e45b417e91692d7f60009016cafa2647a8b174c",
+          "statuses": [
+            401,
+            200,
+            500,
+            200
+          ]
+        }
+      ],
+      "probe_sha256": "210f69117177a2965da05837a467ee73f17d06673a0e7a033e5a495068cf1c2f",
+      "process_group_absent": true,
+      "proposal_outside_library": true,
+      "standalone_dashboard_launched": false,
+      "webapp_enabled": false
+    }
   },
   "hermes_native_proposal_lifecycle_20261125": {
     "observed_at_cst": "2026-11-25 10:09:57 CST",

@@ -836,8 +836,13 @@ no standalone Dashboard process. In the isolated HTTP fixture, the first
 request loaded the editor. Unauthenticated Save returned 401. Authenticated
 Read, Save, readback and Restore returned 200, and the complete 100-byte
 file returned at mode `0600`. The live default gateway retained its private
-listener and original start time. Include its authenticated editor in
-production write-denial acceptance.
+listener and original start time. A second isolated run confined the same
+gateway listener with the macOS sandbox. Read returned both complete
+entries through the deployment alias and the canonical root. Both Save
+requests failed, direct write opens were refused, and the files retained
+their bytes and modes. The disposable workspace accepted a proposal.
+Production acceptance still needs a supported gateway handoff and the same
+read and write-denial checks on the live listener.
 [Private gateway listener receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_gateway_private_listener_skill_editor_20261125)
 
 In an isolated profile, Hermes saved a Skill patch proposal outside the
