@@ -740,8 +740,11 @@ The classic Hermes CLI reached an explicit loopback remote from a
 disposable client home and refused after the listener closed. It left no
 local gateway lock. The same command from a disposable default home
 marked as externally owned refused before dialing and named the owner.
-The production remote, client home and authentication need a supported
-owner before cutover.
+The original gateway's authenticated loopback Webapp then accepted the
+classic CLI transport and returned its native missing-session refusal.
+Without the temporary token, and again after the listener stopped, the
+client exited without starting a gateway. Production profile ownership,
+provider access and the running Desktop require separate checks.
 [Classic CLI routing receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_classic_cli_remote_boundary_20261125)
 
 The original Dashboard editor saved a change to a locked Skill on a
