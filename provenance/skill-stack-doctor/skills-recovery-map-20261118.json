@@ -4868,11 +4868,23 @@
     "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
     "released_source": "8fc0374447313e276f6b9a2764bfc750190c966a",
     "result": "The installed source's original Desktop route and startup helpers reached a healthy loopback remote and kept the remote route. After the listener stopped, both a saved remote and a remote registry primary reselected during startup returned ECONNREFUSED. Neither path called local attach, runtime preparation or launch. The four owning source files matched v0.23.4.",
-    "scope": "A synthetic loopback HTTP probe exercised Desktop startup helpers without Electron or production account or profile state. Running Desktop reconnect, the host CLI's separate gateway-ensure path and AIGW-backed inference inside the isolated backend still require qualification.",
+    "scope": "A synthetic loopback HTTP probe exercised Desktop startup helpers without Electron or production account or profile state. Running Desktop reconnect and AIGW-backed inference inside the isolated backend still require qualification. The separate classic CLI receipt tests its explicit remote route.",
     "receipt": {
       "path": "build/evidence/hermes-desktop-remote-startup-20261125.json",
       "bytes": 4184,
       "sha256": "2739ffdd3f935d8f27c344230feed0bfc407dabc4587f878754bbf395bf2fbd5"
+    }
+  },
+  "hermes_classic_cli_remote_boundary_20261125": {
+    "observed_at": "2026-11-25T08:14:58+08:00",
+    "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "contract": "https://github.com/NousResearch/hermes-agent/blob/v0.23.4/website/docs/developer-guide/gateway-classic-cli.md",
+    "result": "With an explicit HERMES_TUI_GATEWAY_URL, the original classic CLI sent runtime.describe and session.resume to a disposable loopback WebSocket. After the listener closed the command exited one with no local fallback and the disposable gateway lock directory stayed empty. The same invocation from the disposable default home marked by the public profile-owner API refused before reaching the live fixture socket and named the marker owner.",
+    "scope": "Original source entry point using its committed dependency interpreter. The published launcher could not start in an empty dependency namespace. The WebSocket was a synthetic peer and refused the test resume before any model or real session. The temporary homes and listener were retired. A supported externally owned backend, its authentication handoff and the production client binding remain unproved.",
+    "receipt": {
+      "path": "build/evidence/hermes-classic-cli-remote-boundary-20261125.json",
+      "bytes": 2880,
+      "sha256": "2c961626a118c4a5ea49dd4c1e1d1710003b5d3698a5b26fe28492364fb2a2ab"
     }
   },
   "manager_temporary_file_and_merge_review_20261124": {

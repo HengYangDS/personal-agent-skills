@@ -723,7 +723,7 @@ The Hermes v0.23.4 Desktop startup helpers selected a registered remote
 in a loopback fixture. After the listener stopped, both the saved route
 and the registry primary reselected during startup returned a connection
 refusal without entering the local attach or launch paths. The running
-Desktop, host CLI and provider retain their separate acceptance gaps.
+Desktop and provider retain their separate acceptance gaps.
 [Remote startup evidence](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_remote_startup_20261125)
 
 The installed Hermes revision also refused to run a disposable default
@@ -735,6 +735,14 @@ returned the fixture to its previous stopped state. This qualifies the
 host-side refusal for the default profile. Production still needs a
 supported plugin that owns both the marker and the isolated backend.
 [Default-profile refusal](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_default_profile_external_owner_test_20261124)
+
+The classic Hermes CLI reached an explicit loopback remote from a
+disposable client home and refused after the listener closed. It left no
+local gateway lock. The same command from a disposable default home
+marked as externally owned refused before dialing and named the owner.
+The production remote, client home and authentication need a supported
+owner before cutover.
+[Classic CLI routing receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_classic_cli_remote_boundary_20261125)
 
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is
