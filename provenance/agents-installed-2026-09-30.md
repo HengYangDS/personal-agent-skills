@@ -1477,6 +1477,18 @@ MIT notice, original source binding and operating checkout.
 [Rebased recovery rehearsal](skill-stack-doctor/skills-recovery-map-20261118.json#addy_direct_pins_0618_20261125)
 [Delegate production receipt](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_delegate_1143_production_20261125)
 
+The original Manager published signed
+[`5c8809f`](https://github.com/HengYangDS/personal-agent-skills-library/commit/5c8809fbc210644a2db93cc5da96713119fae8d2).
+The only changed Git path is the recovery map. It now records the two matching
+live source revisions for Planning With Files. Both signed source revisions
+contain the same 28-file package tree, and the installed files match it in
+bytes and recorded modes. All 271 live source records and 479 registered
+targets match the updated map. A separate Manager fixture restored both map
+versions and their exact Git trees. An independent remote clone matched all
+4,562 tree entries and 3,365 distinct blobs. The operating checkout still
+points to `f4c0fb8`.
+[Source and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#planning_with_files_live_source_map_20261125)
+
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update
 replaced four files and preserved both notices, the original ID and both

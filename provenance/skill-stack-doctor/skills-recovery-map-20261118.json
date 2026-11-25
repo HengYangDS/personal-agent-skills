@@ -2617,6 +2617,37 @@
       "sha256": "65f0886ac8d80907ddf533a732985b290a33e2b2372284898844d2f36a6fd152"
     }
   },
+  "planning_with_files_live_source_map_20261125": {
+    "skill_id": "5adb16f7-1552-45ad-bc69-d5ebf43b7619",
+    "previous_recorded_revision": "8c2612cd00b91dfc676f9ee3a2ddf8d3c300ae7a",
+    "observed_source_and_remote_revision": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c",
+    "same_signed_package_tree": "9d6b4e937167e329f42834d2439728a7210e217f",
+    "package_files_matched_in_bytes_and_modes": 28,
+    "verified_live_records": {"source_rows": 271, "targets": 479, "target_mode": "symlink"},
+    "scope": "The production database was opened immutable and read-only for the exact source and target fields. The two revisions were the sole differences from the signed map. The backup update changed only those two map fields. The installed package, registry and operating checkout retained their preimages.",
+    "recovery": {
+      "predecessor": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+      "commit": "5c8809fbc210644a2db93cc5da96713119fae8d2",
+      "tag": "sm-v-20261125-123057-5c8809f",
+      "tree": "1f4c56784be2355d69669fab83733ba8e339534d",
+      "map_sha256": "4b478ebc0d9e47aec4c5266e20fad8aad6d31220f48eddd8dee81a2b71b8b19d",
+      "original_manager_restored_both_trees_and_map_bytes": true,
+      "original_manager_published_branch_and_tag": true,
+      "forge_verified": true,
+      "tree_entries": 4562,
+      "distinct_blobs": 3365,
+      "blob_stream_bytes": 88738271,
+      "blob_stream_sha256": "8a9391e0a6d9205ab0c58caa41fbc845bc1570859f7a7145a930b9bd5a67a219",
+      "operating_commit": "f4c0fb8745d69685f11eba298883b923246edbf4"
+    },
+    "archive": {
+      "path": "build/evidence/manager-planning-source-recovery-20261125.zip",
+      "bytes": 2298,
+      "sha256": "f80a6d62472472da094770f4c8a33a367b223d3666b1a087289bce20e755154f",
+      "entries": 4,
+      "release_condition": "Retain the native recovery and publication receipts and differential bundle through verified successor custody."
+    }
+  },
   "open_code_review_delegate_1143_production_20261125": {
     "skill_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
     "source": {"commit": "d4b79326813a157cbbb58356470c10ba57ba97f0", "tag": "skills-source-open-code-review-delegate-1.14.3-target-checkout", "tag_object": "381e079424488ae4f0a911bfff2157d717f811ea", "forge_verified": true, "lineage": "../open-code-review-delegate/lineage.json#/target_revision_adaptation_20261125"},
