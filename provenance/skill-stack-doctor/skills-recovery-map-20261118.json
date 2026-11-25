@@ -2580,6 +2580,23 @@
       "entries": 9
     }
   },
+  "open_code_review_1143_detached_target_rule_20261125": {
+    "runtime": "open-code-review 1.14.3 darwin/arm64",
+    "reported_modes": [
+      "commit",
+      "range"
+    ],
+    "target_commit": "c595085d7e603b866382c8fc84da15fb025fff6f",
+    "range_base": "bfeea4360a2e9e9f54540fbca9df5289c0301755",
+    "target_rule_sha256": "dd7efe7413899d0e9b27ef60c9335100f1a86a0af6afd86b4603c6c043da5a28",
+    "result": "Both native preview and rule resolution selected the target-revision project rule in an original detached Git worktree. The separate dirty checkout and historical fixture were preserved. A caller operating directly in a dirty checkout remains subject to the earlier rule-resolution result.",
+    "scope": "Both previews listed the rule file and counter file. Rule lookup was tested for the counter file. The detached checkout and disposable clone were removed.",
+    "receipt": {
+      "path": "build/evidence/ocr-1143-detached-target-rule-20261125.json",
+      "bytes": 3267,
+      "sha256": "65f0886ac8d80907ddf533a732985b290a33e2b2372284898844d2f36a6fd152"
+    }
+  },
   "open_code_review_1143_manager_lifecycle_20261125": {
     "observed_at_utc": "2026-11-25T05:31:53.728149+00:00",
     "manager_version": "1.44.0",

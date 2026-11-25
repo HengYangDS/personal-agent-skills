@@ -1252,6 +1252,14 @@ matches in both publisher releases. The production read verified 12 targets
 per package and both v1.13.8 bindings.
 [Isolated lifecycle and signed tag round trip](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_manager_lifecycle_20261125)
 
+The native delegate commands also selected the committed rule for
+`src/counter.go` when both preview and rule lookup ran in a detached Git
+worktree at the target revision. This passed for an exact commit and an
+explicit range. The separate dirty checkout retained its changes. The
+publisher's current instructions still allow rule resolution from the
+caller’s checkout, so the v1.13.8 production bindings remain selected.
+[Detached target rule receipt](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_1143_detached_target_rule_20261125)
+
 The original Manager updated [Answer Me With HTML](answer-me-with-html/lineage.json)
 to `v0.6.1` through the signed complete distribution. The guarded update
 replaced four files and preserved both notices, the original ID and both
