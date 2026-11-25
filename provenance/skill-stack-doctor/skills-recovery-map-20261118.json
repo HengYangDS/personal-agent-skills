@@ -5174,6 +5174,48 @@
       "release_condition": "Retain until a verified successor takes custody."
     }
   },
+  "addy_shipping_checklists_0618_20261125": {
+    "source": "9877d83e511a0637c1362096ac9186ab8448741e",
+    "publisher_release": "0.6.18",
+    "isolated": {
+      "path": "build/evidence/addy-0618-shipping-native-lifecycle-20261125.json",
+      "bytes": 5466,
+      "sha256": "d24480df0a82af6ef09d752761e8ae407a9112b2b71af805b67dacaf49362e75"
+    },
+    "disposition": "The complete upstream entry changes four references to package-local paths. The relocated Definition of Done and performance files match the publisher bytes. The accessibility and security files retain the current shared bytes. Their complete differing publisher counterparts remain in source provenance.",
+    "production": {
+      "id": "abace1d4-0732-49eb-b99d-101d87dc9441",
+      "source_branch": "main",
+      "targets": [
+        "codex",
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "result": "Original Manager applied the signed distribution to the same ID. The prior HTTPS source, explicit main branch, operations tag, empty preset membership, native metadata, four literal links and external shared files retained their state.",
+      "readers": "Fresh Codex app-server, Hermes skill_view and OpenCode debug file read returned all six files. Cursor verification covers its literal link and files. No model turn or running Desktop operation."
+    },
+    "recovery": {
+      "commit": "b7249baaf26d1d105164f80dc4fba4b30cedf31f",
+      "tag": "sm-v-20261125-042249-b7249ba",
+      "tree": "9ce83063812bba55dd6efe58bce127addef0c613",
+      "entries": 4560,
+      "distinct_blobs": 3364,
+      "complete_blob_stream_bytes": 88716530,
+      "complete_blob_stream_sha256": "1a4811d181ee9431944e4083ea694e84e9780d3ad4bacd043e9f9944a52fde3c",
+      "map_sha256": "8becd6d573f791e3a8bb00a289b3020e1505ba4cfe58d550063975009da4b372",
+      "forge_verified": true,
+      "predecessor": "0f3108e13cee5a2601e3926cadc8e5aacd2423c6",
+      "scope": "Original Manager restored both signed snapshot trees in isolation and published the tested successor. The candidate matched 271 live records, 479 targets and all 3358 package files and modes. Independent fetch verified the complete tree and bytes, including equality of all four package-local and retained shared copies."
+    },
+    "archive": {
+      "path": "build/evidence/addy-0618-shipping-recovery-20261125.zip",
+      "bytes": 2563,
+      "sha256": "15222d6e724cda785f1323a61f18f0868e6f806992fb6c3ea1ca6c79bcdded02",
+      "entries": 5,
+      "release_condition": "Retain until a verified successor takes custody."
+    }
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",

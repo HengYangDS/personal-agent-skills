@@ -1427,6 +1427,22 @@ package files. Manager published the tested recovery map, which matches
 readback verified 4,554 tree entries and 3,364 distinct blobs.
 [Frontend packaging and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_frontend_checklist_0618_20261125)
 
+The original Manager also updated `shipping-and-launch` from signed
+[`9877d83`](https://github.com/HengYangDS/personal-agent-skills/commit/9877d83e511a0637c1362096ac9186ab8448741e).
+The complete Addy 0.6.18 entry resolves all four references inside the
+package. Definition of Done and performance match the official release.
+The accessibility and security checklists retain the existing shared
+bytes, with the two differing originals in source provenance. The
+isolated Hermes reader refused all six files after withdrawal and read
+them after restoration. The inverse update restored the same ID after
+the fixture's guarded reference additions were verified and removed.
+Production kept the HTTPS source, explicit `main` branch and four links.
+Codex, Hermes and OpenCode's debug reader returned all six files. Manager
+published the tested recovery map. Its 271 IDs, 479 targets and 3,358
+package files match production. Independent readback matched all 4,560
+tree entries and 3,364 distinct blobs.
+[Launch packaging and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_shipping_checklists_0618_20261125)
+
 The original Manager updated `debugging-and-error-recovery` from signed
 distribution commit
 [`c022e8d`](https://github.com/HengYangDS/personal-agent-skills/commit/c022e8de4c648054855876a7767e80a0b56903a0).
