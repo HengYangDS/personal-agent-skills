@@ -992,11 +992,18 @@ Cowork requires a paid plan, with separate web availability by plan.
 Account acceptance requires a specifically authorized workspace on the
 eligible surface. The user excluded Computer Use on Claude Desktop.
 
+Use a documented account-native route for the public test input.
+ChatGPT can install a Skill already shared with the user or workspace.
+Claude can enable a suitable public Skill from its directory.
+These routes can qualify use, withdrawal and restoration when the
+complete public input and exact workspace are verified. Humanizer was
+one prepared fixture. Local Manager updates require no account upload.
+[ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+· [Claude Skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
 On 24 November an isolated browser again received a security challenge and
 HTTP 403 at the public Claude entry. The tab was closed before account
-discovery. The public support pages still describe the same workspace
-requirements. The verified Humanizer ZIP remains ready for an eligible,
-specifically authorized workspace. This continuation used only the web entry.
+discovery.
 
 The [native toggle fixture](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_toggle_websocket_20261122)
 exercised the Dashboard setter and original command handlers on one
@@ -1038,6 +1045,13 @@ The exact production preimages were preserved. Both packages passed isolated
 same-ID update, rollback and reapply. Production kept both original IDs,
 all six affected links and all 479 registered paths. The existing publisher
 version of Fireworks was unchanged.
+
+The native Hermes curator ledger attributes the four captured audit-file
+changes to one parent session. The recorded hashes match the retained originals.
+Both restored Fireworks references match their publisher preimages, and
+the two superseded versions match their retained captures. Whether automatic
+review or an explicit `/refine` started the recorded work remains unresolved.
+[Attribution and original-file custody](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
 
 The [new recovery map](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
 matches 271 IDs, 479 registered paths and 2,951 file records in production.

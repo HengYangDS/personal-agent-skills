@@ -4023,7 +4023,14 @@
       "reviewed-production-map-candidate.json": "56e1565b627e98f83bf3a5ebf948897208385666741f18cc57963ef1b2149b03"
     },
     "result": "Two rollback-tested packages match the signed source and their six live links. The source-only changes preserve the library identities, explicit selections and all unrelated bindings. The candidate adds one per-package file record. The other 186 updated source revision records point to the same package subtrees.",
-    "custody": "Preserve the complete live preimages and candidate recovery input until the exact signed recovery and backup acceptance."
+    "custody": "The three evidence-auditor originals match the complete private backup at f4c0fb8745d69685f11eba298883b923246edbf4. The two skill-stack-doctor originals are retained byte for byte in hermes-review-preimage-20261121/. The original manifest above records all five file digests and modes.",
+    "curator_attribution_readback_20261125": {
+      "scope": "Native Hermes curator ledger on the workstation, bounded to the three physical library packages and the period from 18 November through the 21 November preimage capture.",
+      "changed_paths": {"evidence-auditor": 16, "skill-stack-doctor": 4, "fireworks-tech-graph": 3},
+      "audit_packages": "The two lineage entries per package name four ledger records. All four after hashes match the kept file bodies, and the ledger assigns them to one parent session. The capture manifest and all five file bytes and modes were reverified.",
+      "fireworks": "Both live publisher references match the first before hashes of ledger entries 64425aefd206 and cb166808e2fe. Both retained superseded files match the last after hashes of e5e9ac5bcb9f and cb166808e2fe and have mode 0600.",
+      "limit": "The ledger records actor curator. It does not determine whether review happened automatically or followed an explicit /refine, and it does not rule out unlogged edits."
+    }
   },
   "reviewed_recovery_publication_20261121": {
     "receipt_root": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6",
@@ -4356,7 +4363,8 @@
       "result": "An isolated browser tab visited the public Claude entry point and received HTTP 403. It identified no account or workspace and was closed. The Claude Desktop app was not operated during this check. Anthropic documents Cowork on the web and personal Skill controls in Customize. The Claude API has an independently scoped Skill library."
     },
     "effects": "Both account Skill libraries were left untouched. The verified complete public Humanizer ZIP remains available for an eligible authorized surface.",
-    "documentation_check_20261125": "Public guidance confirms native ChatGPT Skills on eligible Business, Enterprise, Healthcare and Edu workspaces subject to settings. Ordinary Claude account Skills also support Free accounts with code execution enabled. Cowork needs a paid plan, with additional surface-specific eligibility. The Claude API library is separate. No authenticated account was queried in this check. Computer Use on Claude Desktop remains excluded by the user."
+    "documentation_check_20261125": "Public guidance confirms native ChatGPT Skills on eligible Business, Enterprise, Healthcare and Edu workspaces subject to settings. Ordinary Claude account Skills also support Free accounts with code execution enabled. Cowork needs a paid plan, with additional surface-specific eligibility. The Claude API library is separate. No authenticated account was queried in this check. Computer Use on Claude Desktop remains excluded by the user.",
+    "native_input_route_20261125": "Use a documented account-native install or enable action with a suitable public Skill whose complete input can be verified. OpenAI documents install from Shared with me or Shared by workspace. Anthropic documents built-in and directory Skills with per-user toggles. The actual use, withdrawal or refusal, and restoration must pass on the specifically authorized target. Humanizer is a prepared optional fixture. Local Manager maintenance has no account upload step."
   },
   "hermes_launch_policy_managed_scope_20261122": {
     "hermes_revision": "f4664fcea64bd5cd9dbfa1b8e310bb5aee228a14",
