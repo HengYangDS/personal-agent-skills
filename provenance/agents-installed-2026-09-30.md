@@ -1231,8 +1231,15 @@ The native snapshot follow-up restored the original package, MIT notice,
 in isolation. Reapplying the candidate also restored its complete tree.
 The next native update check still used the previously resolved Git URL.
 Changing only a tag in that disposable previous remote changed the check
-result even though the recorded source had already returned to the
-publisher. The effective update route remains unqualified for promotion.
+result even though the recorded source had returned to the publisher.
+A subsequent isolated test cleared the stale Git fields with an identical
+same-ID local bind. The native no-force rebind recorded the original
+publisher revision after temporarily staging the preserved MIT notice
+outside the fixture library. After restoring the notice, the original
+upstream check returned up to date. The small fixture omitted the
+production Default preset definition, and Manager generated one during
+that last bind. Full recovery with the existing preset and signed
+candidate publication still need acceptance before production promotion.
 
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
