@@ -1243,9 +1243,15 @@ restored the complete predecessor and its effective upstream lookup with
 a clean isolated checkout. The signed distribution contains the original
 entry, package-local reference and full MIT notice. Original Manager
 resolved the signed tag and signed a candidate backup in a disposable clone.
-It restored both exact Git trees. Production still uses 0.6.13. The prepared
-backup is retained for promotion after the live rollback path accounts for
-the current operating checkout and mixed file modes.
+It restored both exact Git trees. A package-only inverse on a copy of the
+production checkout restored the original package, effective publisher
+lookup, four links and preset. All 4,565 inventoried paths and the Git
+HEAD, index and dirty status matched the preimage. The isolated inverse
+temporarily moved the preserved MIT notice out of the package to bind the
+raw publisher subtree. Manager 1.44.0 refuses that no-force source binding
+with the notice in place. Its full snapshot restore would first commit the
+dirty checkout. Production remains at 0.6.13 and the signed backup candidate
+is held pending a native inverse that preserves the notice and checkout.
 
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
