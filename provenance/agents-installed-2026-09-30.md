@@ -1317,6 +1317,16 @@ upstream 0.6.13 folder still omits that file. A rollback to a complete
 redistribution would change the existing publisher binding.
 [Maintainer decision](https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267)
 
+The existing signed `skills-source-2026-10-03` archive contains both
+production 0.6.13 files, including the complete MIT notice. Original
+Manager 1.44.0 bound that signed tag without force in an isolated database.
+Both file inodes, bytes and modes, the Skill ID, four links and Default
+preset were preserved. An uncached native check returned `up_to_date`.
+The same native command refused the direct publisher tag while both files
+were in place. Keep the archive for content recovery and retain the
+production publisher pin until its complete inverse qualifies.
+[Signed predecessor binding receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_incremental_signed_predecessor_binding_20261125)
+
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
 The selected Archify and Fireworks tags remain the latest stable releases.

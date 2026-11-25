@@ -5554,6 +5554,68 @@
       }
     }
   },
+  "addy_incremental_signed_predecessor_binding_20261125": {
+    "observed_at_cst": "2026-11-25 18:48 CST",
+    "runtime": "Original Skills Manager 1.44.0",
+    "scope": "One isolated Manager database reconstructed from the exact Skill and preset metadata preimage. Four agent paths were provisioned inside the fixture. No production update or consumer invocation.",
+    "archive_signed_tag_object": "ea0d9d108b073c8a0cfa609dfef66e3c9f003a93",
+    "archive_forge_verified": true,
+    "verification": "GitHub verified the archived tag and its commit. The two complete remote blobs were identical to the signed production recovery row. Manager resolved the signed archive ref, previewed content_changed=false, applied the same-ID bind, and reported up_to_date on an uncached check. A normal publisher preview and confirmation were refused while both exact files remained present.",
+    "fixture_setup_corrections": "The first two isolated setups lacked the Manager schema metadata and then the expected agent directories. Both failures preceded source binding. The successful fixture included the existing schema and four agent directories.",
+    "decision": "Retain the verified signed archive as a complete 0.6.13 file recovery source. The archive sets a different effective Git URL. Production retains the direct publisher pin pending an inverse that preserves the license, publisher binding and current checkout.",
+    "default_preset_exact_bytes": true,
+    "direct_publisher_refusal": {
+      "code": "COMMAND_FAILED",
+      "content_changed": true,
+      "message": "New source content differs from the current library copy; re-run with --dry-run to inspect, or --force to overwrite",
+      "revision": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "tag": "0.6.13"
+    },
+    "files": [
+      {
+        "bytes": 1068,
+        "mode": "0644",
+        "path": "LICENSE",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+      },
+      {
+        "bytes": 9629,
+        "mode": "0644",
+        "path": "SKILL.md",
+        "sha256": "df66536610071727feae1ca95f3c391c248ad828041750ccd3699cce763aa00b"
+      }
+    ],
+    "fixture_removed": true,
+    "historical_archive_bind": {
+      "content_changed": false,
+      "native_forced_check": "up_to_date",
+      "revision": "264a1baba1d77c10dd5ace75b58a0ca038149885",
+      "source": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "tag": "skills-source-2026-10-03"
+    },
+    "identical_file_inodes_modes_bytes": true,
+    "isolated": true,
+    "literal_links_retained": [
+      "codex",
+      "cursor",
+      "hermes",
+      "opencode"
+    ],
+    "preset_ids": [],
+    "production_recovery": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+    "skill_id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
+    "tags": [
+      "engineering"
+    ],
+    "local_reproduction_archive": {
+      "path": "build/evidence/addy-incremental-signed-predecessor-binding-20261125.zip",
+      "bytes": 4557,
+      "sha256": "c872aa1d0d56f17a12de171e3ce39a1be03bcf39db925aaff9efa5991bcfa29f",
+      "entries": 2,
+      "release_condition": "Retain until the direct source rollback passes or a qualified successor takes custody."
+    }
+  },
   "addy_test_driven_development_0618_20261125": {
     "observed_at_cst": "2026-11-25 10:36:34 CST",
     "publisher_release": "0.6.18",
