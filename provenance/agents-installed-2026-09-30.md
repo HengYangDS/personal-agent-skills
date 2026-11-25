@@ -1057,8 +1057,9 @@ version of Fireworks was unchanged.
 The native Hermes curator ledger attributes the four captured audit-file
 changes to one parent session. The recorded hashes match the retained originals.
 Both restored Fireworks references match their publisher preimages, and
-the two superseded versions match their retained captures. Whether automatic
-review or an explicit `/refine` started the recorded work remains unresolved.
+the two superseded versions are preserved in the private source repository.
+Whether automatic review or an explicit `/refine` started the recorded work
+remains unresolved.
 [Attribution and original-file custody](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
 
 The [new recovery map](skill-stack-doctor/skills-recovery-map-20261118.json#reviewed_hermes_production_and_map_candidate_20261121)
@@ -1386,7 +1387,10 @@ Manager published signed
 [`bf13211`](https://github.com/HengYangDS/personal-agent-skills-library/commit/bf132114ece39c58a3deb9d34f2ec19dc04f9111).
 The tested map covers 271 Skill records, 479 literal links and 3,359 package
 files and modes. Independent readback matched 4,562 tree entries and 3,365
-distinct blobs. The original Manager rebuilt the isolated
+distinct blobs. Comparing the 90 approved source changes with this map and
+with live Manager records confirmed the same HTTPS URLs and default-branch
+bindings. Gemini CLI and GitHub Copilot were both disabled.
+The original Manager rebuilt the isolated
 `incremental-implementation` candidate on `bf13211` and restored both exact
 Git trees. The new candidate preserves both Open Code Review packages and
 all other map rows. The first restore used a restrictive process umask and
