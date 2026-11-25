@@ -743,9 +743,19 @@ marked as externally owned refused before dialing and named the owner.
 The original gateway's authenticated loopback Webapp then accepted the
 classic CLI transport and returned its native missing-session refusal.
 Without the temporary token, and again after the listener stopped, the
-client exited without starting a gateway. Production profile ownership,
-provider access and the running Desktop require separate checks.
+client exited without starting a gateway.
 [Classic CLI routing receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_classic_cli_remote_boundary_20261125)
+
+The classic CLI next used the selected AIGW provider through a Hermes
+gateway under the installed macOS sandbox. The gateway expanded the full
+signed `evidence-auditor` entry. It refused both write opens through the
+actual deployment alias and canonical path and wrote its proposal in the
+disposable workspace. The model completed the synthetic audit. During a
+caller-led fixture restart, the CLI refused the unavailable remote without
+starting a local gateway. The replacement returned the full Skill and
+refused both writes again. The production supervisor, profile ownership
+and running Desktop remain open.
+[Protected remote and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_protected_remote_aigw_recovery_20261125)
 
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is

@@ -4898,6 +4898,18 @@
       }
     }
   },
+  "hermes_protected_remote_aigw_recovery_20261125": {
+    "observed_at": "2026-11-25T08:31:17+08:00",
+    "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "result": "The original Hermes gateway ran under the installed Codex macOS sandbox and exposed its authenticated Webapp only to loopback. Its original CLI submitted one synthetic audit via the explicit remote connection. The gateway expanded the complete signed 9755-byte evidence-auditor entry and retained the existing AIGW key_cmd and Anthropic Messages transport. The 73-word result distinguished the endpoint, unit tests, pending deployment and required fresh proof. Both write opens through the actual Hermes alias and canonical Skill path returned EPERM. The fixture wrote a proposal in its own workspace.",
+    "recovery": "The caller stopped the first protected process. The same remote CLI reported a connection failure without starting a local gateway. A second process launched under the same sandbox and restored authenticated access. It expanded the complete Skill and repeated both write refusals. Both owned test sessions were deleted and lookups refused. This was an explicit caller-led restart of the fixture processes.",
+    "controls": "The first model response completed but exceeded the 110-word bound by four words. The second used four named bullets and met the bound. The cleanup caller removed the second sandbox wrapper before its gateway finished writing shutdown files. Independent checks confirmed the registered gateway processes had exited and both exact fixture roots had no open holders before removing their remaining owned files. The production gateway retained its original start time and the production entry retained its exact bytes.",
+    "scope": "One deployed Skill with a proposal control, one model task and one no-model recovery probe in an owned fixture. Production still needs a supported owner that binds supervised startup and native profile ownership, and an actual running Desktop acceptance.",
+    "receipts": {
+      "first_trial": {"path": "build/evidence/hermes-protected-remote-aigw-20261125.json", "bytes": 6679, "sha256": "b5bb5f740524eb459bffe27ec95a9c4fb4199d1cf915cc3eeb67c418ae2cc027"},
+      "recovery_trial": {"path": "build/evidence/hermes-protected-remote-aigw-recovery-20261125.json", "bytes": 4967, "sha256": "999a54f82b35a31fe3284f2cb336cbff5483327a7b06d5dc55da67966f3ec10c"}
+    }
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",
