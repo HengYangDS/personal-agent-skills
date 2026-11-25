@@ -1205,6 +1205,19 @@ root notices and 30 deployment links. Six explicit Addy `0.6.13` pins are
 retained. Three of their entries differ in `0.6.17`. The upstream MIT notice
 for `observability-integrator` remains at the publisher repository root.
 
+The Addy 0.6.18 review found five changed packages among those six pins.
+All five match the complete package subtrees at the release's signed parent
+and preserve the MIT notice. The original Manager and Hermes passed the
+isolated same-ID update, withdrawal, refusal, restoration and rollback.
+The release tag and commit are unsigned, and the original Manager cannot
+resolve the signed commit as a direct source. The `using-agent-skills`
+candidate also routes to an unqualified `accessibility-engineering` entry.
+Production still matches the five signed recovery rows, ten files and 21
+deployment paths. The old relative references were absent at the paths
+derived from the deployment aliases. The shared references remain available
+from the canonical library. All six pins are retained.
+[Addy direct-pin review](skill-stack-doctor/skills-recovery-map-20261118.json#addy_direct_pins_0618_20261125)
+
 The [versioned direct source review](skill-stack-doctor/skills-recovery-map-20261118.json#versioned_direct_source_review_20261119)
 matched 552 publisher files and 53 deployment links across eight pinned Skills.
 The selected Archify and Fireworks tags remain the latest stable releases.
