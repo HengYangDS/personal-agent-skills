@@ -795,6 +795,14 @@ a proposal. A production launch owner still needs to bind this filesystem
 policy to every applicable host entry.
 [macOS Dashboard sandbox receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_macos_dashboard_sandbox_20261125)
 
+The installed Hermes CLI also started an original Dashboard listener inside
+a named Codex macOS permission profile. The profile allowed loopback binding
+and workspace writes. Over HTTP, both path configurations returned the full
+entry before and after Save failed. An unauthenticated Save returned 401 in
+each case. The package kept mode `0600`. The listener ended and the native
+API cleared both fixture ownership markers.
+[Native Dashboard listener receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_native_socket_20261125)
+
 A read-only check after the Remotion update resolved all 135 Manager Skills
 on the installed default profile and matched every entry with signed
 `8a9ab2b`. The installed Hermes path guard returned a refusal for every
