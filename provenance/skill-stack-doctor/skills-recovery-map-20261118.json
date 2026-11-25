@@ -4921,6 +4921,19 @@
       "closeout": {"path": "build/evidence/hermes-protected-remote-launchd-closeout-20261125.json", "bytes": 274, "sha256": "8d433a06cbf18d0cbf900a75177c5ec0a12815ebcc6e4b9ca6253bd0ae24900a"}
     }
   },
+  "hermes_dashboard_profile_ownership_20261125": {
+    "observed_at_cst": "2026-11-25 08:59:31 CST",
+    "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "route": "GET and PUT /api/skills/content with explicit selection of an externally marked named profile",
+    "result": "The original ASGI application received requests through FastAPI TestClient with the original authentication middleware. The unmarked launch profile selected a separate disposable named profile. After the original plugin API marked the selected profile, unauthenticated Save returned 401 and authenticated Read, Save, readback and Restore all returned 200. The 95-byte sentinel changed on disk and returned to its original bytes and mode 0640. The marker was still present after the changed readback. The original API cleared the marker before the fixture was removed.",
+    "failed_control": "The first CLI launch timed out during isolated runtime provisioning before an HTTP listener reported ready. No request was submitted. The postflight found the temporary root absent and no matching live process. The successful result is limited to the original application and middleware in process, without server startup, a socket or an application lifespan.",
+    "production_dependency": "A supported production owner must protect the package paths from the authenticated editor on other running host profiles as well as the chosen gateway. The test used only a temporary external directory and kept the production gateway at its existing start time.",
+    "receipt": {
+      "path": "build/evidence/hermes-dashboard-profile-ownership-20261125.json",
+      "bytes": 1303,
+      "sha256": "624137f86fdae24e7805ba5e0a11ce421d14515a2a4f982113771875758e3d13"
+    }
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",

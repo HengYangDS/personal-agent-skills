@@ -777,6 +777,15 @@ approval and operator editing. Include the authenticated editor in
 production cutover acceptance and keep Manager as the library writer.
 [Editor write-boundary receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_authenticated_editor_write_boundary_20261125)
 
+The external ownership marker also leaves the authenticated Skills editor
+available when an unmarked Dashboard selects a marked profile. The installed
+revision's original ASGI application returned the full temporary entry,
+saved and read back a change, and restored the original bytes and mode.
+Unauthenticated Save returned 401. A production owner must cover this
+request path as well as gateway startup and agent tool writes. The trial
+exercised the application and its middleware in process.
+[Dashboard profile ownership receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_profile_ownership_20261125)
+
 A read-only check after the Remotion update resolved all 135 Manager Skills
 on the installed default profile and matched every entry with signed
 `8a9ab2b`. The installed Hermes path guard returned a refusal for every
