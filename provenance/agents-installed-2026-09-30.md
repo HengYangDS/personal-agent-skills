@@ -678,6 +678,18 @@ Any checkout adoption that rewrites those paths needs to preserve that mode.
 Manager's two upstream line-ending fixes leave the dirty-file case intact.
 [Current adoption preflight](skill-stack-doctor/skills-recovery-map-20261118.json#current_production_boundary_preflight_20261125)
 
+The 25 November comparison against signed `bf13211` loaded its tree into
+a disposable Git index and compared it with the production worktree.
+The 580-path signed delta comprises 425 additions, 139 modifications and
+16 deletions. All 560 changed package files have their recorded POSIX modes,
+including the 21 Remotion files at `0600`. The preview found two visible
+differences. The tracked recovery map is older, and an untracked Manager
+metadata temporary file has the same bytes and mode as its final record.
+Production HEAD, index, database metadata and Git status matched their
+preimages. The remaining operation needs a native Manager path that adopts
+the verified tree without rewriting package paths or altering permissions.
+[Signed-tree index comparison](skill-stack-doctor/skills-recovery-map-20261118.json#manager_exact_checkout_preflight_20261125)
+
 During the check, another process replaced the production Hermes gateway at
 18:01 CST. The replacement ran v0.23.4 with two local commits. Neither changed
 the service identity verifier. The active profile still used `local` with 137

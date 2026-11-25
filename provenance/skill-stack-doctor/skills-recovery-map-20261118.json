@@ -6444,6 +6444,26 @@
       "populated_destination": "REPO_TARGET_NOT_EMPTY",
       "empty_destination": "Schedules relocation of the current library tree, including its existing checkout, for the next launch.",
       "scope": "Released implementation and its existing save-entry regression reviewed. No application launch, configuration write or migration was attempted."
+    },
+    "signed_index_projection_20261125": {
+      "observed_at": "2026-11-25T19:21:18+08:00",
+      "operating_head": "f4c0fb8745d69685f11eba298883b923246edbf4",
+      "verified_remote_commit": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
+      "remote_tree": "ae263b94e347417d5e28822fafb1cae21df74529",
+      "snapshot_ref": "sm-v-20261125-081850-bf13211",
+      "snapshot_ref_type": "Direct ref to the forge-verified commit",
+      "signed_map_sha256": "10a535c4d99f5a2fe7bf67676d96c4b7d46d335a3456b60f574d9d5b520a4998",
+      "prior_git_status_entries": 580,
+      "signed_delta_paths": {"added": 425, "modified": 139, "deleted": 16},
+      "changed_package_files_at_signed_posix_modes": {"0600": 21, "0644": 538, "0755": 1},
+      "posix_mode_mismatches": 0,
+      "visible_differences": [
+        {"path": "deployment-targets.json", "status": "tracked modification", "sha256": "1a1a6e7e80e07f5276f2b741bfc2d4db3c66f0de2d7f966069be03e0df7ea790"},
+        {"path": ".skills-manager/skills/d4dd1013-80b4-4405-a8d3-fda87d034526.json.tmp.01a1fddc-1522-7012-8b0e-27ca4b94978e", "status": "untracked outside signed delta", "sha256": "09d7aea91603e035ffe8137421d88f4140f376d31b71e6c7db95659e17fbab75", "same_bytes_and_mode_as_final": true}
+      ],
+      "method": "Fetch signed main into a disposable Git object store with the existing operating object database as a read-only alternate. Set the disposable HEAD and index to the signed target, then compare git status against the production worktree with optional locks disabled. Compare every changed package path with the exact signed map mode. The preview excludes Git-ignored data.",
+      "caller_corrections": "The first disposable store lacked the operating base commit. Resolve it through the existing read-only object alternate. A second probe compared status with no HEAD in the disposable store, which classified every indexed file as added. Set the disposable HEAD to the same signed revision as its index before interpreting the status.",
+      "production_boundary": "The operating HEAD, index bytes, database size and mtime, and full Git status matched before and after. No process held the physical Manager database or lock in the follow-up. Manager 1.44.0's default pull still commits dirty state before checking history, and the system merge and snapshot restore have the existing worktree and mode limits. The preview qualifies the Git comparison only. Adopt through a supported native operation preserving modes, local custody and already verified remote history."
     }
   },
   "manager_clean_pull_mode_readback_20261125": {
