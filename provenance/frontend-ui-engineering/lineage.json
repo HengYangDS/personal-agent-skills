@@ -169,5 +169,27 @@
     "shared_reference": "Keep the existing WCAG 2.1 AA checklist, SHA-256 bf6448af1a98833dcd5974ca4a823aef3c5d99873446fdfe9e64020d3fb8cd2f, while the upstream body and new checklist name different conformance baselines.",
     "isolated_lifecycle": "build/runtime/work/skills-recovery-map-20261118/source-public-check/addy-shared-reference-review-20261119/frontend-0617/isolated-lifecycle.json",
     "isolated_lifecycle_sha256": "211ca3b9bf0c7c78743af852840b9284adf8e6d0a6c5924659e2dc7bceeda17d"
+  },
+  "publisher_refresh_20261125": {
+    "release": "0.6.18",
+    "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "publisher_revision_forge_verification": "unsigned",
+    "publisher_package_git_blobs": {
+      "SKILL.md": "cdb6a19a02b75761dc535a16b3b741fb4bd2d1fb",
+      "references/shared/accessibility-checklist.md": "48f15da2526662bf14c3f0703c2920b5b0e40ce5"
+    },
+    "retained_root_mit_notice_git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+    "publisher_checklist_original": "provenance/frontend-ui-engineering/publisher-0.6.18-accessibility-checklist.md",
+    "distribution_checklist": {
+      "path": "references/shared/accessibility-checklist.md",
+      "git_blob": "214ab49b504869227015bfd8eaaeb44e4355467e",
+      "source": "https://github.com/HengYangDS/personal-agent-skills-library/blob/45abe170a6e66618a1ace85164505eb42cd44ee5/shared-resources/references/accessibility-checklist.md"
+    },
+    "adaptation": "Retain the complete publisher entry and its package-local reference path. At that path place the exact previously deployed checklist so the entry and reference both use WCAG 2.1 AA. The complete 2.2 AA publisher checklist is preserved as an original. The shared compatibility file and other consumers remain in place.",
+    "native_lifecycle": {
+      "path": "build/evidence/addy-0618-frontend-native-lifecycle-20261125.json",
+      "bytes": 3192,
+      "sha256": "f40c5d1313e32ff6eebcf9748e5f6ad3085e02b124ad88745be7515455327831"
+    }
   }
 }
