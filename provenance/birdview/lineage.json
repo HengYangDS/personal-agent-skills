@@ -111,5 +111,58 @@
     },
     "warm_agent_discovery_content_refresh_natural_trigger_and_gui": "Unproved; no user-session restart/model call or automatic project mode change",
     "new_standalone_compatibility_and_review_entry_deployment": "Not installed separately; the full existing Birdview bundle contains both original routes. No new ID or consumer selection is inferred."
+  },
+  "stable_candidate_review_20261125": {
+    "release": "https://github.com/Qiuner/birdview/releases/tag/v0.5.0",
+    "release_commit": "9ee285d1668936d03a5d2ea78607a87314bd211e",
+    "release_tree": "9576f6c54adedde6cae11469671fb5e3e672abfe",
+    "release_tag_and_commit_signed": false,
+    "nearest_signed_parent": "4c49a83ac6b8df9499538fc367d50e6d5e7095e5",
+    "signed_parent_tree": "e62ad83f5a65b139fdf82e8257bf15e0e6639b24",
+    "signed_parent_forge_verified": true,
+    "release_paths_changed_after_signed_parent": [
+      "README.md",
+      "README.zh.md",
+      "docs/i18n.json",
+      "docs/release-notes-0.5.0.md",
+      "docs/release-notes-0.5.0.zh.md",
+      "examples/review.html",
+      "package-lock.json",
+      "package.json"
+    ],
+    "package_file_counts": {"selected": 218, "signed_parent": 218, "release": 220},
+    "delta_against_selected": {"added": 2, "modified": 37, "removed": 0},
+    "dependency_comparison": {
+      "nonroot_publisher_lock_records_equal": 40,
+      "selected_and_signed_parent_lock_sha256": "daaca164b42c1aa802acc3d06d6216226994cc36bcbefa40d1cb4a335fe76ee5",
+      "release_lock_sha256": "e487db507a2f742b71cd4508645ec6fd10abb4b82737ce683f5a44f180e7ce24",
+      "only_retained_runtime_delta": "fast-uri 3.1.8 in the retained runtime, 3.1.7 in the publisher lock",
+      "test_runtime": "Node 26.13.1 with a disposable local copy of the retained runtime, with networking and writes outside the fixture denied. No npm install ran."
+    },
+    "native_checks": {
+      "doctor": {"selected": 0, "signed_parent": 0, "release": 0},
+      "source_quote_validated_render": {
+        "selected_schema_2_sha256": "993209d761656916d086e7f5f1a5368f68565ac9da368d58578718f28fba51bb",
+        "signed_parent_schema_3_sha256": "c38490cb7fcbb6e5b87e098ec495065ad55a7a89a550c24bd5723f261bab0e94",
+        "release_schema_3_sha256": "2b3191c7bfcd05b10a3a2425e45754154df4cba3495b83c3042b72a68c235462"
+      },
+      "release_with_selected_schema_2": {"exit": 1, "refused_fields": ["verdict", "schemaVersion"], "output_created": false},
+      "fixture_corrections": "The first doctor call failed because the renderer reads icons at package-relative node_modules. A link to the disposable runtime supplied that directory. The first source-quote checks used mismatched repository snapshots or blocked the Git subprocess from opening /dev/null. The passing checks paired each report with its publisher worktree and allowed /dev/null. The original package and examples were preserved."
+    },
+    "production_readback": {
+      "signed_recovery_map_commit": "c2c385493f1d7d37635edf4a7ec5c8b378d4f994",
+      "package_files_equal_in_bytes_and_modes": 218,
+      "manager_metadata_matches_signed_map": true,
+      "literal_deployments_equal": 4,
+      "runtime_link_matches_retained_owner": true
+    },
+    "archive": {
+      "path": "build/evidence/birdview-v050-native-review-20261125.zip",
+      "sha256": "13f9739af633a31550ff12ec1acfa6971d2fa70c002dc7cc5b7a37513c18d050",
+      "entries": 25,
+      "bytes": 192797,
+      "release_condition": "Retain through the next Birdview source and report compatibility decision."
+    },
+    "decision": "Keep the selected v0.4.0 package and its exact runtime. Reopen on a signed complete release and an explicit path for historical reports to remain readable or be reassessed with a real verdict. Qualify Manager rollback and affected consumers before promotion."
   }
 }

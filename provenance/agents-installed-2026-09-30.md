@@ -1213,6 +1213,17 @@ unchanged. Answer Me With HTML, Birdview and both Open Code Review Skills have
 source deltas. Birdview moves review reports to schema 3. The exact pins and
 runtime bindings are preserved pending qualification of the changed workflows.
 
+The original Birdview renderer rendered source-checked reports under both
+schemas in isolation. The v0.5.0 renderer accepted the new schema 3 example
+and refused the unchanged schema 2 example without creating output. Both its
+tag and release commit are unsigned. Eight files differ from its nearest
+signed parent. The 40 publisher dependency records match v0.4.0, and all
+three tested revisions used a disposable copy of the retained runtime with
+`fast-uri` 3.1.8. The production v0.4.0 package, its four literal deployments
+and its 218 file bodies and modes match the signed recovery map. Keep the
+selected version until a signed release and a route for historical reports
+qualify. [Birdview candidate evidence](birdview/lineage.json#stable_candidate_review_20261125)
+
 The [Open Code Review 1.13.13 range check](skill-stack-doctor/skills-recovery-map-20261118.json#open_code_review_native_range_20261120)
 verified that the native preview uses the merge base and excludes staged,
 unstaged, and untracked changes. The delegate rule command still read the
