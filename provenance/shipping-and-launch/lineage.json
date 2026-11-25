@@ -228,5 +228,39 @@
     "source_owner": "skills/shipping-and-launch",
     "current_native_state": "See the original Manager and linked dated receipt; earlier source selections remain history.",
     "receipt": "provenance/native-stable-supply-20261006.json#/native_20261101_official_addy0615_complete_supply"
+  },
+  "publisher_refresh_20261125": {
+    "release": "0.6.18",
+    "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "publisher_revision_forge_verification": "unsigned",
+    "published_entry_blob": "0c277c1c70d9c98ddf461bb6f052c453d9c70dc7",
+    "retained_root_mit_notice_git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+    "reference_paths": {
+      "references/shared/accessibility-checklist.md": {
+        "published_blob": "48f15da2526662bf14c3f0703c2920b5b0e40ce5",
+        "distribution_blob": "214ab49b504869227015bfd8eaaeb44e4355467e",
+        "publisher_original": "provenance/frontend-ui-engineering/publisher-0.6.18-accessibility-checklist.md"
+      },
+      "references/shared/definition-of-done.md": {
+        "published_blob": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a",
+        "distribution_blob": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a"
+      },
+      "references/shared/performance-checklist.md": {
+        "published_blob": "81f754909440211c3a925a770abccf2da6d1d0fc",
+        "distribution_blob": "81f754909440211c3a925a770abccf2da6d1d0fc"
+      },
+      "references/shared/security-checklist.md": {
+        "published_blob": "dbad3cc327ae035b64c762560ff779fae226ae48",
+        "distribution_blob": "910fbff3ff3ee67e343ef308fe224f95edb5b5ce",
+        "publisher_original": "provenance/shipping-and-launch/publisher-0.6.18-security-checklist.md"
+      }
+    },
+    "existing_reference_source": "https://github.com/HengYangDS/personal-agent-skills-library/tree/0f3108e13cee5a2601e3926cadc8e5aacd2423c6/shared-resources/references",
+    "adaptation": "Retain the exact complete publisher entry and localize the four already accepted shared references, preserving their contents. Definition of Done and performance already match the new publisher files. Preserve the differing complete publisher accessibility and security references as originals.",
+    "native_lifecycle": {
+      "path": "build/evidence/addy-0618-shipping-native-lifecycle-20261125.json",
+      "bytes": 5466,
+      "sha256": "d24480df0a82af6ef09d752761e8ae407a9112b2b71af805b67dacaf49362e75"
+    }
   }
 }
