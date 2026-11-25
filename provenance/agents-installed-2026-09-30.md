@@ -719,6 +719,13 @@ This qualifies the remote backend with an isolated profile. The running
 Desktop renderer and production model route still need acceptance.
 [Remote backend receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_official_container_remote_skill_lifecycle_20261124)
 
+The Hermes v0.23.4 Desktop startup helpers selected a registered remote
+in a loopback fixture. After the listener stopped, both the saved route
+and the registry primary reselected during startup returned a connection
+refusal without entering the local attach or launch paths. The running
+Desktop, host CLI and provider retain their separate acceptance gaps.
+[Remote startup evidence](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_desktop_remote_startup_20261125)
+
 The installed Hermes revision also refused to run a disposable default
 profile after its public plugin API marked the profile as externally owned.
 `ensure` and all three attachment modes refused before producing an endpoint
