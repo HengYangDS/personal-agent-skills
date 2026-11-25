@@ -792,6 +792,16 @@ a configured platform. The gateway watcher handles the request on the same
 owner. Production still needs a supported transfer to the protected supervisor.
 [Source and upstream takeover status](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_native_idle_handoff_20261125)
 
+The authenticated Dashboard drain entered the reported `draining` state
+in an isolated macOS gateway. Its native TUI connection showed zero active
+work and then accepted a new prompt. The admission reached
+`terminal/completed` while the reported state was still `draining`.
+The loopback model received no inference request. Cancel returned the
+gateway to `running`. The drain does not close native Desktop and TUI
+admission before a handoff. Upstream PR 155123 covers reclaiming an
+idle-exit client gateway and can interrupt a turn when replacing it.
+[Dashboard drain and native admission receipt](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_dashboard_drain_native_admission_20261125)
+
 The original Dashboard editor saved a change to a locked Skill on a
 writable fixture even with Skill write approval enabled. The editor is
 an operator surface. With the same package mounted read-only, the

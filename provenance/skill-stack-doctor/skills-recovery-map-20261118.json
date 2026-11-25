@@ -5305,6 +5305,38 @@
     },
     "receipt": {"path": "build/evidence/hermes-native-idle-handoff-20261125.json", "bytes": 792, "sha256": "0316a5189ab58a7da7cf97c4eb010a0965073f7f92ff76e7ad7d7d1e8900ad27"}
   },
+  "hermes_dashboard_drain_native_admission_20261125": {
+    "observed_at_cst": "2026-11-25 18:36 CST",
+    "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
+    "scope": "Original macOS gateway with a disposable default profile, a configured loopback model fixture and a native TUI session over its pre-existing WebSocket. The HTTP drain used generated fixture authentication.",
+    "route": "POST /api/gateway/drain and native prompt.submit/prompt.receipt",
+    "result": {
+      "active_work_before_submit": 0,
+      "begin": 200,
+      "cancel": 200,
+      "fixture_gateway_exit": 0,
+      "fixture_removed": true,
+      "gateway_process_group_absent": true,
+      "inference_calls": 0,
+      "native_prompt_submit": "queued",
+      "receipt_outcome_while_draining": "completed",
+      "receipt_status_while_draining": "terminal",
+      "reported_state_after_cancel": "running",
+      "reported_state_during_submit": "draining",
+      "unauthenticated_begin": 401
+    },
+    "source": "The external marker changes the reported state and sets _external_drain_active. Native session authority gates admissions on _draining or retiring. Recorded completion is the native admission verdict. The loopback model received no inference.",
+    "cutover_dependency": "Do not use Dashboard drain plus a zero-work sample as proof that Desktop and TUI admissions are closed before stopping the default gateway. A supported transition must prove admission closure before handing off the same production sessions.",
+    "takeover_proposal": "PR 155123 is open and only covers a client-started gateway with --idle-exit. It reuses the replace routine, which can terminate an in-flight turn. The manual/desktop-like owner and graceful transfer are outside that change.",
+    "first_trial": "The first caller waited for model transcript text and timed out. Its launcher also provisioned scratch dependencies directly under /private/tmp. The corrected fixture placed all runtime state under its owned root and used the native admission receipt. The first caller's exact package-manager products, including its scratch lock, were retired after identifying their creation window and checking holders. The production gateway retained its earlier start and was never addressed.",
+    "local_reproduction_archive": {
+      "path": "build/evidence/hermes-external-drain-native-admission-20261125.zip",
+      "bytes": 4235,
+      "sha256": "9a35e501a95777345433d71386ca814febb80512943e8c0d0735cd5100322e46",
+      "entries": 2,
+      "release_condition": "Retain until a supported production handoff supersedes this admission control or exact evidence is moved to verified durable custody."
+    }
+  },
   "hermes_dashboard_profile_ownership_20261125": {
     "observed_at_cst": "2026-11-25 08:59:31 CST",
     "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",
