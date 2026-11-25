@@ -75,6 +75,22 @@
     "revisit": "Next task explicitly requesting this capability, or an upstream/consumer effect-contract change; no scheduled check."
   },
   "update_boundary": "Keep one native Manager package ID and current deployment choices. Stage complete immutable publisher updates, compare all files/modes and effect changes, preserve preimage and a rollback rehearsal, then test the exact consumer. No shortening, blind latest update, vendor patch or parallel manager.",
+  "target_revision_adaptation_20261125": {
+    "publisher_commit": "f6379f71edba1e59dbc056e8f455df1f84396498",
+    "publisher_commit_verified": true,
+    "original": "publisher-v1.14.3/SKILL.md",
+    "notice": "LICENSE",
+    "reversible_patch": "v1.14.3-target-checkout.patch",
+    "distribution_path": "../../skills/open-code-review-delegate",
+    "reason": "OCR 1.14.3 reads project rules and exclusions from its checkout even when it previews a different revision.",
+    "scope": "Commit and range modes resolve their revisions before running both native delegate commands from a detached worktree at the target. Workspace mode and explicit rule selection retain their existing authority.",
+    "validation": {
+      "original_and_inverse_patch_match": true,
+      "ruby_yaml_frontmatter_valid": true,
+      "receipt": "build/evidence/open-code-review-delegate-1.14.3-target-checkout-20261125.json",
+      "receipt_sha256": "d686fdda77fce528d6263897216e4d3bcee4a9c5273be1b8f9472090f2d3fa38"
+    }
+  },
   "rollback": {
     "scope": "This batch changes only source/provenance and inventory records; native package/config/deployment state is unchanged.",
     "native_future_changes": "Use official Manager exact-package dry-run/export/undeploy/restore after consumer preflight. Preserve original packages, foreign state and disabled choices."
