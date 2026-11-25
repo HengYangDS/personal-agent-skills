@@ -5132,6 +5132,48 @@
       "release_condition": "Retain until a verified successor takes custody."
     }
   },
+  "addy_frontend_checklist_0618_20261125": {
+    "source": "be97a0cf69ce19b5d078b8b5776b9c1e5eaef238",
+    "publisher_release": "0.6.18",
+    "isolated": {
+      "path": "build/evidence/addy-0618-frontend-native-lifecycle-20261125.json",
+      "bytes": 3192,
+      "sha256": "f40c5d1313e32ff6eebcf9748e5f6ad3085e02b124ad88745be7515455327831"
+    },
+    "disposition": "The complete upstream entry changes only the link to the checklist. The deployed checklist is the exact existing WCAG 2.1 AA body placed inside the package. The complete 2.2 AA publisher checklist is preserved as a separate original. The prior shared checklist remains byte-identical for its other consumers.",
+    "production": {
+      "id": "f0dc115c-e04b-405a-ace8-1826a4f08112",
+      "source_branch": null,
+      "targets": [
+        "codex",
+        "cursor",
+        "hermes",
+        "opencode"
+      ],
+      "result": "Original Manager applied the signed distribution to the existing ID with no guarded removals. Its HTTPS default-branch binding, design tag, empty preset membership, native metadata and four literal links remained equal.",
+      "readers": "Fresh Codex app-server, Hermes skill_view and OpenCode debug file read returned all three package files. Cursor verification covers the literal link and files. No model turn or running Desktop operation."
+    },
+    "recovery": {
+      "commit": "0f3108e13cee5a2601e3926cadc8e5aacd2423c6",
+      "tag": "sm-v-20261125-041319-0f3108e",
+      "tree": "00ad351cfc6072c324467a6c71da5fc8337b964a",
+      "entries": 4554,
+      "distinct_blobs": 3364,
+      "complete_blob_stream_bytes": 88715339,
+      "complete_blob_stream_sha256": "01440d6263793e8b3155cf8c1484d4b713a9c306387b1021e221c00881162aa8",
+      "map_sha256": "1c3e0eba03c061a1a5629c0371258b2bce807b1541148d26af031c1bfbd405a5",
+      "forge_verified": true,
+      "predecessor": "45abe170a6e66618a1ace85164505eb42cd44ee5",
+      "scope": "Original Manager restored both snapshot trees in isolation and published the exact tested successor. The candidate matched 271 live package records, 479 targets and all 3354 package files and modes. Independent fetch matched the complete tree and bytes. The package-local and retained shared checklist are the same Git blob."
+    },
+    "archive": {
+      "path": "build/evidence/addy-0618-frontend-recovery-20261125.zip",
+      "bytes": 2342,
+      "sha256": "caf82453819fbfeef33242baccab064c59e826aa0babc55ed655b890e52dd0cc",
+      "entries": 5,
+      "release_condition": "Retain until a verified successor takes custody."
+    }
+  },
   "manager_temporary_file_and_merge_review_20261124": {
     "observed_at_utc": "2026-11-24T10:16:00Z",
     "manager_version": "1.44.0",

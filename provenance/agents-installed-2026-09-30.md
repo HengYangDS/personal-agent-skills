@@ -1365,9 +1365,10 @@ open for the two shared checklists. The stable security entry uses OWASP
 The stable frontend entry keeps WCAG 2.1 AA while the new checklist specifies
 2.2 AA. The shipping contrast check retains the same normal-text threshold.
 
-Addy 0.6.18 moves these checklists into their consuming packages. The
-frontend entry still names WCAG 2.1 AA, and the bundled checklist still
-specifies 2.2 AA. The promotion hold remains. The separate
+Addy 0.6.18 moves these checklists into their consuming packages. Its
+frontend entry names WCAG 2.1 AA and its bundled checklist specifies 2.2 AA.
+The maintained frontend distribution retains the existing 2.1 AA checklist
+at the new package-local path, as recorded below. The separate
 `test-driven-development` change replaces one relative reference path and
 bundles the complete matching guide. An isolated original Manager update,
 withdrawal, restoration and guarded rollback retained the fixture ID and
@@ -1409,6 +1410,22 @@ OpenCode's filesystem debug reader returned the complete two-file package.
 Codex read the shared checklist through its canonical path after the literal
 relative alias returned an error. Cursor coverage is limited to its link and
 filesystem readback. Running sessions and model tasks remain unverified.
+
+The original Manager then updated the same frontend ID from signed
+[`be97a0c`](https://github.com/HengYangDS/personal-agent-skills/commit/be97a0cf69ce19b5d078b8b5776b9c1e5eaef238).
+The complete Addy 0.6.18 entry resolves its package-local checklist. That
+file matches the existing WCAG 2.1 AA shared copy byte for byte. The
+complete upstream 2.2 AA checklist and MIT notice are retained in the
+source repository. Isolated Manager withdrawal made the native Hermes
+reader refuse both the entry and the checklist. Restoration returned the
+same bytes. The rollback guard named the added directory and the caller
+removed only its exact verified fixture file before retrying the inverse
+update. The production update preserved the source binding and all four
+links. Codex, Hermes and OpenCode's debug reader returned all three
+package files. Manager published the tested recovery map, which matches
+271 live IDs, 479 literal targets and 3,354 package files. Independent
+readback verified 4,554 tree entries and 3,364 distinct blobs.
+[Frontend packaging and recovery receipt](skill-stack-doctor/skills-recovery-map-20261118.json#addy_frontend_checklist_0618_20261125)
 
 The original Manager updated `debugging-and-error-recovery` from signed
 distribution commit
