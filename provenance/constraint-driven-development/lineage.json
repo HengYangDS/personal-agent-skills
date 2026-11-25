@@ -232,5 +232,33 @@
       "isolated-source-history.bundle": "926c94476fd8e8175a218199172d0a9d6bca8388196141730214d46085d65ab5",
       "dependency-cruiser-control.json": "5da4fc52b2beab87f7310d92d58fa4d951e547ccc85054490922a4eb7572396b"
     }
+  },
+  "publisher_refresh_20261125": {
+    "publisher_release": "0.6.18",
+    "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "publisher_revision_forge_verification": "unsigned",
+    "publisher_package_git_blobs": {
+      "SKILL.md": "20cef20c0938923fe784c77c625f9f9256d665fe",
+      "references/floor-guard.md": "431bd6e848ced077336801d1bd954f32447ef59b",
+      "scripts/quality-gate.mjs": "33b33a728150b71a6ceccecfde09a59fc139d719",
+      "LICENSE": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+    },
+    "predecessor_distribution": "f16894b9fb0f15bfce37f8dafdd082f8636887e8",
+    "change": "The complete publisher floor-guard reference reports findings by file and line without repeating matched source text. The existing entry adaptation, MIT notice and quality-gate helper retain their exact bytes.",
+    "preserved_host_entry": {
+      "publisher_original": "provenance/constraint-driven-development/publisher-0.6.17-SKILL.md",
+      "reversible_host_patch": "provenance/constraint-driven-development/publisher-refresh-20261119.patch",
+      "patch_sha256": "f87416fbe3a1781f002e4ee7a81f0e4da0220f19a9b1adf0b1582ef3b003c1ac"
+    },
+    "native_lifecycle": {
+      "path": "build/evidence/addy-0618-floor-native-lifecycle-20261125.json",
+      "bytes": 4170,
+      "sha256": "ec11d2555f4ee44c07a0be98cc0a22eb67845b6fc7ef581d04886b277c6ce107"
+    },
+    "synthetic_floor_guard_controls": {
+      "path": "build/evidence/addy-0618-constraint-floor-guard-control-20261125.json",
+      "bytes": 678,
+      "sha256": "44b3bf26e81cc31fb51d8fa881c3294a9c1b9c3d31517b01bc46d20524c0125b"
+    }
   }
 }
