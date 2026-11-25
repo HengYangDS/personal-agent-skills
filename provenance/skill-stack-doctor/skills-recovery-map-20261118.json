@@ -5493,6 +5493,44 @@
     "production_dependency": "The live default gateway was still manually launched. The documented external-owner contract requires stopping that gateway before marking its profile. Production must also bind the write policy to every relevant host entry. This trial used no production session, Skill, model or account.",
     "receipt": {"path": "build/evidence/hermes-dashboard-native-socket-20261125.json", "bytes": 1241, "sha256": "b454704a8d424cd3360e37339bbe9c7718357103dd375f40b9a7ca965276f6a8"}
   },
+  "hermes_production_owner_release_gate_20261125": {
+    "observed_at_utc": "2026-11-25T13:17:58Z",
+    "stable_source": {
+      "tag": "v0.23.4",
+      "revision": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "profile_ownership_api": "https://github.com/NousResearch/hermes-agent/pull/156725",
+      "api_in_release_and_installed_checkout": true,
+      "editor_router_and_mutation_file_equal_to_installed": true
+    },
+    "external_owner": {
+      "branch": "feat/openshell",
+      "revision": "dbbbb27f9f1036d8144a6b9e29fe41bfbc1911f0",
+      "source": "https://github.com/NousResearch/hermes-nvidia/blob/dbbbb27f9f1036d8144a6b9e29fe41bfbc1911f0/openshell/docs/install.md",
+      "default_branch_contains_plugin": false,
+      "publisher_releases": 0,
+      "platform": "The install guide excludes macOS.",
+      "profile": "The guide and switch implementation refuse the default profile."
+    },
+    "macos_desktop": {
+      "stable_manifest": "https://hermes-assets.nousresearch.com/releases/stable/release-candidates.json",
+      "arm64_version": "0.22.0",
+      "revision": "e06df9c2eae6901f4c88f464e0ae6e753c0428b8",
+      "profile_ownership_api_is_ancestor": false,
+      "host_installed_bundle": "com.nousresearch.hermes",
+      "host_bundle_version": "0.0.0",
+      "host_bundle_signature": "adhoc",
+      "running_app_in_background_inventory": false,
+      "existing_signed_guest_lifecycle": "/hermes_macos_guest_lifecycle_20261125"
+    },
+    "native_mutation_controls": {
+      "released_scope": "/hermes_private_editor_native_policy_20261125",
+      "read_only_proposal": "https://github.com/NousResearch/hermes-agent/pull/64996",
+      "proposal_status": "Open and unmerged. Its native Skill mutation gates include the helpers called by editor Save. Ordinary file and process writes still require the filesystem boundary.",
+      "supervisor_takeover": "https://github.com/NousResearch/hermes-agent/pull/155123",
+      "supervisor_status": "Open and unmerged. The existing handoff and admission receipts still apply."
+    },
+    "production_boundary": "The default gateway retained PID 52656 and its 24 November 18:01:24 CST start time. No new fixture, production config, service activation, Manager write, Desktop launch or account interaction was required. Reopen launch qualification on a supported external owner or supervisor path for the existing profile. The stable Desktop manifest identifies an older build than the tested signed macOS guest canary."
+  },
   "hermes_private_editor_native_policy_20261125": {
     "observed_at_cst": "2026-11-25 20:54 CST",
     "runtime": "8a4047bda61e56f880609423fd352688b54cfb2b",

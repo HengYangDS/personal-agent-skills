@@ -743,6 +743,10 @@ the host refuse local execution while the plugin owns it. The corresponding
 Nous Research OpenShell plugin is still on its beta branch. Its installer
 excludes macOS, and the normal switch refuses the default profile. Its
 documented foreground mode for that profile leaves the host refusal inactive.
+The 25 November branch update did not change either restriction. The current
+source release includes the profile ownership API. The publisher's stable
+macOS Desktop manifest still lists v0.22.0, whose commit predates that API.
+[Release and profile owner check](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_production_owner_release_gate_20261125)
 
 The already qualified official v0.23.3 ARM64 image passed a different
 cold-start route. The original client inside the container started and
@@ -902,6 +906,15 @@ no actions on this host, and the multiplex preview found only the running
 default profile. Production still requires the qualified filesystem boundary
 and a supported gateway handoff.
 [Native settings and migration preview](skill-stack-doctor/skills-recovery-map-20261118.json#hermes_private_editor_native_policy_20261125)
+
+The v0.23.4 editor and Skill mutation handlers match the installed source.
+The proposed `skills.read_only` setting in
+[#64996](https://github.com/NousResearch/hermes-agent/pull/64996) remains
+unmerged. It covers native Skill mutations, including editor saves. The
+filesystem boundary is still required to cover ordinary file tools and
+processes through both path spellings. Keep the existing isolated receipts
+and the production hold until a supported profile owner can apply that
+boundary without interrupting protected sessions.
 
 In an isolated profile, Hermes saved a Skill patch proposal outside the
 read-only library. A fresh process listed the same proposal and showed its
