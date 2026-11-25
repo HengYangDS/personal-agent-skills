@@ -3618,6 +3618,41 @@
     "promotion": "/answer_me_with_html_live_update_20261120",
     "boundary": "The isolated controls cover the renderer, settled Chrome layout, native readers and source rollback. Clipboard, TTS and model use remain unverified. The live transaction has its own receipt."
   },
+  "answer_me_with_html_064_candidate_20261125": {
+    "publisher": {
+      "tag": "v0.6.4",
+      "commit": "4ad397361bcb59b0791b84783ed99ef91d4b2f07",
+      "forge_verified_commit": true,
+      "tag_object_signed": false,
+      "files": 7,
+      "notices": ["MIT", "OFL"],
+      "all_blob_ids_and_modes_matched": true
+    },
+    "distribution": {
+      "local_commit": "8cdd1016df6dbb8ae7f7baa387ce8a03d0af1a53",
+      "tag": "skills-source-answer-me-with-html-0.6.4",
+      "local_commit_and_tag_signatures_verified": true,
+      "published": false
+    },
+    "accepted_isolated_controls": {
+      "manager": "Original 1.44.0 matched the same ID, design tag, empty preset membership and two literal links across the full update and signed-source inverse. The inverse held the one candidate addition until its bytes and mode were verified.",
+      "codex": "Original app-server 0.172.0 read 6 predecessor files and 7 candidate files. Two withdrawn reads refused. All 7 files returned on the same connection after restoration.",
+      "claude_code": "Original Claude Code 2.1.332 and Agent SDK 0.3.285 returned all 7 candidate files before and after withdrawal. The catalog omitted the withdrawn Skill and two reads refused on the same connection. No model calls.",
+      "browser": "Offline Chrome at 390 and 1200 pixels handled Enter, ArrowRight and Escape. The print list was visible, the page fit both widths and no page errors were observed."
+    },
+    "native_cli_regressions": [
+      "An existing managed output with mode 0600 was replaced using a separate prior page with mode 0644. v0.6.1 kept 0600. v0.6.4 applied 0644 to the destination.",
+      "An introduction beginning with Lead: 18 micrograms per liter. kept the full line in v0.6.1. v0.6.4 rendered only 18 micrograms per liter."
+    ],
+    "decision": "Hold promotion. Keep production v0.6.1. Reopen on a changed publisher release and rerun both regression controls.",
+    "archive": {
+      "path": "build/evidence/answer-me-with-html-0.6.4-candidate-20261125.zip",
+      "sha256": "5877f3857e7b18527f26957f845162fa9b982a4ac1ea210cb4accaa2e2662969",
+      "bytes": 206138,
+      "entries": 19,
+      "release_condition": "Retain the signed candidate bundle, complete receipts and synthetic regression outputs through qualification of a successor."
+    }
+  },
   "answer_me_with_html_live_update_20261120": {
     "production_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
     "publisher_tag": "v0.6.1",

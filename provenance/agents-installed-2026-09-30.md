@@ -1058,8 +1058,8 @@ Use a documented account-native route for the public test input.
 ChatGPT can install a Skill already shared with the user or workspace.
 Claude can enable a suitable public Skill from its directory.
 These routes can qualify use, withdrawal and restoration when the
-complete public input and exact workspace are verified. Humanizer was
-one prepared fixture. Local Manager updates require no account upload.
+complete public input and exact workspace are verified. The Humanizer ZIP is
+an optional fixture. Local Manager updates require no account upload.
 [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 · [Claude Skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
@@ -1491,6 +1491,16 @@ The existing rendered page passed settled headless Chrome layout at 320,
 text-size controls. An immediate resize read saw transient page overflow
 before the publisher's 150 ms relayout. The original observation and
 settled measurements are both retained in the candidate receipt.
+
+The signed v0.6.4 candidate passed isolated same-ID update and rollback,
+complete native reads in Codex and Claude Code, and headless Chrome keyboard
+and print checks at 390 and 1200 pixels. Independent review found two publisher
+regressions, both reproduced with the original CLI on disposable files.
+Replacing a separate existing managed output can widen its mode from
+`0600` to `0644`. The rendered introduction can also lose the literal
+`Lead:` label from the input. Production retains v0.6.1 pending a publisher
+release that passes both controls.
+[Candidate and regression receipts](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_064_candidate_20261125)
 
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five
