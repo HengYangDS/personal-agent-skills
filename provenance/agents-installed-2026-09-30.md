@@ -1565,13 +1565,15 @@ settled measurements are both retained in the candidate receipt.
 
 The signed v0.6.4 candidate passed isolated same-ID update and rollback,
 complete native reads in Codex and Claude Code, and headless Chrome keyboard
-and print checks at 390 and 1200 pixels. Independent review found two publisher
-regressions, both reproduced with the original CLI on disposable files.
-Replacing a separate existing managed output can widen its mode from
-`0600` to `0644`. The rendered introduction can also lose the literal
-`Lead:` label from the input. Production retains v0.6.1 pending a publisher
-release that passes both controls.
-[Candidate and regression receipts](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_064_candidate_20261125)
+and print checks at 390 and 1200 pixels. An earlier review held promotion
+on two reported regressions. Rerunning both against the publisher tag on
+this machine reversed one finding: a page at `0600` is widened to `0644`
+by v0.6.1, not by v0.6.4, which keeps `0600`. The other stands and is
+intended: the first paragraph keeps its text but loses a copied `Lead:`
+label, as the 0.6.3 changelog describes. v0.6.4 is published as
+`skills-source-answer-me-with-html-0.6.4` and promoted through the original
+Manager.
+[Rerun and decision](skill-stack-doctor/skills-recovery-map-20261118.json#answer_me_with_html_064_candidate_20261126)
 
 The [direct branch review](skill-stack-doctor/skills-recovery-map-20261118.json#direct_branch_source_review_20261119)
 matched 216 upstream files and 30 deployment links across eight Skills. Five

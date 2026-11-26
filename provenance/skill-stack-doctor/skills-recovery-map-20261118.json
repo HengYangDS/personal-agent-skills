@@ -996,9 +996,24 @@
     "official_root_license_retained_separately": true,
     "isolated_manager_transaction": {
       "fixture_library": "build/runtime/work/skills-recovery-map-20261118/library",
-      "forward": {"revision": "d74549e495c58eb4a560279fd9f05508401ea0a0", "skill_bytes": 43592, "skill_sha256": "b53cce995c43ca59fd6f6a306106fcfbf5db3dc2837f13598bb665e230ef798e", "same_id": true},
-      "rollback": {"revision": "160d821ac9a0310afcb8d1fc427862dd6508add5", "skill_bytes": 35203, "skill_sha256": "8d766911b3d3c6ced4d8928643d1d6d3826686aedcae56fe56a865b869398110", "same_id": true},
-      "restore": {"revision": "d74549e495c58eb4a560279fd9f05508401ea0a0", "skill_bytes": 43592, "skill_sha256": "b53cce995c43ca59fd6f6a306106fcfbf5db3dc2837f13598bb665e230ef798e", "same_id": true},
+      "forward": {
+        "revision": "d74549e495c58eb4a560279fd9f05508401ea0a0",
+        "skill_bytes": 43592,
+        "skill_sha256": "b53cce995c43ca59fd6f6a306106fcfbf5db3dc2837f13598bb665e230ef798e",
+        "same_id": true
+      },
+      "rollback": {
+        "revision": "160d821ac9a0310afcb8d1fc427862dd6508add5",
+        "skill_bytes": 35203,
+        "skill_sha256": "8d766911b3d3c6ced4d8928643d1d6d3826686aedcae56fe56a865b869398110",
+        "same_id": true
+      },
+      "restore": {
+        "revision": "d74549e495c58eb4a560279fd9f05508401ea0a0",
+        "skill_bytes": 43592,
+        "skill_sha256": "b53cce995c43ca59fd6f6a306106fcfbf5db3dc2837f13598bb665e230ef798e",
+        "same_id": true
+      },
       "production_untouched": true,
       "native_consumer_or_model_use": false,
       "publisher_helper_executed": false,
@@ -1034,17 +1049,57 @@
         "compressed_bytes": 42255486,
         "registry_integrity_verified": "sha512-3AWrfFEXppvC98FWhZR2Tzulnqs5xJQrSKmAub6+QME/I58Pr3h8pHqqwM30z2DvlnIx/8Hsu8woMngfi4SNyg==",
         "skill_files": {
-          "SKILL.md":  {"sha256": "679b545b31730bfc0f91ebdcb4c5d519c8368ec366eb27b852b65e17635124e6", "bytes": 48164, "mode": "0o644"},
-          "references/android-applications.md":  {"sha256": "4fe894d463daaf9175192633186160fc50fb6718b5cc8186bf853377a9f72e7f", "bytes": 4092, "mode": "0o644"},
-          "references/connection-and-recovery.md":  {"sha256": "b5654bf13171b6fbe0dadaeccb48764de504ea560b3c8d55cf6831838c0fa776", "bytes": 19728, "mode": "0o644"},
-          "references/desktop-build.md":  {"sha256": "7e0b1ab7ff7372d39681bc88e924b4afbabd95091d13aba72928f55668a82b17", "bytes": 51806, "mode": "0o644"},
-          "references/environments.md":  {"sha256": "1be68bc9b15e5ace9b731a64125b64eb457ab0276c7961a41b6fa1240d179007", "bytes": 22010, "mode": "0o644"},
-          "references/evidence-workflows.md":  {"sha256": "ea6eaf1d11bb6d663503017aabc18e4c82b9f1f0277c35fc41ca63dda26ae602", "bytes": 12418, "mode": "0o644"},
-          "references/javascript-applications.md":  {"sha256": "2e264fbbb39030affa692553e603f6a28bee0cc822456ebfded836936615fb0c", "bytes": 16246, "mode": "0o644"},
-          "references/native-and-artifacts.md":  {"sha256": "e68e645a6ce67f5d3379655d4afb2a283058929e0df3855e1a9a0f9948241890", "bytes": 67757, "mode": "0o644"},
-          "references/runtime-observation.md":  {"sha256": "ff7ecd3d76c264e641804e025f6ec35d1cfe8b8aba006b226061ed71842a3c12", "bytes": 13171, "mode": "0o644"}
+          "SKILL.md": {
+            "sha256": "679b545b31730bfc0f91ebdcb4c5d519c8368ec366eb27b852b65e17635124e6",
+            "bytes": 48164,
+            "mode": "0o644"
+          },
+          "references/android-applications.md": {
+            "sha256": "4fe894d463daaf9175192633186160fc50fb6718b5cc8186bf853377a9f72e7f",
+            "bytes": 4092,
+            "mode": "0o644"
+          },
+          "references/connection-and-recovery.md": {
+            "sha256": "b5654bf13171b6fbe0dadaeccb48764de504ea560b3c8d55cf6831838c0fa776",
+            "bytes": 19728,
+            "mode": "0o644"
+          },
+          "references/desktop-build.md": {
+            "sha256": "7e0b1ab7ff7372d39681bc88e924b4afbabd95091d13aba72928f55668a82b17",
+            "bytes": 51806,
+            "mode": "0o644"
+          },
+          "references/environments.md": {
+            "sha256": "1be68bc9b15e5ace9b731a64125b64eb457ab0276c7961a41b6fa1240d179007",
+            "bytes": 22010,
+            "mode": "0o644"
+          },
+          "references/evidence-workflows.md": {
+            "sha256": "ea6eaf1d11bb6d663503017aabc18e4c82b9f1f0277c35fc41ca63dda26ae602",
+            "bytes": 12418,
+            "mode": "0o644"
+          },
+          "references/javascript-applications.md": {
+            "sha256": "2e264fbbb39030affa692553e603f6a28bee0cc822456ebfded836936615fb0c",
+            "bytes": 16246,
+            "mode": "0o644"
+          },
+          "references/native-and-artifacts.md": {
+            "sha256": "e68e645a6ce67f5d3379655d4afb2a283058929e0df3855e1a9a0f9948241890",
+            "bytes": 67757,
+            "mode": "0o644"
+          },
+          "references/runtime-observation.md": {
+            "sha256": "ff7ecd3d76c264e641804e025f6ec35d1cfe8b8aba006b226061ed71842a3c12",
+            "bytes": 13171,
+            "mode": "0o644"
+          }
         },
-        "notice":  {"bytes": 1064, "sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b", "mode": "0o644"},
+        "notice": {
+          "bytes": 1064,
+          "sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b",
+          "mode": "0o644"
+        },
         "comparison": "Compared with the exact npm 6.9.0 archive manifest, six of nine Skill files change. No Skill paths are added or removed. The npm 6.10.1 entry carries 18 more bytes than the corresponding Git-tag entry. Its eight references match the Git tag. The root MIT notice matches the 6.9.0 archive."
       },
       "disposition": "Retain the verified local npm source and current selections. The new npm archive is verified. Same-ID rollback and actual consumer acceptance are still unproved for 6.10.1."
@@ -1074,13 +1129,48 @@
       },
       "archives": {
         "release_condition": "Retain with the current REA recovery map and native acceptance until a successor takes custody.",
-        "manager": {"path": "build/evidence/rea-6.10.1-manager-lifecycle-20261125.zip", "bytes": 83499, "entries": 2, "sha256": "f53fa0c81629f4e885d573f6abe47f82f02743a0a7b27c9edddf061c99298417"},
-        "rollback": {"path": "build/evidence/rea-6.10.1-native-production-rollback-route-20261125.zip", "bytes": 1586, "entries": 2, "sha256": "fdb42500435502b444912dd33500de6704650547e213c6acaf37b88f152860e7"},
-        "claude_code": {"path": "build/evidence/rea-6.10.1-claude-code-read-20261125.zip", "bytes": 401149, "entries": 7, "sha256": "ef8d86910ed4b0ff16f04e4b4ee49ef76e36d95bbe3b75d489d13307d158e9f7"},
-        "codex": {"path": "build/evidence/rea-6.10.1-codex-read-20261125.zip", "bytes": 269599, "entries": 3, "sha256": "99c44b091ae5d6358a95b4f159480fa743754e17bf7ba3537ab8cad6405ca334"},
-        "task": {"path": "build/evidence/rea-6.10.1-claude-code-evidence-task-20261125.zip", "bytes": 33149, "entries": 6, "sha256": "08e24584bd6e4c5823521821d8f04b40f41fe3c51f0b5ece44fd581030ddab6f"},
-        "preimage": {"path": "build/evidence/rea-6.9.0-production-preimage-20261125.zip", "bytes": 92678, "entries": 12, "sha256": "04267accf9a4b77c89b196e89c130bdf8f99ae41598c62794100336e5cd30606"},
-        "recovery": {"path": "build/evidence/rea-6.10.1-signed-recovery-20261125.zip", "bytes": 235595, "entries": 19, "sha256": "99eaeeb66c52b9824e3eda10ab7f901a7ab26b14ba7a46839ab6192f15762616"}
+        "manager": {
+          "path": "build/evidence/rea-6.10.1-manager-lifecycle-20261125.zip",
+          "bytes": 83499,
+          "entries": 2,
+          "sha256": "f53fa0c81629f4e885d573f6abe47f82f02743a0a7b27c9edddf061c99298417"
+        },
+        "rollback": {
+          "path": "build/evidence/rea-6.10.1-native-production-rollback-route-20261125.zip",
+          "bytes": 1586,
+          "entries": 2,
+          "sha256": "fdb42500435502b444912dd33500de6704650547e213c6acaf37b88f152860e7"
+        },
+        "claude_code": {
+          "path": "build/evidence/rea-6.10.1-claude-code-read-20261125.zip",
+          "bytes": 401149,
+          "entries": 7,
+          "sha256": "ef8d86910ed4b0ff16f04e4b4ee49ef76e36d95bbe3b75d489d13307d158e9f7"
+        },
+        "codex": {
+          "path": "build/evidence/rea-6.10.1-codex-read-20261125.zip",
+          "bytes": 269599,
+          "entries": 3,
+          "sha256": "99c44b091ae5d6358a95b4f159480fa743754e17bf7ba3537ab8cad6405ca334"
+        },
+        "task": {
+          "path": "build/evidence/rea-6.10.1-claude-code-evidence-task-20261125.zip",
+          "bytes": 33149,
+          "entries": 6,
+          "sha256": "08e24584bd6e4c5823521821d8f04b40f41fe3c51f0b5ece44fd581030ddab6f"
+        },
+        "preimage": {
+          "path": "build/evidence/rea-6.9.0-production-preimage-20261125.zip",
+          "bytes": 92678,
+          "entries": 12,
+          "sha256": "04267accf9a4b77c89b196e89c130bdf8f99ae41598c62794100336e5cd30606"
+        },
+        "recovery": {
+          "path": "build/evidence/rea-6.10.1-signed-recovery-20261125.zip",
+          "bytes": 235595,
+          "entries": 19,
+          "sha256": "99eaeeb66c52b9824e3eda10ab7f901a7ab26b14ba7a46839ab6192f15762616"
+        }
       }
     }
   },
@@ -1114,7 +1204,14 @@
       "runtime": "Claude Code 2.1.332 with original Agent SDK 0.3.285",
       "scope": "One explicit synthetic audit in a disposable native project using both exact files from signed 14495c9, independently matched to the real Claude deployment. The existing helper, model and effort were selected through the SDK. Only Skill and Read were available. The native reader matched both complete package files and the case input in preflight and refused the outside control.",
       "result": "The native Skill invocation expanded all 19482 procedure bytes after frontmatter and boundary whitespace normalization. Native Read returned the complete reference and case. The answer identified the 22 live rows by the database under the active library location and specified exact deployment tuple comparisons and same-connection Desktop evidence. No production Manager operation ran. The isolated no-persistence state had no session transcript at closeout.",
-      "usage": {"elapsed_ms": 27122, "native_turns": 5, "uncached_input_tokens": 6, "cache_read_input_tokens": 18062, "cache_creation_input_tokens": 13406, "output_tokens": 2434},
+      "usage": {
+        "elapsed_ms": 27122,
+        "native_turns": 5,
+        "uncached_input_tokens": 6,
+        "cache_read_input_tokens": 18062,
+        "cache_creation_input_tokens": 13406,
+        "output_tokens": 2434
+      },
       "archive": {
         "path": "build/evidence/skill-stack-doctor-claude-audit-20261125.zip",
         "bytes": 33347,
@@ -1138,11 +1235,36 @@
     },
     "archives": {
       "release_condition": "Retain with the database selection correction and current recovery map until a successor takes custody.",
-      "selection": {"path": "build/evidence/manager-database-selection-20261125.zip", "bytes": 517, "entries": 1, "sha256": "51f8986ecfdf6fb37a500852ae3ca527de25bab0954017c92d7938d41f1f591b"},
-      "git_rollback": {"path": "build/evidence/skill-stack-doctor-manager-identity-git-20261125.zip", "bytes": 10054, "entries": 2, "sha256": "29a8a46e342c489ef4e64c6e09afc9b581893346802e1b0c0e0737cfe25d26b8"},
-      "native_reader": {"path": "build/evidence/skill-stack-doctor-manager-identity-final-20261125.zip", "bytes": 74506, "entries": 8, "sha256": "189f9c091f5e89f6bd5b98fb425601e955c4f10d16c8342ff7072fa6ac4bbb8b"},
-      "preimage": {"path": "build/evidence/skill-stack-doctor-manager-identity-preimage-20261125.zip", "bytes": 9853, "entries": 4, "sha256": "a01077751e9a8edf4bf531d40dcb6ac420d6a2597cb1bdb78e5003ee3cede109"},
-      "recovery": {"path": "build/evidence/skill-stack-doctor-manager-identity-recovery-20261125.zip", "bytes": 280014, "entries": 32, "sha256": "4375bebfd451389eff3e8268b3ac60a8dfdec3d1666dba180f0e0d850cb254fb"}
+      "selection": {
+        "path": "build/evidence/manager-database-selection-20261125.zip",
+        "bytes": 517,
+        "entries": 1,
+        "sha256": "51f8986ecfdf6fb37a500852ae3ca527de25bab0954017c92d7938d41f1f591b"
+      },
+      "git_rollback": {
+        "path": "build/evidence/skill-stack-doctor-manager-identity-git-20261125.zip",
+        "bytes": 10054,
+        "entries": 2,
+        "sha256": "29a8a46e342c489ef4e64c6e09afc9b581893346802e1b0c0e0737cfe25d26b8"
+      },
+      "native_reader": {
+        "path": "build/evidence/skill-stack-doctor-manager-identity-final-20261125.zip",
+        "bytes": 74506,
+        "entries": 8,
+        "sha256": "189f9c091f5e89f6bd5b98fb425601e955c4f10d16c8342ff7072fa6ac4bbb8b"
+      },
+      "preimage": {
+        "path": "build/evidence/skill-stack-doctor-manager-identity-preimage-20261125.zip",
+        "bytes": 9853,
+        "entries": 4,
+        "sha256": "a01077751e9a8edf4bf531d40dcb6ac420d6a2597cb1bdb78e5003ee3cede109"
+      },
+      "recovery": {
+        "path": "build/evidence/skill-stack-doctor-manager-identity-recovery-20261125.zip",
+        "bytes": 280014,
+        "entries": 32,
+        "sha256": "4375bebfd451389eff3e8268b3ac60a8dfdec3d1666dba180f0e0d850cb254fb"
+      }
     }
   },
   "additional_current_publisher_sources": {
@@ -1517,8 +1639,25 @@
       "receipt_sha256": "4013a7975d9cb3bdd0f36ce6e3d35efd8da0c0c9c3ad01e8a47f8b54c84edb47",
       "skill_ids": 270,
       "deployment_pairs": 479,
-      "target_count_by_agent": {"claude_code":61,"codex":125,"hermes":135,"cursor":51,"opencode":51,"omp_agent":9,"jetbrains_codex":7,"junie":6,"muse_code":7,"qoder":6,"qwen_code":7,"trae_cn":7,"workbuddy":7},
-      "disabled_clients": ["gemini_cli", "github_copilot"],
+      "target_count_by_agent": {
+        "claude_code": 61,
+        "codex": 125,
+        "hermes": 135,
+        "cursor": 51,
+        "opencode": 51,
+        "omp_agent": 9,
+        "jetbrains_codex": 7,
+        "junie": 6,
+        "muse_code": 7,
+        "qoder": 6,
+        "qwen_code": 7,
+        "trae_cn": 7,
+        "workbuddy": 7
+      },
+      "disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ],
       "hermes_categorized_targets": 6,
       "scope": "Current native Manager repo status, agent list, skill list and six exact skill status reads. Read-only production evidence."
     },
@@ -1570,7 +1709,10 @@
         "backup_only_directory_entry": "birdview/node_modules is a 120000 gitlink to /Users/yheng/.local/share/skill-runtimes/birdview/0.3.1/node_modules, matching the managed runtime link rather than a missing package file.",
         "interpretation": "The exact map retains the complete local file and mode inventory. Native backup readback proves shared tracked blobs and modes, with these explicit runtime/cache boundary differences."
       },
-      "disabled_clients": ["gemini_cli", "github_copilot"],
+      "disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ],
       "hermes_categorized_targets": [
         ".hermes/skills/creative/creative-ideation",
         ".hermes/skills/productivity/nano-pdf",
@@ -1602,7 +1744,11 @@
         "receipt_sha256": "0bf19ee03010417e0c9c59275f837fb833c031a923ef5dd2d5c4abac01613048",
         "manifest_rows": 188,
         "checked_rows": 185,
-        "excluded_rows": ["codebase-design", "improve-codebase-architecture", "planning-with-files"],
+        "excluded_rows": [
+          "codebase-design",
+          "improve-codebase-architecture",
+          "planning-with-files"
+        ],
         "excluded_evidence": "codebase-design and improve-codebase-architecture have complete publisher lineage and byte/mode comparison records. planning-with-files returned up_to_date in its dedicated check.",
         "result": "All 185 native single-package skills check calls returned up_to_date. Combined with the 3 excluded rows, all 188 maintained-distribution packages have current native check evidence.",
         "scope_limit": "This proves native source freshness checks, not primary-publisher currency, consumer runtime use, or update promotion."
@@ -1669,7 +1815,10 @@
     "skill_ids": 270,
     "explicit_deployment_pairs": 479,
     "six_categorized_hermes_targets_verified": true,
-    "disabled_clients": ["gemini_cli", "github_copilot"],
+    "disabled_clients": [
+      "gemini_cli",
+      "github_copilot"
+    ],
     "receipt": "build/runtime/work/skills-recovery-map-20261118/emil-live-update-20261119.json",
     "receipt_sha256": "3dbbc46c9807fb45ae95b2fd2563f5b0eb0743ffb06a3ed643f9ae2981f3c0fd",
     "current_recovery_map": "build/runtime/work/skills-recovery-map-20261118/current-exact-recovery-map-after-emil-20261119.json",
@@ -1705,7 +1854,11 @@
     "native_targets": 479,
     "native_targets_equal_central_symlinks": 479,
     "categorized_hermes_paths": 6,
-    "source_types": {"git": 260, "import": 6, "local": 4},
+    "source_types": {
+      "git": 260,
+      "import": 6,
+      "local": 4
+    },
     "git_subpaths": 257,
     "explicit_git_branches": 65,
     "evidence": "Two matching Manager and metadata inventories enclose individual native status reads, all package manifests, and the literal/canonical link checks. The map preserves UUIDs, enabled states, tags, preset IDs, native backup metadata and live refs separately.",
@@ -1816,7 +1969,13 @@
     "complete_skill_bytes": 18351,
     "skill_sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
     "native_status": "completed",
-    "native_usage": {"total_tokens": 100388, "input_tokens": 98784, "cached_input_tokens": 65028, "output_tokens": 1604, "reasoning_output_tokens": 756},
+    "native_usage": {
+      "total_tokens": 100388,
+      "input_tokens": 98784,
+      "cached_input_tokens": 65028,
+      "output_tokens": 1604,
+      "reasoning_output_tokens": 756
+    },
     "receipt": "build/runtime/work/skills-recovery-map-20261118/codex-native-autoselect-l170v0v4/receipt.json",
     "receipt_sha256": "b9c9c8e5fa8eb69a5d3f749c27201fe25486d864573e7522b5ff00847eb402a6",
     "native_trace": "build/runtime/work/skills-recovery-map-20261118/codex-native-autoselect-l170v0v4/native.jsonl",
@@ -1840,7 +1999,13 @@
     "skill_sha256": "5b991143dfed26d9c56ed83f65547f691f824bbcead09be2c9679ba304e018ec",
     "accepted_output": "The useful portions correctly describe held_back_removals and refreshed=false, the desktop confirmation boundary, and the Codex-only deploy dry-run. No Manager operation ran.",
     "output_limit": "The runbook suggests checking all Skills and filtering. The installed Manager accepts skills check <skill> directly. The output also omits --skills-root, so a caller must supply the verified physical root for this workstation.",
-    "native_tokens": {"input": 32696, "output": 4307, "total": 37003, "cache_read": 12418, "cache_write": 20272},
+    "native_tokens": {
+      "input": 32696,
+      "output": 4307,
+      "total": 37003,
+      "cache_read": 12418,
+      "cache_write": 20272
+    },
     "elapsed_seconds": 57.53,
     "receipt_directory": "build/runtime/work/skills-recovery-map-20261118/hermes-current-autoselect-4ytjciwx",
     "acceptance_receipt_sha256": "1f8c1e7639daf329abdba1833270541885c04287b17aa18814f1f66bbe3cd835",
@@ -1871,7 +2036,10 @@
       "changed": 16,
       "removed": 0,
       "candidate_files": 323,
-      "notice_paths": ["LICENSE", "THIRD_PARTY_LICENSES.md"],
+      "notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_LICENSES.md"
+      ],
       "receipt_directory": "build/runtime/work/skills-recovery-map-20261118/source-public-check/diagram-design-v2.6.168-candidate-jdf7gww0",
       "candidate_receipt_sha256": "c12c51a44ec48b22935f6c2c9b4a2d64915573ee80e2146af8206ee13e47041b",
       "helper_results_sha256": "78fa76d9236d772cbb144ad7acd9af49cb6976bb123888d040196666e1314a3f",
@@ -1999,7 +2167,11 @@
     "production_id": "11e9b4f6-dcef-44ae-80ea-9906d580d1f1",
     "publisher_files_with_notice": 10,
     "candidate_files": 12,
-    "changed": ["SKILL.md", "references/openlineage-integration.md", "references/upstream-SKILL.md"],
+    "changed": [
+      "SKILL.md",
+      "references/openlineage-integration.md",
+      "references/upstream-SKILL.md"
+    ],
     "added_or_removed": [],
     "adaptation": "Retain the installed trigger and portable metadata in the host entry and preserve complete new publisher frontmatter in the original reference. Use the publisher's qualitative storage tradeoff. The existing SQLGlot guide and MIT notice are byte-and-mode equal. The patch replayed in both directions with zero fuzz. Original Codex Skill Creator validation passed.",
     "manager_lifecycle": {
@@ -2091,7 +2263,11 @@
     "production_id": "b0368b48-75ed-4cb8-ae88-26b5cf7c402c",
     "publisher_files": 21,
     "candidate_files": 23,
-    "changed": ["README.md", "SKILL.md", "references/upstream-SKILL.md"],
+    "changed": [
+      "README.md",
+      "SKILL.md",
+      "references/upstream-SKILL.md"
+    ],
     "removed": [],
     "qualification": "All publisher leaves and the parent notice matched the pinned release. The original Skill Creator validator passed the isolated package and all three newly linked references exist. The existing host trigger, compatibility limits, scripts and UI metadata were preserved. Direct HTTPS actions in publisher examples were not run.",
     "native_lifecycle": "Original Manager 1.44.0 used the same isolated ID, logical HTTPS URL, subpath, default branch and literal Hermes deployment during update, withdrawal, restoration, package-only rollback and reapply. Hermes returned all 23 file bodies in the updated, restored, predecessor and reapplied states. The withdrawn entry and reference both refused on the same reader process. The first caller failed at Hermes re-exec from stdin. The real-file entrypoint reused the already prepared isolated runtime and succeeded. The native isolated package was removed, exact ID lookup refused, and the generated fixture was retired after holder checks.",
@@ -2129,7 +2305,10 @@
     "publisher_release": "0.6.17",
     "publisher_commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
     "production_id": "b7fef1d4-05b9-455f-b512-ee487453b4b7",
-    "updated_files": ["SKILL.md", "references/code-simplification.md"],
+    "updated_files": [
+      "SKILL.md",
+      "references/code-simplification.md"
+    ],
     "preservation": "The Addy publisher entry is byte-exact and its only upstream change is in the description. The installed host trigger, both MIT notices, refactor-plan and UI metadata are preserved. The original Manager updated one package under the same ID, source, engineering tag and exact Codex and Hermes links. It reported no held removals. The fresh live map reconciled all 271 IDs, 2,938 files and 480 deployments, including all six categorized targets and both disabled clients.",
     "native_read": "The isolated native clients each read six files before and after withdrawal and refused two reads while withdrawn on the same connection or process. A Git forward rollback restored the predecessor and reapplied the candidate with exact bytes and modes. Fresh Codex and Hermes readers then read all six from the actual production paths. No model calls or running-session refresh were exercised for this update. The exact isolated Manager entry and generated runtime directories were retired after native refusal and holder checks.",
     "local_receipt_owner": "build/runtime/work/skills-recovery-map-20261118/source-public-check/refactor-lens-addy-0.6.17-candidate-20261119",
@@ -2631,7 +2810,11 @@
     "observed_source_and_remote_revision": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c",
     "same_signed_package_tree": "9d6b4e937167e329f42834d2439728a7210e217f",
     "package_files_matched_in_bytes_and_modes": 28,
-    "verified_live_records": {"source_rows": 271, "targets": 479, "target_mode": "symlink"},
+    "verified_live_records": {
+      "source_rows": 271,
+      "targets": 479,
+      "target_mode": "symlink"
+    },
     "isolated_native_source_rebind": {
       "fresh_clone": "The logical HTTPS URL and subpath loaded from Manager metadata. The resolved URL and both revision fields were empty.",
       "snapshot_restore": "After a native rebind to the predecessor, restoring the new snapshot returned its exact tree and map bytes while the database retained the two predecessor revisions.",
@@ -2668,7 +2851,13 @@
   },
   "open_code_review_delegate_1143_production_20261125": {
     "skill_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
-    "source": {"commit": "d4b79326813a157cbbb58356470c10ba57ba97f0", "tag": "skills-source-open-code-review-delegate-1.14.3-target-checkout", "tag_object": "381e079424488ae4f0a911bfff2157d717f811ea", "forge_verified": true, "lineage": "../open-code-review-delegate/lineage.json#/target_revision_adaptation_20261125"},
+    "source": {
+      "commit": "d4b79326813a157cbbb58356470c10ba57ba97f0",
+      "tag": "skills-source-open-code-review-delegate-1.14.3-target-checkout",
+      "tag_object": "381e079424488ae4f0a911bfff2157d717f811ea",
+      "forge_verified": true,
+      "lineage": "../open-code-review-delegate/lineage.json#/target_revision_adaptation_20261125"
+    },
     "workflow_check": "Native OCR resolved the committed target rule for commit and default-target range modes, the explicit rule when selected by the caller, and the dirty rule in workspace mode. The test retained the dirty checkout and removed only the temporary worktree. Applying and reversing the published patch reproduced both complete files.",
     "production": "Original Manager 1.44.0 used the existing package ID, the complete staged source and a no-force binding to the signed tag. In the isolated inverse it restored the complete v1.13.8 entry, original publisher ref, metadata and 0644 mode. The production ID, tag, preset membership, 12 literal targets, Git HEAD and index survived.",
     "readers": "Fresh Codex and original Hermes reader returned all 12,245 bytes through their deployment paths. The Hermes disposable profile emitted its outside-profile source notice. Fresh Qwen ACP content refresh resolved the exact deployed path and matched the complete bytes. No existing renderer, model turn or protected session was changed.",
@@ -2688,11 +2877,24 @@
       "complete_blob_stream_sha256": "edb1c64961d2a3b34109debf70797d237cb0310c4ddcf4e55207db929417e326",
       "forge_verified": true
     },
-    "archive": {"path": "build/evidence/open-code-review-delegate-1.14.3-production-recovery-20261125.zip", "bytes": 20501, "sha256": "65304601443da78297177a5c9ec6e8821e5f26698542ef8dc2063b09063fb9f6", "entries": 18, "release_condition": "Retain the complete original Manager and reader receipts and differential bundle through verified successor custody."}
+    "archive": {
+      "path": "build/evidence/open-code-review-delegate-1.14.3-production-recovery-20261125.zip",
+      "bytes": 20501,
+      "sha256": "65304601443da78297177a5c9ec6e8821e5f26698542ef8dc2063b09063fb9f6",
+      "entries": 18,
+      "release_condition": "Retain the complete original Manager and reader receipts and differential bundle through verified successor custody."
+    }
   },
   "open_code_review_1143_production_20261125": {
     "skill_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
-    "publisher": {"tag": "v1.14.3", "commit": "f6379f71edba1e59dbc056e8f455df1f84396498", "commit_verified": true, "tag_object_signed": false, "package_blob": "936f9540c608706621cc7a8b106c150af397a922", "root_notice_preserved_at": "../open-code-review/LICENSE"},
+    "publisher": {
+      "tag": "v1.14.3",
+      "commit": "f6379f71edba1e59dbc056e8f455df1f84396498",
+      "commit_verified": true,
+      "tag_object_signed": false,
+      "package_blob": "936f9540c608706621cc7a8b106c150af397a922",
+      "root_notice_preserved_at": "../open-code-review/LICENSE"
+    },
     "accepted_lifecycle": "#/open_code_review_1143_manager_lifecycle_20261125",
     "accepted_combined_task": "#/open_code_review_1143_native_combined_20261125",
     "production": "Original Manager 1.44.0 updated the ordinary Skill on the same ID and set the original publisher URL at v1.14.3 without force. The exact-ID fixture restored the v1.13.8 source, metadata, complete entry and mode 0644, then reapplied v1.14.3. Production kept its tag, memberships, 12 literal targets, Git HEAD and index. The delegate package remains at v1.13.8.",
@@ -2713,7 +2915,13 @@
       "complete_blob_stream_sha256": "50b704f98ed2f1d6d793dde66042ec210bb70df6bb91e5bf77704051236670fb",
       "forge_verified": true
     },
-    "archive": {"path": "build/evidence/open-code-review-1.14.3-production-recovery-20261125.zip", "bytes": 19994, "sha256": "59c7a2d8e72942069f9e1f9de7023089d43147e92c0365e93cd7ee5fdf7de85d", "entries": 17, "release_condition": "Retain the complete original Manager receipts and differential recovery bundle through verified successor custody."}
+    "archive": {
+      "path": "build/evidence/open-code-review-1.14.3-production-recovery-20261125.zip",
+      "bytes": 19994,
+      "sha256": "59c7a2d8e72942069f9e1f9de7023089d43147e92c0365e93cd7ee5fdf7de85d",
+      "entries": 17,
+      "release_condition": "Retain the complete original Manager receipts and differential recovery bundle through verified successor custody."
+    }
   },
   "open_code_review_1143_manager_lifecycle_20261125": {
     "observed_at_utc": "2026-11-25T05:31:53.728149+00:00",
@@ -2995,7 +3203,11 @@
     },
     "local_private_map": "build/runtime/work/skills-recovery-map-20261118/verified-exact-current-recovery-map-after-frontend-ui-engineering-20261119.json",
     "local_private_map_sha256": "55066cff06a7124a63e4d8330ec21f1b771a515eab17e0a61ea7c0b3088e996c",
-    "production_counts": {"skill_ids": 271, "package_files": 2970, "deployment_pairs": 480},
+    "production_counts": {
+      "skill_ids": 271,
+      "package_files": 2970,
+      "deployment_pairs": 480
+    },
     "native_backup": {
       "head": "18b8f3ab8de8aadfee7f793dc5f0faaba44923ce",
       "tree": "537335c7cc0f21204fc9564462701ba037e63c81",
@@ -3016,9 +3228,15 @@
     "production_preimage": {
       "id": "a057a7fb-32b6-4374-bd3c-a439e6b35590",
       "files": 145,
-      "targets": ["claude_code", "codex", "hermes"],
+      "targets": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
       "source": "https://github.com/HengYangDS/personal-agent-skills.git#skills/remotion-best-practices",
-      "tags": ["media"]
+      "tags": [
+        "media"
+      ]
     },
     "candidate": {
       "files": 132,
@@ -3090,8 +3308,16 @@
     ],
     "result": "The project scanner finds creative/creative-ideation, but projects import returns unchanged and leaves global Hermes deployments at zero. Startup backfill only repairs a center row whose source_ref still points to an agent directory and has no target row. Changing the built-in Hermes path releases the old target records before resync, so it cannot restore the six original IDs at their categorized paths.",
     "upstream_state": {
-      "pr_554": {"state": "open", "mergeable": false, "head": "9bcb895b656982e55cf6c8e90e47a03d34e8f071"},
-      "pr_601": {"state": "open", "mergeable": false, "head": "52102aa2a3f48504e27483d04af0071a4fade1fd"}
+      "pr_554": {
+        "state": "open",
+        "mergeable": false,
+        "head": "9bcb895b656982e55cf6c8e90e47a03d34e8f071"
+      },
+      "pr_601": {
+        "state": "open",
+        "mergeable": false,
+        "head": "52102aa2a3f48504e27483d04af0071a4fade1fd"
+      }
     },
     "evidence": {
       "project_import": "build/runtime/work/skills-recovery-map-20261118/source-public-check/addy-shared-reference-review-20261119/native-project-import-boundary.json",
@@ -3297,43 +3523,120 @@
     "scope": "Nine deployed packages, 16 equal publisher files and 30 literal deployment links. Complete nontruncated Git trees, installed SHA-256 and file modes, and selected links matched the recorded sources and recovery map. Seven ancestor notices retained alongside the packages matched their publisher blobs and modes.",
     "groups": {
       "addyosmani/agent-skills": {
-        "sources": [{"ref":"0.6.13","commit":"aeac41d4d005999432bb7312f7ff06383a91d59d","tree":"8483a004722df18e33800e00da9880f328db5e7c"},{"ref":"0.6.17","commit":"8c99fa36d90068c82d547f7c12a9d67a3e95f4ee","tree":"f40b099883eafebb90a919f00cac172f074cd2d4"}],
+        "sources": [
+          {
+            "ref": "0.6.13",
+            "commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+            "tree": "8483a004722df18e33800e00da9880f328db5e7c"
+          },
+          {
+            "ref": "0.6.17",
+            "commit": "8c99fa36d90068c82d547f7c12a9d67a3e95f4ee",
+            "tree": "f40b099883eafebb90a919f00cac172f074cd2d4"
+          }
+        ],
         "notice": "All six installed LICENSE files match the selected repository root LICENSE in bytes and executable mode.",
         "root_notice_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
         "decision": "Retain all six explicit 0.6.13 pins. Three 0.6.17 entry changes are recorded below. A latest-release difference leaves the selected binding valid.",
         "packages": {
-          "code-review-and-quality": {"manager_id":"c93d5026-175a-4371-88e6-9721ad2968a7","subpath":"skills/code-review-and-quality","publisher_files":1,"deployments":4,"latest_release_delta":"Trigger clarification, verify findings against caller paths and tests, distinguish existing issues, and check the reviewed Git ref before probes."},
-          "incremental-implementation": {"manager_id":"ff0b4950-c7b3-4535-98af-19425727f6c4","subpath":"skills/incremental-implementation","publisher_files":1,"deployments":4},
-          "interview-me": {"manager_id":"a982f30d-38bd-4473-8d46-797c36cc3320","subpath":"skills/interview-me","publisher_files":1,"deployments":4},
-          "observability-and-instrumentation": {"manager_id":"ab3f9d6d-20d0-489d-bce2-b6405d9df2cc","subpath":"skills/observability-and-instrumentation","publisher_files":1,"deployments":4},
-          "planning-and-task-breakdown": {"manager_id":"c06d0708-e6f4-4323-a1bc-a4a7d3ef9963","subpath":"skills/planning-and-task-breakdown","publisher_files":1,"deployments":5,"latest_release_delta":"Adds an optional source-spec path to the plan template."},
-          "using-agent-skills": {"manager_id":"cda30d3f-86df-49a8-88a8-406959608fd7","subpath":"skills/using-agent-skills","publisher_files":1,"deployments":4,"latest_release_delta":"Adds an accessibility-engineering route that requires separate selection and shared-reference review."}
+          "code-review-and-quality": {
+            "manager_id": "c93d5026-175a-4371-88e6-9721ad2968a7",
+            "subpath": "skills/code-review-and-quality",
+            "publisher_files": 1,
+            "deployments": 4,
+            "latest_release_delta": "Trigger clarification, verify findings against caller paths and tests, distinguish existing issues, and check the reviewed Git ref before probes."
+          },
+          "incremental-implementation": {
+            "manager_id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
+            "subpath": "skills/incremental-implementation",
+            "publisher_files": 1,
+            "deployments": 4
+          },
+          "interview-me": {
+            "manager_id": "a982f30d-38bd-4473-8d46-797c36cc3320",
+            "subpath": "skills/interview-me",
+            "publisher_files": 1,
+            "deployments": 4
+          },
+          "observability-and-instrumentation": {
+            "manager_id": "ab3f9d6d-20d0-489d-bce2-b6405d9df2cc",
+            "subpath": "skills/observability-and-instrumentation",
+            "publisher_files": 1,
+            "deployments": 4
+          },
+          "planning-and-task-breakdown": {
+            "manager_id": "c06d0708-e6f4-4323-a1bc-a4a7d3ef9963",
+            "subpath": "skills/planning-and-task-breakdown",
+            "publisher_files": 1,
+            "deployments": 5,
+            "latest_release_delta": "Adds an optional source-spec path to the plan template."
+          },
+          "using-agent-skills": {
+            "manager_id": "cda30d3f-86df-49a8-88a8-406959608fd7",
+            "subpath": "skills/using-agent-skills",
+            "publisher_files": 1,
+            "deployments": 4,
+            "latest_release_delta": "Adds an accessibility-engineering route that requires separate selection and shared-reference review."
+          }
         }
       },
       "EgoistDeveloper/codex-skills-foundation": {
-        "sources": [{"ref":"v0.2.1","commit":"bc796e5dd87eeedcdf589f235c956bfe4c8ce215","tree":"a17d0b289f502d09a0e28da89519511d183eaf34"}],
+        "sources": [
+          {
+            "ref": "v0.2.1",
+            "commit": "bc796e5dd87eeedcdf589f235c956bfe4c8ce215",
+            "tree": "a17d0b289f502d09a0e28da89519511d183eaf34"
+          }
+        ],
         "notice": "The installed LICENSE matches the selected repository root LICENSE in bytes and executable mode.",
         "root_notice_blob": "0240ccf64af0c5a712858efa4f65d67a3127dd8d",
         "decision": "Retain the selected v0.2.1 source.",
         "packages": {
-          "source-grounded-research": {"manager_id":"78a38f53-b000-4b3c-9fa2-9e34edccebf2","subpath":"plugins/engineering-foundation-core/skills/source-grounded-research","publisher_files":3,"deployments":3}
+          "source-grounded-research": {
+            "manager_id": "78a38f53-b000-4b3c-9fa2-9e34edccebf2",
+            "subpath": "plugins/engineering-foundation-core/skills/source-grounded-research",
+            "publisher_files": 3,
+            "deployments": 3
+          }
         }
       },
       "forketyfork/agentic-skills": {
-        "sources": [{"ref":"main","commit":"5d2330244484caa2096a367bb1c4e803f70e47eb","tree":"a0e41ef63b49765742b465323b3da1d3b0357674"}],
+        "sources": [
+          {
+            "ref": "main",
+            "commit": "5d2330244484caa2096a367bb1c4e803f70e47eb",
+            "tree": "a0e41ef63b49765742b465323b3da1d3b0357674"
+          }
+        ],
         "notice": "No package or root license file in the selected tree. Existing lineage records the publisher README's Apache 2.0 declaration.",
         "decision": "Retain exact direct source and existing lineage qualification.",
         "packages": {
-          "managing-youtrack": {"manager_id":"24589b21-8082-42f1-bbc7-c6223508ccbd","subpath":"skills/managing-youtrack/skills/managing-youtrack","publisher_files":5,"deployments":1}
+          "managing-youtrack": {
+            "manager_id": "24589b21-8082-42f1-bbc7-c6223508ccbd",
+            "subpath": "skills/managing-youtrack/skills/managing-youtrack",
+            "publisher_files": 5,
+            "deployments": 1
+          }
         }
       },
       "yalishevant/kotlin-backend-agent-skills": {
-        "sources": [{"ref":"main","commit":"fd0ed521d22efd28221d532c9abab97af0b9bf0e","tree":"467b83a61ca0d406c940ab8ce5a099a7a209ff7d"}],
+        "sources": [
+          {
+            "ref": "main",
+            "commit": "fd0ed521d22efd28221d532c9abab97af0b9bf0e",
+            "tree": "467b83a61ca0d406c940ab8ce5a099a7a209ff7d"
+          }
+        ],
         "notice": "The root MIT LICENSE is outside the selected upstream package subtree and absent from its deployed copy.",
         "root_notice_blob": "e530be9fdd5bc0ed13745b80de9685ad244b44e8",
         "decision": "Retain exact direct source. Package-tree parity does not establish that this distributed copy includes the root notice.",
         "packages": {
-          "observability-integrator": {"manager_id":"c0f16424-c151-42bf-af4c-57b4b0c6be55","subpath":".agents/skills/observability-integrator","publisher_files":2,"deployments":1}
+          "observability-integrator": {
+            "manager_id": "c0f16424-c151-42bf-af4c-57b4b0c6be55",
+            "subpath": ".agents/skills/observability-integrator",
+            "publisher_files": 2,
+            "deployments": 1
+          }
         }
       }
     }
@@ -3350,7 +3653,23 @@
         "latest_stable": "ai@7.0.177",
         "latest_commit": "b518409c5d1003f719fad7f6cef8122f1ae5b91d",
         "packages": {
-          "ai-sdk": {"manager_id":"2983236d-cd93-4dc0-9fa4-ffc37a2826f4","source_subpath":"skills/use-ai-sdk","publisher_files":1,"local_files":3,"literal_targets":2,"local_only":["LICENSE.Apache-2.0","LICENSE.Vercel"],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"Retain the selected Skill ref and its two existing notice files. The npm ai latest tag identifies the 7.0.177 package source. The full Skill subtree is unchanged."}
+          "ai-sdk": {
+            "manager_id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
+            "source_subpath": "skills/use-ai-sdk",
+            "publisher_files": 1,
+            "local_files": 3,
+            "literal_targets": 2,
+            "local_only": [
+              "LICENSE.Apache-2.0",
+              "LICENSE.Vercel"
+            ],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 0
+            },
+            "disposition": "Retain the selected Skill ref and its two existing notice files. The npm ai latest tag identifies the 7.0.177 package source. The full Skill subtree is unchanged."
+          }
         }
       },
       {
@@ -3360,7 +3679,23 @@
         "latest_stable": "v0.6.1",
         "latest_commit": "9908ace6ee9254d51cb88e3b6db93738f2a90b53",
         "packages": {
-          "answer-me-with-html": {"manager_id":"e9a48652-4932-4f7b-a412-bb70bbd81091","source_subpath":"skills/answer-me-with-html","publisher_files":5,"local_files":6,"literal_targets":2,"local_only":["LICENSE"],"latest_delta":{"removed":0,"added":0,"changed":4},"latest_entry_changed":true,"disposition":"New state, class, and API diagram syntax, output-directory configuration and clipboard export. Qualify the original renderer and its output-directory and clipboard boundaries in isolation with the complete candidate."}
+          "answer-me-with-html": {
+            "manager_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+            "source_subpath": "skills/answer-me-with-html",
+            "publisher_files": 5,
+            "local_files": 6,
+            "literal_targets": 2,
+            "local_only": [
+              "LICENSE"
+            ],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 4
+            },
+            "latest_entry_changed": true,
+            "disposition": "New state, class, and API diagram syntax, output-directory configuration and clipboard export. Qualify the original renderer and its output-directory and clipboard boundaries in isolation with the complete candidate."
+          }
         }
       },
       {
@@ -3370,7 +3705,20 @@
         "latest_stable": "v3.2.0",
         "latest_commit": "208acba8d412335185b2056fedf54b3405df43fb",
         "packages": {
-          "archify": {"manager_id":"8e457245-adb8-46fc-9d1a-7f32136804dc","source_subpath":"archify","publisher_files":203,"local_files":203,"literal_targets":5,"local_only":[],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"Selected tag is the latest stable release. Retain the already accepted source and runtime."}
+          "archify": {
+            "manager_id": "8e457245-adb8-46fc-9d1a-7f32136804dc",
+            "source_subpath": "archify",
+            "publisher_files": 203,
+            "local_files": 203,
+            "literal_targets": 5,
+            "local_only": [],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 0
+            },
+            "disposition": "Selected tag is the latest stable release. Retain the already accepted source and runtime."
+          }
         }
       },
       {
@@ -3380,7 +3728,20 @@
         "latest_stable": "v0.5.0",
         "latest_commit": "9ee285d1668936d03a5d2ea78607a87314bd211e",
         "packages": {
-          "birdview": {"manager_id":"08761f50-abb0-4a62-9f3b-a75c1eb76654","source_subpath":null,"publisher_files":218,"local_files":218,"literal_targets":4,"local_only":[],"latest_delta":{"removed":0,"added":2,"changed":37},"disposition":"v0.5.0 removes review schema 2 support and changes renderer, dependency manifest and lock. Retain the working independent runtime. Qualify v3 review fixtures and the exact runtime lock before any cutover."}
+          "birdview": {
+            "manager_id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
+            "source_subpath": null,
+            "publisher_files": 218,
+            "local_files": 218,
+            "literal_targets": 4,
+            "local_only": [],
+            "latest_delta": {
+              "removed": 0,
+              "added": 2,
+              "changed": 37
+            },
+            "disposition": "v0.5.0 removes review schema 2 support and changes renderer, dependency manifest and lock. Retain the working independent runtime. Qualify v3 review fixtures and the exact runtime lock before any cutover."
+          }
         }
       },
       {
@@ -3390,7 +3751,22 @@
         "latest_stable": "v1.9.0",
         "latest_commit": "50894c1d98bc45ca1ab127213e59d6525065b5e7",
         "packages": {
-          "find-skills": {"manager_id":"c8187960-7577-494e-b4b8-58902ae67968","source_subpath":"skills/find-skills","publisher_files":1,"local_files":2,"literal_targets":13,"local_only":["LICENSE"],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"The latest CLI release retains the exact same Skill body and root notice. Retain the selected binding and independent CLI runtime."}
+          "find-skills": {
+            "manager_id": "c8187960-7577-494e-b4b8-58902ae67968",
+            "source_subpath": "skills/find-skills",
+            "publisher_files": 1,
+            "local_files": 2,
+            "literal_targets": 13,
+            "local_only": [
+              "LICENSE"
+            ],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 0
+            },
+            "disposition": "The latest CLI release retains the exact same Skill body and root notice. Retain the selected binding and independent CLI runtime."
+          }
         }
       },
       {
@@ -3400,7 +3776,29 @@
         "latest_stable": "v1.2.0",
         "latest_commit": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3",
         "packages": {
-          "fireworks-tech-graph": {"manager_id":"253ba9b7-4558-4597-b5a3-07c27603d4c1","source_subpath":"skills/fireworks-tech-graph","publisher_files":122,"local_files":130,"literal_targets":3,"local_only":["scripts/__pycache__/composition_quality.cpython-312.pyc","scripts/__pycache__/diagram_ir.cpython-312.pyc","scripts/__pycache__/fireworks_geometry.cpython-312.pyc","scripts/__pycache__/generate-from-template.cpython-312.pyc","scripts/__pycache__/interactive_html.cpython-312.pyc","scripts/__pycache__/motion.cpython-312.pyc","scripts/__pycache__/semantic_contracts.cpython-312.pyc","scripts/__pycache__/validate_svg.cpython-312.pyc"],"latest_delta":{"removed":0,"added":0,"changed":0},"disposition":"Selected tag is the latest stable release. The eight Python bytecode files are recorded local generated paths. Retain current source and consumers."}
+          "fireworks-tech-graph": {
+            "manager_id": "253ba9b7-4558-4597-b5a3-07c27603d4c1",
+            "source_subpath": "skills/fireworks-tech-graph",
+            "publisher_files": 122,
+            "local_files": 130,
+            "literal_targets": 3,
+            "local_only": [
+              "scripts/__pycache__/composition_quality.cpython-312.pyc",
+              "scripts/__pycache__/diagram_ir.cpython-312.pyc",
+              "scripts/__pycache__/fireworks_geometry.cpython-312.pyc",
+              "scripts/__pycache__/generate-from-template.cpython-312.pyc",
+              "scripts/__pycache__/interactive_html.cpython-312.pyc",
+              "scripts/__pycache__/motion.cpython-312.pyc",
+              "scripts/__pycache__/semantic_contracts.cpython-312.pyc",
+              "scripts/__pycache__/validate_svg.cpython-312.pyc"
+            ],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 0
+            },
+            "disposition": "Selected tag is the latest stable release. The eight Python bytecode files are recorded local generated paths. Retain current source and consumers."
+          }
         }
       },
       {
@@ -3410,8 +3808,36 @@
         "latest_stable": "v1.13.13",
         "latest_commit": "445ad9dea3057346986197385858a1a281253cc9",
         "packages": {
-          "open-code-review": {"manager_id":"e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc","source_subpath":"plugins/open-code-review/skills/open-code-review","publisher_files":1,"local_files":1,"literal_targets":12,"local_only":[],"latest_delta":{"removed":0,"added":0,"changed":1},"latest_entry_changed":true,"disposition":"v1.13.13 makes native review contingent on an independently configured OCR provider, documents merge-base to HEAD semantics and changes missing-auth guidance. Retain the existing choice. Qualify the range and no-provider behavior through the original CLI."},
-          "open-code-review-delegate": {"manager_id":"36f8c297-51ff-4e0b-84a7-f443dbacdfff","source_subpath":"plugins/open-code-review/skills/open-code-review-delegate","publisher_files":1,"local_files":1,"literal_targets":12,"local_only":[],"latest_delta":{"removed":0,"added":0,"changed":1},"latest_entry_changed":true,"disposition":"v1.13.13 documents omitted target as HEAD, adds commit-range rule resolution and changes how delegate mode is described. Retain the existing choice. Qualify preview and rule output on the same scoped synthetic commit range before promotion."}
+          "open-code-review": {
+            "manager_id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+            "source_subpath": "plugins/open-code-review/skills/open-code-review",
+            "publisher_files": 1,
+            "local_files": 1,
+            "literal_targets": 12,
+            "local_only": [],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 1
+            },
+            "latest_entry_changed": true,
+            "disposition": "v1.13.13 makes native review contingent on an independently configured OCR provider, documents merge-base to HEAD semantics and changes missing-auth guidance. Retain the existing choice. Qualify the range and no-provider behavior through the original CLI."
+          },
+          "open-code-review-delegate": {
+            "manager_id": "36f8c297-51ff-4e0b-84a7-f443dbacdfff",
+            "source_subpath": "plugins/open-code-review/skills/open-code-review-delegate",
+            "publisher_files": 1,
+            "local_files": 1,
+            "literal_targets": 12,
+            "local_only": [],
+            "latest_delta": {
+              "removed": 0,
+              "added": 0,
+              "changed": 1
+            },
+            "latest_entry_changed": true,
+            "disposition": "v1.13.13 documents omitted target as HEAD, adds commit-range rule resolution and changes how delegate mode is described. Retain the existing choice. Qualify preview and rule output on the same scoped synthetic commit range before promotion."
+          }
         }
       }
     ],
@@ -3427,7 +3853,11 @@
     "candidate_sources": "Both complete plugin entries and their corresponding top-level variants were captured from the release commit. Each plugin adds only its mirror notice to the top-level entry. Both retained publisher root licenses match the release byte for byte.",
     "delegate_preview": "Omitted target and explicit HEAD produced identical JSON. Independent Git diff confirmed the exact merge base and the one reviewable change. The preview excluded the explicitly named rule file and omitted the main-only commit and all three dirty workspace controls. Native review preview selected the same file.",
     "rule_lookup": "Delegate loaded the dirty working-tree rule for an implicit HEAD range, explicit HEAD range and exact commit. Native --rule with the file extracted directly from the exact target commit returned its target rule with source custom, detecting the dropped counter increment in the synthetic diff.",
-    "native_without_provider": {"exit_code": 1, "error": "no valid LLM endpoint configured", "stdout_bytes": 0},
+    "native_without_provider": {
+      "exit_code": 1,
+      "error": "no valid LLM endpoint configured",
+      "stdout_bytes": 0
+    },
     "disposition": "Retain both production pins. Native review preview and no-provider refusal are qualified. The candidate delegate instructions do not bind rule content to the target revision with range flags alone. A native explicit rule-file control works for the tested path. Full provider-backed model review, a corrected published procedure, Manager update and rollback, and live consumer refresh remain unverified.",
     "custody": "The synthetic repository, exact target rule, publisher originals, receipt and 21 native evidence files remain under the existing source-review owner until the corresponding release is requalified. No production Manager, install, review provider or remote review content was changed."
   },
@@ -3553,20 +3983,82 @@
   },
   "deployed_source_role_coverage_20261119": {
     "observed_at_utc": "2026-11-19T15:11:23Z",
-    "native_inventory": {"package_ids": 271, "deployed_ids": 161, "deployment_pairs": 480, "disabled_clients": ["gemini_cli", "github_copilot"]},
+    "native_inventory": {
+      "package_ids": 271,
+      "deployed_ids": 161,
+      "deployment_pairs": 480,
+      "disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ]
+    },
     "readback": "Original Manager native IDs, names and exact per-Agent selections match the current private recovery map. The 161 deployed IDs have disjoint source and role evidence in the groups below.",
     "groups": [
-      {"deployed_ids": 102, "owner": "/goal_continuation_blockers/maintained_role_coverage_20261119"},
-      {"deployed_ids": 13, "owner": "/direct_openai_anthropic_source_review_20261119"},
-      {"deployed_ids": 9, "owner": "/other_direct_source_review_20261119"},
-      {"deployed_ids": 8, "owner": "/versioned_direct_source_review_20261119"},
-      {"deployed_ids": 8, "owner": "/direct_branch_source_review_20261119"},
-      {"deployed_ids": 10, "owner": "/emil_live_update_20261119"},
-      {"deployed_ids": 5, "owner": "/source_route/imports", "names": ["nano-pdf", "ocr-and-documents", "petdex", "plan", "session-librarian"]},
-      {"deployed_ids": 3, "owner": "/source_route/local", "names": ["hindsight-coding-agent", "openmontage", "reverse-engineer-anything"]},
-      {"deployed_ids": 1, "owner": "/exact_current_map_with_owner_intent_20261119", "names": ["owner-intent"]},
-      {"deployed_ids": 1, "owner": "/confirmed_recovery_baseline/source_record_corrections/humanizer", "names": ["humanizer"]},
-      {"deployed_ids": 1, "owner": "/upgrade_and_consumers/upgrade-preflight.json", "names": ["manage-skills"]}
+      {
+        "deployed_ids": 102,
+        "owner": "/goal_continuation_blockers/maintained_role_coverage_20261119"
+      },
+      {
+        "deployed_ids": 13,
+        "owner": "/direct_openai_anthropic_source_review_20261119"
+      },
+      {
+        "deployed_ids": 9,
+        "owner": "/other_direct_source_review_20261119"
+      },
+      {
+        "deployed_ids": 8,
+        "owner": "/versioned_direct_source_review_20261119"
+      },
+      {
+        "deployed_ids": 8,
+        "owner": "/direct_branch_source_review_20261119"
+      },
+      {
+        "deployed_ids": 10,
+        "owner": "/emil_live_update_20261119"
+      },
+      {
+        "deployed_ids": 5,
+        "owner": "/source_route/imports",
+        "names": [
+          "nano-pdf",
+          "ocr-and-documents",
+          "petdex",
+          "plan",
+          "session-librarian"
+        ]
+      },
+      {
+        "deployed_ids": 3,
+        "owner": "/source_route/local",
+        "names": [
+          "hindsight-coding-agent",
+          "openmontage",
+          "reverse-engineer-anything"
+        ]
+      },
+      {
+        "deployed_ids": 1,
+        "owner": "/exact_current_map_with_owner_intent_20261119",
+        "names": [
+          "owner-intent"
+        ]
+      },
+      {
+        "deployed_ids": 1,
+        "owner": "/confirmed_recovery_baseline/source_record_corrections/humanizer",
+        "names": [
+          "humanizer"
+        ]
+      },
+      {
+        "deployed_ids": 1,
+        "owner": "/upgrade_and_consumers/upgrade-preflight.json",
+        "names": [
+          "manage-skills"
+        ]
+      }
     ],
     "boundary": "Source and role classification covers the current deployed set. It does not establish latest primary-publisher versions for every maintained copy, promote any pending candidate or resolve the six categorized Hermes registrations."
   },
@@ -3580,24 +4072,65 @@
       "package_ids": 271,
       "deployed_ids": 161,
       "explicit_selections": 479,
-      "disabled_installed_agents": ["gemini_cli", "github_copilot"],
+      "disabled_installed_agents": [
+        "gemini_cli",
+        "github_copilot"
+      ],
       "matched": "All IDs, names, enabled states, tags, preset memberships, agent selections and the active preset match the signed map in two matching native catalog reads. No holder was reported for the resolved production database or lock after the read."
     },
     "delta": {
       "deployed_ids_unchanged": 161,
       "changed_names_physical_names_enabled_tags_or_preset_memberships": 0,
-      "changed_literal_deployment_rows": {"removed": [{"skill": "fireworks-tech-graph", "agent": "claude_code"}], "added": []},
+      "changed_literal_deployment_rows": {
+        "removed": [
+          {
+            "skill": "fireworks-tech-graph",
+            "agent": "claude_code"
+          }
+        ],
+        "added": []
+      },
       "changed_file_manifests": [
-        "answer-me-with-html", "archify", "ci-cd-and-automation", "constraint-driven-development",
-        "data-lineage", "debugging-and-error-recovery", "diagram-design", "documentation-and-adrs",
-        "doubt-driven-development", "evidence-auditor", "fireworks-tech-graph", "frontend-ui-engineering",
-        "manage-skills", "migration-buddy", "open-code-review", "open-code-review-delegate",
-        "performance-optimization", "planning-with-files", "refactor-lens", "remotion-best-practices",
-        "reverse-engineer-anything", "security-and-hardening", "shipping-and-launch", "skill-stack-doctor",
-        "spec-driven-development", "test-driven-development"
+        "answer-me-with-html",
+        "archify",
+        "ci-cd-and-automation",
+        "constraint-driven-development",
+        "data-lineage",
+        "debugging-and-error-recovery",
+        "diagram-design",
+        "documentation-and-adrs",
+        "doubt-driven-development",
+        "evidence-auditor",
+        "fireworks-tech-graph",
+        "frontend-ui-engineering",
+        "manage-skills",
+        "migration-buddy",
+        "open-code-review",
+        "open-code-review-delegate",
+        "performance-optimization",
+        "planning-with-files",
+        "refactor-lens",
+        "remotion-best-practices",
+        "reverse-engineer-anything",
+        "security-and-hardening",
+        "shipping-and-launch",
+        "skill-stack-doctor",
+        "spec-driven-development",
+        "test-driven-development"
       ],
-      "changed_source_bindings": ["answer-me-with-html", "archify", "manage-skills", "open-code-review", "open-code-review-delegate"],
-      "preserved": ["active_preset_id", "presets", "disabled_clients", "hermes_categorized_paths"]
+      "changed_source_bindings": [
+        "answer-me-with-html",
+        "archify",
+        "manage-skills",
+        "open-code-review",
+        "open-code-review-delegate"
+      ],
+      "preserved": [
+        "active_preset_id",
+        "presets",
+        "disabled_clients",
+        "hermes_categorized_paths"
+      ]
     },
     "revision_only_control": {
       "comparison_base_map_sha256": "1a1a6e7e80e07f5276f2b741bfc2d4db3c66f0de2d7f966069be03e0df7ea790",
@@ -3605,8 +4138,16 @@
       "also_changed_file_manifest_or_binding": 14,
       "equal_file_manifest_and_binding": 91,
       "equal_git_package_trees": [
-        {"from": "18cdeb21b7afff74cf15e02e0a89d99096da8d83", "to": "b67b51791dbc98c51499fecceeef27a83b7daf8f", "packages": 90},
-        {"from": "4a1824a8015923ff6e4ba50ea3a3b393b91fdfa5", "to": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c", "packages": 1}
+        {
+          "from": "18cdeb21b7afff74cf15e02e0a89d99096da8d83",
+          "to": "b67b51791dbc98c51499fecceeef27a83b7daf8f",
+          "packages": 90
+        },
+        {
+          "from": "4a1824a8015923ff6e4ba50ea3a3b393b91fdfa5",
+          "to": "7d4a987f9c78febf9e483786dbfc2c0e156b7b0c",
+          "packages": 1
+        }
       ]
     },
     "disposition": "Reuse existing classification and package acceptance where the source subtree, binding and installed manifest are unchanged. Apply the existing package-specific receipts and holds to changed packages. This comparison covers the signed recovery records and native catalog projection, without repeating package or consumer acceptance."
@@ -3618,14 +4159,21 @@
     "previous_tag": "v1.43.4",
     "selected_tag": "v1.44.0",
     "publisher_revision": "172ba80bf2fba235be32a5ee508c7e2556a1da8c",
-    "files_replaced": ["SKILL.md"],
+    "files_replaced": [
+      "SKILL.md"
+    ],
     "files_deleted": [],
     "bytes": 23134,
     "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b",
     "mode": "0644",
     "acceptance": "Original Manager reused the existing ID for the byte-identical local preimage, applied its guarded single-package update, and bound the completed body to the official tag after a content-identical dry-run. Exact source metadata, readback, and three literal deployment links passed. The previous isolation receipt proves same-ID rollback, withdrawal/refusal and restoration of these exact body hashes.",
     "isolated_rollback": "/upgrade_and_consumers/isolated-manage-skills-upgrade.json",
-    "production_counts": {"skill_ids": 271, "package_files": 2970, "deployment_pairs": 480, "unchanged_other_skill_ids": 270},
+    "production_counts": {
+      "skill_ids": 271,
+      "package_files": 2970,
+      "deployment_pairs": 480,
+      "unchanged_other_skill_ids": 270
+    },
     "local_private_map": "build/runtime/work/skills-recovery-map-20261118/verified-exact-current-recovery-map-after-manage-skills-20261119.json",
     "local_private_map_sha256": "a5c2dbc2211c04c13bd4057b009265857551714e28d2293aa382551a90dc657a",
     "local_transaction_receipts": "build/runtime/work/skills-recovery-map-20261118/manage-skills-1440-production-20261119",
@@ -3655,7 +4203,10 @@
     "production_preimage": {
       "tag": "v0.5.10",
       "same_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
-      "explicit_targets": ["claude_code", "codex"]
+      "explicit_targets": [
+        "claude_code",
+        "codex"
+      ]
     },
     "local_originals_owner": "build/runtime/work/skills-recovery-map-20261118/source-public-check/answer-me-with-html-061-review-20261119",
     "receipts_sha256": {
@@ -3715,7 +4266,10 @@
       "forge_verified_commit": true,
       "tag_object_signed": false,
       "files": 7,
-      "notices": ["MIT", "OFL"],
+      "notices": [
+        "MIT",
+        "OFL"
+      ],
       "all_blob_ids_and_modes_matched": true
     },
     "distribution": {
@@ -3754,9 +4308,23 @@
     "private_preimage_bundle_sha256": "e35cebc2a397f153571e8407f4bd60f920146acadd2ea9eeaa82c012cf3d8531",
     "private_current_recovery_map": "build/runtime/work/skills-recovery-map-20261118/verified-exact-current-recovery-map-after-answer-me-with-html-20261120.json",
     "private_current_recovery_map_sha256": "15c55e93d54cebff237e9cd81c4b295bd838bc4a443df46fe71248f5a01de006",
-    "package_files_replaced": ["SKILL.md", "references/settings.md", "references/video.md", "scripts/am.mjs"],
+    "package_files_replaced": [
+      "SKILL.md",
+      "references/settings.md",
+      "references/video.md",
+      "scripts/am.mjs"
+    ],
     "package_files_removed": [],
-    "live_readback": {"skill_ids": 271, "package_files": 2970, "deployment_pairs": 480, "categorized_hermes_targets": 6, "disabled_clients": ["gemini_cli", "github_copilot"]},
+    "live_readback": {
+      "skill_ids": 271,
+      "package_files": 2970,
+      "deployment_pairs": 480,
+      "categorized_hermes_targets": 6,
+      "disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ]
+    },
     "native_automatic_backup": {
       "head": "8fe42f2276d8c817e39f4a55942e708e489b23f3",
       "tree": "bacbdfd6bc749fce87328db6725d8a9de3740cfa",
@@ -3777,7 +4345,13 @@
     "local_receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/startup-prebind.json",
     "receipt_sha256": "510f97955e761e0bbe68f7fbfb81288fce199b7958e10bdf07e447ee12f86eab",
     "route": "Seed a clean isolated database with the original package and Manager metadata. Stage identical package copies under the six nested Hermes destinations. Original skills install --local with the recorded physical center name reuses each ID and sets its native source ref to the nested destination. This satisfies the missing local-ref precondition of the shipped startup scan.",
-    "readback": {"original_ids": 6, "category_source_refs": 6, "same_bytes_modes_tags_presets": true, "registered_hermes_targets": 0, "flat_deployments": 0},
+    "readback": {
+      "original_ids": 6,
+      "category_source_refs": 6,
+      "same_bytes_modes_tags_presets": true,
+      "registered_hermes_targets": 0,
+      "flat_deployments": 0
+    },
     "startup_source": "https://github.com/xingkongliang/skills-manager/blob/172ba80bf2fba235be32a5ee508c7e2556a1da8c/src-tauri/src/lib.rs#L875-L891",
     "proof_boundary": "The original GUI was not launched on the fixture. No production database or paths were changed. Original Git and five import bindings must be restored and checked after actual registration. Upstream PRs #554 and #601 remain open and conflicting. The latest stable still lacks a supported CLI entry to this repair.",
     "upstream_boundary_535": {
@@ -3816,17 +4390,51 @@
       "process_observation_seconds": 20,
       "separate_manager_process_persisted": false,
       "fixture_database_holders_after": 0,
-      "fixture_cli_readback": {"skill_ids": 6, "category_source_refs": 6, "same_ids_and_refs_before_after": true, "hermes_target_rows": 0, "flat_deployments": 0},
-      "fixture_database_after": {"bytes": 155648, "sha256": "35e909a484e19f19596addcfdd8a9232aca41895b7cdeab21cb8d8ede75cd027", "prelaunch_digest_captured": false},
-      "production_readback": {"skill_ids": 271, "deployment_pairs": 480, "hermes_pairs": 135, "disabled_clients": ["gemini_cli", "github_copilot"], "library_head": "8fe42f2276d8c817e39f4a55942e708e489b23f3", "library_worktree_clean": true, "manager_pid": 47818},
+      "fixture_cli_readback": {
+        "skill_ids": 6,
+        "category_source_refs": 6,
+        "same_ids_and_refs_before_after": true,
+        "hermes_target_rows": 0,
+        "flat_deployments": 0
+      },
+      "fixture_database_after": {
+        "bytes": 155648,
+        "sha256": "35e909a484e19f19596addcfdd8a9232aca41895b7cdeab21cb8d8ede75cd027",
+        "prelaunch_digest_captured": false
+      },
+      "production_readback": {
+        "skill_ids": 271,
+        "deployment_pairs": 480,
+        "hermes_pairs": 135,
+        "disabled_clients": [
+          "gemini_cli",
+          "github_copilot"
+        ],
+        "library_head": "8fe42f2276d8c817e39f4a55942e708e489b23f3",
+        "library_worktree_clean": true,
+        "manager_pid": 47818
+      },
       "result": "LaunchServices returned success, but no separate Manager process persisted and the startup callback was not observed. The post-launch CLI readback retained the six local source refs with zero Hermes target rows. No production write was issued by this attempt."
     },
     "git_snapshot_restore_control_20261120": {
       "receipt": "build/runtime/work/skills-recovery-map-20261118/hermes-native-startup-prebind-20261120/git-restore-check/native-git-restore.json",
       "sha256": "42ee23ac892d8c4e9e8a21542ae21f6d6cfdeda29cc5097622361159789eb6dc",
       "input_backup": "8fe42f2276d8c817e39f4a55942e708e489b23f3",
-      "pair_comparison": {"historical": 591, "current_map": 480, "common": 479, "historical_only": 112, "current_only": 1},
-      "fixture_readback": {"skill_ids": 6, "staged_nested_hermes_paths": 6, "hermes_targets_before": 0, "hermes_targets_after": 0, "package_file_instances_preserved": 86, "native_command_streams": 16},
+      "pair_comparison": {
+        "historical": 591,
+        "current_map": 480,
+        "common": 479,
+        "historical_only": 112,
+        "current_only": 1
+      },
+      "fixture_readback": {
+        "skill_ids": 6,
+        "staged_nested_hermes_paths": 6,
+        "hermes_targets_before": 0,
+        "hermes_targets_after": 0,
+        "package_file_instances_preserved": 86,
+        "native_command_streams": 16
+      },
       "result": "Original Manager 1.44.0 restored the entire historical deployment-targets.json byte for byte. Its subsequent index readback left the selected skill, source, tag, preset membership and target rows unchanged. Native rollback removed the restored file and preserved the checked rows, package bytes and modes. The six packages and their literal Hermes staging paths came from the recorded snapshot; the fixture did not replay the historical deployments or run the desktop backfill.",
       "stable_restore_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/bin/skills-manager-cli.rs#L3688-L3691",
       "stable_index_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/sync_metadata.rs#L162-L298",
@@ -3842,7 +4450,13 @@
         "native-exact-import-source-recovery.json": "b64c3a164f40ac347f11832a0dfb2d1f80263f2ebb5bc835ff22f93ffeedfa06",
         "native-import-source-rollback.json": "527366d7a02282d4206a63ab1a6f2f8ec396453d1c8d4f8f12da44c5d6d10e27"
       },
-      "scope": ["nano-pdf", "ocr-and-documents", "petdex", "plan", "session-librarian"],
+      "scope": [
+        "nano-pdf",
+        "ocr-and-documents",
+        "petdex",
+        "plan",
+        "session-librarian"
+      ],
       "negative_control": "The native same-path install refused the physical nano-pdf directory without changing the checked rows or bytes. A missing temporary donor correctly reported source_missing after the original import type was restored and returned to up_to_date when restored.",
       "route": "Use original repo set-path with an alias of the entire isolated base. Verify the same physical library and database device and inode with a real skills child. Use original same-ID skills install --local from the exact physical package path without sync. Reset to the original base, restore the original import-type native snapshot and reindex on the next native read. Verify the physical source reference and runtime check, then retire the temporary alias after original-root readback.",
       "result": "All five import references point to their exact physical packages in the destination library. The five original IDs, 14 file hashes and modes, five tags, empty preset memberships and five literal flat Hermes target rows survived. The first binding preserved all package file inodes. Rollback restored all five prior temporary references with import type. Reapply restored all five exact physical refs with import type. Readback after alias removal confirmed the same database inode. No categorized entry or production setting was changed.",
@@ -3854,7 +4468,11 @@
       "receipt_sha256": "0f3de4877222053be3c7c136f9c26066100a1bda76f79b1bf7152faab1a286ca",
       "source_revision": "b7238a0595ecf519979bee7fb17c84d4beb99187",
       "source_tree": "b6ae5ac77763ca5206f02efbd4a64976cd02eae4",
-      "source": {"url": "https://github.com/HengYangDS/personal-agent-skills.git", "subpath": "skills/ideation", "branch": null},
+      "source": {
+        "url": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/ideation",
+        "branch": null
+      },
       "route": "An invocation-scoped native Git URL substitution selected the isolated local donor at the signed production-observed revision. The native Manager preview and no-force apply used the same URL, subpath and null branch that production had before and after this control. No remote default-branch assertion was made.",
       "result": "Rollback restored the exact temporary nested local source row; reapply restored both recorded Git revisions and related source fields. The ID, 29 file bytes and modes, design tag, empty preset membership, real nested copy and one flat control deployment stayed intact. Native check of the exact donor returned up_to_date. A categorized target was not registered or tested in this fixture.",
       "adoption_source": "https://github.com/xingkongliang/skills-manager/blob/v1.44.0/src-tauri/src/core/scenario_service.rs#L1172-L1233",
@@ -3872,7 +4490,11 @@
     "observed_backup_head": "8fe42f2276d8c817e39f4a55942e708e489b23f3",
     "observed_backup_tree": "bacbdfd6bc749fce87328db6725d8a9de3740cfa",
     "verification": "Two matching read-only database projections and Git boundaries enclosed all skill metadata blobs, every package file and mode, and every literal and canonical deployment link. Tags, preset definitions and membership, active preset, both disabled clients and the separately owned Birdview link were verified. All original 270 IDs and 479 literal targets remain present; owner-intent accounts for the single additional ID and Claude Code target.",
-    "revision_coverage": {"git_skills": 260, "distinct_source_revisions": 33, "matching_source_and_remote_revisions": 260},
+    "revision_coverage": {
+      "git_skills": 260,
+      "distinct_source_revisions": 33,
+      "matching_source_and_remote_revisions": 260
+    },
     "boundary": "The newly recorded resolved URLs and source and remote revision fields describe the tested production database snapshot. They do not qualify remote ancestry, a fresh restore of all targets or signed publication. The complete map stays private while those checks are open."
   },
   "manager_recorded_git_revisions_comparison_20261120": {
@@ -3916,7 +4538,14 @@
     "input_map": "/exact_production_readback_with_revisions_20261120",
     "receipt": "build/runtime/work/skills-recovery-map-20261118/current-full-package-replay-20261120/native-full-package-replay.json",
     "receipt_sha256": "a752e9e961e2d2822b046f3ace652144e9042af24735d5268bbe3456db558ead",
-    "readback": {"skill_ids": 271, "package_files": 2970, "skill_metadata_files": 271, "mode_corrections": 223, "restored_cache_files": 9, "target_rows": 0},
+    "readback": {
+      "skill_ids": 271,
+      "package_files": 2970,
+      "skill_metadata_files": 271,
+      "mode_corrections": 223,
+      "restored_cache_files": 9,
+      "target_rows": 0
+    },
     "result": "Original Manager cloned the exact pinned Git tree into the fresh isolated HOME. All 2961 tracked package file bodies matched. Applying the private map's exact modes and the nine retained cache leaves produced the full manifest. Native catalog reindex preserved file contents and modes, package IDs, metadata blobs, tags, and exact preset definitions and memberships. The separately owned live Birdview dependency link was excluded after cloning. No deployment or revision rebinding ran in this fixture.",
     "custody": "Retain the isolated library with the existing private recovery owner as the package preimage for full replay. The receipt binds the complete stream hashes and mode plan."
   },
@@ -3934,7 +4563,18 @@
     "production_map": "build/runtime/work/skills-recovery-map-20261118/verified-exact-current-recovery-map-after-integrated-replay-20261120.json",
     "production_map_sha256": "5655984632455889a56ceb2d24c3f702737ad3e5c424702e04ed46dda9cd93a7",
     "production_map_bytes": 1131151,
-    "readback": {"package_ids": 271, "package_files": 2970, "native_package_metadata_files": 271, "literal_pairs": 480, "categorized_pairs": 6, "disabled_clients": ["gemini_cli", "github_copilot"], "advanced_identical_git_subtrees": 5},
+    "readback": {
+      "package_ids": 271,
+      "package_files": 2970,
+      "native_package_metadata_files": 271,
+      "literal_pairs": 480,
+      "categorized_pairs": 6,
+      "disabled_clients": [
+        "gemini_cli",
+        "github_copilot"
+      ],
+      "advanced_identical_git_subtrees": 5
+    },
     "fixture_receipt_root": "build/runtime/work/skills-recovery-map-20261118/current-full-package-replay-20261120",
     "fixture_receipts_sha256": {
       "integrated-replay-prebind.json": "034892a924389be1e3eb5189d541c3d740e01171d44226564d0ecadcf5de1858",
@@ -3968,7 +4608,18 @@
     "private_readback_sha256": "01d6e2b60f5b579010418d5deae71484105ba10c9ec5e47f8831ee8ccca5ff45",
     "private_readback_bytes": 1132531,
     "local_custody": "The existing integrated fixture retains the two complete changed reference bodies in held-fireworks-reference-preimages with mode 0600. Their hashes are in the private production readback. Retain both until their owner accepts disposition.",
-    "state": {"package_ids": 271, "package_files": 2962, "literal_pairs": 480, "categorized_pairs": 6, "changed_references": ["fireworks-tech-graph/references/png-export.md", "fireworks-tech-graph/references/svg-layout-best-practices.md"], "absent_generated_bytecode_files": 8, "observed_private_remote_head": "8fe42f2276d8c817e39f4a55942e708e489b23f3"},
+    "state": {
+      "package_ids": 271,
+      "package_files": 2962,
+      "literal_pairs": 480,
+      "categorized_pairs": 6,
+      "changed_references": [
+        "fireworks-tech-graph/references/png-export.md",
+        "fireworks-tech-graph/references/svg-layout-best-practices.md"
+      ],
+      "absent_generated_bytecode_files": 8,
+      "observed_private_remote_head": "8fe42f2276d8c817e39f4a55942e708e489b23f3"
+    },
     "result": "Stable readback matched the previous source, tag, preset and target projection. Two tracked reference files differed from the tested preimage. Eight generated Python cache leaves were absent. The Git tree and exact references agreed across two observations. The old private backup's branch, tree and unsigned status were read back. Native backup commit stages the entire library, so the changed reference files block publication of the tested production map.",
     "next_action": "The library owner must establish disposition of the two tracked reference edits, then qualify that exact change or restore the publisher preimage through the native owner. Reconcile generated-bytecode state and recheck the complete production map before native signing, push and complete remote readback."
   },
@@ -3998,8 +4649,14 @@
       "path": "../fireworks-tech-graph/hermes-reference-preimages-20261120/",
       "original_capture_mode": "0600",
       "files": {
-        "png-export.md": {"bytes": 2060, "sha256": "2fef58be34e2e43bc52bb2ff61dd491429b8ccebda52835f0b52c9659df8bcbe"},
-        "svg-layout-best-practices.md": {"bytes": 5235, "sha256": "caa68d26642773a43c7032a95d2655a0173fd7b3b56e34f25f62a62b94344e80"}
+        "png-export.md": {
+          "bytes": 2060,
+          "sha256": "2fef58be34e2e43bc52bb2ff61dd491429b8ccebda52835f0b52c9659df8bcbe"
+        },
+        "svg-layout-best-practices.md": {
+          "bytes": 5235,
+          "sha256": "caa68d26642773a43c7032a95d2655a0173fd7b3b56e34f25f62a62b94344e80"
+        }
       },
       "scope": "Complete superseded reference bodies in the existing private evidence repository. The current signed recovery map's 122 publisher file bodies and modes and both literal deployment links matched production."
     },
@@ -4039,7 +4696,11 @@
     "observed_at_utc": "2026-11-20T14:34:19.718286+00:00",
     "acceptance": "build/runtime/work/skills-recovery-map-20261118/current-claude-hermes-natural-task-acceptance-20261120.json",
     "acceptance_sha256": "0807f5f76fcf8e3034e13b8cb9ce628bd7472109b3a91490dc44e212ab6e6b1b",
-    "skill": {"name": "manage-skills", "bytes": 23134, "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b"},
+    "skill": {
+      "name": "manage-skills",
+      "bytes": 23134,
+      "sha256": "8d5a6282a68e5595728de5dbb38e0035a1762889960137696cd588f9dc90fb6b"
+    },
     "claude_code": {
       "version": "2.1.329",
       "model": "claude-code-fable-5-2",
@@ -4074,7 +4735,11 @@
       "asar_mtime_at_local": "2026-11-20T12:57:50+08:00",
       "process_started_at_local": "2026-11-20T16:22:35+08:00",
       "shipped_js_and_html_files_read": 1009,
-      "observed_renderer_assets": ["dist/assets/capabilities-C8sxtmds.js", "dist/assets/use-refresh-hotkey-DK6CRp8h.js", "dist/assets/main-BqNbxJmU.js"],
+      "observed_renderer_assets": [
+        "dist/assets/capabilities-C8sxtmds.js",
+        "dist/assets/use-refresh-hotkey-DK6CRp8h.js",
+        "dist/assets/main-BqNbxJmU.js"
+      ],
       "boundary": "No literal skills.changed or skills.reload was found in the shipped JS and HTML. The packaged slash registry marks /reload-skills advanced. The Capabilities page hotkey is a separate supported renderer path."
     },
     "backend_source_revision": "caafe5389ae585ef77387a962aee05b1bcf17029",
@@ -4189,7 +4854,11 @@
     "custody": "The three evidence-auditor originals match the complete private backup at f4c0fb8745d69685f11eba298883b923246edbf4. The two skill-stack-doctor originals are retained byte for byte in hermes-review-preimage-20261121/. The original manifest above records all five file digests and modes.",
     "curator_attribution_readback_20261125": {
       "scope": "Native Hermes curator ledger on the workstation, bounded to the three physical library packages and the period from 18 November through the 21 November preimage capture.",
-      "changed_paths": {"evidence-auditor": 16, "skill-stack-doctor": 4, "fireworks-tech-graph": 3},
+      "changed_paths": {
+        "evidence-auditor": 16,
+        "skill-stack-doctor": 4,
+        "fireworks-tech-graph": 3
+      },
       "audit_packages": "The two lineage entries per package name four ledger records. All four after hashes match the kept file bodies, and the ledger assigns them to one parent session. The capture manifest and all five file bytes and modes were reverified.",
       "fireworks": "Both live publisher references match the first before hashes of ledger entries 64425aefd206 and cb166808e2fe. Both retained superseded files match the last after hashes of e5e9ac5bcb9f and cb166808e2fe and have mode 0600.",
       "limit": "The ledger records actor curator. It does not determine whether review happened automatically or followed an explicit /refine, and it does not rule out unlogged edits."
@@ -4280,7 +4949,10 @@
     "asset": "skills-manager-cli-Linux-arm64",
     "asset_sha256": "02d89fffb94a0b5b9b55bfb7165d7c58bd45ae284e7ea579be01b144eca91c66",
     "base_image": "sha256:3add3e4dac37eb0a1faf54cc1b50fb6abc8936e8bc74645999ee48222f10ae36",
-    "runtime_dependencies": ["libgtk-3-0t64", "libwebkit2gtk-4.1-0"],
+    "runtime_dependencies": [
+      "libgtk-3-0t64",
+      "libwebkit2gtk-4.1-0"
+    ],
     "fixture": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/linux-manager-cli.X7E9byIW",
     "output_sha256": {
       "seed.stdout": "0999022174ef6d1dfc433ad7367b67d090cea1b45bf4d60fdfc8a4a34a2de4fc",
@@ -4418,7 +5090,14 @@
       "queued-locked-bootstrap.err": "36492b30ec87b734a13f74d82271eb0bfc8f6e66ff9d73c25755d666f4ebb900",
       "output/overview.html": "fb6698a23c9a7abbe0559611ea7a52cf98d91780d0f5ded2156e40417fc6ccee"
     },
-    "dependency_closure": ["@sinclair/typebox", "ajv", "fast-deep-equal", "fast-uri", "json-schema-traverse", "require-from-string"],
+    "dependency_closure": [
+      "@sinclair/typebox",
+      "ajv",
+      "fast-deep-equal",
+      "fast-uri",
+      "json-schema-traverse",
+      "require-from-string"
+    ],
     "result": "The first admitted run stopped before delivery because Ajv was absent from the existing node_modules target. The successful run mounted six official registry archives, each verified against the signed package's npm lock, and 20 Lucide icons at that target. On the existing Python 3.12 image with networking disabled, the signed Node 26.13.1 executable ran the original CLI against the complete 218-file package. Native delivery validated six modules and five relationships and wrote one 260154-byte architecture-only HTML document. The run returned zero and both owned container labels were absent.",
     "boundary": "The original CLI recorded visual review as not-performed and implementation verification as unverified. The runtime and signed package were mounted read-only in an isolated profile. Production configuration, account state and the running Desktop renderer were outside this test.",
     "cleanup": "After checking both container labels, the host ticket and fixture file holders, seven reconstructible input and runtime directories and the verified Node archive were retired. All nine referenced receipt and output hashes passed readback. The retained fixture holds the HTML, receipt files and native invocation records."
@@ -4439,15 +5118,27 @@
     "source": {
       "src-tauri/src/bin/skills-manager-cli.rs": {
         "blob": "fad14853e955e7199602bebdfe87c6aee59ce8d9",
-        "lines": {"initialize_cli_store": 819, "repo_status_dispatch": 835}
+        "lines": {
+          "initialize_cli_store": 819,
+          "repo_status_dispatch": 835
+        }
       },
       "src-tauri/src/core/app_state.rs": {
         "blob": "d13126cc40b5c83a6185aaf4f12047e8d10d2eea",
-        "lines": {"open_store": 142, "metadata_reconciliation": 178, "cli_scenario_initialization": 202}
+        "lines": {
+          "open_store": 142,
+          "metadata_reconciliation": 178,
+          "cli_scenario_initialization": 202
+        }
       },
       "src-tauri/src/core/skill_store.rs": {
         "blob": "8af9b8080fdd63e6c94b70d8a4ff532a173988ef",
-        "lines": {"connection_open": 114, "wal": 119, "migrations": 121, "key_owner": 128}
+        "lines": {
+          "connection_open": 114,
+          "wal": 119,
+          "migrations": 121,
+          "key_owner": 128
+        }
       }
     },
     "result": "The current stable release and installed stamped CLI both report 1.44.0. Installed global and status help expose no read-only startup mode. Its release source initializes the writable store before dispatch, including WAL and possible migrations and reconciliation. This explains the retained read-only namespace refusals without repeating them. The production database and its key were outside this inspection."
@@ -4541,8 +5232,20 @@
         "commit_forge_verified": true,
         "tree": "1dc8bd3584b80568edae7da16382363e24ecf0f0",
         "files": [
-          {"path": "SKILL.md", "bytes": 2235, "git_mode": "100644", "git_blob": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59", "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"},
-          {"path": "LICENSE.txt", "bytes": 11345, "git_mode": "100644", "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9", "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"}
+          {
+            "path": "SKILL.md",
+            "bytes": 2235,
+            "git_mode": "100644",
+            "git_blob": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+            "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"
+          },
+          {
+            "path": "LICENSE.txt",
+            "bytes": 11345,
+            "git_mode": "100644",
+            "git_blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+            "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+          }
         ],
         "available_in_target_workspace": "Unverified. The public help article does not enumerate individual directory items."
       },
@@ -4670,7 +5373,9 @@
         "docker_network": false,
         "docker_mount_cwd_to_workspace": false,
         "explicit_readonly_package_mounts": 270,
-        "writable_bind_mounts": ["/workspace"],
+        "writable_bind_mounts": [
+          "/workspace"
+        ],
         "project_skill_roots": 0
       },
       "write_tools": "The native read_file tool returned the fixture content through both path spellings. The native patch tool and write_file creation each reached the container and returned a read-only filesystem error through both spellings. A proposal file was written successfully in /workspace. An earlier whole-file overwrite control stopped at the native read-baseline guard before reaching the filesystem.",
@@ -4710,7 +5415,12 @@
       "run.n7e4CPcr/receipt.json": "31c0728680d6c9192731a82a20b8d5a70410d31db8ea7fd0cf95600b8936ab6a",
       "run.n7e4CPcr/stderr": "59f0a4fcd7627fc2cbdad8122116c4df8ba4980dff7a926fe0844e556412c69d"
     },
-    "catalog_and_call_counts": [2, 2, 0, 1],
+    "catalog_and_call_counts": [
+      2,
+      2,
+      0,
+      1
+    ],
     "result": "An original two-tool stdio test server ran in a disposable native gateway profile. A managed tools.include change followed by reload.mcp returned session applied and no server changes. Both original tools still appeared in tools.show and returned their expected results via native dispatch. On the same viewer and session ID, disabling the server and reloading removed both tools and both dispatches returned Unknown tool. Re-enabling with the narrower include list and reloading restored the echo tool. The other tool stayed absent and returned Unknown tool. The first probe assumed the wrong registration name. The successful run used the original naming function in a fresh root.",
     "boundary": "This is a native gateway and registry test using a publisher fixture, not an authenticated server or model task. Production Hermes config and Manager database metadata matched preflight. No production server or Desktop session was reloaded. The vendor security policy assigns whole-process confinement to its Docker deployment or NVIDIA OpenShell. Terminal isolation and MCP tool selection address separate parts of the boundary."
   },
@@ -4767,7 +5477,13 @@
       "file_byte_and_mode_pairs": 2026,
       "write_open_refusals": 270,
       "alias_root_creation_refused": true,
-      "complete_native_reads": ["evidence-auditor", "creative-ideation", "humanizer", "pdf", "test-driven-development"],
+      "complete_native_reads": [
+        "evidence-auditor",
+        "creative-ideation",
+        "humanizer",
+        "pdf",
+        "test-driven-development"
+      ],
       "slash_expansion": "evidence-auditor",
       "proposal_workspace": "/opt/data/workspace",
       "child_exit": 0
@@ -5307,7 +6023,11 @@
     "installed_client_revision": "8a4047bda61e56f880609423fd352688b54cfb2b",
     "setup": "Temporary credential-free Hermes roots with independent locks and temporary files. Two LaunchAgent labels were registered from temporary plists with RunAtLoad false using the original Hermes osascript argument generator and a Codex sandbox command. No installed service definition was changed.",
     "standard_profile_label": {
-      "commands": ["gateway ensure", "gateway attach --start", "gateway attach --recover"],
+      "commands": [
+        "gateway ensure",
+        "gateway attach --start",
+        "gateway attach --recover"
+      ],
       "each_exit": 7,
       "each_reason": "service_identity_unverified",
       "detail": "codex is not this install's Python or hermes launcher",
@@ -5343,16 +6063,47 @@
       "fixture": "The official entrypoint booted the default s6 slot down with sleep infinity as its foreground command. Only a fresh disposable /opt/data was writable. The two signed fixture path projections were mounted read-only. The container had no network, production state, Docker socket or provider credential.",
       "client": "Original hermes gateway commands, run inside the image with HERMES_HOME=/opt/data, --json and --timeout 15. Ticket values and endpoint details were discarded.",
       "steps": [
-        {"command": "attach", "exit": 5, "state": "absent", "ticket": false},
-        {"command": "attach --start", "exit": 0, "state": "ready", "ticket": true, "s6_gateway_pid": 241},
-        {"command": "attach after gateway stop", "exit": 5, "state": "absent", "ticket": false},
-        {"command": "attach --recover", "exit": 0, "state": "ready", "ticket": true, "s6_gateway_pid": 396},
-        {"command": "ensure after gateway stop", "exit": 0, "state": "ready", "ticket": false, "s6_gateway_pid": 539}
+        {
+          "command": "attach",
+          "exit": 5,
+          "state": "absent",
+          "ticket": false
+        },
+        {
+          "command": "attach --start",
+          "exit": 0,
+          "state": "ready",
+          "ticket": true,
+          "s6_gateway_pid": 241
+        },
+        {
+          "command": "attach after gateway stop",
+          "exit": 5,
+          "state": "absent",
+          "ticket": false
+        },
+        {
+          "command": "attach --recover",
+          "exit": 0,
+          "state": "ready",
+          "ticket": true,
+          "s6_gateway_pid": 396
+        },
+        {
+          "command": "ensure after gateway stop",
+          "exit": 0,
+          "state": "ready",
+          "ticket": false,
+          "s6_gateway_pid": 539
+        }
       ],
       "post_recovery": {
         "skill": "evidence-auditor/SKILL.md",
         "sha256": "66c48d2ebf47b55af30496ccd977a74f19324c23769757643e67055c9dab3183",
-        "write_open_refusals": {"deployment_alias": "EROFS", "canonical": "EROFS"}
+        "write_open_refusals": {
+          "deployment_alias": "EROFS",
+          "canonical": "EROFS"
+        }
       },
       "cleanup": "The exact disposable container and data root were removed. A label lookup found no remaining fixture container. The production gateway retained its PID and start time. No production Manager database holder was observed."
     },
@@ -5363,13 +6114,38 @@
     "image_and_signed_projection": "#/hermes_external_profile_owner_and_container_cold_start_20261124/container",
     "command": "hermes serve --isolated --host 0.0.0.0 --port 9119 --skip-build",
     "connection": "OrbStack Docker bridge with a host loopback-only mapped port. The external package projection was read-only. The native session-token provider authenticated HTTP and one WebSocket using a newly generated fixture token available only for this trial. The fixture held no production credentials or model configuration.",
-    "rest": {"unauthenticated_status": 401, "authenticated_status": 200, "exact_entry_bytes": 9755},
+    "rest": {
+      "unauthenticated_status": 401,
+      "authenticated_status": 200,
+      "exact_entry_bytes": 9755
+    },
     "same_websocket": [
-      {"phase": "before", "catalog": true, "completion": true, "complete_directive": true},
-      {"phase": "withdrawn", "catalog": false, "completion": false, "complete_directive": false, "dispatch_refusal": 4018},
-      {"phase": "restored", "catalog": true, "completion": true, "complete_directive": true}
+      {
+        "phase": "before",
+        "catalog": true,
+        "completion": true,
+        "complete_directive": true
+      },
+      {
+        "phase": "withdrawn",
+        "catalog": false,
+        "completion": false,
+        "complete_directive": false,
+        "dispatch_refusal": 4018
+      },
+      {
+        "phase": "restored",
+        "catalog": true,
+        "completion": true,
+        "complete_directive": true
+      }
     ],
-    "operations": ["PUT /api/skills/toggle", "commands.catalog", "complete.slash", "command.dispatch"],
+    "operations": [
+      "PUT /api/skills/toggle",
+      "commands.catalog",
+      "complete.slash",
+      "command.dispatch"
+    ],
     "controls": "OrbStack did not publish the port on the internal network. The bridge proved authentication. A legacy session.create rejected newer request fields with 4000, and the corrected disposable session creation passed. A non-lazy resume after close could materialize a minted ID, so it did not prove deletion. The successful journey used native draft-scope commands without creating a session. Completion returns a replacement token without the leading slash, as defined by the native completer.",
     "scope": "No model prompt or Desktop UI operation. Only the fixture profile was toggled. The restored directive matched its preimage and the REST body matched the full signed file. All owned containers, the internal test network and the disposable state and token were removed. The production gateway and backup checkout retained their prior identities. Agent-desktop listed no running Hermes Desktop app for a background renderer check.",
     "next": "Reuse this backend acceptance when a Hermes Desktop test window can be bound without taking over the foreground. Separately qualify the selected AIGW Keychain inference route before production cutover."
@@ -5417,8 +6193,16 @@
     "controls": "The first model response completed but exceeded the 110-word bound by four words. The second used four named bullets and met the bound. The cleanup caller removed the second sandbox wrapper before its gateway finished writing shutdown files. Independent checks confirmed the registered gateway processes had exited and both exact fixture roots had no open holders before removing their remaining owned files. The production gateway retained its original start time and the production entry retained its exact bytes.",
     "scope": "One deployed Skill with a proposal control, one model task and one no-model recovery probe in an owned fixture. Production still needs a supported owner that binds supervised startup and native profile ownership, and an actual running Desktop acceptance.",
     "receipts": {
-      "first_trial": {"path": "build/evidence/hermes-protected-remote-aigw-20261125.json", "bytes": 6679, "sha256": "b5bb5f740524eb459bffe27ec95a9c4fb4199d1cf915cc3eeb67c418ae2cc027"},
-      "recovery_trial": {"path": "build/evidence/hermes-protected-remote-aigw-recovery-20261125.json", "bytes": 4967, "sha256": "999a54f82b35a31fe3284f2cb336cbff5483327a7b06d5dc55da67966f3ec10c"}
+      "first_trial": {
+        "path": "build/evidence/hermes-protected-remote-aigw-20261125.json",
+        "bytes": 6679,
+        "sha256": "b5bb5f740524eb459bffe27ec95a9c4fb4199d1cf915cc3eeb67c418ae2cc027"
+      },
+      "recovery_trial": {
+        "path": "build/evidence/hermes-protected-remote-aigw-recovery-20261125.json",
+        "bytes": 4967,
+        "sha256": "999a54f82b35a31fe3284f2cb336cbff5483327a7b06d5dc55da67966f3ec10c"
+      }
     }
   },
   "hermes_launchd_profile_owner_replay_20261125": {
@@ -5428,8 +6212,16 @@
     "scope": "The caller published and cleared the marker with the original API in a disposable profile. Both the launchd job and gateway were verified as fixture-owned. This was a no-model test. The earlier protected remote inference receipt supplies the AIGW task on a separate fixture. A production plugin owner and actual installed Desktop journey remain open.",
     "closeout": "The caller's first cleanup started before backend shutdown settled. The retained second run recorded the functional results before a cleanup assertion. Independent postflight confirmed both exact gateway PIDs had ended, the launchd label was absent, and no process held the fixture. The original API cleared the fixture marker and both exact roots were retired. The current production gateway PID and start time were preserved. The launchd exit field was unavailable during the successful restart observation.",
     "receipts": {
-      "journey": {"path": "build/evidence/hermes-protected-remote-launchd-20261125.json", "bytes": 1021, "sha256": "1581f3f43981ff08ae2147e44e7b3b4d70ede7c3be24c8203c6741c1baaccf1e"},
-      "closeout": {"path": "build/evidence/hermes-protected-remote-launchd-closeout-20261125.json", "bytes": 274, "sha256": "8d433a06cbf18d0cbf900a75177c5ec0a12815ebcc6e4b9ca6253bd0ae24900a"}
+      "journey": {
+        "path": "build/evidence/hermes-protected-remote-launchd-20261125.json",
+        "bytes": 1021,
+        "sha256": "1581f3f43981ff08ae2147e44e7b3b4d70ede7c3be24c8203c6741c1baaccf1e"
+      },
+      "closeout": {
+        "path": "build/evidence/hermes-protected-remote-launchd-closeout-20261125.json",
+        "bytes": 274,
+        "sha256": "8d433a06cbf18d0cbf900a75177c5ec0a12815ebcc6e4b9ca6253bd0ae24900a"
+      }
     }
   },
   "hermes_native_idle_handoff_20261125": {
@@ -5453,7 +6245,11 @@
       "upstream_takeover": "https://github.com/NousResearch/hermes-agent/pull/155123",
       "upstream_takeover_state": "open"
     },
-    "receipt": {"path": "build/evidence/hermes-native-idle-handoff-20261125.json", "bytes": 792, "sha256": "0316a5189ab58a7da7cf97c4eb010a0965073f7f92ff76e7ad7d7d1e8900ad27"}
+    "receipt": {
+      "path": "build/evidence/hermes-native-idle-handoff-20261125.json",
+      "bytes": 792,
+      "sha256": "0316a5189ab58a7da7cf97c4eb010a0965073f7f92ff76e7ad7d7d1e8900ad27"
+    }
   },
   "hermes_dashboard_drain_native_admission_20261125": {
     "observed_at_cst": "2026-11-25 18:36 CST",
@@ -5507,7 +6303,11 @@
     "result": "With two marked fixture profiles selecting the alias and canonical root, the original authenticated ASGI editor returned 200 for Read, 500 for Save and 200 for reread on both paths. The complete 117-byte entry and mode 0600 were preserved. Direct write opens returned EPERM through both spellings. The workspace accepted the proposal and the fixture was removed.",
     "scope": "The child exercised the original application and authentication middleware through FastAPI TestClient. No listener, model, live profile or production cutover was involved. The first harness expected a stdout result and obtained none; the rerun used a fixture result file and verified the source and permissions independently.",
     "production_dependency": "Qualify supported ownership of the actual host Dashboard and gateway entry points and handoff of the running default profile before applying the protection.",
-    "receipt": {"path": "build/evidence/hermes-macos-dashboard-sandbox-20261125.json", "bytes": 910, "sha256": "f277001e735e7fc13817a0d679222bdb95774d36f4a39f2fbbadbeff161d3ecf"}
+    "receipt": {
+      "path": "build/evidence/hermes-macos-dashboard-sandbox-20261125.json",
+      "bytes": 910,
+      "sha256": "f277001e735e7fc13817a0d679222bdb95774d36f4a39f2fbbadbeff161d3ecf"
+    }
   },
   "hermes_dashboard_native_socket_20261125": {
     "observed_at_cst": "2026-11-25 09:34:44 CST",
@@ -5516,7 +6316,11 @@
     "result": "The original Dashboard bound an OS-selected loopback port. An unmarked launch profile selected a disposable Skill through two named profiles, one using the deployment alias and one the canonical directory. The original plugin API marked both after the initial authenticated reads. For each profile, unauthenticated Save returned 401, authenticated Read returned 200 and all 113 bytes, authenticated Save returned 500, and authenticated reread returned 200 and the same complete body. The file retained mode 0600. The process group ended, both markers were cleared with the original API, and the fixture was removed.",
     "controls": "An initial fixture setup stopped on the caller's Path.open argument error. The stock workspace permission profile then refused loopback bind with EPERM. The successful named profile inherited read-only filesystem access, granted writes inside the disposable workspace, and enabled native proxy policy for loopback binding and local destinations. Authentication used only a disposable fixture token.",
     "production_dependency": "The live default gateway was still manually launched. The documented external-owner contract requires stopping that gateway before marking its profile. Production must also bind the write policy to every relevant host entry. This trial used no production session, Skill, model or account.",
-    "receipt": {"path": "build/evidence/hermes-dashboard-native-socket-20261125.json", "bytes": 1241, "sha256": "b454704a8d424cd3360e37339bbe9c7718357103dd375f40b9a7ca965276f6a8"}
+    "receipt": {
+      "path": "build/evidence/hermes-dashboard-native-socket-20261125.json",
+      "bytes": 1241,
+      "sha256": "b454704a8d424cd3360e37339bbe9c7718357103dd375f40b9a7ca965276f6a8"
+    }
   },
   "hermes_production_owner_release_gate_20261125": {
     "observed_at_utc": "2026-11-25T13:17:58Z",
@@ -5667,12 +6471,21 @@
     "proposal": {
       "path_within_profile": "pending/skills/6652ae3d.json",
       "record_sha256": "7f037f922e88fbf7b073713da93beb6355914ad4425957f1d8126e42a8120533",
-      "operation": {"action": "patch", "name": "proposal-boundary-fixture", "old_string": "Record the original observation.", "new_string": "Record the original observation and its source."},
+      "operation": {
+        "action": "patch",
+        "name": "proposal-boundary-fixture",
+        "old_string": "Record the original observation.",
+        "new_string": "Record the original observation and its source."
+      },
       "complete_diff": "--- a/SKILL.md\n+++ b/SKILL.md\n@@ -5,4 +5,4 @@\n \n # Rehearsal\n \n-Record the original observation.\n+Record the original observation and its source."
     },
     "result": "The registered operations-array call staged an actual JSON file outside the read-only package. The next process listed it and returned the independently checked full diff. Both path spellings denied write opens with EPERM. Native approval applied zero writes after the filesystem denied atomic replacement. The proposal bytes and diff survived that refusal. Native rejection removed the exact JSON record, and pending and diff commands confirmed its absence. The source bytes, mode 0600 and literal deployment link were preserved, and the fixture was removed.",
     "production_dependency": "This qualifies the proposal lifecycle. Production still needs a supported launch owner for the running profile and authenticated editor paths. Keep the existing production content locks in place.",
-    "receipt": {"path": "build/evidence/hermes-native-proposal-lifecycle-20261125.json", "bytes": 3077, "sha256": "25921df4ef43a8974dd29e17b29389afc082c673a01b24c17595418b16507fa3"}
+    "receipt": {
+      "path": "build/evidence/hermes-native-proposal-lifecycle-20261125.json",
+      "bytes": 3077,
+      "sha256": "25921df4ef43a8974dd29e17b29389afc082c673a01b24c17595418b16507fa3"
+    }
   },
   "gpt_image_2_style_library_default_branch_delta_20261125": {
     "observed_at_cst": "2026-11-25 19:01 CST",
@@ -5766,7 +6579,13 @@
       "mode_boundary": "The original Manager fixture kept SKILL.md at 0664 through its round trip. Each production entry is 0644 and matches the signed recovery map. Qualify production modes separately on the signed Git route.",
       "router_dependency": "The using-agent-skills candidate names accessibility-engineering. The isolated native Hermes lookup refused that selector, and its exact central, Codex and Hermes aliases had no entry. The existing accessibility-audit package is a separate selected Skill."
     },
-    "archive": {"path": "build/evidence/addy-0618-direct-pins-20261125.zip", "bytes": 9886, "sha256": "8d6acaa5e36dc2f6c2185358113f527802e1cfa6f3f5c52372cdff4a93db418a", "entries": 11, "release_condition": "Retain until the next admitted signed update or an explicit decision releases these candidates."},
+    "archive": {
+      "path": "build/evidence/addy-0618-direct-pins-20261125.zip",
+      "bytes": 9886,
+      "sha256": "8d6acaa5e36dc2f6c2185358113f527802e1cfa6f3f5c52372cdff4a93db418a",
+      "entries": 11,
+      "release_condition": "Retain until the next admitted signed update or an explicit decision releases these candidates."
+    },
     "decision": "Keep all six existing direct pins. The five candidates require a supported signed source selection and a same-ID Git rollback test with the production mode baseline. The router also needs a qualified accessibility destination.",
     "incremental_signed_git_followup": {
       "scope": "Original Manager 1.44.0 and original Hermes reader. Two disposable namespaces used the exact incremental-implementation predecessor and candidate package bytes with the preserved MIT notice. No production Manager action ran.",
@@ -5774,27 +6593,59 @@
       "named_source_binding": "A separate original no-force source switch to a named complete signed distribution on the disposable donor kept the same ID, tag, preset membership, links, file bytes, modes and inodes. The original Manager then reported that binding up to date.",
       "inverse_limit": "On the inverse the original Manager restored the complete predecessor bytes, modes, MIT notice and targets under the same ID. The real upstream 0.6.13 Git subtree lacks the separately preserved root MIT notice. With the complete notice present, the original no-force preview still reports content_changed=true, so the original direct source binding was not restored on this route.",
       "caller_correction": "The first probe extracted a Git archive's 0664 mode as the production mode. The corrected probe used a fresh isolated Manager database and the exact signed recovery mode 0644 before testing the Git lifecycle.",
-      "production_readback": {"skill_id": "ff0b4950-c7b3-4535-98af-19425727f6c4", "branch": "0.6.13", "complete_files_and_modes": 2, "same_published_metadata_sha256": "c7b2e95fbfb0bcea349943d3a15576db737911cb1d31c2bf5080f0b460be8c2c"},
-      "archive": {"path": "build/evidence/addy-0618-signed-git-incremental-20261125.zip", "bytes": 5810, "sha256": "5ecf9d313b46e8952345c27deef3731aab84f66f4f3c778876c66f0be3245207", "entries": 6, "release_condition": "Retain until qualification of the complete signed source transition and inverse binding, or an explicit decision releases the candidate."}
+      "production_readback": {
+        "skill_id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
+        "branch": "0.6.13",
+        "complete_files_and_modes": 2,
+        "same_published_metadata_sha256": "c7b2e95fbfb0bcea349943d3a15576db737911cb1d31c2bf5080f0b460be8c2c"
+      },
+      "archive": {
+        "path": "build/evidence/addy-0618-signed-git-incremental-20261125.zip",
+        "bytes": 5810,
+        "sha256": "5ecf9d313b46e8952345c27deef3731aab84f66f4f3c778876c66f0be3245207",
+        "entries": 6,
+        "release_condition": "Retain until qualification of the complete signed source transition and inverse binding, or an explicit decision releases the candidate."
+      }
     },
     "incremental_native_snapshot_followup": {
       "scope": "Original Manager 1.44.0 in one new isolated namespace using the exact production ID, two-file manifest, native metadata and four explicit agent choices. The candidate package and root notice match the verified signed publisher parent. A process-scoped Git rewrite supplied an unpublished, signed distribution in the fixture only.",
       "snapshot_round_trip": "Native Manager restore and subsequent CLI reindex returned the complete 0.6.13 predecessor tree, including 0644 modes, MIT notice, original URL, branch, tag and four literal deployment links. A reverse restore returned the complete candidate tree. The original Hermes reader returned the corresponding full Skill and refused the added reference on the predecessor. The original initializer had already made a baseline commit. The corrected harness reused that commit and added a signed fixture tag after the extra commit and repeated init were refused.",
-      "trees": {"before": "0d02e092c6aa1ed4e2b2fb2eeac13de179891325", "after": "cd28a7a33521a785920d81b259d4a141159ebfb6"},
+      "trees": {
+        "before": "0d02e092c6aa1ed4e2b2fb2eeac13de179891325",
+        "after": "cd28a7a33521a785920d81b259d4a141159ebfb6"
+      },
       "cached_source_limit": "Immediately after the original URL and branch returned in the native metadata, the next check reported a generic GitHub authentication error. An exact control mapped only the prior distribution URL to the disposable donor. Adding the original tag name only at that donor changed the restored Skill's check from error to up_to_date. The released reindex carries over source_ref_resolved and both revisions, and Git resolution prefers that field. The test therefore establishes that restore returns the nominal binding while the checker retains the previous effective remote.",
       "source_preview": "Without a Git rewrite, original set-source --dry-run reached the real public 0.6.13 tag. It resolved the recorded publisher revision and reported a content difference with the complete package. A public Git fetch independently resolved the original revision, so the observed check error does not establish an authentication fault at the publisher.",
       "decision": "Hold production promotion until one supported original Manager transaction restores both the complete package and the effective Git update route. Keep the current direct production binding and the signed recovery map.",
-      "archive": {"path": "build/evidence/addy-0618-incremental-native-snapshot-20261125.zip", "bytes": 7038, "sha256": "95148018597e1e3cd04e53ae5ebfdbad39be5b3bfeccc39aefd2bfd7e1b33b0c", "entries": 6, "release_condition": "Retain through qualification of the effective source rollback or the next accepted source transition."},
+      "archive": {
+        "path": "build/evidence/addy-0618-incremental-native-snapshot-20261125.zip",
+        "bytes": 7038,
+        "sha256": "95148018597e1e3cd04e53ae5ebfdbad39be5b3bfeccc39aefd2bfd7e1b33b0c",
+        "entries": 6,
+        "release_condition": "Retain through qualification of the effective source rollback or the next accepted source transition."
+      },
       "effective_source_control": {
         "same_id_local_bind": "In a fresh isolated fixture the original Manager rebound the candidate's identical complete local package under the same ID, preserving files and all four links. The following snapshot restore read the real original publisher without an authentication error. With the cached revision cleared, that check returned unknown.",
         "exact_revision_recovery": "In that unexposed fixture the complete MIT notice was verified and held outside the library for one source comparison. The original no-force dry run recognized identical raw content at the exact original publisher revision. Applying it kept the ID, and the notice immediately returned with its original mode. With the complete package present, original skills check --force returned up_to_date with no error. The original per-skill metadata digest, two file bodies and modes, tag, empty membership and all four links matched the signed map.",
         "preset_limit": "The small fixture omitted the production Default definition. Native source binding emitted its own empty Default metadata file. The original tracked tree hash matched, but the whole fixture worktree was not clean at this final step. Do not apply the notice comparison or source transition in production before the full recovery rehearsal includes the existing preset.",
-        "archive": {"path": "build/evidence/addy-0618-incremental-effective-source-20261125.zip", "bytes": 6418, "sha256": "618d62b61a09f302ca9b7dd77b6c65b43aab5be2822b22f1eda0d9497468e859", "entries": 4, "release_condition": "Retain through the full production-equivalent source rollback and publication decision."},
+        "archive": {
+          "path": "build/evidence/addy-0618-incremental-effective-source-20261125.zip",
+          "bytes": 6418,
+          "sha256": "618d62b61a09f302ca9b7dd77b6c65b43aab5be2822b22f1eda0d9497468e859",
+          "entries": 4,
+          "release_condition": "Retain through the full production-equivalent source rollback and publication decision."
+        },
         "existing_preset_check": {
           "signed_recovery_map": "c2c385493f1d7d37635edf4a7ec5c8b378d4f994",
           "default_preset_sha256": "ceb9ed8c0ac18e8c50139de8f61698428c0fc335c01dd64f5ccd42a014f06a67",
           "result": "The isolated repeat included the exact existing Default definition. Original Manager retained the sole empty preset and all four links through snapshot restore and no-force exact upstream rebinding. With the license restored, the original uncached check returned up_to_date. The complete predecessor tree, exact metadata and both file modes matched and the worktree remained clean. No extra preset was generated.",
-          "archive": {"path": "build/evidence/addy-0618-incremental-existing-preset-20261125.zip", "bytes": 6750, "sha256": "20f0b3215e7d9e5c5a7b0bda5e21fe20c42632e09289f33d65f75a8d1f31cd6b", "entries": 5, "release_condition": "Retain through production admission and recovery verification for this signed package."}
+          "archive": {
+            "path": "build/evidence/addy-0618-incremental-existing-preset-20261125.zip",
+            "bytes": 6750,
+            "sha256": "20f0b3215e7d9e5c5a7b0bda5e21fe20c42632e09289f33d65f75a8d1f31cd6b",
+            "entries": 5,
+            "release_condition": "Retain through production admission and recovery verification for this signed package."
+          }
         },
         "signed_source_and_prepared_recovery": {
           "distribution_commit": "6d39206cbd3e0d86c41b2b69e42080121ea6bcc7",
@@ -5808,7 +6659,13 @@
           "candidate_recovery": "Original Manager cloned the signed predecessor, reindexed its 271 IDs and existing preset, updated the selected ID, and signed the candidate snapshot. It restored both exact Git trees in the isolated clone. The changed package's file bodies, modes and native metadata matched in both directions. The existing integrated replay is reused for unchanged package and deployment rows.",
           "production_preimage": "All 271 live metadata records, 3359 file bodies and modes, and 479 literal links match signed c2c3854. The operating checkout remains f4c0fb8. The candidate changes only the selected Skill metadata, entry, new reference and recovery map, retaining the existing preset, categorized paths and disabled choices.",
           "publication_boundary": "The signed source is published. The backup candidate is held in a verified differential Git bundle that requires signed c2c3854. It is not the production backup head. The production package and its direct pin are unchanged. Before production promotion, the live rollback must preserve the current mixed POSIX modes and operating checkout across the source transition.",
-          "archive": {"path": "build/evidence/addy-0618-incremental-prepared-recovery-20261125.zip", "bytes": 9342, "sha256": "e02646d3c2490137999acf644a049bc1062765f260c9e84f84930068a7b195e5", "entries": 7, "release_condition": "The bf13211 candidate supersedes this bundle for later promotion. This evidence records the original candidate."},
+          "archive": {
+            "path": "build/evidence/addy-0618-incremental-prepared-recovery-20261125.zip",
+            "bytes": 9342,
+            "sha256": "e02646d3c2490137999acf644a049bc1062765f260c9e84f84930068a7b195e5",
+            "entries": 7,
+            "release_condition": "The bf13211 candidate supersedes this bundle for later promotion. This evidence records the original candidate."
+          },
           "current_predecessor_rehearsal_20261125": {
             "predecessor": "bf132114ece39c58a3deb9d34f2ec19dc04f9111",
             "candidate": "fb7593bb6309ab33e45b87847f6f8762c9baacce",
@@ -5819,14 +6676,26 @@
             "result": "Original Manager 1.44.0 cloned the exact predecessor into a separate namespace, applied the complete signed package under the existing ID, and signed the isolated candidate. The four changed Git paths comprise the installed entry, one new reference, the corresponding Manager metadata and deployment-targets.json. The map has 271 IDs, 479 explicit targets, 3360 files, all six categorized paths, the same preset and both disabled clients. All other package rows and both Open Code Review package trees match the predecessor. Both restored Git trees matched exactly and both restore commits verified locally.",
             "mode_control": "The first native restore returned the predecessor entry at 0600 under process umask 0077, with the correct bytes and Git tree. The caller verified the exact file and applied the signed map's 0644 mode in the isolated worktree. The native successor restore ran at umask 0022 and matched all three file bodies and modes. Existing replay evidence covers unchanged package rows.",
             "production_boundary": "The live two-file 0.6.13 package and all four literal links match bf13211. The new candidate remains unpublished. This rehearsal proves the snapshot trees and selected package, while effective source rollback with the license and current operating checkout intact remains unqualified for live promotion.",
-            "archive": {"path": "build/evidence/addy-0618-incremental-bf13211-recovery-20261125.zip", "bytes": 13253, "sha256": "e462f029719c3461abcd866c356f3f94ed477b5efa6631cd0142d85340b86967", "entries": 13, "release_condition": "Retain the rebased bundle and native restore receipts through production promotion and independent remote readback or verified successor custody."}
+            "archive": {
+              "path": "build/evidence/addy-0618-incremental-bf13211-recovery-20261125.zip",
+              "bytes": 13253,
+              "sha256": "e462f029719c3461abcd866c356f3f94ed477b5efa6631cd0142d85340b86967",
+              "entries": 13,
+              "release_condition": "Retain the rebased bundle and native restore receipts through production promotion and independent remote readback or verified successor custody."
+            }
           },
           "package_only_inverse": {
             "observed_at_cst": "2026-11-25 15:29 CST",
             "input": "Private filesystem copy of the actual f4c0fb8 working tree, independently verified against production before the isolated write. Original Manager 1.44.0 used a fresh external database, the existing Default preset and four disposable aliases matching the deployed agent keys.",
             "result": "The original Manager applied the complete signed 0.6.18 package and bound its precise signed source on the same ID. The inverse update refused the single added reference directory. In isolation, removing its only hash- and mode-verified leaf and the two empty directories let the original same-ID update restore 0.6.13. After the no-force publisher rebind and notice restoration, native check reported up_to_date. All 4,565 inventoried paths matched in bytes, file and directory modes or literal link targets. The four deployment links, Default preset, Git HEAD, index bytes and dirty worktree status matched.",
             "production_boundary": "The published 0.6.13 Git subtree omits the package's preserved MIT notice. With that notice present, the native no-force source preview reports content_changed=true. The effective inverse passed in the disposable library by temporarily moving the notice and restoring it immediately after binding. Full snapshot restore would first commit the dirty checkout. Production promotion and candidate backup publication remain held pending a native inverse that preserves the complete notice and operating checkout.",
-            "archive": {"path": "build/evidence/addy-0618-incremental-package-inverse-20261125.zip", "bytes": 4919, "sha256": "daa428b8909cac83345ef5ba787af9997d9d245d3abcb387d1f26ec84246232c", "entries": 2, "release_condition": "Retain the only complete package-only inverse receipt and test procedure until superseded by a qualified production-capable recovery path."},
+            "archive": {
+              "path": "build/evidence/addy-0618-incremental-package-inverse-20261125.zip",
+              "bytes": 4919,
+              "sha256": "daa428b8909cac83345ef5ba787af9997d9d245d3abcb387d1f26ec84246232c",
+              "entries": 2,
+              "release_condition": "Retain the only complete package-only inverse receipt and test procedure until superseded by a qualified production-capable recovery path."
+            },
             "released_route_review_20261125": {
               "manager_release": "https://github.com/xingkongliang/skills-manager/releases/tag/v1.44.0",
               "maintainer_decision": "https://github.com/xingkongliang/skills-manager/issues/572#issuecomment-6317126267",
@@ -5924,17 +6793,35 @@
         "complete_blob_stream_sha256": "518a6818e29ec8c33cee2c0ec606b977a227aff993f1843c0438fd5630e08afb",
         "scope": "The original Manager signed the candidate and restored both snapshots in an isolated library before the production update. It then published the tested candidate. An independent Git clone matched the complete tree and all distinct blob bytes. The disposable directories were removed after verifying the archive and absence of holders."
       },
-      "archive": {"path": "build/evidence/addy-0618-tdd-production-recovery-20261125.zip", "bytes": 2720, "sha256": "0724266cfaa87ee04125e6ae1dfefa6f888fd364b6ed63426629d6673b13a876", "entries": 6, "release_condition": "Retain with this recovery batch until a verified successor takes custody."}
+      "archive": {
+        "path": "build/evidence/addy-0618-tdd-production-recovery-20261125.zip",
+        "bytes": 2720,
+        "sha256": "0724266cfaa87ee04125e6ae1dfefa6f888fd364b6ed63426629d6673b13a876",
+        "entries": 6,
+        "release_condition": "Retain with this recovery batch until a verified successor takes custody."
+      }
     },
-    "receipt": {"path": "build/evidence/addy-0618-tdd-native-lifecycle-20261125.json", "bytes": 2060, "sha256": "e7c4807239aafc85e304820446053151f6f1d8ad412913b01541a7082b0b9665"}
+    "receipt": {
+      "path": "build/evidence/addy-0618-tdd-native-lifecycle-20261125.json",
+      "bytes": 2060,
+      "sha256": "e7c4807239aafc85e304820446053151f6f1d8ad412913b01541a7082b0b9665"
+    }
   },
   "addy_reference_packages_0618_20261125": {
     "publisher_release": "0.6.18",
     "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
     "isolated": "Original Skills Manager updated each disposable ID from its full deployed preimage through the existing URL and branch selection. Native Hermes read the complete entry and package-local references, refused them after withdrawal and reference removal, and returned the full bodies after restoration. Each inverse update first refused the new reference directory. After verifying and removing only its one candidate leaf in the fixture, the original Manager restored the predecessor and reapplied the update with the same ID, tag, empty preset membership, literal target and modes.",
     "receipts": {
-      "doubt-driven-development": {"path": "build/evidence/addy-0618-doubt-driven-development-lifecycle-20261125.json", "bytes": 2074, "sha256": "1de5c201a3773ea73e97ed67c36b1d9c20d76cab981ef547eb47ebcedd292d5c"},
-      "performance-optimization": {"path": "build/evidence/addy-0618-performance-optimization-lifecycle-20261125.json", "bytes": 2520, "sha256": "b93e0d537a815490a22f08351c9977970bb07f0233d4259ac59d40f14288e1b8"}
+      "doubt-driven-development": {
+        "path": "build/evidence/addy-0618-doubt-driven-development-lifecycle-20261125.json",
+        "bytes": 2074,
+        "sha256": "1de5c201a3773ea73e97ed67c36b1d9c20d76cab981ef547eb47ebcedd292d5c"
+      },
+      "performance-optimization": {
+        "path": "build/evidence/addy-0618-performance-optimization-lifecycle-20261125.json",
+        "bytes": 2520,
+        "sha256": "b93e0d537a815490a22f08351c9977970bb07f0233d4259ac59d40f14288e1b8"
+      }
     },
     "production": {
       "distribution_commit": "580e240d9d2d721cca9a643770f71dad7ddd56d5",
@@ -5942,7 +6829,11 @@
       "reader_acceptance": "Fresh Codex app-server discovered both Skills and returned all seven package files through their actual deployment aliases. The original Hermes reader returned both complete entries and their three complete references through its actual deployment aliases. Both readers used disposable homes without a model or existing Desktop session.",
       "claude_code_readback": {
         "scope": "Claude Code 2.1.331 with the installed original Agent SDK 0.3.285, a disposable config and the production performance-optimization alias as cwd. Native reloadSkills found the entry. Four readFile replies returned the complete files in base64, equal to the signed source. A missing path outside the package returned null. The process sent no model prompt and its disposable configuration was removed. This covers Claude Code only.",
-        "receipt": {"path": "build/evidence/addy-0618-performance-claude-native-read-20261125.json", "bytes": 914, "sha256": "955e977fa3ad1f32cb15683c10cbc265201296688c81f1ed2ab12dd2e5c97530"}
+        "receipt": {
+          "path": "build/evidence/addy-0618-performance-claude-native-read-20261125.json",
+          "bytes": 914,
+          "sha256": "955e977fa3ad1f32cb15683c10cbc265201296688c81f1ed2ab12dd2e5c97530"
+        }
       },
       "control": "The performance fixture required its existing nested reference directory during setup. The first generated receipt also printed main for the fixture that asserted a null branch. The corrected receipt records the value checked by the fixture and independently confirmed by the native source preview. The failed preparation stopped in isolation after the first candidate update and resumed from that verified state.",
       "recovery": {
@@ -5957,7 +6848,13 @@
         "complete_blob_stream_sha256": "a62dbc9ecc7e3c3228b213856425fb1d5d67fa1c2d559f93926a30c4f3ebbd63",
         "scope": "Original Manager signed the candidate and restored both exact snapshot trees before applying the production updates. The same Manager published the mirrored candidate. An independent fetch matched the complete tree and every distinct blob body. Disposable directories were removed after verifying receipt custody and the absence of holders."
       },
-      "archive": {"path": "build/evidence/addy-0618-two-reference-packages-recovery-20261125.zip", "bytes": 4105, "sha256": "66906ace25eb326e3022ce130f6685f20edaf2564fd7e550af3981d2edd2b828", "entries": 8, "release_condition": "Retain with this recovery batch until a verified successor takes custody."}
+      "archive": {
+        "path": "build/evidence/addy-0618-two-reference-packages-recovery-20261125.zip",
+        "bytes": 4105,
+        "sha256": "66906ace25eb326e3022ce130f6685f20edaf2564fd7e550af3981d2edd2b828",
+        "entries": 8,
+        "release_condition": "Retain with this recovery batch until a verified successor takes custody."
+      }
     }
   },
   "addy_ci_actions_0618_20261125": {
@@ -6204,7 +7101,11 @@
     "remote_tree_entries": 4534,
     "checked_package_file_modes": 3344,
     "file_modes_not_preserved_by_git_tree": 223,
-    "mode_mappings": ["0600 to 100644", "0664 to 100644", "0700 to 100755"],
+    "mode_mappings": [
+      "0600 to 100644",
+      "0664 to 100644",
+      "0700 to 100755"
+    ],
     "file_recovered_from_map_only": "gh-address-comments/scripts/__pycache__/fetch_comments.cpython-315.pyc",
     "signed_tree_contains_empty_preset_marker": true,
     "signed_tree_contains_matching_birdview_symlink": true,
@@ -6229,8 +7130,20 @@
     "artifact_sha256": "a06db57fcdf8d85b5b88796cf8476c1420cd500b5aadfb783f42dc91aec0a838",
     "chrome": "158.0.8127.89",
     "playwright": "1.65.2",
-    "viewports": [[1280, 900], [1440, 900]],
-    "themes": ["light", "dark"],
+    "viewports": [
+      [
+        1280,
+        900
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
     "all_four_combinations": {
       "feedback_reached_on_tab": 24,
       "focus_visible_outline": "2px solid",
@@ -6286,8 +7199,16 @@
       "exact_signed_entry": true
     },
     "toggle": [
-      {"enabled": false, "http_status": 200, "persisted_after_reload": true},
-      {"enabled": true, "http_status": 200, "persisted_after_reload": true}
+      {
+        "enabled": false,
+        "http_status": 200,
+        "persisted_after_reload": true
+      },
+      {
+        "enabled": true,
+        "http_status": 200,
+        "persisted_after_reload": true
+      }
     ],
     "preservation": "All three package files in the read-only fixture and production library matched the signed file bytes and POSIX modes before and after. The fixture container and data root were removed. The production gateway retained its PID and start time.",
     "first_attempt": "The hermes serve browser trial timed out waiting for the management control. It sent no Skill toggle and the owned fixture was removed. The successful control used the documented hermes dashboard management entrypoint and explicit password form submission.",
@@ -6540,7 +7461,11 @@
       "result": "The same running gateway created one temporary CLI session with the exact categorized selector. The original read-only persistence reader returned its exact creation receipt. The policy contained the complete normalized 8,902-byte source once in the 9,341-byte native activation block.",
       "normalized_body_sha256": "198fe559021e81ab449b867c6560d5728e0ecc598de93016b5b0a9231a18a7bb",
       "cleanup": "Native export contained zero messages. Native deletion succeeded and exact lookup refused. The full receipt reader calls an absent receipt storage_unavailable, which the initial assertion treated as an error. An independent exact postflight used binding_marks and confirmed no creation receipt, legacy binding or session row. The temporary workspace was removed and the gateway and Skill identities matched preflight.",
-      "receipt": {"path": "build/evidence/hermes-live-plan-frozen-receipt-20261125.json", "bytes": 1382, "sha256": "b27ca05d6d9dc7fc2ba4d62d14aec96258d6f298ecc39c83c327bdbc909841f6"},
+      "receipt": {
+        "path": "build/evidence/hermes-live-plan-frozen-receipt-20261125.json",
+        "bytes": 1382,
+        "sha256": "b27ca05d6d9dc7fc2ba4d62d14aec96258d6f298ecc39c83c327bdbc909841f6"
+      },
       "limits": "Complete native preload on the running gateway. No model submission, execution of the Skill, withdrawal of the deployment, change to an existing session, write to a Skill, or Desktop interaction."
     },
     "plan_protected_task_20261125": {
@@ -6548,7 +7473,13 @@
       "result": "The isolated gateway listed only the four file tools. The same installed model completed the turn and wrote a 3,685-byte implementation plan at the exact requested workspace path. The synthetic input remained byte-identical and the plan covers the old text, intended edit and exact new contents. The sandbox read all 8,903 source bytes at both deployed and canonical paths and refused both write opens with EPERM. Native deletion and subsequent exact session lookup refusal passed.",
       "separate_evidence": "The full preload was inspected in the earlier production gateway fixture, before that session ran a turn. This task's ordinary export omits API-time ephemeral prompt blocks, as the installed session worker source specifies. The caller retired the exact model session after the export assertion, so its own creation receipt and complete export were not retained. The archived completion event and file establish the protected task outcome.",
       "control": "The first launch refused before inference when the caller omitted explicit rendezvous environment propagation. The second reached an unwritable AF_UNIX socket fallback. A short private profile root passed the original startup without --force or --replace, and only that launch admitted a model call. The gateway and both private roots were retired. The existing production gateway retained its process and start time.",
-      "archive": {"path": "build/evidence/hermes-categorized-plan-protected-task-20261125.zip", "bytes": 12778, "sha256": "0cdc7e0a370cb1dde3aa720c32e53b8381580f76c541af9dd9f37ca0853e3643", "entries": 11, "release_condition": "Retain the exact public test input and plan, completion record and startup controls until a later verified receipt takes custody."}
+      "archive": {
+        "path": "build/evidence/hermes-categorized-plan-protected-task-20261125.zip",
+        "bytes": 12778,
+        "sha256": "0cdc7e0a370cb1dde3aa720c32e53b8381580f76c541af9dd9f37ca0853e3643",
+        "entries": 11,
+        "release_condition": "Retain the exact public test input and plan, completion record and startup controls until a later verified receipt takes custody."
+      }
     },
     "cleanup": "Both owned live-gateway sessions exported with zero messages, then native deletion and exact-ID not_found. Both temporary workspaces were removed and the gateway retained its original owner.",
     "host_desktop": {
@@ -6580,7 +7511,10 @@
     "journey": "One packaged native window displayed the complete Markdown body and exact slash suggestion. The native switch disabled the Skill and the composer displayed no matches. The literal withdrawn slash command returned the visible unsupported_command result. Re-enabling restored the identical body and exact slash suggestion.",
     "gateway": {
       "websocket_count": 1,
-      "withdrawn_requests": ["slash.exec", "command.dispatch"],
+      "withdrawn_requests": [
+        "slash.exec",
+        "command.dispatch"
+      ],
       "both_error_code": 4001,
       "both_verdict": "unsupported_command",
       "submitted_model_prompts": 0
@@ -6643,7 +7577,11 @@
       "forced_tree_preview_limit": "The preview checks the requested tree operation. It does not establish retention of local entries, POSIX modes, presets, links or the exact original history after the Manager's forward restore."
     },
     "mode_check": {
-      "live_files_with_modes_not_expressed_by_git_tree": {"0600": 3, "0664": 218, "0700": 2},
+      "live_files_with_modes_not_expressed_by_git_tree": {
+        "0600": 3,
+        "0664": 218,
+        "0700": 2
+      },
       "mode_sensitive_files_touched_in_signed_range": 0,
       "map_only_generated_files_touched_in_signed_range": 0,
       "native_empty_preset_marker_present": true
@@ -6677,12 +7615,29 @@
       "snapshot_ref_type": "Direct ref to the forge-verified commit",
       "signed_map_sha256": "10a535c4d99f5a2fe7bf67676d96c4b7d46d335a3456b60f574d9d5b520a4998",
       "prior_git_status_entries": 580,
-      "signed_delta_paths": {"added": 425, "modified": 139, "deleted": 16},
-      "changed_package_files_at_signed_posix_modes": {"0600": 21, "0644": 538, "0755": 1},
+      "signed_delta_paths": {
+        "added": 425,
+        "modified": 139,
+        "deleted": 16
+      },
+      "changed_package_files_at_signed_posix_modes": {
+        "0600": 21,
+        "0644": 538,
+        "0755": 1
+      },
       "posix_mode_mismatches": 0,
       "visible_differences": [
-        {"path": "deployment-targets.json", "status": "tracked modification", "sha256": "1a1a6e7e80e07f5276f2b741bfc2d4db3c66f0de2d7f966069be03e0df7ea790"},
-        {"path": ".skills-manager/skills/d4dd1013-80b4-4405-a8d3-fda87d034526.json.tmp.01a1fddc-1522-7012-8b0e-27ca4b94978e", "status": "untracked outside signed delta", "sha256": "09d7aea91603e035ffe8137421d88f4140f376d31b71e6c7db95659e17fbab75", "same_bytes_and_mode_as_final": true}
+        {
+          "path": "deployment-targets.json",
+          "status": "tracked modification",
+          "sha256": "1a1a6e7e80e07f5276f2b741bfc2d4db3c66f0de2d7f966069be03e0df7ea790"
+        },
+        {
+          "path": ".skills-manager/skills/d4dd1013-80b4-4405-a8d3-fda87d034526.json.tmp.01a1fddc-1522-7012-8b0e-27ca4b94978e",
+          "status": "untracked outside signed delta",
+          "sha256": "09d7aea91603e035ffe8137421d88f4140f376d31b71e6c7db95659e17fbab75",
+          "same_bytes_and_mode_as_final": true
+        }
       ],
       "method": "Fetch signed main into a disposable Git object store with the existing operating object database as a read-only alternate. Set the disposable HEAD and index to the signed target, then compare git status against the production worktree with optional locks disabled. Compare every changed package path with the exact signed map mode. The preview excludes Git-ignored data.",
       "caller_corrections": "The first disposable store lacked the operating base commit. Resolve it through the existing read-only object alternate. A second probe compared status with no HEAD in the disposable store, which classified every indexed file as added. Set the disposable HEAD to the same signed revision as its index before interpreting the status.",
@@ -6698,7 +7653,10 @@
         "exit_code": 0,
         "head": "61e51adf66bf60ee64bd4d813ac522a2898f7e85",
         "tree": "d0036a7e5feeba60a67c1500da2aa11cd0a291ef",
-        "parents": ["c001c0378229969f48aa05544934a677cb151272", "bf132114ece39c58a3deb9d34f2ec19dc04f9111"],
+        "parents": [
+          "c001c0378229969f48aa05544934a677cb151272",
+          "bf132114ece39c58a3deb9d34f2ec19dc04f9111"
+        ],
         "ahead_of_verified_input": 2,
         "sole_tree_delta": "Deleted .skills-manager/scenario-skills/.gitkeep",
         "map_matches_signed_bytes": true,
@@ -6743,8 +7701,16 @@
     "production_result": "Verified the current signed remote main, recursive tree and exact map blob. Compared local HEAD and remote blob object IDs and Git modes. The 557 differing blob paths include 539 regular package files in the signed map. All 539 matched the live file bytes and POSIX modes. Twenty-one paths in remotion-best-practices require 0600. The local HEAD and status were identical before and after the comparison.",
     "disposition": "Preserve the current production checkout pending a supported Manager operation that retains exact permissions and signed history. Reuse the previously accepted complete recovery rehearsal and remote byte verification.",
     "receipts": {
-      "isolated": {"path": "build/evidence/manager-clean-pull-mode-20261125.json", "bytes": 1578, "sha256": "ae0ef0b250df621e4bc198b9850752877f19d28e83190bf736b450e246af9350"},
-      "production": {"path": "build/evidence/manager-current-checkout-modes-20261125.json", "bytes": 2225, "sha256": "457883f6eaf9a3635c4b679546ac8747bb27274e7ff98dcc33ec336eb992ac9e"}
+      "isolated": {
+        "path": "build/evidence/manager-clean-pull-mode-20261125.json",
+        "bytes": 1578,
+        "sha256": "ae0ef0b250df621e4bc198b9850752877f19d28e83190bf736b450e246af9350"
+      },
+      "production": {
+        "path": "build/evidence/manager-current-checkout-modes-20261125.json",
+        "bytes": 2225,
+        "sha256": "457883f6eaf9a3635c4b679546ac8747bb27274e7ff98dcc33ec336eb992ac9e"
+      }
     }
   },
   "manager_same_id_permission_repair_20261125": {
@@ -6754,24 +7720,47 @@
     "distribution_commit": "14d37e831fd3832f180d013c0c734170ba14282c",
     "result": "The original Manager installed the complete byte-identical 135-file Remotion package at mode 0600 from the signed source and recovery map. The receiver initially held the same package at Git checkout modes. The local install reused the same ID and central path and preserved the fixture tag, preset and literal deployment link. The original no-force set-source preview and apply returned content_changed=false, the same HTTPS URL and default branch, and the exact recorded revision through a process-local pinned donor. The native metadata bytes and fixture HEAD matched their preimages and the worktree was clean.",
     "scope": "One isolated Manager library with a fixture ID and one fixture deployment. The HTTPS binding was verified through a local donor carrying the signed revision, without live credentials. No production pull or library change. The observed production checkout remains dirty. Exact checkout adoption and its rollback still require a supported Manager route.",
-    "receipt": {"path": "build/evidence/manager-same-id-permission-repair-20261125.json", "bytes": 1084, "sha256": "cba120a1778f9939b5a1409667ab8ffe5742bf4d0d805197992a15ee67a327e1"}
+    "receipt": {
+      "path": "build/evidence/manager-same-id-permission-repair-20261125.json",
+      "bytes": 1084,
+      "sha256": "cba120a1778f9939b5a1409667ab8ffe5742bf4d0d805197992a15ee67a327e1"
+    }
   },
   "manager_mode_repair_boundaries_20261125": {
     "observed_at_cst": "2026-11-25 09:56:05 CST",
     "manager_version": "1.44.0",
     "fixture_result": "An identical-body local install changed a regular file from 0644 to 0664 in place. It removed the existing dependency symlink and preserved the external runtime bytes. The inverse local install restored the original file mode and native record. The link remained absent. A second fixture installed an identical-body 0700 executable beside the existing 0755 package under a suffixed path with a new ID. The original package was unchanged. Both controls used disposable state and were removed.",
     "current_signed_recovery": "#/manager_database_selection_20261125/recovery",
-    "full_reclone_mode_counts": {"0664": 218, "0600": 138, "0700": 2},
-    "affected_package_counts": {"birdview": 218, "agent-workstation-status": 1, "codex-thread-messaging": 2, "remotion-best-practices": 135, "terminal-sense": 1, "communication-preferences": 1},
+    "full_reclone_mode_counts": {
+      "0664": 218,
+      "0600": 138,
+      "0700": 2
+    },
+    "affected_package_counts": {
+      "birdview": 218,
+      "agent-workstation-status": 1,
+      "codex-thread-messaging": 2,
+      "remotion-best-practices": 135,
+      "terminal-sense": 1,
+      "communication-preferences": 1
+    },
     "production_dependency": "For a full re-clone, qualify mode restoration without replacing Birdview's separately owned runtime link or allocating new Skill IDs. The signed map also retains one generated Python leaf outside the Git tree. The Remotion repair remains qualified at its own scope. Production did not use either fixture operation.",
-    "receipt": {"path": "build/evidence/manager-mode-repair-boundaries-20261125.json", "bytes": 757, "sha256": "d42f31046f05dda6aa63e8a870d5a0b9f4ab9e80d839dc3e14ae6e6b5ee1674d"}
+    "receipt": {
+      "path": "build/evidence/manager-mode-repair-boundaries-20261125.json",
+      "bytes": 757,
+      "sha256": "d42f31046f05dda6aa63e8a870d5a0b9f4ab9e80d839dc3e14ae6e6b5ee1674d"
+    }
   },
   "manager_native_pull_umask_20261125": {
     "observed_at_cst": "2026-11-25 09:59:40 CST",
     "manager_version": "1.44.0",
     "result": "Original Manager git pull used the default object merge and inherited umask 0077 in a disposable receiver. It adopted the exact donor commit and bytes and left Git clean. An updated 0600 file retained its mode, a separate updated 0644 file became 0600, an updated 0755 executable became 0700, and an unchanged 0664 file retained its mode. The isolated roots were removed.",
     "scope": "A process-only mask controls the mode of newly written files. The current signed range contains both ordinary and restrictive modes. The control did not change production or qualify exact checkout adoption.",
-    "receipt": {"path": "build/evidence/manager-native-pull-umask-20261125.json", "bytes": 614, "sha256": "16a78c7fe32989ada967d6aa84fa16e6163f5f489b638ab8377b3a8ec972a77e"}
+    "receipt": {
+      "path": "build/evidence/manager-native-pull-umask-20261125.json",
+      "bytes": 614,
+      "sha256": "16a78c7fe32989ada967d6aa84fa16e6163f5f489b638ab8377b3a8ec972a77e"
+    }
   },
   "current_production_boundary_preflight_20261125": {
     "observed_at_cst": "2026-11-25 04:52 CST",
@@ -6802,7 +7791,10 @@
       "signed_manager_entries_with_native_path_lock": 135,
       "literal_alias_path_guard_refusals": 135,
       "canonical_path_guard_refusals": 135,
-      "canonical_lock_names": {"creative-ideation": "ideation", "agent-merge-conflict-arbiter": "merge-reconciler"},
+      "canonical_lock_names": {
+        "creative-ideation": "ideation",
+        "agent-merge-conflict-arbiter": "merge-reconciler"
+      },
       "scope": "A separate process read the installed configuration and native path guards. No filesystem write probe, running gateway command, Desktop operation or model call. The authenticated editor and the launchd source retain their existing ownership limits."
     }
   },
@@ -6832,7 +7824,11 @@
       "unresolved_dot_relative_markdown_links": 0,
       "candidate_files": 135,
       "preimage_files": 132,
-      "target_agents": ["claude_code", "codex", "hermes"],
+      "target_agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
       "tag": "media",
       "preset_ids": [],
       "withdrawn_filesystem_read_refusals": 6,
@@ -6891,14 +7887,26 @@
         "finished_at_cst": "2026-11-25 03:59:11 CST",
         "admission_ticket_exited": true,
         "exit": 0,
-        "video": {"codec":"h264","width":960,"height":540,"fps":30,"frames":150,"seconds":5,"sha256":"706338a4a90b128bb74c653fb9dd372769a4e466b4fbe6292947035d5ec63e3c"},
-        "verified_caption_frames": {"30":"Simple captions,\nready for every video.","90":"No animation,\njust clear text.","144":"Easy to read,\nand easy to customize."},
+        "video": {
+          "codec": "h264",
+          "width": 960,
+          "height": 540,
+          "fps": 30,
+          "frames": 150,
+          "seconds": 5,
+          "sha256": "706338a4a90b128bb74c653fb9dd372769a4e466b4fbe6292947035d5ec63e3c"
+        },
+        "verified_caption_frames": {
+          "30": "Simple captions,\nready for every video.",
+          "90": "No animation,\njust clear text.",
+          "144": "Easy to read,\nand easy to customize."
+        },
         "archive": {
-          "path":"build/evidence/remotion-elements-4.0.547-caption-render-20261125.zip",
-          "sha256":"793965ede68a6a2056f0b1e904507bda75e2ec63a694dedbcabd2352146e9094",
-          "bytes":252044,
-          "entries":10,
-          "release_condition":"Retain with the Remotion 4.0.547 source and runtime qualification."
+          "path": "build/evidence/remotion-elements-4.0.547-caption-render-20261125.zip",
+          "sha256": "793965ede68a6a2056f0b1e904507bda75e2ec63a694dedbcabd2352146e9094",
+          "bytes": 252044,
+          "entries": 10,
+          "release_condition": "Retain with the Remotion 4.0.547 source and runtime qualification."
         }
       },
       "unproved": "Refresh inside a running Desktop session remains unverified. The isolated Codex model and warm app-server tests have separate receipts below."
@@ -6913,7 +7921,11 @@
       "mode": "0o600",
       "added_files": 3,
       "removed_files": 0,
-      "agents": ["claude_code", "codex", "hermes"],
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
       "update_receipt_sha256": "5b4031dcf39c84a2b7f7747403811e95a9fcf9dfa51370b934b601e4aa162996",
       "result": "The original Manager updated the signed distribution in place. All files matched the signed bytes. The tag, preset state, literal deployment links, HTTPS source and default branch matched the preimage. The native update wrote all package files with mode 0600.",
       "consumer_readback": {
@@ -6938,7 +7950,12 @@
       "task": "Given a public Basic Captions page and an existing two-clip project, design the npm preview and installation, clip-local timing, Studio source write-back and export checks. The input did not name the Skill or use a Skill invocation marker.",
       "input_binding": "The project-local fixture contained all 135 files. Each file matched the signed 14d37e8 distribution and the production alias in bytes. The fixture and production files had mode 0600. The existing AIGW credential helper was referenced without copying credentials or sessions, and the isolated execution state was removed.",
       "result": "Codex selected Remotion Best Practices and made 13 successful read-only calls across 12 distinct package files. Each complete response matched the signed bytes. The answer gave both exact CLI commands, the generated files and sample placement, a shared timing parent per clip, inline caption arrays for source write-back and specific exported-frame checks. It ran no installation, render or app operation. The turn completed and the process group exited. The model catalog refresh returned two decoding warnings before the task completed.",
-      "usage": {"input_tokens": 164981, "cached_input_tokens": 108160, "output_tokens": 2592, "reasoning_output_tokens": 1338},
+      "usage": {
+        "input_tokens": 164981,
+        "cached_input_tokens": 108160,
+        "output_tokens": 2592,
+        "reasoning_output_tokens": 1338
+      },
       "scope": "One isolated, automatically selected Codex model task on the new package version. Running-session refresh, Studio edits, and model-task behavior for this version in other products remain separate.",
       "archive": {
         "path": "build/evidence/remotion-4.0.547-codex-native-task-20261125.zip",
@@ -7091,5 +8108,41 @@
       },
       "scope": "The original Manager restored both exact snapshot trees in a fresh fixture. The changed package's 135 portable Git files took the 135 exact production modes from the recovered map. The remaining 270 Skill rows are identical to the accepted signed predecessor. Live readback matched all 271 metadata files, 3350 package files and modes, 479 literal deployment links, the six categorized Hermes paths, the preset and both disabled clients. The tested map and only the updated package changed in the signed Git tree. The live checkout has not adopted the signed commit."
     }
+  },
+  "answer_me_with_html_064_candidate_20261126": {
+    "publisher": {
+      "tag": "v0.6.4",
+      "commit": "4ad397361bcb59b0791b84783ed99ef91d4b2f07",
+      "forge_verified_commit": true,
+      "files": 7,
+      "notices": [
+        "MIT",
+        "OFL"
+      ],
+      "all_blob_ids_and_modes_matched": true
+    },
+    "distribution": {
+      "tag": "skills-source-answer-me-with-html-0.6.4",
+      "package_path": "skills/answer-me-with-html",
+      "published_in_this_commit": true
+    },
+    "supersedes": "answer_me_with_html_064_candidate_20261125, which held promotion on two native CLI regressions. Both are re-run below and neither reproduces against this publisher tag.",
+    "regression_rerun_20261126": {
+      "host": "This machine, macOS, umask 022, AM_HOME set per fixture; original v0.6.1 from the installed library and v0.6.4 from the publisher tag.",
+      "page_mode_on_replace": {
+        "scenario": "One rendered page in a private AM_HOME pages dir, chmod 0600, replaced with `am render --replace`.",
+        "v0.6.1": "0600 -> 0644 (widened)",
+        "v0.6.4": "0600 -> 0600 (kept)",
+        "prior_receipt_claim": "v0.6.1 kept 0600 and v0.6.4 applied 0644",
+        "verdict": "Does not reproduce as recorded. The direction is the reverse; v0.6.4 is the safer of the two."
+      },
+      "lead_label": {
+        "scenario": "Draft whose first paragraph begins `Lead: 18 micrograms per liter.`",
+        "v0.6.1": "Rendered `Lead: 18 micrograms per liter.`",
+        "v0.6.4": "Rendered `18 micrograms per liter.`, the label dropped",
+        "verdict": "Reproduces. This is a deliberate 0.6.3+ change: SKILL.md now defines that first paragraph as the lead and the changelog records dropping a copied `Lead:` label. It removes a redundant label, not page content."
+      }
+    },
+    "decision": "Promote. The one recorded blocker that could lose user data does not reproduce; the surviving behaviour is an intended wording change with no content loss. Running-session refresh, natural triggering and model use remain unverified and are not claimed."
   }
 }
