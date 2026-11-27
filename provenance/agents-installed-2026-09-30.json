@@ -1,4 +1,85 @@
 {
+  "native_20261128_recovery_qualifications": {
+    "observed_at_utc": "2026-11-27T16:08:50+00:00",
+    "owner_words": "2026-11-27 23:49:26 「继续」 (after the 23:4x retrospective plan, items 4 and 5)",
+    "predecessor": {
+      "commit": "b2b7af86cc1b3b5afc7cbc5b339f385314176896",
+      "JSON_path": "provenance/agents-installed-2026-09-30.json",
+      "complete_JSON_sha256": "f63a895bad6cb4ada58895122e7e815008b42c58f6f0903216182c3ecfe2519e"
+    },
+    "hermes_fts_schema33": {
+      "receipt": "build/runtime/work/takeover-20261127/fts33/receipt-fts33.json (local, git-ignored)",
+      "receipt_sha256": "a95b6bf2d9ec771fa9c6d0b7c9a98f280ed1576d08d07ed5a19130d3cd38ea2d",
+      "method": "v0.23.4 port of the 5 November public method: a public fixture built with Hermes SessionDB, FTS markers made stale, one original `hermes sessions recover`, then Hermes SessionDB read, search, write and reopen",
+      "port_changes": [
+        "SessionDB writes only a file named state.db (v0.23.4)",
+        "_CANONICAL_TABLES and _verify_structure are gone; the input is described by counts, integrity and pending FTS keys",
+        "the sandbox allows writes to Hermes install locks and leases, needed by its dependency bootstrap, and denies reading the contents of ~/.hermes/state.db*, sessions/* and memories/*"
+      ],
+      "result": {
+        "native": {
+          "complete": true,
+          "verified": true,
+          "partial": false,
+          "installed": false,
+          "source_unchanged": true
+        },
+        "schema_version": 33,
+        "fts_checks": {
+          "messages_fts": "ok",
+          "messages_fts_trigram": "ok"
+        },
+        "pending_fts_keys": [],
+        "loss_detected": false,
+        "match": {
+          "match_cjk": 2,
+          "match_english": 2,
+          "match_new_cjk": 1,
+          "match_new_english": 1
+        }
+      },
+      "limits": [
+        "a public fixture, not the live store; retained-state, crash and warm recovery of the live store are not claimed"
+      ]
+    },
+    "context_mode_224": {
+      "receipt": "build/runtime/work/takeover-20261127/ctxmode/receipt-context-mode.json (local, git-ignored)",
+      "receipt_sha256": "11e980b1cffd36cab15e952cd3883acb6863ce5c5d55788a7c32080be6386607",
+      "method": "throwaway HOME (index in HOME/.context-mode) and npm prefix; the MCP server driven over stdio: ctx_index then ctx_search for an English and a CJK fact",
+      "result": [
+        {
+          "step": "install 2.2.4, index, search",
+          "ok": true,
+          "version": "2.2.4"
+        },
+        {
+          "step": "withdrawn: server start refused",
+          "ok": true,
+          "version": null
+        },
+        {
+          "step": "restored 2.2.4: same facts",
+          "ok": true,
+          "version": "2.2.4"
+        },
+        {
+          "step": "rolled back to 2.2.3: same facts",
+          "ok": true,
+          "version": "2.2.3"
+        },
+        {
+          "step": "reapplied 2.2.4: same facts",
+          "ok": true,
+          "version": "2.2.4"
+        }
+      ],
+      "limits": [
+        "withdrawal means the package is absent so the server cannot start; an agent's MCP client reaction was not tested",
+        "complete indexed-body export stays unproved",
+        "serverInfo reports version 'dev' for both 2.2.3 and 2.2.4"
+      ]
+    }
+  },
   "native_20261127_takeover_evening_followup": {
     "observed_at_utc": "2026-11-27T14:35:22+00:00",
     "scope": "Evening follow-up after the owner cleared the Codex goal: facts that change six next_actions, one upgrade and one isolated rehearsal. No production library change.",
@@ -6311,11 +6392,11 @@
   "next_actions": [
     "Five requested consumers and complete useful sources | Claude Code supply-chain session | Next: when a real Hermes task needs PDF text or OCR, record that the running session reads the switched package; refer to the two Manager entries named pdf by ID or directory. The entry's source is this repository's skills/ocr-and-documents (provenance/ocr-and-documents/lineage.json#/personal_agent_skills_distribution_20261127; library backup 9261310). Acceptance: a natural Hermes PDF task with the new body. Predecessor: signed 35c4f7fabcd44518d4d9f46a2a2f4d073f9a9656:provenance/agents-installed-2026-09-30.json#/next_actions/0 (raw UTF-8 SHA-256 4b85e6ecd19e78cf8e4718dea92dd585158df2c72e59e1b73c4f8d0c50dd8e1a). Review 2026-12-04 or when owner evidence changes.",
     "Useful native tasks and triggering | Claude Code supply-chain session | Next: none scheduled. When a real task selects RepoWise or a Skill naturally in a warm session, record it against skill-stack-doctor/Hermes-RepoWise-existing-task-20261104.json; no forced model replay. Acceptance: natural selection with a complete export. Predecessor: signed a0a4671a578cc2d7a21dbc13c8ffcb9cd0812e66:provenance/agents-installed-2026-09-30.json#/next_actions/1 (raw UTF-8 SHA-256 c6b292e44a82bdbd3b586418a72976c29b842626bed2292a8a434c2040fe94ab); reconciliation #/native_20261127_takeover_next_actions_reconciliation/classification/1. Review 2026-12-04 or when owner evidence changes.",
-    "Actual Manager/Hermes consumer transactions | Claude Code supply-chain session | Next: the live Hermes state schema is 33, not the 32 of the 5 November acceptance; re-run that public FTS recovery method against v0.23.4+2 in an owned fixture before any retained-state, crash or warm recovery claim. Acceptance: integrity, FTS and CJK/English MATCH on schema 33; private stores stay unread. Predecessor: signed 122df06284452faa862483412029ccee0ca5f5f7:provenance/agents-installed-2026-09-30.json#/next_actions/2 (raw UTF-8 SHA-256 2f23c3bb9a852da6c750cf2d4e5aac07d2dcd52df377d147d278604337a39fe3); evidence #/native_20261127_takeover_evening_followup/changes/2. Review 2026-12-04 or when owner evidence changes.",
+    "Actual Manager/Hermes consumer transactions | Claude Code supply-chain session | Next: none scheduled for the public FTS recovery method: its v0.23.4 port passed on schema 33 in an owned sandboxed fixture on 2026-11-28 (#/native_20261128_recovery_qualifications/hermes_fts_schema33). Retained-state, crash or warm recovery of the live store stays unclaimed; re-qualify at the next Hermes schema change. Acceptance: integrity, FTS and CJK/English MATCH on the current schema; private stores stay unread. Predecessor: signed b2b7af86cc1b3b5afc7cbc5b339f385314176896:provenance/agents-installed-2026-09-30.json#/next_actions/2 (raw UTF-8 SHA-256 3c6db19e321600ad5abaea4ed138d50d6fd55318c3be6df5a33f9854b2e7bd7c). Review 2026-12-04 or when owner evidence changes.",
     "Complete MCP results, consent and lifecycle | Claude Code supply-chain session; the owner approves any public text | Next: the hermes_bootstrap.py docstring still says print(\"café\") raises UnicodeEncodeError under cp1252 in v0.23.4, but cp1252 encodes é; an upstream correction is a public post and waits for the owner's approval of its text, and the RepoWise corpus refresh follows it. Semantica PR #1994 is item 13 of the 2026-11-30 upstream check; adopt the first stable release that contains it after the 24-hour wait. Acceptance: corrected text read back upstream; installed Semantica contains the merge. Predecessor: signed 122df06284452faa862483412029ccee0ca5f5f7:provenance/agents-installed-2026-09-30.json#/next_actions/3 (raw UTF-8 SHA-256 e654bbad573577866dfa7951d891f2f9c193d88496fc1881c12f03f24de472ec); evidence #/native_20261127_takeover_evening_followup/changes/3. Review 2026-12-04 or when owner evidence changes.",
     "ETHOS/OpenSpec/adopter delivery | di-effect's lane owner; this goal keeps the reference only | Next: the lane work/serena-activation-ownership-20261008 holds d79a6ef0 and has commits up to 2026-11-27; its owner closes the whole-source coverage gap (5 November signed run: 81.23% against 95%, tasks 2.1-2.3) through its own proof. No Skills work waits on it. Acceptance: that owner's full proof passes. Predecessor: signed a0a4671a578cc2d7a21dbc13c8ffcb9cd0812e66:provenance/agents-installed-2026-09-30.json#/next_actions/4 (raw UTF-8 SHA-256 9a6e87c56eba10b0556c26cdfa6d09ba8c72a50f5a4231c7d949695fcd25f990); reconciliation #/native_20261127_takeover_next_actions_reconciliation/classification/4. Review 2026-12-04 or when owner evidence changes.",
     "Active-work retrospective and MEMORY closure | Hindsight and Semantica owners; Claude Code supply-chain session for the Skills part | Next: none for the Skills part: the owner removed local-mem0-memory from the library (owner's words 2026-11-27 22:21; auto backup e78b146 at 16:46) and no link remains under the eight agent Skill roots checked. The Semantica source-version, unknown-outcome and crash prerequisites and the MEMORY plan stay with their owners; the window that ended 2026-11-04 is not renewed. Acceptance: each owner's own record. Predecessor: signed 122df06284452faa862483412029ccee0ca5f5f7:provenance/agents-installed-2026-09-30.json#/next_actions/5 (raw UTF-8 SHA-256 282ef8a7546d9762a86af00b35d4bee5a47b0d4c289217805e0f647496ea9f87); evidence #/native_20261127_takeover_evening_followup/changes/5. Review 2026-12-04 or when owner evidence changes.",
-    "Latest-stable native supply and recovery | Claude Code supply-chain session | Next: Context Mode 2.2.4 is installed (npm global, 2026-11-27); the Codex server started at 21:59 keeps 2.2.3 until it restarts. Qualify 2.2.4's withdrawal, refusal, restoration and retained-index rollback in an owned fixture before relying on its recovery; complete indexed-body export stays unproved. Acceptance: fixture withdraw/restore with the same answer facts. Predecessor: signed 122df06284452faa862483412029ccee0ca5f5f7:provenance/agents-installed-2026-09-30.json#/next_actions/6 (raw UTF-8 SHA-256 899750b6622150ffcfc59aba4682bdc8e866c28a5ddc061b4542c559c1d8d287); evidence #/native_20261127_takeover_evening_followup/changes/6. Review 2026-12-04 or when owner evidence changes.",
+    "Latest-stable native supply and recovery | Claude Code supply-chain session | Next: re-qualify at the next Context Mode upgrade; 2.2.4's withdrawal, restoration and retained-index rollback to 2.2.3 and back passed in an owned fixture with the same answer facts on 2026-11-28 (#/native_20261128_recovery_qualifications/context_mode_224). The Codex server started 2026-11-27 21:59 keeps 2.2.3 until it restarts; complete indexed-body export stays unproved. Acceptance: fixture withdraw/restore with the same answer facts. Predecessor: signed b2b7af86cc1b3b5afc7cbc5b339f385314176896:provenance/agents-installed-2026-09-30.json#/next_actions/6 (raw UTF-8 SHA-256 c2ac805c4f09d50cd77d84f6d1fec5f8c5e467f1c6ccd4dad38280815df674e8). Review 2026-12-04 or when owner evidence changes.",
     "Exact local and remote closeout | Claude Code supply-chain session | Next: close each batch as it lands (signed, pushed, read back). The Codex SKILLS goal was cleared by the owner on 2026-11-27; the thread ran one read-only turn at 21:59 and stopped. Acceptance: no unsigned manual commit, no unexplained library path. Predecessor: signed 122df06284452faa862483412029ccee0ca5f5f7:provenance/agents-installed-2026-09-30.json#/next_actions/7 (raw UTF-8 SHA-256 2ba19a997612b18dce76c1131ae77ff48b99d5fa37726ef11cf2f957ed575012); evidence #/native_20261127_takeover_evening_followup/changes/7. Review 2026-12-04 or when owner evidence changes."
   ],
   "expanded_risk_classification": {
