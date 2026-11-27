@@ -362,5 +362,30 @@
       "observed_installed_revision": "4678f893c88a03389eae4f40b93b4776e3f9ca7a"
     },
     "acceptance_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_relocated_notice_preserving_source_routes"
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:22:49+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "commit": "71d34bad1045610252eda02ee79549436896e784",
+      "stable_release": "v0.21.7"
+    },
+    "checked_against": {
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a"
+    },
+    "status": "updated",
+    "to_path": "optional-skills/productivity/box",
+    "moved_by": "hermes-agent 183b5ddd5fb (2026-10-28) moved niche built-in Skills to optional-skills, installable with `hermes skills install official/<category>/<name>`",
+    "deployed": false,
+    "files_taken_from_publisher": [
+      "SKILL.md",
+      "references/oauth-setup.md",
+      "references/troubleshooting.md"
+    ],
+    "local_files_kept": [
+      "LICENSE"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-box.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok"
   }
 }
