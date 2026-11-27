@@ -351,6 +351,12 @@
     "unproved": [
       "primary-publisher currency after v0.23.4 is tracked by comparing hermes-agent releases, not by this binding",
       "a running Hermes session reading the switched package"
-    ]
+    ],
+    "bound": {
+      "observed_at_utc": "2026-11-27T16:00:04+00:00",
+      "result": "set-source without force: dry run content_changed false, then source git at revision 35c4f7f; skills check up_to_date; library bytes and modes unchanged; the Hermes link and Hermes's /pdf path unchanged.",
+      "library_backup_commit": "9261310956d428363cef6236c93b3365534a6e05",
+      "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-set-source-mechanism.json (local, git-ignored): the same steps on a public repository, all_ok with one ID; the private repository could not be cloned from the fixture HOME, which cannot reach the keychain credentials (rehearsal-set-source-ocr.json)."
+    }
   }
 }
