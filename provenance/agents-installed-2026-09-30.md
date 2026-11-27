@@ -18,9 +18,9 @@ including the Scanner and MEMORY housekeeping acceptance, remains at signed
 
 On 27 November 2026 at 19:35 CST the owner moved this goal to the Claude Code
 supply-chain session, which is now the only writer of this checkout, the
-Manager library and its backup. The Codex goal record for thread
-`01a1ee32-beda-7483-9282-985036e4d4fd` still reads active but the thread is not
-running; the takeover message waits in its Codex queue until it is opened.
+Manager library and its backup. The owner cleared the Codex goal of thread
+`01a1ee32-beda-7483-9282-985036e4d4fd` the same evening; the thread then ran one
+read-only turn at 21:59 and stopped, and it ran no turn during the writes below.
 Each batch below was signed, pushed and read back from GitHub:
 
 - Library `63b6890`: a signed forward record for the unsigned `f5e1165`,
