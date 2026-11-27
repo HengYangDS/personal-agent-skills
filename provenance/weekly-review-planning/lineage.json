@@ -111,5 +111,27 @@
     "shared_acceptance_recovery_limits_and_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
     "review_date": "2026-11-04",
     "running_Agent_use_or_whole_goal_acceptance": false
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:12:48+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "commit": "71d34bad1045610252eda02ee79549436896e784",
+      "stable_release": "v0.21.7"
+    },
+    "to": {
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "package_path": "skills/productivity/weekly-review-planning"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-hermes11.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
+    "deployed": false
   }
 }
