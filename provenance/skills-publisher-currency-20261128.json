@@ -1,0 +1,174 @@
+{
+  "observed_at_utc": "2026-11-27T17:00:39+00:00",
+  "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+  "scope": "The 188 library Skills sourced from skills/* here. The 18:04 inventory compared 76 by lineage.publisher; this pass covers the 8 it called gone, the 11 undeployed behind and the 112 it could not compare (101 lineages without lineage.publisher.commit, 11 without lineage).",
+  "method": "Every (repository, commit, path) recorded anywhere in each lineage; the publisher folder or file at each recorded commit against the latest release (default-branch head when none), located by path or by a same-name folder holding SKILL.md; three-way file classes by Git blob hash; embedded publisher text found verbatim in live files. Latest means the newest stable release at least 24 hours old.",
+  "updated_20261128": {
+    "bcd782c": [
+      "pokemon-player",
+      "simplify-code",
+      "minecraft-modpack-server",
+      "serving-llms-vllm",
+      "weekly-review-planning",
+      "manim-video",
+      "research-paper-writing",
+      "meeting-action-items",
+      "github",
+      "comfyui",
+      "document-to-action-items"
+    ],
+    "8a48eff": [
+      "box"
+    ],
+    "f858493": [
+      "claude-code",
+      "inspecting-hermes-desktop-dom",
+      "hermes-agent",
+      "p5js",
+      "node-inspect-debugger",
+      "python-debugpy",
+      "google-workspace",
+      "godmode"
+    ],
+    "16f4ab8": [
+      "review-animations",
+      "memory-curator",
+      "repo-cartographer",
+      "prompt-harness"
+    ],
+    "38f43dd": [
+      "quant-data-lineage",
+      "ponytail-review",
+      "router-benchmark-curator"
+    ],
+    "this commit": [
+      "prompt-red-team"
+    ]
+  },
+  "current": {
+    "design-md": "content equals hermes-agent v0.23.4 optional-skills/creative/design-md (moved by 183b5ddd5fb)",
+    "gif-search": "content equals v0.23.4 optional-skills/media/gif-search (moved by 183b5ddd5fb)",
+    "llm-wiki": "content equals v0.23.4 optional-skills/research/llm-wiki (moved by 183b5ddd5fb)",
+    "songsee": "content equals v0.23.4 optional-skills/media/songsee (moved by 183b5ddd5fb)",
+    "yuanbao": "SKILL.md equals the copy NousResearch/hermes-labs-plugins yuanbao ships (plugin 2.0.1, no release tags)",
+    "hermes-agent-skill-authoring": "a recorded later commit's folder equals v0.23.4",
+    "grounded-citations": "a recorded later commit's folder equals v0.23.4",
+    "computer-use": "a recorded later commit's folder equals v0.23.4",
+    "heartmula": "a recorded later commit's folder equals v0.23.4",
+    "obliteratus": "a recorded later commit's folder equals v0.23.4",
+    "reddit-reading": "a recorded later commit's folder equals v0.23.4",
+    "subagent-driven-development": "follows hermes-agent's copy, which equals v0.23.4; obra/superpowers v7.0.2 restructured its own version, which Hermes has not taken",
+    "evidence-auditor": "obra/superpowers skills/verification-before-completion is unchanged from v6.4.2 to v7.0.2",
+    "incident-runbook": "byerlikaya/claude-starter-kit v3.6.0 changed routing wording this package does not copy",
+    "api-stitcher": "samber/developer-platform-skills v1.1.0 and wshobson/agents changed text this package does not copy",
+    "manual-csv-lane": "duckdb/duckdb-skills skills/convert-file unchanged at main",
+    "design-sync": "github/awesome-copilot skills/web-design-reviewer unchanged at main",
+    "quant-research-writer": "wshobson/agents quantitative-trading skills unchanged at main",
+    "cli-anything": "HKUDS/CLI-Anything codex-skill unchanged at v0.4.0",
+    "cli-hub-meta-skill": "HKUDS/CLI-Anything skills/cli-hub-meta-skill unchanged at v0.4.0",
+    "config-doctor": "aj-geddes/useful-ai-prompts head is the recorded commit",
+    "api-contract-tester": "soumyaRauth/skills-hub skills/api-contract-guard unchanged at main",
+    "dependency-guard": "soumyaRauth/skills-hub skills/dependency-guard unchanged at main"
+  },
+  "current_by_same_name_folder": [
+    "agent-handoff-packet",
+    "agent-merge-conflict-arbiter",
+    "answer-me-with-html",
+    "automation-governance",
+    "blocked-page-recovery",
+    "blogwatcher",
+    "changelog-miner",
+    "ci-fixer",
+    "codex",
+    "context-pack",
+    "creative-ideation",
+    "data-cleaner",
+    "data-lineage",
+    "docs-whisperer",
+    "email-inbox-triage",
+    "findmy",
+    "framework-designer",
+    "grill-me",
+    "issue-gardener",
+    "knowledge-distillation-writer",
+    "local-provenance-index",
+    "market-data-contract-test",
+    "meeting-doc-writer",
+    "migrate-to-codex",
+    "migration-buddy",
+    "nightly-runner",
+    "opencode",
+    "polymarket",
+    "pr-narrator",
+    "public-market-data-ingestion",
+    "release-notes",
+    "requesting-code-review",
+    "research-synthesis-writer",
+    "rss-feeds",
+    "screenshot-qa",
+    "security-threat-model",
+    "ship-checklist",
+    "spec-aligner",
+    "technical-writing-architect",
+    "test-pilot",
+    "worktree-guardian",
+    "xurl",
+    "youtube-content"
+  ],
+  "kept_publisher_removed": {
+    "airtable": "equals the last publisher version; hermes-agent 8112254f8a9 removed it (catalog MCPs and vendor repositories cover it); not deployed; retirement is for the owner",
+    "weights-and-biases": "equals the last publisher version; hermes-agent 9347107cdbc removed it (wandb/skills is a default tap); not deployed; retirement or replacement is for the owner",
+    "notion": "hermes-agent removed skills/productivity/notion (moved 183b5ddd5fb, dropped 8112254f8a9); kept; retirement is for the owner",
+    "capability-admission": "its supplefrog/agent-sync reference folder is gone at main; kept"
+  },
+  "waiting_24_hours": {
+    "cua-driver": "follows the installed program 0.63.2 (native_release_policy_20261026: x.y.z tags are stable); cua-driver-rs-v0.63.2 (2026-11-26 21:29Z) passes the 24-hour wait at 2026-11-27 21:29Z; complete 11-file replacement keeping LICENSE.md, as approved for 0.38.0",
+    "accessibility-audit": "mohitagw15856/pm-claude-skills v84.1.0 (2026-11-27 03:xxZ) is inside the 24-hour wait; SKILL.md is a host rewrite, so the upstream change needs a manual port",
+    "risk-register": "same publisher and wait as accessibility-audit; manual port",
+    "diagram-design": "cathrynlavery/diagram-design main moved inside the 24-hour wait; the package is a full copy behind on 11 files with 5 new; take the newest folder state that is 24 hours old",
+    "onboarding-map": "alirezarezvani/claude-skills v2.14.18 is inside the 24-hour wait; one file needs a three-way merge"
+  },
+  "review": {
+    "refactor-lens": "addyosmani/agent-skills 0.6.18 changed skills/code-simplification; check it against the 2026-11-25 Addy pin decision before a port",
+    "analysis-memo-writer": "lineage names imtiazrayhan/agentscamp-library without a commit; locate the source folder",
+    "quant-experiment-admission": "Viprasol-Tech/trading-strategy-review holds no Skill package; its head moved (a74f131e64 to a0eb8457e1); reference only",
+    "weekly-local-ops-sweep": "local workflow derived from hermes-agent weekly-review-planning; the upstream change is reference only"
+  },
+  "local_without_publisher_package": [
+    "agent-workstation-status",
+    "risk-aging-review",
+    "convergence-engine",
+    "codex-thread-messaging",
+    "knowledge-base",
+    "productivity-first-resource-governance",
+    "terminal-sense",
+    "mermaid-design-review",
+    "skill-stack-doctor",
+    "agent-swarm",
+    "decision-log",
+    "review-router",
+    "marketplace-inventory-router"
+  ],
+  "no_lineage": {
+    "names": [
+      "omh-agent-ops-review",
+      "omh-gateway-intent-card",
+      "omh-cancel",
+      "omh-routing",
+      "omh-ops-observability-card",
+      "omh-executor-runtime-readiness",
+      "omh-doctor",
+      "omh-skill",
+      "omh-buzz",
+      "omh-plan",
+      "hf-cli"
+    ],
+    "note": "the omh entries come from the omh plugin's own Skills and hf-cli from Hugging Face's skills tap; their owners are those sources, not this repository's lineage"
+  },
+  "limits": [
+    "A renamed adaptation can match the wrong same-name folder or none; evidence-auditor was found that way.",
+    "Equality of a recorded commit's folder with the latest proves currency only if the package was taken from that commit.",
+    "Running consumer sessions may still show old Skill text until they reload."
+  ],
+  "working_files": "~/.local/state/skills-upgrade-20261127/c112/ (scan, compare, locate, three-way plans; local evidence)"
+}

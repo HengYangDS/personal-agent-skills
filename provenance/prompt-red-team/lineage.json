@@ -223,5 +223,37 @@
       "model_inference_calls": 0
     },
     "scope": "Complete source and executable native setup/fixed-regression/error/coverage workflow, not historical restoration, arbitrary LLM redteam quality or running-session natural triggering."
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:58:52+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "promptfoo/promptfoo",
+      "commit_matching_live": "34f74d34e1",
+      "path": "plugins/promptfoo/skills"
+    },
+    "to": {
+      "publisher_repository": "promptfoo/promptfoo",
+      "stable_release": "0.126.0",
+      "commit": "aa4e2c6baa89f616bb361459a0410f330e16f7c7",
+      "package_path": "plugins/promptfoo/skills"
+    },
+    "files_taken_from_publisher": [
+      "references/promptfoo/plugins/promptfoo/skills/promptfoo-provider-setup/scripts/openapi-helpers.mjs"
+    ],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [
+      "references/promptfoo/plugins/promptfoo/skills/promptfoo-evals/references/eval-patterns.md",
+      "references/promptfoo/plugins/promptfoo/skills/promptfoo-provider-setup/scripts/openapi-operation-to-config.mjs",
+      "references/promptfoo/plugins/promptfoo/skills/promptfoo-redteam-setup/scripts/openapi-operation-to-redteam-config.mjs"
+    ],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-prt.json and rehearsal-prt-removal-reversed.json (local, git-ignored; all ok)",
+    "deployed": [
+      "hermes"
+    ],
+    "note": "The package embeds promptfoo plugins/promptfoo/skills verbatim (17 files equal to 34f74d34e1). Release 0.126.0 changed three of them and added scripts/openapi-helpers.mjs; this package takes them. Its local SKILL.md is unchanged. Rollback removes the added helper through the verified-removal path."
   }
 }
