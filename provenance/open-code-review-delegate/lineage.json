@@ -193,5 +193,25 @@
       "commit": "caf2ad04f9ea28ccc04dbdcb3a011d212ae92dfa",
       "path": "provenance/open-code-review-delegate/lineage.json"
     }
+  },
+  "target_revision_adaptation_20261127": {
+    "at_utc": "2026-11-27T11:56:39+00:00",
+    "maintainer": "Claude Code supply-chain session (owner decision 2026-11-27 19:35 CST)",
+    "publisher_release": "v1.14.4",
+    "publisher_commit": "d4f568f71d3a9d5c5ec972791b1509e40cd31ad1",
+    "publisher_commit_verified": true,
+    "publisher_entry_git_blob": "b9f526ca51ffcbfcc5712df1803e8abee2ed53de",
+    "publisher_entry_unchanged_since": "v1.14.3 (same blob as publisher-v1.14.3/SKILL.md)",
+    "behaviour_probe": "ocr 1.14.4 `delegate rule --repo <dirty checkout> --commit <target>` returned the working-tree rule, not the committed target rule; the target-checkout procedure is still needed",
+    "change": "Version sentence only: 'OCR 1.14.3 resolves ... the checkout it opens' -> 'OCR 1.14.3 and 1.14.4 resolve ... the checkout they open'",
+    "reversible_patch": "v1.14.4-target-checkout.patch",
+    "patch_sha256": "72cda33e24b824d99910fe2b2152c2d874550c67b2ee379e483f5554dff2da82",
+    "distribution_entry_sha256": "ede4fccd93d8caab1785598f0981a660b2d77f0e1a0066982b6ced61be56c4e8",
+    "distribution_tag": "skills-source-open-code-review-delegate-1.14.4-target-checkout",
+    "predecessor_tag": "skills-source-open-code-review-delegate-1.14.3-target-checkout",
+    "validation": {
+      "patch_reproduces_distribution": true,
+      "inverse_returns_publisher_original": true
+    }
   }
 }

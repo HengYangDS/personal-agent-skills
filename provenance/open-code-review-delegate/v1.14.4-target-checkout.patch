@@ -1,0 +1,19 @@
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -40,0 +41,12 @@ With `--from` and no `--to`, both delegate subcommands default to `HEAD`. Range
++OCR 1.14.3 and 1.14.4 resolve repository rules and exclusions from the
++checkout they open. Resolve the commit or both range endpoints in the caller's
++repository before making a temporary checkout. For a range without
++`--to`, resolve the caller's `HEAD` as the target. Create a detached Git
++worktree at the target commit. Pass its absolute path as `--repo` to
++both delegate subcommands, with the same resolved revision arguments.
++Preserve any explicitly selected rule file, resolving a relative path
++from the caller's directory before changing checkouts. Keep the
++temporary worktree until the review is complete, then remove that
++worktree through Git after checking it for changes. Workspace reviews
++use the caller's live checkout.
++
+@@ -64 +76,2 @@ Pass the reviewable file paths from Step 1. Output is grouped by rule content 
+-Pass the same range or commit flags as in Step 1 so rules are resolved against the same target. For example, pair `ocr delegate preview --from main` with `ocr delegate rule --from main --format json <path...>`.
++Use the checkout and frozen revision arguments selected in Step 1.
++Pass an explicit `--rule` to both subcommands when the caller selects one.
