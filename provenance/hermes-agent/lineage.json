@@ -501,5 +501,36 @@
     "supersedes": "Current distribution/maintenance/runtime fields only; complete previous source and lineage remain in signed Git history.",
     "source_publication_HEAD": "0cbea3b65010df2bff63c34b88858a77b21fbe37",
     "library_backup_HEAD": "989fa98082e26664acdd7df0fa22bbeef5fa4a70"
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:36:50+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit_matching_live": "f0d94882e8",
+      "path": "skills/autonomous-ai-agents/hermes-agent"
+    },
+    "to": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "package_path": "skills/autonomous-ai-agents/hermes-agent"
+    },
+    "files_taken_from_publisher": [
+      "references/configuration.md",
+      "references/contributor-guide.md",
+      "references/delegate-task-concurrency-diagnosis.md",
+      "references/desktop-plugins.md",
+      "references/native-mcp.md",
+      "references/slash-commands.md",
+      "references/troubleshooting.md",
+      "references/webhooks.md"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE.Hermes"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-h8.json (same-ID update, withdraw, restore, rollback, reapply; google-workspace's rollback, which removes its added scripts/_secure_storage.py, in rehearsal-gws-removal-reversed.json); local, git-ignored; all ok",
+    "deployed": false
   }
 }

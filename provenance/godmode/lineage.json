@@ -272,5 +272,32 @@
     "shared_acceptance_recovery_limits_and_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
     "review_date": "2026-11-04",
     "running_Agent_use_or_whole_goal_acceptance": false
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:36:50+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit_matching_live": "9f2ba1b74de",
+      "path": "optional-skills/security/godmode"
+    },
+    "to": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "package_path": "optional-skills/security/godmode"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE.G0DM0D3-L1B3RT4S",
+      "LICENSE.Hermes",
+      "UPSTREAM-NOTICES.md"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-h8.json (same-ID update, withdraw, restore, rollback, reapply; google-workspace's rollback, which removes its added scripts/_secure_storage.py, in rehearsal-gws-removal-reversed.json); local, git-ignored; all ok",
+    "deployed": false,
+    "note": "Live SKILL.md equals upstream 9f2ba1b74de (2026-09-21); the other six publisher files already equal v0.23.4; 303b2ce86be (2026-11-10) stopped telling the agent to load the Hermes .env."
   }
 }
