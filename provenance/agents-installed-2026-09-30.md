@@ -42,7 +42,10 @@ Each batch below was signed, pushed and read back from GitHub:
 
 Rehearsal receipts and predecessor packages are local evidence under
 `build/runtime/work/takeover-20261127/`. The eight `next_actions` dated
-5 November have not been reconciled with this checkpoint yet.
+5 November were reconciled with this checkpoint on 27 November: each slot now
+names its current owner, next step and acceptance, and binds its complete
+predecessor at signed `a0a4671` by path, JSON pointer and digest
+(`native_20261127_takeover_next_actions_reconciliation` in the JSON record).
 
 ### 21 November resumed state
 
