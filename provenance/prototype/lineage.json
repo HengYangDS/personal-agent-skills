@@ -5,16 +5,16 @@
   "source_class": "Complete fixed publisher package with unmodified original root notice included; maintained distribution is not original authorship.",
   "publisher": {
     "repository": "https://github.com/emilkowalski/skills",
-    "commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
     "package_path": "skills/prototype",
     "license": "MIT",
     "file_git_blobs": {
-      "PICKER.md": "aaa88c0eba38eb01c00d4eb2b144e39f808fc26a",
-      "SKILL.md": "dbcc1a23c66933f7372c0aacbce2b0d7cc6100b6"
+      "PICKER.md": "f61186257d9b9f7a4ccd672754be030de6e1aec4",
+      "SKILL.md": "56a648d217a8665f2acdf9d6f6a21bbfb5a325f3"
     },
     "root_license_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-    "current_selected_files_unchanged_at_observed_latest_Emil_HEAD": "e8a175de22ae1e49370fc144c1f3bb9aeedf988d",
-    "current_complete_selected_subtrees_androotnotice_verified_commit": "e8a175de22ae1e49370fc144c1f3bb9aeedf988d",
+    "current_selected_files_unchanged_at_observed_latest_Emil_HEAD": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "current_complete_selected_subtrees_androotnotice_verified_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
     "current_complete_read_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/current-two-original-publisher-content-fidelity-acceptance.json"
   },
   "host_adaptation": {
@@ -40,17 +40,17 @@
     "files": [
       {
         "path": "PICKER.md",
-        "bytes": 7548,
-        "sha256": "31a55eec94715cc79942e91e172e539e3031dcd5e2e5ee7c1446cf2caee960a6",
-        "git_blob": "aaa88c0eba38eb01c00d4eb2b144e39f808fc26a",
+        "bytes": 7705,
+        "sha256": "6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d",
+        "git_blob": "f61186257d9b9f7a4ccd672754be030de6e1aec4",
         "git_mode": "100644",
         "mode": 420
       },
       {
         "path": "SKILL.md",
-        "bytes": 7830,
-        "sha256": "bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
-        "git_blob": "dbcc1a23c66933f7372c0aacbce2b0d7cc6100b6",
+        "bytes": 8095,
+        "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+        "git_blob": "56a648d217a8665f2acdf9d6f6a21bbfb5a325f3",
         "git_mode": "100644",
         "mode": 420
       },
@@ -164,5 +164,20 @@
     "all_livechoices_preserved": true,
     "Hermes_manualonly_policy": "Still unsupported; existing choices preserved pending exact user decision, no withdrawal.",
     "runningusercatalog_andexplicitmodel_execution": "Unproved; no restart/preload or artificial modeltrial."
+  },
+  "upstream_update_20261127": {
+    "at_utc": "2026-11-27T11:48:14+00:00",
+    "maintainer": "Claude Code supply-chain session (owner decision 2026-11-27 19:35 CST)",
+    "predecessor_publisher_commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "candidate_publisher_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "last_commit_touching_package": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+    "publisher_signature": "GitHub verification valid for the candidate commit and the last package commit",
+    "changed_files": [
+      "PICKER.md",
+      "SKILL.md"
+    ],
+    "root_notice_sha256_unchanged": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "frontmatter_manual_only_preserved": "disable-model-invocation: true; agents/openai.yaml unchanged",
+    "isolated_rehearsal": "build/runtime/work/takeover-20261127/rehearsal-prototype.json (Manager 1.44.0 under a fixture HOME: install, update, withdraw, restore, roll back, reapply; same ID; claude_code and codex reads matched at every step)"
   }
 }
