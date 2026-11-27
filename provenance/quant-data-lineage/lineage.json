@@ -289,5 +289,51 @@
     "actualHOME_Hermes_native_read": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/seven-remaining-full-procedure-20261003/actualhome-Hermes-full69-read-acceptance.json",
     "exact_original_reference_filename_patch": null,
     "original_reference_patch_acceptance": null
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:51:36+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "j4flmao/agent-skills",
+      "commit_matching_live": "d9f812988c",
+      "path": "skills/data/data-lineage"
+    },
+    "to": {
+      "publisher_repository": "j4flmao/agent-skills",
+      "stable_release": "main",
+      "commit": "bee4cfce58544ee4cb602cd12a4be61ee8956886",
+      "package_path": "skills/data/data-lineage"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [
+      "references/data-lineage/data-lineage.md",
+      "references/data-lineage/references/openlineage-integration.md"
+    ],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.e-eight",
+      "LICENSE.j4flmao",
+      "references/data-lineage/LICENSE",
+      "references/data-lineage/data-lineage.md",
+      "references/data-lineage/references/column-lineage.md",
+      "references/data-lineage/references/lineage-automation.md",
+      "references/data-lineage/references/lineage-governance.md",
+      "references/data-lineage/references/lineage-graph-model.md",
+      "references/data-lineage/references/lineage-impact-analysis.md",
+      "references/data-lineage/references/lineage-tools.md",
+      "references/data-lineage/references/lineage-visualization.md",
+      "references/data-lineage/references/openlineage-integration.md",
+      "references/run-provenance/publisher-LICENSE",
+      "references/run-provenance/run-provenance.md",
+      "references/run-provenance/scripts/manifest.py"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-e2.json (local, git-ignored; all ok)",
+    "deployed": [
+      "codex",
+      "hermes"
+    ],
+    "note": "The package embeds the publisher SKILL.md and references/openlineage-integration.md verbatim under references/data-lineage/; both replaced with the latest text. Local SKILL.md unchanged."
   }
 }

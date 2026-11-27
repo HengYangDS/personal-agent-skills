@@ -340,5 +340,48 @@
       }
     },
     "preimage": "provenance/router-benchmark-curator/before-full-procedure-20261003"
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:51:36+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "daymade/claude-code-skills",
+      "commit_matching_live": "e17e16137e",
+      "path": "promptfoo-evaluation"
+    },
+    "to": {
+      "publisher_repository": "daymade/claude-code-skills",
+      "stable_release": "v3.24.0",
+      "commit": "f9d3dec9af740d5114db5eca0db06eff27bcb263",
+      "package_path": "promptfoo-evaluation"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [
+      "references/promptfoo/.security-scan-passed"
+    ],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.daymade",
+      "LICENSE.wshobson",
+      "references/plugin-eval/LICENSE",
+      "references/plugin-eval/evals/README.md",
+      "references/plugin-eval/evals/static-score-snapshot.json",
+      "references/plugin-eval/evaluation-methodology.md",
+      "references/plugin-eval/publisher-LICENSE",
+      "references/plugin-eval/references/improving-scores.md",
+      "references/plugin-eval/references/rubrics.md",
+      "references/promptfoo/.security-scan-passed",
+      "references/promptfoo/promptfoo-evaluation.md",
+      "references/promptfoo/publisher-LICENSE",
+      "references/promptfoo/references/promptfoo_api.md",
+      "references/promptfoo/scripts/metrics.py"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-rbc-removal.json (local, git-ignored; all ok)",
+    "deployed": [
+      "hermes"
+    ],
+    "note": "The embedded copy of daymade promptfoo-evaluation drops the .security-scan-passed marker the publisher removed; the wshobson/agents evals changes (new fixtures) are reference material this package does not copy."
   }
 }

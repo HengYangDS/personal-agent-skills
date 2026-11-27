@@ -136,5 +136,41 @@
     "native_signed_recovery_HEAD": "602906cd8f161fc7e7f91fb886cd8b644e3d81db",
     "native_signed_recovery_tag": "sm-v-20261006-081801-602906c",
     "direct_useful_complexity_review": "Two evidence-grounded optional deletions; net -2 lines possible; publisher helpers not edited."
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:51:36+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "DietrichGebert/ponytail",
+      "commit_matching_live": "08e952d7a8",
+      "path": ".openclaw/skills/ponytail-review"
+    },
+    "to": {
+      "publisher_repository": "DietrichGebert/ponytail",
+      "stable_release": "v5.3.3",
+      "commit": "7801d061243d7b753bad0e0b3c057cd250b11755",
+      "package_path": ".openclaw/skills/ponytail-review"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [
+      "SKILL.md"
+    ],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [
+      "references/operating-contract.md"
+    ],
+    "local_files_kept": [
+      "LICENSE",
+      "NOTICE.md",
+      "references/operating-contract.md"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-e2.json (local, git-ignored; all ok)",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "note": "Ponytail 5 (publisher PR #1061, 2026-10-08) redefined ponytail-review from an over-engineering-only review to a full quality review (correct, safe, holds under load, tested, fast, lean). The embedded publisher body is replaced; the local description now states the new scope and keeps the local trigger phrases; references/operating-contract.md is rewritten for the new procedure, keeping its evidence and no-edit boundaries. Changes the Skill's behaviour in Claude Code, Codex and Hermes."
   }
 }
