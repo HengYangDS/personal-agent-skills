@@ -339,5 +339,18 @@
       "a running Hermes session or gateway reading the new body",
       "an OCR task run through Hermes"
     ]
+  },
+  "personal_agent_skills_distribution_20261127": {
+    "observed_at_utc": "2026-11-27T15:52:36+00:00",
+    "owner_words": "2026-11-27 23:49:26 「继续」 (after the 23:4x retrospective plan, item 3)",
+    "package_path": "skills/ocr-and-documents",
+    "content": "Complete distribution of NousResearch/hermes-agent v0.23.4 (8fc0374447313e276f6b9a2764bfc750190c966a) skills/productivity/pdf, 20 files, plus the repository root LICENSE (MIT): 21 files whose Git blobs and modes equal that tag, and whose bytes and modes equal library entry 0168c835 (Manager name pdf, directory ocr-and-documents) at library commit 98405fb.",
+    "files_manifest_sha256": "87c8d4b2acf2b9eb575d35998b84fb5c57a6fcbca4d22f27b2e0e2ef7e88d41f",
+    "reason": "The entry's update source pointed into the git-ignored build/runtime/work/takeover-20261127/src-live. AGENTS.md: a necessary complete distribution is published in this repository and bound with the original no-force set-source to its public Git URL and exact skills/<name> subpath.",
+    "binding": "https://github.com/HengYangDS/personal-agent-skills.git, subpath skills/ocr-and-documents, default branch (as 180 of the 191 entries from this repository), after a content-identical dry-run and a same-ID fixture rehearsal.",
+    "unproved": [
+      "primary-publisher currency after v0.23.4 is tracked by comparing hermes-agent releases, not by this binding",
+      "a running Hermes session reading the switched package"
+    ]
   }
 }
