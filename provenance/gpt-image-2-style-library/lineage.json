@@ -181,5 +181,24 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "distribution_20261128": {
+    "observed_at_utc": "2026-11-27T17:05:17+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "source": {
+      "repository": "freestylefly/awesome-gpt-image-2",
+      "commit": "0999cbfa1f860086db384602ee5ee5485671cb58",
+      "subpath": "agents/skills/gpt-image-2-style-library",
+      "files": 6
+    },
+    "package": {
+      "path": "skills/gpt-image-2-style-library",
+      "files": 7,
+      "added_notice": "LICENSE.freestylefly (the publisher's root MIT LICENSE, git blob 5470a1c5d1)"
+    },
+    "necessity": "The official subtree omits the root MIT notice. Bound to it directly (official_source_binding_20261017), a same-ID update either holds back the notice's removal or, as the 2026-11-27 16:46 library sync did, drops it (restored 17:40, f5e1165). This distribution keeps the six publisher files unchanged plus the notice, as cua-driver's and ocr-and-documents' do.",
+    "supersedes": "official_source_binding_20261017 as the current source; its facts remain history.",
+    "update_route": "When the publisher changes the subtree, take its files here unchanged, keep the notice, sign, then same-ID update in the library.",
+    "rollback": "skills install --local of a same-bytes copy rebinds the same ID to a local source; set-source back to the publisher URL needs the owner's word because the notice differs."
   }
 }
