@@ -14,6 +14,36 @@ the preceding eight-outcome goal wholesale. Its complete preceding checkpoint,
 including the Scanner and MEMORY housekeeping acceptance, remains at signed
 [`d15d6edd1fc2c2293459bd68a268e772d66f3181`](https://github.com/HengYangDS/personal-agent-skills/blob/d15d6edd1fc2c2293459bd68a268e772d66f3181/provenance/agents-installed-2026-09-30.md#current-checkpoint).
 
+### 27 November takeover
+
+On 27 November 2026 at 19:35 CST the owner moved this goal to the Claude Code
+supply-chain session, which is now the only writer of this checkout, the
+Manager library and its backup. The Codex goal record for thread
+`01a1ee32-beda-7483-9282-985036e4d4fd` still reads active but the thread is not
+running; the takeover message waits in its Codex queue until it is opened.
+Each batch below was signed, pushed and read back from GitHub:
+
+- Library `63b6890`: a signed forward record for the unsigned `f5e1165`,
+  `19d8b61` and `44f3ab3`; the map was re-derived from the live library and
+  Manager database (270 IDs, 479 literal deployments). History is not rewritten.
+- Source `7bd322f`, library `d59f8f7`: `prototype` and `pick-ui-library` at
+  Emil Kowalski `64eb3de` (last package change `0f2e23b`, verified), after an
+  isolated same-ID install, update, withdraw, restore, rollback and reapply
+  rehearsal.
+- Source `eebb3c7` with signed tag
+  `skills-source-open-code-review-delegate-1.14.4-target-checkout`, library
+  `cddacc6`: the delegate adaptation names OCR 1.14.3 and 1.14.4, because OCR
+  1.14.4 still reads rules from the opened checkout. The same ID was rebound
+  from the 1.14.3 tag in two stages without force after the same rehearsal.
+- Kept unchanged: the WCAG 2.1 accessibility and earlier security checklists in
+  `shipping-and-launch` and `frontend-ui-engineering`, since the publisher's
+  0.6.18 entries still name WCAG 2.1 AA; the Planning 3.29.1, Birdview and six
+  direct Addy pin holds.
+
+Rehearsal receipts and predecessor packages are local evidence under
+`build/runtime/work/takeover-20261127/`. The eight `next_actions` dated
+5 November have not been reconciled with this checkpoint yet.
+
 ### 21 November resumed state
 
 The original Skills Manager 1.44.0 updated `remotion-best-practices` through its
