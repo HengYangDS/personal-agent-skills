@@ -146,5 +146,32 @@
       "Real inference/authenticated grader behavior",
       "All-Agent broader task benefit"
     ]
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:43:00+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "daymade/claude-code-skills",
+      "commit_matching_live": "e17e16137e",
+      "path": "promptfoo-evaluation"
+    },
+    "to": {
+      "publisher_repository": "daymade/claude-code-skills",
+      "stable_release": "v3.24.0",
+      "commit": "f9d3dec9af740d5114db5eca0db06eff27bcb263",
+      "package_path": "promptfoo-evaluation"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE",
+      "agents/openai.yaml"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-prompt-harness-removal.json (local, git-ignored; all ok)",
+    "deployed": [
+      "codex",
+      "hermes"
+    ],
+    "note": "The publisher removed .security-scan-passed; SKILL.md and references are unchanged upstream. The library update goes through the verified-removal path (rehearsal-prompt-harness-removal.json)."
   }
 }

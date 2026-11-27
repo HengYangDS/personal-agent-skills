@@ -225,5 +225,35 @@
     "next_action": "Fleet alone verifies current Hermes manual-only enforcement or original undeploy plus exact native-reference/refusal transaction. Then Root freezes same ID and selected state, applies original update against this published complete distribution and verifies actual selected consumers. No production update before that boundary. Preserve full baseline in this archive.",
     "review_date": "2026-10-24",
     "whole_goal_complete": false
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:42:59+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "emilkowalski/skills",
+      "commit_matching_live": "2d228630ba",
+      "path": "skills/review-animations"
+    },
+    "to": {
+      "publisher_repository": "emilkowalski/skills",
+      "stable_release": "main",
+      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "package_path": "skills/review-animations"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md",
+      "STANDARDS.md"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "references/LICENSE",
+      "references/STANDARDS.md",
+      "references/UPSTREAM.md"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-g3.json (local, git-ignored; all ok)",
+    "deployed": [
+      "claude_code",
+      "codex"
+    ]
   }
 }

@@ -232,5 +232,38 @@
     "selected_consumers": [
       "codex"
     ]
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:42:59+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "stark-ai-de/agent-skills",
+      "commit_matching_live": "23c817f460",
+      "path": "skills/codex-operations/codex-memory-curator"
+    },
+    "to": {
+      "publisher_repository": "stark-ai-de/agent-skills",
+      "stable_release": "v0.35.0",
+      "commit": "af1b328c769621d8ee41f47f5331a0cdf3fd4b7f",
+      "package_path": "skills/codex-operations/codex-memory-curator"
+    },
+    "files_taken_from_publisher": [
+      "assets/review-report-template.md",
+      "references/config-modes.md",
+      "references/review-procedure.md"
+    ],
+    "files_merged": [
+      "SKILL.md"
+    ],
+    "local_files_kept": [
+      "LICENSE",
+      "references/upstream-SKILL.md",
+      "references/upstream-openai.yaml"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-g3.json and rehearsal-memory-curator-removal-reversed.json (local, git-ignored; all ok)",
+    "deployed": [
+      "codex"
+    ],
+    "note": "SKILL.md three-way merged without conflict (git merge-file: local, base, publisher); the publisher moved the review steps into the new references/review-procedure.md. Rollback removes that added file through the verified-removal path (rehearsal-memory-curator-removal-reversed.json)."
   }
 }
