@@ -326,5 +326,18 @@
     "next_operation": "Original Hermes writer qualifies actual native-reader topology; Root qualifies supported same-ID Manager confirmation/update/rollback without bypassing DESCRIPTION.md removal hold.",
     "progress_owner": "provenance/agents-installed-2026-09-30.json#/next_actions/0",
     "review_date": "2026-11-06"
+  },
+  "hermes_pdf_ocr_switch_20261127": {
+    "observed_at_utc": "2026-11-27T15:03:42+00:00",
+    "owner_approval": "2026-11-27 22:47:58 「1 换，你来删」",
+    "change": "Same ID 0168c835 rebound from an import of itself to a same-bytes local source, DESCRIPTION.md removed after a byte and mode check, then updated to hermes-agent v0.23.4 skills/productivity/pdf plus LICENSE (21 files). Manager renamed the entry pdf; its directory stays ocr-and-documents.",
+    "hermes": "OpenAI PDF (cada786b) undeployed from Hermes by ID and skills/pdf dropped from skills.external_dirs through hermes_cli.config.atomic_config_write after a backup; Hermes's get_skill_commands resolves /pdf to the switched package; Claude keeps the OpenAI PDF.",
+    "upstream_fact": "hermes-agent c49fa88b807 (2026-08-30) removed skills/productivity/ocr-and-documents and folded OCR into skills/productivity/pdf; its skills_sync does not re-add a user-deleted bundled skill.",
+    "library_backup_commit": "98405fbd8a6668887681075e52834491afdb7bf0",
+    "local_evidence": "build/runtime/work/takeover-20261127/ (rehearsal-ocr-and-documents.json, pkgs/ocr-and-documents/{predecessor,candidate}, pkgs/hermes-config/config.yaml.20261127-2250-pre)",
+    "unproved": [
+      "a running Hermes session or gateway reading the new body",
+      "an OCR task run through Hermes"
+    ]
   }
 }
