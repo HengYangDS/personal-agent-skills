@@ -49,6 +49,24 @@
       "diagram-design",
       "accessibility-audit",
       "risk-register"
+    ],
+    "c330c87": [
+      "omh-agent-ops-review",
+      "omh-buzz",
+      "omh-cancel",
+      "omh-doctor",
+      "omh-executor-runtime-readiness",
+      "omh-gateway-intent-card",
+      "omh-ops-observability-card",
+      "omh-plan",
+      "omh-routing",
+      "omh-skill"
+    ],
+    "2680690": [
+      "nightly-runner",
+      "screenshot-qa",
+      "grill-me",
+      "framework-designer"
     ]
   },
   "current": {
@@ -165,10 +183,10 @@
     "youtube-content": "NousResearch/hermes-agent:skills/media/youtube-content at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current"
   },
   "behind_20261128": {
-    "framework-designer": "framework-creator/framework-builder:仓库根 `SKILL.md`（无子目录） at 109e552d; latest 无 release；main 2fa7dbd9，2026-11-15T15:07:55Z; differs: `SKILL.md`、`README.md`、`examples/README.md`、`examples/example-client-onboarding-framework.md`、`examples/film-audio/audio-visual-production-intelligence.md`、`…framework.json`；另新增 `.gitignore` 和 13 个 examples",
-    "grill-me": "mattpocock/skills:skills/productivity/grill-me（+ grilling 与 docs） at 24fe0ef7; latest v1.3.2，2026-10-29T10:27:41Z; differs: `skills/productivity/grilling/SKILL.md`、`docs/productivity/grill-me.md`、`docs/productivity/grilling.md`；grill-me 目录本身未变",
-    "nightly-runner": "addyosmani/agent-skills:skills/ci-cd-and-automation（实际采用的源）；MoniVibe/HeadlessRebuildTool:.agents/skills/nightly-runner-orchestrator 是被否候选 at a06bc63b（=0.6.12）; latest 0.6.18，2026-11-24T07:11:18Z; differs: `skills/ci-cd-and-automation/SKILL.md` (0.6.18's release commit is unsigned; its content equals the verified signed parent 5695183d, per the 2026-11-25 Addy decision)",
-    "screenshot-qa": "TerminalSkills/skills:skills/image-compare at 2b499e11; latest 无 release；main 4228905，2026-11-07T11:50:22Z; differs: `skills/image-compare/SKILL.md`、`skills/image-compare/_scores.json`",
-    "omh-*": "oh-my-hermes skills/omh-* equal v4.0.1 (7ceaf060; 27 publisher_content blobs in provenance/oh-my-hermes/lineage.json match); latest stable v5.0.1 (2026-11-26T09:58:13Z): all ten SKILL.md changed, references changed in omh-routing, omh-agent-ops-review, omh-plan and omh-buzz, full-contract.md added in seven"
+    "framework-designer": "framework-creator/framework-builder:仓库根 `SKILL.md`（无子目录） at 109e552d; latest 无 release；main 2fa7dbd9，2026-11-15T15:07:55Z; differs: `SKILL.md`、`README.md`、`examples/README.md`、`examples/example-client-onboarding-framework.md`、`examples/film-audio/audio-visual-production-intelligence.md`、`…framework.json`；另新增 `.gitignore` 和 13 个 examples; brought to latest in 2680690 (library 16ce69a)",
+    "grill-me": "mattpocock/skills:skills/productivity/grill-me（+ grilling 与 docs） at 24fe0ef7; latest v1.3.2，2026-10-29T10:27:41Z; differs: `skills/productivity/grilling/SKILL.md`、`docs/productivity/grill-me.md`、`docs/productivity/grilling.md`；grill-me 目录本身未变; brought to latest in 2680690 (library 16ce69a)",
+    "nightly-runner": "addyosmani/agent-skills:skills/ci-cd-and-automation（实际采用的源）；MoniVibe/HeadlessRebuildTool:.agents/skills/nightly-runner-orchestrator 是被否候选 at a06bc63b（=0.6.12）; latest 0.6.18，2026-11-24T07:11:18Z; differs: `skills/ci-cd-and-automation/SKILL.md` (0.6.18's release commit is unsigned; its content equals the verified signed parent 5695183d, per the 2026-11-25 Addy decision); brought to latest in 2680690 (library 16ce69a)",
+    "screenshot-qa": "TerminalSkills/skills:skills/image-compare at 2b499e11; latest 无 release；main 4228905，2026-11-07T11:50:22Z; differs: `skills/image-compare/SKILL.md`、`skills/image-compare/_scores.json`; brought to latest in 2680690 (library 16ce69a)",
+    "omh-*": "oh-my-hermes skills/omh-* equal v4.0.1 (7ceaf060; 27 publisher_content blobs in provenance/oh-my-hermes/lineage.json match); latest stable v5.0.1 (2026-11-26T09:58:13Z): all ten SKILL.md changed, references changed in omh-routing, omh-agent-ops-review, omh-plan and omh-buzz, full-contract.md added in seven; brought to latest in c330c87 (library 0351561)"
   }
 }
