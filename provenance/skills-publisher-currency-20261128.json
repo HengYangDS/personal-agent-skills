@@ -70,6 +70,9 @@
     ],
     "597cf45": [
       "onboarding-map"
+    ],
+    "0876914": [
+      "cua-driver"
     ]
   },
   "current": {
@@ -196,5 +199,8 @@
     "ai-sdk": "SKILL.md blob 728d06bb equals vercel/ai ai@7.0.183 skills/ai-sdk (renamed from skills/use-ai-sdk upstream); the library copy also holds LICENSE.Apache-2.0 and LICENSE.Vercel. The dry run to ai@7.0.183 (revision 0411a13d) reports content_changed true, so the entry stays recorded at ai@7.0.143 skills/use-ai-sdk.",
     "decision": "Not applied: a forced re-point replaces the folder wholesale and would delete the added licence files. Content is current; only the recorded source is old. 69 library entries point straight at a publisher, and many hold an added licence file; when one of them next changes content, it moves to a personal-agent-skills package through the rehearsed routine, as gpt-image-2-style-library did on 2026-11-28.",
     "observed_at": "2026-11-28 14:0x +08 (dry runs and publisher trees read then)"
+  },
+  "owner_exceptions_20261128": {
+    "cua-driver": "Pack moved from cua-driver-rs-v0.63.2 to v0.64.3 (e8cb164b) before its 24-hour wait ended (2026-11-29 08:31 +08), on the owner's words 2026-11-28 14:21:30 「cua-driver 现在就升吧」, to match the program the owner's Homebrew run installed at 14:06 (cua-driver --version 0.64.3). SKILL.md and WORKFLOW.md changed; library 5889e26; four deployments and Hermes's /cua-driver read back."
   }
 }
