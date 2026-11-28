@@ -127,5 +127,34 @@
       "independent model superiority",
       "historical upstream ancestry"
     ]
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T05:56:45+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "alirezarezvani/claude-skills",
+      "commit_matching_live": "437f321c8cadf9f68ba0d8440ef02dc21ebb3d72",
+      "path": "engineering/skills/codebase-onboarding"
+    },
+    "to": {
+      "publisher_repository": "alirezarezvani/claude-skills",
+      "stable_release": "v2.14.18",
+      "commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
+      "package_path": "engineering/skills/codebase-onboarding"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [
+      "SKILL.md"
+    ],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE",
+      "agents/openai.yaml"
+    ],
+    "rehearsal": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/takeover-20261127/rehearsal-onboarding-map.json",
+    "deployed": true,
+    "note": "Between v2.12.0 and v2.14.18 the publisher changed only this folder's SKILL.md front-matter description (body, templates and analyzer byte-identical). The host entry replaces the publisher's name and description, so the three-way merge keeps the local front matter and moves the host-integration line to v2.14.18 at d3cc4c62; the existing host patch (heading, absolute script paths) is unchanged."
   }
 }
