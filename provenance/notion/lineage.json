@@ -162,5 +162,22 @@
       "observed_installed_revision": "4678f893c88a03389eae4f40b93b4776e3f9ca7a"
     },
     "acceptance_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_relocated_notice_preserving_source_routes"
+  },
+  "retired_20261128": {
+    "observed_at_utc": "2026-11-28T00:06:36+00:00",
+    "owner_words": "2026-11-28 08:02:39 「同意退役原作者已删掉的」",
+    "removed_upstream_by": "hermes-agent 183b5ddd5fb (2026-10-28) moved it to optional-skills; 8112254f8a9 (2026-11-03) dropped it",
+    "library": {
+      "id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+      "tags": [
+        "productivity"
+      ],
+      "presets": [],
+      "deployments": [],
+      "removed": "skills remove --yes after --dry-run; status now refuses the ID"
+    },
+    "package": "skills/notion removed in this commit; its last content is 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/notion",
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-retire3.json (local, git-ignored): install, tag, remove, restore by install --local with the same tags; all ok",
+    "restore": "git show 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/notion into a directory, then skills install --local <dir> and skills tag set <new-id> productivity; the ID will be new"
   }
 }

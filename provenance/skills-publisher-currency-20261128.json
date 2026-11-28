@@ -115,12 +115,6 @@
     "xurl",
     "youtube-content"
   ],
-  "kept_publisher_removed": {
-    "airtable": "equals the last publisher version; hermes-agent 8112254f8a9 removed it (catalog MCPs and vendor repositories cover it); not deployed; retirement is for the owner",
-    "weights-and-biases": "equals the last publisher version; hermes-agent 9347107cdbc removed it (wandb/skills is a default tap); not deployed; retirement or replacement is for the owner",
-    "notion": "hermes-agent removed skills/productivity/notion (moved 183b5ddd5fb, dropped 8112254f8a9); kept; retirement is for the owner",
-    "capability-admission": "its supplefrog/agent-sync reference folder is gone at main; kept"
-  },
   "waiting_24_hours": {
     "cua-driver": "follows the installed program 0.63.2 (native_release_policy_20261026: x.y.z tags are stable); cua-driver-rs-v0.63.2 (2026-11-26 21:29Z) passes the 24-hour wait at 2026-11-27 21:29Z; complete 11-file replacement keeping LICENSE.md, as approved for 0.38.0",
     "accessibility-audit": "mohitagw15856/pm-claude-skills v84.1.0 (2026-11-27 03:xxZ) is inside the 24-hour wait; SKILL.md is a host rewrite, so the upstream change needs a manual port",
@@ -170,5 +164,13 @@
     "Equality of a recorded commit's folder with the latest proves currency only if the package was taken from that commit.",
     "Running consumer sessions may still show old Skill text until they reload."
   ],
-  "working_files": "~/.local/state/skills-upgrade-20261127/c112/ (scan, compare, locate, three-way plans; local evidence)"
+  "working_files": "~/.local/state/skills-upgrade-20261127/c112/ (scan, compare, locate, three-way plans; local evidence)",
+  "retired_20261128": {
+    "airtable": "equals the last publisher version; hermes-agent 8112254f8a9 removed it (catalog MCPs and vendor repositories cover it); not deployed; retirement is for the owner; retired by the owner's word 2026-11-28 08:02:39 「同意退役原作者已删掉的」",
+    "weights-and-biases": "equals the last publisher version; hermes-agent 9347107cdbc removed it (wandb/skills is a default tap); not deployed; retirement or replacement is for the owner; retired by the owner's word 2026-11-28 08:02:39 「同意退役原作者已删掉的」",
+    "notion": "hermes-agent removed skills/productivity/notion (moved 183b5ddd5fb, dropped 8112254f8a9); kept; retirement is for the owner; retired by the owner's word 2026-11-28 08:02:39 「同意退役原作者已删掉的」"
+  },
+  "kept_publisher_removed": {
+    "capability-admission": "its supplefrog/agent-sync reference folder is gone at main; kept"
+  }
 }

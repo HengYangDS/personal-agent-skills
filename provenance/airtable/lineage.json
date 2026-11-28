@@ -124,5 +124,22 @@
     "decision": "kept unchanged (equal to the last publisher version, not deployed); retirement is put to the owner at closeout",
     "deployed": false,
     "files_changed": []
+  },
+  "retired_20261128": {
+    "observed_at_utc": "2026-11-28T00:06:36+00:00",
+    "owner_words": "2026-11-28 08:02:39 「同意退役原作者已删掉的」",
+    "removed_upstream_by": "hermes-agent 183b5ddd5fb (2026-10-28) moved it to optional-skills; 8112254f8a9 (2026-11-03) dropped it: catalog MCPs, plugins and vendor repositories cover it",
+    "library": {
+      "id": "e4fd49ec-9cb5-4c80-9d11-7c567f1a9045",
+      "tags": [
+        "productivity"
+      ],
+      "presets": [],
+      "deployments": [],
+      "removed": "skills remove --yes after --dry-run; status now refuses the ID"
+    },
+    "package": "skills/airtable removed in this commit; its last content is 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/airtable",
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-retire3.json (local, git-ignored): install, tag, remove, restore by install --local with the same tags; all ok",
+    "restore": "git show 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/airtable into a directory, then skills install --local <dir> and skills tag set <new-id> productivity; the ID will be new"
   }
 }

@@ -468,5 +468,22 @@
     "decision": "kept unchanged (equal to the last publisher version, not deployed); retirement or replacement by wandb/skills is put to the owner at closeout",
     "deployed": false,
     "files_changed": []
+  },
+  "retired_20261128": {
+    "observed_at_utc": "2026-11-28T00:06:36+00:00",
+    "owner_words": "2026-11-28 08:02:39 「同意退役原作者已删掉的」",
+    "removed_upstream_by": "hermes-agent 9347107cdbc (2026-10-28) dropped it: the vendor maintains wandb/skills, a default trusted tap",
+    "library": {
+      "id": "26f942cd-709a-494e-8fe3-8fd981876f04",
+      "tags": [
+        "machine-learning"
+      ],
+      "presets": [],
+      "deployments": [],
+      "removed": "skills remove --yes after --dry-run; status now refuses the ID"
+    },
+    "package": "skills/weights-and-biases removed in this commit; its last content is 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/weights-and-biases",
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-retire3.json (local, git-ignored): install, tag, remove, restore by install --local with the same tags; all ok",
+    "restore": "git show 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/weights-and-biases into a directory, then skills install --local <dir> and skills tag set <new-id> machine-learning; the ID will be new"
   }
 }
