@@ -199,5 +199,60 @@
     "native_signed_snapshot_tag": "sm-v-20261006-092517-cd794d9",
     "current_native_full20_file_reads_accepted": true,
     "direct_useful_application_and_simple_negative_control_accepted": true
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T02:19:02+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "framework-creator/framework-builder",
+      "commit_matching_live": "109e552d0a68278341563e334618033acf29a3c2",
+      "path": ""
+    },
+    "to": {
+      "publisher_repository": "framework-creator/framework-builder",
+      "stable_release": "main (no releases)",
+      "commit": "2fa7dbd93f091819b8dbb5d31c77e2ece83fb1ea",
+      "package_path": ""
+    },
+    "files_taken_from_publisher": [
+      "references/framework-builder/.gitignore",
+      "references/framework-builder/examples/example-ai-prompt-framework.md",
+      "references/framework-builder/examples/example-business-strategy-framework.md",
+      "references/framework-builder/examples/example-competitive-analysis-framework.md",
+      "references/framework-builder/examples/example-content-strategy-framework.md",
+      "references/framework-builder/examples/example-decision-making-framework.md",
+      "references/framework-builder/examples/example-failure-mode-completeness-framework.md",
+      "references/framework-builder/examples/example-marketing-campaign-framework.md",
+      "references/framework-builder/examples/example-pricing-framework.md",
+      "references/framework-builder/examples/example-problem-solving-framework.md",
+      "references/framework-builder/examples/example-project-management-framework.md",
+      "references/framework-builder/examples/example-quality-control-framework.md",
+      "references/framework-builder/examples/example-risk-management-framework.md",
+      "references/framework-builder/examples/example-sales-framework.md"
+    ],
+    "files_merged": [
+      "references/framework-builder/examples/film-audio/audio-visual-production-intelligence.md"
+    ],
+    "embedded_publisher_text_replaced": [
+      "references/framework-builder/README.md",
+      "references/framework-builder/examples/README.md",
+      "references/framework-builder/examples/example-client-onboarding-framework.md",
+      "references/framework-builder/examples/film-audio/audio-visual-production-intelligence.framework.json",
+      "references/framework-builder/examples/film-audio/publisher-original-audio-visual-production-intelligence.md.txt",
+      "references/framework-builder/publisher-SKILL.md"
+    ],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [
+      "NOTICE.md",
+      "SKILL.md"
+    ],
+    "local_files_kept": [
+      "LICENSE",
+      "agents/openai.yaml",
+      "references/framework-builder/examples/film-audio/publisher-original-README.md.txt"
+    ],
+    "rehearsal": "~/.local/state/skills-upgrade-20261127/c112/four/rehearsal/update.json (all steps pass; framework-designer's rollback via removal-framework-designer.json, pass)",
+    "deployed": true,
+    "note": "framework-builder has no releases; main 2fa7dbd9 (2026-11-15) is unsigned. All 28 source files are kept below references/framework-builder/ (SKILL.md as publisher-SKILL.md); the Film & Audio example is three-way merged keeping its local entry link, its original refreshed; the host entry and NOTICE follow (1,250+, new commit and blob)."
   }
 }

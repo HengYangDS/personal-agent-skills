@@ -210,5 +210,36 @@
     },
     "original_native_CI_positive_negative": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/original-native-declarative-CI-positive-negative-acceptance.json",
     "scope": "Exact task/native source/CI-schema controls only, not live job/service runtime, actual user deploy or schedule created."
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T02:19:02+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "addyosmani/agent-skills",
+      "commit_matching_live": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+      "path": "skills/ci-cd-and-automation"
+    },
+    "to": {
+      "publisher_repository": "addyosmani/agent-skills",
+      "stable_release": "0.6.18",
+      "commit": "5695183d6b0aa4b1573498273fe45288b22442e1",
+      "package_path": "skills/ci-cd-and-automation"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [
+      "references/ci-cd-and-automation.md"
+    ],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [
+      "SKILL.md"
+    ],
+    "local_files_kept": [
+      "LICENSE",
+      "agents/openai.yaml"
+    ],
+    "rehearsal": "~/.local/state/skills-upgrade-20261127/c112/four/rehearsal/update.json (all steps pass; framework-designer's rollback via removal-framework-designer.json, pass)",
+    "deployed": true,
+    "note": "addyosmani/agent-skills 0.6.18's release commit e997ac5b is unsigned; the folder bytes are taken from its GitHub-verified signed parent 5695183d, identical at every path (2026-11-25 Addy decision). The host entry names the new revision."
   }
 }

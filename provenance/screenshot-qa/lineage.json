@@ -323,5 +323,41 @@
       "comparison": "scripts/imgdiff.py on one different and one identical pair of 3840x2160 PNG files, on the old and the new runtime: every result field except the output path is equal, and the diff images are equal pixel for pixel"
     },
     "limits": "The publisher's reference still names the Pillow 12.3 it was written against and stays unchanged. The two pairs do not cover color profiles, JPEG inputs or size-fit modes."
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T02:19:02+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "TerminalSkills/skills",
+      "commit_matching_live": "2b499e1159ed201c7f2a40a52556c483c9786ca2",
+      "path": "skills/image-compare"
+    },
+    "to": {
+      "publisher_repository": "TerminalSkills/skills",
+      "stable_release": "main (no releases; image-compare 2.1.0)",
+      "commit": "42289059901710441bfa8081c08c3a9f36b93f9c",
+      "package_path": "skills/image-compare"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [
+      "references/image-compare/_scores.json",
+      "references/image-compare/image-compare.md"
+    ],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [
+      "SKILL.md"
+    ],
+    "local_files_kept": [
+      "LICENSE",
+      "agents/openai.yaml",
+      "pyproject.toml",
+      "uv.lock",
+      "scripts/imgdiff.py",
+      "references/image-compare/publisher-LICENSE"
+    ],
+    "rehearsal": "~/.local/state/skills-upgrade-20261127/c112/four/rehearsal/update.json (all steps pass; framework-designer's rollback via removal-framework-designer.json, pass)",
+    "deployed": true,
+    "note": "image-compare 2.1.0 changes only front matter (version, tested dependency versions, tag format) and its score file; the body and its first Python example are unchanged, so scripts/imgdiff.py stays. The 11-27 comparison had used a rejected candidate repository."
   }
 }
