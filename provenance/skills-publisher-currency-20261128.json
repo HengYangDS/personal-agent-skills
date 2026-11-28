@@ -43,6 +43,12 @@
     ],
     "this commit": [
       "prompt-red-team"
+    ],
+    "8ff1951": [
+      "cua-driver",
+      "diagram-design",
+      "accessibility-audit",
+      "risk-register"
     ]
   },
   "current": {
@@ -68,63 +74,15 @@
     "cli-hub-meta-skill": "HKUDS/CLI-Anything skills/cli-hub-meta-skill unchanged at v0.4.0",
     "config-doctor": "aj-geddes/useful-ai-prompts head is the recorded commit",
     "api-contract-tester": "soumyaRauth/skills-hub skills/api-contract-guard unchanged at main",
-    "dependency-guard": "soumyaRauth/skills-hub skills/dependency-guard unchanged at main"
+    "dependency-guard": "soumyaRauth/skills-hub skills/dependency-guard unchanged at main",
+    "refactor-lens": "addyosmani/agent-skills skills/code-simplification/SKILL.md is blob c4f794aa3f at 0.6.17 (recorded) and 0.6.18; github/awesome-copilot skills/refactor-plan/SKILL.md is ebeab3e116 at 143a3d976b (recorded) and main",
+    "analysis-memo-writer": "imtiazrayhan/agentscamp-library skills/analysis-memo-writer/SKILL.md is blob 394823b50a at 6a09b584 (recorded) and main cef08a63 (no releases)",
+    "hf-cli": "huggingface/skills skills/hf-cli SKILL.md and LICENSE blobs equal main aafb3adf (no releases); no provenance folder"
   },
-  "current_by_same_name_folder": [
-    "agent-handoff-packet",
-    "agent-merge-conflict-arbiter",
-    "answer-me-with-html",
-    "automation-governance",
-    "blocked-page-recovery",
-    "blogwatcher",
-    "changelog-miner",
-    "ci-fixer",
-    "codex",
-    "context-pack",
-    "creative-ideation",
-    "data-cleaner",
-    "data-lineage",
-    "docs-whisperer",
-    "email-inbox-triage",
-    "findmy",
-    "framework-designer",
-    "grill-me",
-    "issue-gardener",
-    "knowledge-distillation-writer",
-    "local-provenance-index",
-    "market-data-contract-test",
-    "meeting-doc-writer",
-    "migrate-to-codex",
-    "migration-buddy",
-    "nightly-runner",
-    "opencode",
-    "polymarket",
-    "pr-narrator",
-    "public-market-data-ingestion",
-    "release-notes",
-    "requesting-code-review",
-    "research-synthesis-writer",
-    "rss-feeds",
-    "screenshot-qa",
-    "security-threat-model",
-    "ship-checklist",
-    "spec-aligner",
-    "technical-writing-architect",
-    "test-pilot",
-    "worktree-guardian",
-    "xurl",
-    "youtube-content"
-  ],
   "waiting_24_hours": {
-    "cua-driver": "follows the installed program 0.63.2 (native_release_policy_20261026: x.y.z tags are stable); cua-driver-rs-v0.63.2 (2026-11-26 21:29Z) passes the 24-hour wait at 2026-11-27 21:29Z; complete 11-file replacement keeping LICENSE.md, as approved for 0.38.0",
-    "accessibility-audit": "mohitagw15856/pm-claude-skills v84.1.0 (2026-11-27 03:xxZ) is inside the 24-hour wait; SKILL.md is a host rewrite, so the upstream change needs a manual port",
-    "risk-register": "same publisher and wait as accessibility-audit; manual port",
-    "diagram-design": "cathrynlavery/diagram-design main moved inside the 24-hour wait; the package is a full copy behind on 11 files with 5 new; take the newest folder state that is 24 hours old",
     "onboarding-map": "alirezarezvani/claude-skills v2.14.18 is inside the 24-hour wait; one file needs a three-way merge"
   },
   "review": {
-    "refactor-lens": "addyosmani/agent-skills 0.6.18 changed skills/code-simplification; check it against the 2026-11-25 Addy pin decision before a port",
-    "analysis-memo-writer": "lineage names imtiazrayhan/agentscamp-library without a commit; locate the source folder",
     "quant-experiment-admission": "Viprasol-Tech/trading-strategy-review holds no Skill package; its head moved (a74f131e64 to a0eb8457e1); reference only",
     "weekly-local-ops-sweep": "local workflow derived from hermes-agent weekly-review-planning; the upstream change is reference only"
   },
@@ -145,26 +103,18 @@
   ],
   "no_lineage": {
     "names": [
-      "omh-agent-ops-review",
-      "omh-gateway-intent-card",
-      "omh-cancel",
-      "omh-routing",
-      "omh-ops-observability-card",
-      "omh-executor-runtime-readiness",
-      "omh-doctor",
-      "omh-skill",
-      "omh-buzz",
-      "omh-plan",
       "hf-cli"
     ],
-    "note": "the omh entries come from the omh plugin's own Skills and hf-cli from Hugging Face's skills tap; their owners are those sources, not this repository's lineage"
+    "note": "the omh-* entries have lineage in provenance/oh-my-hermes; hf-cli comes from Hugging Face's skills repository"
   },
   "limits": [
-    "A renamed adaptation can match the wrong same-name folder or none; evidence-auditor was found that way.",
+    "The 2026-11-27 comparison compared whole repository trees where a lineage record had no folder path; the 2026-11-28 check reads every recorded folder (screenshot-qa and framework-designer had been compared with rejected candidates).",
     "Equality of a recorded commit's folder with the latest proves currency only if the package was taken from that commit.",
+    "Licence origins not traced: market-data-contract-test's upstream-complete-20261002/LICENSE, the Apache-2.0.txt of meeting-doc-writer and research-synthesis-writer; issue-gardener's and test-pilot's publisher-base agents/openai.yaml are not in their recorded commits.",
+    "security-threat-model's entry is a local assembly; both publisher folders are unchanged, but the entry's agreement with them was not re-read.",
     "Running consumer sessions may still show old Skill text until they reload."
   ],
-  "working_files": "~/.local/state/skills-upgrade-20261127/c112/ (scan, compare, locate, three-way plans; local evidence)",
+  "working_files": "~/.local/state/skills-upgrade-20261127/c112/ (scan, compare, locate, three-way plans; local evidence); c112/same-name-43-check.md (the 2026-11-28 check)",
   "retired_20261128": {
     "airtable": "equals the last publisher version; hermes-agent 8112254f8a9 removed it (catalog MCPs and vendor repositories cover it); not deployed; retirement is for the owner; retired by the owner's word 2026-11-28 08:02:39 「同意退役原作者已删掉的」",
     "weights-and-biases": "equals the last publisher version; hermes-agent 9347107cdbc removed it (wandb/skills is a default tap); not deployed; retirement or replacement is for the owner; retired by the owner's word 2026-11-28 08:02:39 「同意退役原作者已删掉的」",
@@ -172,5 +122,53 @@
   },
   "kept_publisher_removed": {
     "capability-admission": "its supplefrog/agent-sync reference folder is gone at main; kept"
+  },
+  "current_by_recorded_publisher_folder_20261128": {
+    "agent-handoff-packet": "everyinc/compound-engineering-plugin:skills/ce-handoff at 0bad4886; latest compound-engineering-v3.38.3，2026-11-23T23:51:00Z; current",
+    "agent-merge-conflict-arbiter": "NousResearch/hermes-agent:optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "answer-me-with-html": "QingYunA/answer-me-with-html:skills/answer-me-with-html at 4ad39736; latest v0.6.4，2026-11-24T07:31:23Z; current",
+    "automation-governance": "monoes/monomind:packages/@monomind/cli/org-skills/automation-governance at 9332d4db; latest v2.29.6，2026-11-27T10:37:09Z; current",
+    "blocked-page-recovery": "NousResearch/hermes-agent:skills/web/blocked-page-recovery at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "blogwatcher": "NousResearch/hermes-agent:optional-skills/research/blogwatcher at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "changelog-miner": "riekelt/technical-writer:plugins/technical-writer/skills/writing-changelogs at 85e53729; latest v1.8.4，2026-09-13T06:22:32Z; current",
+    "ci-fixer": "warpdotdev/common-skills:.agents/skills/diagnose-ci-failures at 69b47536; latest 无 release；main 8792394f，2026-10-20T21:07:08Z; current",
+    "codex": "NousResearch/hermes-agent:skills/autonomous-ai-agents/codex at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "context-pack": "nimrodfisher/data-analytics-skills:06-workflow-optimization/context-packager at 9449d363; latest 无 release；main 9449d363，2026-09-25T08:11:16Z; current",
+    "creative-ideation": "NousResearch/hermes-agent:optional-skills/creative/creative-ideation at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "data-cleaner": "xcrrr/claude-skills:skills/data/data-cleaner at 145342ce; latest 无 release；main 145342ce，2026-03-19T20:49:18Z; current",
+    "data-lineage": "j4flmao/agent-skills:skills/data/data-lineage（维护源）；jeremylongshore/tons-of-skills-marketplace:skills/11-data-pipelines/data-lineage-tracker（早先候选，非维护源） at bee4cfce；88dcf656; latest 无 release；j4flmao main bee4cfce，2026-11-17T08:26:51Z；tons-of-skills 最新 release `@intentsolutionsio/intent-labs-pack@0.1.0`，2026-07-23T15:38:16Z; current（维护源）；tons-of-skills 已落后但只作参考",
+    "docs-whisperer": "riekelt/technical-writer:plugins/technical-writer/skills/documenting-legacy-codebases（+ documenting-contracts） at 85e53729; latest v1.8.4，2026-09-13T06:22:32Z; current",
+    "email-inbox-triage": "NousResearch/hermes-agent:skills/email/email-inbox-triage at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "findmy": "NousResearch/hermes-agent:skills/apple/findmy at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "issue-gardener": "riekelt/technical-writer:plugins/technical-writer/skills/writing-issues（+ writing-design-docs） at 85e53729; latest v1.8.4，2026-09-13T06:22:32Z; current",
+    "knowledge-distillation-writer": "JaimeParker/stable-jarvis:skills/knowledge-distillation-from-discussion at cb2c7078; latest 无 release；main cb2c7078，2026-06-12T07:26:42Z; current",
+    "local-provenance-index": "e-eight/scicomp-skills:skills/run-provenance at 2401c9f1; latest 无 release；main 2401c9f1，2026-10-02T13:25:01Z; current",
+    "market-data-contract-test": "agiprolabs/claude-trading-skills:skills/ohlcv-processing at 981e1d73; latest 无 release；main 981e1d73，2026-09-03T02:19:34Z; current",
+    "meeting-doc-writer": "andreaswasita/copilot-cowork-dojo:skills/meeting-recap（+ meeting-prep、cite-your-sources、verify-before-send） at 10605ba2; latest 无 release；main 10605ba2，2026-06-15T05:41:31Z; current",
+    "migrate-to-codex": "openai/skills:skills/.curated/migrate-to-codex at 49f948fa; latest 无 release；main 49f948fa，2026-06-24T02:36:12Z; current",
+    "migration-buddy": "alirezarezvani/claude-skills:engineering/skills/migration-architect at f8593c49（=v2.14.14）；另有短 SHA `409ef25`; latest v2.14.18，2026-11-27T05:11:13Z; current",
+    "opencode": "NousResearch/hermes-agent:skills/autonomous-ai-agents/opencode，上游已移到 optional-skills/ 下 at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current（路径已移动，blob 不变）",
+    "polymarket": "NousResearch/hermes-agent:optional-skills/finance/polymarket at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "pr-narrator": "warpdotdev/common-skills:.agents/skills/write-pr-description at 69b47536; latest 无 release；main 8792394f，2026-10-20T21:07:08Z; current",
+    "public-market-data-ingestion": "succ985/openclaw-akshare-skill:仓库根 at a3929e1b; latest 无 release；master a3929e1b，2026-02-08T08:30:03Z; current",
+    "release-notes": "phuryn/pm-skills:pm-execution/skills/release-notes at 18468a95（v2.1.0）; latest v2.3.0，2026-11-08T23:10:06Z; current（标签前进，目录未变）",
+    "requesting-code-review": "NousResearch/hermes-agent:skills/software-development/requesting-code-review at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "research-synthesis-writer": "andreaswasita/copilot-cowork-dojo:skills/research-synthesis at 10605ba2; latest 无 release；main 10605ba2，2026-06-15T05:41:31Z; current",
+    "rss-feeds": "NousResearch/hermes-agent:optional-skills/research/rss-feeds at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current",
+    "security-threat-model": "wshobson/agents:plugins/security-scanning/skills/stride-analysis-patterns 与 …/threat-mitigation-mapping（实际采用）；openai/skills:skills/.curated/security-threat-model 只作对照，未拷入 at 156b7a5e；49f948fa; latest 无 release；openai main 49f948fa 2026-06-24；wshobson main c96b5f65 2026-11-24T14:32:25Z; current（两处目录都没变）",
+    "ship-checklist": "solvemotive/claude-project-kit:skills/ship-checklist at e768a69b; latest 无 release；main e768a69b，2026-07-22T13:38:15Z; current",
+    "spec-aligner": "warpdotdev/common-skills:.agents/skills/check-impl-against-spec at 69b47536; latest 无 release；main 8792394f，2026-10-20T21:07:08Z; current",
+    "technical-writing-architect": "riekelt/technical-writer:plugins/technical-writer/skills/technical-writing（+ reviewing-technical-prose） at 85e53729; latest v1.8.4，2026-09-13T06:22:32Z; current",
+    "test-pilot": "phuryn/pm-skills:pm-execution/skills/test-scenarios at 18468a95（v2.1.0）; latest v2.3.0，2026-11-08T23:10:06Z; current（标签前进，目录未变）",
+    "worktree-guardian": "obra/superpowers:skills/using-git-worktrees 与 skills/finishing-a-development-branch；nashgao/opencode-worktree-guardian、tarrragon/ccsession 为辅 at 8ca22dba（v6.4.2）; latest v7.0.2，2026-11-03T22:17:54Z; current（三处目录都未变）",
+    "xurl": "NousResearch/hermes-agent:skills/social-media/xurl；`LICENSE.OpenClaw` 取自 openclaw/LICENSE at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z；openclaw v2026.11.10，2026-11-25T05:42:47Z; current",
+    "youtube-content": "NousResearch/hermes-agent:skills/media/youtube-content at 71d34bad; latest v0.23.4，2026-11-24T08:17:06Z; current"
+  },
+  "behind_20261128": {
+    "framework-designer": "framework-creator/framework-builder:仓库根 `SKILL.md`（无子目录） at 109e552d; latest 无 release；main 2fa7dbd9，2026-11-15T15:07:55Z; differs: `SKILL.md`、`README.md`、`examples/README.md`、`examples/example-client-onboarding-framework.md`、`examples/film-audio/audio-visual-production-intelligence.md`、`…framework.json`；另新增 `.gitignore` 和 13 个 examples",
+    "grill-me": "mattpocock/skills:skills/productivity/grill-me（+ grilling 与 docs） at 24fe0ef7; latest v1.3.2，2026-10-29T10:27:41Z; differs: `skills/productivity/grilling/SKILL.md`、`docs/productivity/grill-me.md`、`docs/productivity/grilling.md`；grill-me 目录本身未变",
+    "nightly-runner": "addyosmani/agent-skills:skills/ci-cd-and-automation（实际采用的源）；MoniVibe/HeadlessRebuildTool:.agents/skills/nightly-runner-orchestrator 是被否候选 at a06bc63b（=0.6.12）; latest 0.6.18，2026-11-24T07:11:18Z; differs: `skills/ci-cd-and-automation/SKILL.md` (0.6.18's release commit is unsigned; its content equals the verified signed parent 5695183d, per the 2026-11-25 Addy decision)",
+    "screenshot-qa": "TerminalSkills/skills:skills/image-compare at 2b499e11; latest 无 release；main 4228905，2026-11-07T11:50:22Z; differs: `skills/image-compare/SKILL.md`、`skills/image-compare/_scores.json`",
+    "omh-*": "oh-my-hermes skills/omh-* equal v4.0.1 (7ceaf060; 27 publisher_content blobs in provenance/oh-my-hermes/lineage.json match); latest stable v5.0.1 (2026-11-26T09:58:13Z): all ten SKILL.md changed, references changed in omh-routing, omh-agent-ops-review, omh-plan and omh-buzz, full-contract.md added in seven"
   }
 }
