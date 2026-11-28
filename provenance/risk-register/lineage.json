@@ -67,7 +67,7 @@
     "method": "Read-only name and distinctive-text search using installed skills CLI, Hermes registries, GitHub code, Exa, then selected pinned primary source inspection.",
     "findings": [
       "Many public packages use risk-register as a name; none was proven to be the historical publisher of the active Codex card.",
-      "The first-observed local package\u2019s two distinctive sentences returned no GitHub code hit in the bounded query.",
+      "The first-observed local package’s two distinctive sentences returned no GitHub code hit in the bounded query.",
       "mohitagw15856/pm-claude-skills at f6ca79348c5518f1b0e8bcfd6da53b61251c0fa2 has a one-file, MIT-licensed risk-register Skill focused on program-office RAG scoring and fixed likelihood bands; it is a different task contract and was not selected as an ancestor.",
       "majiayu000/claude-skill-registry at 97e6d396612dd4ff07837e2a25c11b0ea26d7029 has a different security-change risk-register Skill with a Wiggum integration and example metrics; it was not selected as an ancestor."
     ],
@@ -171,5 +171,34 @@
     "no_reinstall_or_unnecessary_source_rebind": true,
     "historical_provenance_preserved": true,
     "comparison_receipt": "provenance/native-stable-supply-20261006.json"
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T00:12:11+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "mohitagw15856/pm-claude-skills",
+      "commit_matching_live": "2335f59c5c",
+      "path": "plugins/pm-operations/skills/risk-register"
+    },
+    "to": {
+      "publisher_repository": "mohitagw15856/pm-claude-skills",
+      "stable_release": "v84.1.0",
+      "commit": "41a899dac443be7a0ec24820d0ac9924b9887759",
+      "package_path": "plugins/pm-operations/skills/risk-register"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [
+      "SKILL.md"
+    ],
+    "local_files_kept": [],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-pm2.json (local, git-ignored; all ok)",
+    "deployed": [
+      "codex",
+      "hermes"
+    ],
+    "note": "v84.1.0 changed one rule (produce the complete output, mark assumptions (assumed, confirm) and list them at the end). Ported while keeping the local rule to mark gaps unknown or unassigned rather than invent them. Not taken: the closing link to the publisher's hosted page."
   }
 }

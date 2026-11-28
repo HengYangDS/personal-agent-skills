@@ -172,5 +172,35 @@
     "no_reinstall_or_unnecessary_source_rebind": true,
     "historical_provenance_preserved": true,
     "comparison_receipt": "provenance/native-stable-supply-20261006.json"
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T00:12:11+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "mohitagw15856/pm-claude-skills",
+      "commit_matching_live": "2335f59c5c",
+      "path": "plugins/pm-design/skills/accessibility-audit"
+    },
+    "to": {
+      "publisher_repository": "mohitagw15856/pm-claude-skills",
+      "stable_release": "v84.1.0",
+      "commit": "41a899dac443be7a0ec24820d0ac9924b9887759",
+      "package_path": "plugins/pm-design/skills/accessibility-audit"
+    },
+    "files_taken_from_publisher": [],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [
+      "SKILL.md"
+    ],
+    "local_files_kept": [],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-pm2.json (local, git-ignored; all ok)",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "note": "v84.1.0 changed one rule: work from what is given, fill a missing input with an assumption marked (assumed, confirm) and list them at the end, ask first only when the subject is missing. Ported into the host-rewritten Required Inputs line. Not taken: the new closing link to the publisher's hosted page."
   }
 }

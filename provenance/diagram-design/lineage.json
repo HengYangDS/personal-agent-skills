@@ -1550,5 +1550,53 @@
     "removal_condition": "Return to direct publisher source when its selected package includes these complete notices and original same-ID update/recovery is qualified.",
     "native_qualification": "Original isolated same-ID full update, rollback, snapshot restore, complete read and unexposed projection withdrawal/refusal/restoration. hf-cli physical-name mismatch requires original install --name huggingface-hub for an identical baseline, followed by original update restoring canonical display name.",
     "live_state": "Original same-ID live update and no-force content-identical public Git binding passed; complete bodies, files, modes, notices and explicit choices equal. Original Manager forced checks report up_to_date. Running-session refresh remains a distinct unproved boundary."
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T00:12:09+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "cathrynlavery/diagram-design",
+      "commit_matching_live": "d74d8c2d0c",
+      "path": "skills/diagram-design"
+    },
+    "to": {
+      "publisher_repository": "cathrynlavery/diagram-design",
+      "stable_release": "main",
+      "commit": "795eec47fd376e5dda0b9e056a49520060cd2f13",
+      "package_path": "skills/diagram-design"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md",
+      "assets/example-git-graph-dark.html",
+      "assets/example-git-graph-full.html",
+      "assets/example-git-graph.html",
+      "assets/index.html",
+      "references/animation.md",
+      "references/export.md",
+      "references/import-mermaid.md",
+      "references/layout-budget.md",
+      "references/onboarding.md",
+      "references/output-spec.md",
+      "references/semantic-patterns.md",
+      "references/type-git-graph.md",
+      "scripts/export_pdf.py",
+      "scripts/mermaid_extract.py",
+      "scripts/verify_geometry.py"
+    ],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE",
+      "THIRD_PARTY_LICENSES.md"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-cua-dd.json and rehearsal-dd-removal-reversed.json (local, git-ignored; all ok)",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes"
+    ],
+    "note": "The publisher has no releases; taken at main 795eec47fd (2026-11-26 19:48Z, the head, over 24 hours old). The package was a full copy equal to d74d8c2d0c; 11 files behind and 5 new examples taken; LICENSE and THIRD_PARTY_LICENSES.md kept. Rollback removes the 5 added files through the verified-removal path (rehearsal-dd-removal-reversed.json)."
   }
 }

@@ -205,5 +205,48 @@
       "branch": "main",
       "selected_revision": "aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9"
     }
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T00:12:09+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "trycua/cua",
+      "commit_matching_live": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+      "path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "to": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.63.2",
+      "commit": "ae3caac7efd46d80490e84023bd6713aa09c8027",
+      "package_path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "files_taken_from_publisher": [
+      "BROWSER.md",
+      "EMBEDDING.md",
+      "LINUX.md",
+      "MACOS.md",
+      "README.md",
+      "RECORDING.md",
+      "RUNTIME.md",
+      "SKILL.md",
+      "VISUAL.md",
+      "WINDOWS.md",
+      "WORKFLOW.md"
+    ],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.md"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-cua-dd.json (local, git-ignored; all ok for cua-driver)",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ],
+    "note": "Complete replacement of the 11 publisher files (all equal to 0.38.0 before; no local edits) with cua-driver-rs-v0.63.2, keeping LICENSE.md, as native_release_policy_20261026 and approved_complete_038_replacement_20261026 set: the Skill pack follows the installed program, 0.63.2 (cua-driver --version, 2026-11-28 08:1x). 0.63.3 and 0.64.x exist but are under 24 hours old and the program has not moved."
   }
 }
