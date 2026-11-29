@@ -1,0 +1,32 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "hindsight-coding-agent-setup",
+  "observed_at_utc": "2026-11-29T14:19:15+00:00",
+  "source_class": "Complete unmodified publisher Skill from the @vectorize-io/hindsight-coding-agents npm release, byte-equal to the publisher Git blob at the npm gitHead, plus the repository root MIT notice; distribution only, not local authorship.",
+  "publisher": {
+    "repository": "vectorize-io/hindsight",
+    "npm_package": "@vectorize-io/hindsight-coding-agents",
+    "npm_version": "0.9.0",
+    "commit": "bd3ecdde448909a1b8af02a69c81618991a4c3f3",
+    "package_path": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup",
+    "license": "MIT",
+    "license_notice_path": "skills/hindsight-coding-agent-setup/LICENSE.Hindsight",
+    "complete_manifest": {
+      "LICENSE.Hindsight": {
+        "sha256": "01fde0bedf83bdc185065d7af524a61690efe576a67f922eaff3a1280c17b63a",
+        "mode": "0o644"
+      },
+      "SKILL.md": {
+        "sha256": "955a87095859297fafac4d5f86b39648b3d62c12f248982b764188b0999aeb6d",
+        "mode": "0o644"
+      }
+    },
+    "SKILL_md_git_blob": "11ffc6e5370afef43498a7354b0e10421e176c03"
+  },
+  "distribution_20261129": {
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-29 21:46 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "necessity": "The plugin installs this Skill only in the agents it syncs (claude_code, codex, cursor, qwen_code). The nine other agents that read hindsight-coding-agent (hermes, jetbrains_codex, junie, muse_code, omp_agent, opencode, qoder, trae_cn, workbuddy) had its content inside the 0.8.8 text; 0.9.0 moves it here and the everyday Skill names it.",
+    "rehearsal": "build/runtime/work/takeover-20261127/ninth-20261129/rehearsal-new-deploy.json (install, deploy, withdraw, restore, rollback, reapply) and rehearsal-new-remove.json (remove from the library and restore), all ok",
+    "update_route": "Take the publisher file unchanged at each npm release, keep the notice, sign, then same-ID update in the library."
+  }
+}

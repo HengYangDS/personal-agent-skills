@@ -396,5 +396,29 @@
     "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-hermes11.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
     "deployed": false,
     "merge_note": "git merge-file without conflict; the result equals the publisher's v0.23.4 SKILL.md (the publisher also dropped related_skills: [stable-diffusion], the local change)."
+  },
+  "publisher_update_20261129": {
+    "observed_at_utc": "2026-11-29T14:19:15+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-29 21:46 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "from": {
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a"
+    },
+    "to": {
+      "stable_release": "v0.23.5",
+      "commit": "a428f5344f",
+      "released_utc": "2026-11-28T03:20:13Z",
+      "package_path": "optional-skills/creative/comfyui"
+    },
+    "files_taken_from_publisher": [
+      "scripts/_common.py"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE.Hermes"
+    ],
+    "basis": "Between v0.23.4 and v0.23.5 only scripts/_common.py changed in the publisher folder (+92/-11); the live file equalled the v0.23.4 bytes (git blob d910aef2), so the v0.23.5 bytes (d4ecc16b) are taken unchanged.",
+    "rehearsal": "build/runtime/work/takeover-20261127/ninth-20261129/rehearsal-update.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
+    "deployed": false
   }
 }

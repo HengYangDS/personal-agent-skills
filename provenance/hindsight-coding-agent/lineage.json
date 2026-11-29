@@ -274,5 +274,34 @@
     "stage_1": "This commit holds the library's current bytes, so set-source moves the entry here without force (content_changed false). The 0.9.0 content and the root notice follow in the next commit, taken by a same-ID update.",
     "supersedes": "current_maintenance.source_type/source_ref as the current source once set-source has run; their facts remain history.",
     "rollback": "skills install --local of a same-bytes copy rebinds the same ID to a local source (mechanism rehearsed 2026-11-28, build/runtime/work/takeover-20261127/rehearsal-set-source-mechanism.json)."
+  },
+  "publisher_update_20261129": {
+    "observed_at_utc": "2026-11-29T14:19:15+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-29 21:46 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "from": {
+      "npm_version": "0.8.8",
+      "publisher_commit": "0a7ed29d705d967fe1f759c542842fa3709c3d43"
+    },
+    "to": {
+      "npm_version": "0.9.0",
+      "publisher_commit": "bd3ecdde448909a1b8af02a69c81618991a4c3f3",
+      "npm_gitHead": "bd3ecdde448909a1b8af02a69c81618991a4c3f3",
+      "released_utc": "2026-11-27T17:16:59Z",
+      "publisher_subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent"
+    },
+    "files": {
+      "SKILL.md": {
+        "bytes": 4543,
+        "git_blob": "6a2fe5088fedf963abfa7ca4feb0ce1d8a624531"
+      },
+      "LICENSE.Hindsight": {
+        "bytes": 1075,
+        "git_blob": "8dce7b4d4c2632990bdf8b4101694ea19ba6ad46",
+        "source": "repository root LICENSE (MIT, Vectorize AI, Inc.), equal to provenance/hindsight-coding-agent/LICENSE"
+      }
+    },
+    "split": "0.9.0 splits the Skill: this one is everyday use and names hindsight-coding-agent-setup for installing, configuring and troubleshooting, which the 0.8.8 text held. The setup Skill is published beside it (skills/hindsight-coding-agent-setup) and deployed to the same nine agents, so they keep that content.",
+    "rehearsal": "build/runtime/work/takeover-20261127/ninth-20261129/rehearsal-update.json steps 1-4 (install, update, withdraw, restore) and rehearsal-hca-removal-reversed.json (roles swapped: update that drops LICENSE.Hindsight by verified removal, withdraw, restore, rollback, reapply), all ok with one ID",
+    "rollback": "Remove LICENSE.Hindsight from the library copy after checking its bytes, then same-ID update from a commit holding the 0.8.8 SKILL.md alone."
   }
 }
