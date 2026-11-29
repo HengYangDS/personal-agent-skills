@@ -252,5 +252,27 @@
     "destination_local_rebind": "Original Manager 1.44.0 restored the exact native npm source reference from a null source in the isolated library. All 15 literal targets, tag and preset metadata, and the original 82,920-byte package were preserved under the same ID.",
     "preserve": "Keep the native npm owner, Manager ID and all 15 explicit choices. This is not a package upgrade, running-client acceptance or a new installation route.",
     "recovery": "Correct the stale 0.8.3 reference in the existing recovery map under exact isolated native recovery and remote-readback acceptance. Do not restore an obsolete Skill body over the verified current package."
+  },
+  "distribution_20261129": {
+    "observed_at_utc": "2026-11-29T14:17:27+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-29 21:46 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "source": {
+      "npm_version": "0.8.8",
+      "publisher_commit": "0a7ed29d705d967fe1f759c542842fa3709c3d43",
+      "publisher_subpath": "hindsight-integrations/coding-agents/skill/SKILL.md",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 83340,
+          "git_blob": "ceae8838d9cf2d28bf8fce56f9fa695b44431c7e",
+          "sha256": "4e3c152f3abeeffc11eeffd7b0ddf51554b9b2c7f6dfbb4e274c840ec6f486b0"
+        }
+      ]
+    },
+    "package": "skills/hindsight-coding-agent",
+    "necessity": "Entry 0484b15d was bound to the local folder /opt/homebrew/lib/node_modules/@vectorize-io/hindsight-coding-agents/skill. From 0.9.0 (installed 2026-11-29 21:08) that folder holds two Skill folders and no SKILL.md, so the entry cannot update from it. Nine agents the plugin does not sync (hermes, jetbrains_codex, junie, muse_code, omp_agent, opencode, qoder, trae_cn, workbuddy) read the library copy; claude_code, codex, cursor and qwen_code read the plugin's own copies since the 2026-11-29 21:5x handover (library map 74917ef).",
+    "stage_1": "This commit holds the library's current bytes, so set-source moves the entry here without force (content_changed false). The 0.9.0 content and the root notice follow in the next commit, taken by a same-ID update.",
+    "supersedes": "current_maintenance.source_type/source_ref as the current source once set-source has run; their facts remain history.",
+    "rollback": "skills install --local of a same-bytes copy rebinds the same ID to a local source (mechanism rehearsed 2026-11-28, build/runtime/work/takeover-20261127/rehearsal-set-source-mechanism.json)."
   }
 }
