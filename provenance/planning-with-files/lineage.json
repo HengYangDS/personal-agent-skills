@@ -1011,5 +1011,33 @@
     "retained_signed_distribution": "2e3007688d6a97e1c88cf20a2d403dd53fba162e",
     "live_readback": "All 28 production package files match the retained distribution in bytes and POSIX modes. The original Manager reports the same package ID, planning tag, empty preset membership and Codex-only deployment.",
     "decision": "Retain v3.29.0. Reopen same-ID update and rollback when the publisher changes content used by the selected Codex package."
+  },
+  "publisher_update_20261130": {
+    "observed_at_utc": "2026-11-30T01:39:30+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-29 23:0x 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "from": {
+      "release": "v3.29.0 package (scripts equal to v3.29.1)",
+      "distribution": "2e3007688d6a97e1c88cf20a2d403dd53fba162e"
+    },
+    "to": {
+      "release": "v3.29.3",
+      "commit": "fcd8e8c",
+      "released_utc": "2026-11-28T20:46:22Z",
+      "package_path": ".codex/skills/planning-with-files"
+    },
+    "files_taken_from_publisher": [
+      "scripts/check-complete.ps1",
+      "scripts/check-complete.sh",
+      "scripts/init-session.ps1",
+      "scripts/init-session.sh",
+      "scripts/inject-plan.sh",
+      "scripts/plan-doctor.sh"
+    ],
+    "local_changes": "SKILL.md keeps the codex-no-hooks host adaptation; only metadata.version moves to 3.29.3 (the publisher's SKILL.md changed only its version line from v3.29.1 to v3.29.3). scripts/plan-doctor.sh takes the publisher's new mode 0755.",
+    "basis": "The 2026-11-24 review retained v3.29.0 until the publisher changed content the package carries. v3.29.2 and v3.29.3 change six retained scripts (stop-gate progress tracking, interpreter and path checks). The adaptation does not run them (no hooks; native file tools), so the change keeps the retained publisher source current without a runtime effect. Read 2026-11-29 23:1x: no network call; writes only gate marker files inside the plan folder, now through a temporary file and a symlink check.",
+    "rehearsal": "build/runtime/work/takeover-20261127/planning-3293/rehearsal-update.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
+    "deployed": [
+      "codex"
+    ]
   }
 }
