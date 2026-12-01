@@ -314,5 +314,38 @@
       "hermes",
       "omp_agent"
     ]
+  },
+  "publisher_update_20261201": {
+    "observed_at_utc": "2026-12-01T05:20:24+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-30 12:1x 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "from": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.68.0",
+      "commit": "cb4f8dbe279c9f815efdef888ec938fb89bab8d6"
+    },
+    "to": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.69.0",
+      "commit": "4faf963cb8744a104d920ad1a822a13d02a219d3",
+      "commit_signature": "GitHub verified (valid), read 2026-11-30 04:1x UTC",
+      "released_utc": "2026-11-29T22:04:00Z",
+      "package_path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md"
+    ],
+    "files_merged": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.md"
+    ],
+    "basis": "The pack follows the installed program, moved to 0.69.0 by the owner's Homebrew run of 2026-11-30 11:47 +08 (cua-driver --version read 12:1x). From v0.68.0 to v0.69.0 only SKILL.md's metadata version line changes in the pack (GitHub compare, 25 commits, 115 files). The publisher marks every cua-driver-rs release as a GitHub prerelease, the installed 0.68.0 included; this follows native_release_policy_20261026.",
+    "rehearsal": "build/runtime/work/takeover-20261127/cua-0690/rehearsal-update.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ]
   }
 }

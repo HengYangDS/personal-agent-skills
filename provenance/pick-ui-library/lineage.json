@@ -5,15 +5,15 @@
   "source_class": "Complete fixed publisher package with unmodified original root notice included; maintained distribution is not original authorship.",
   "publisher": {
     "repository": "https://github.com/emilkowalski/skills",
-    "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
     "package_path": "skills/pick-ui-library",
     "license": "MIT",
     "file_git_blobs": {
-      "SKILL.md": "fca76b8792f0b2e72623a25ffb182c2c46d3fbc0"
+      "SKILL.md": "0daa705dd8e988bebedbb9f5383667c421273c7e"
     },
     "root_license_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
-    "current_selected_files_unchanged_at_observed_latest_Emil_HEAD": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-    "current_complete_selected_subtrees_androotnotice_verified_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "current_selected_files_unchanged_at_observed_latest_Emil_HEAD": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "current_complete_selected_subtrees_androotnotice_verified_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
     "current_complete_read_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/current-two-original-publisher-content-fidelity-acceptance.json"
   },
   "host_adaptation": {
@@ -39,9 +39,9 @@
     "files": [
       {
         "path": "SKILL.md",
-        "bytes": 4699,
-        "sha256": "db10dc6b2a0c340d873f69e35140ceb3c929e15664b33fcacd1ecb25c5574df3",
-        "git_blob": "fca76b8792f0b2e72623a25ffb182c2c46d3fbc0",
+        "bytes": 4726,
+        "sha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d",
+        "git_blob": "0daa705dd8e988bebedbb9f5383667c421273c7e",
         "git_mode": "100644",
         "mode": 420
       },
@@ -169,5 +169,22 @@
     "root_notice_sha256_unchanged": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "frontmatter_manual_only_preserved": "disable-model-invocation: true; agents/openai.yaml unchanged",
     "isolated_rehearsal": "build/runtime/work/takeover-20261127/rehearsal-pick-ui-library.json (Manager 1.44.0 under a fixture HOME: install, update, withdraw, restore, roll back, reapply; same ID; claude_code and codex reads matched at every step)"
+  },
+  "upstream_update_20261201": {
+    "at_utc": "2026-12-01T05:20:24+00:00",
+    "maintainer": "Claude Code supply-chain session",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-30 11:01:16 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "predecessor_publisher_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "candidate_publisher_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "last_commit_touching_package": "3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad",
+    "publisher_signature": "GitHub verification valid for the candidate commit and the last package commit (read 2026-11-30 03:1x UTC)",
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "change": "One table row: drawers and bottom sheets recommend Base UI Drawer instead of Vaul (#55).",
+    "not_carried": "cdc447ac (#56) also adds .claude-plugin packaging and edits skills/gestures and README; none is part of this package.",
+    "root_notice_sha256_unchanged": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "frontmatter_manual_only_preserved": "disable-model-invocation: true; agents/openai.yaml unchanged",
+    "isolated_rehearsal": "build/runtime/work/takeover-20261127/pick-ui-cdc447ac/rehearsal-update.json (local, git-ignored; Manager 1.44.0 under a fixture HOME: install, update, withdraw, restore, roll back, reapply; same ID; claude_code and codex reads matched at every step)"
   }
 }
