@@ -137,7 +137,7 @@ continuity, same-connection withdrawal/recovery and model benefit remain separat
 
 For updates, `skills check <reference>` probes the selected source and `skills update <reference>` applies it. Review complete changes first; do not use `update --all` as a substitute for source and notice qualification.
 
-For an imported/local package with a verified upstream, use `skills set-source <reference> --git-url <url> --subpath <path> --dry-run`. A content-identical binding can retain the ID and choices. A changed source requires its separately authorized full replacement and rollback; do not force it or remove/reinstall to evade the guard.
+For an imported/local package with a verified upstream, use `skills set-source <reference> --git-url <url> --subpath <path> --dry-run`. When this repository is the source, list the committed tree first (`git ls-tree -r --name-only <commit> -- skills/<name>`) and confirm `SKILL.md` sits directly under the bound subpath: copying into an existing package directory nests it one level down, and the dry run then compares the wrong content. A content-identical binding can retain the ID and choices. A changed source requires its separately authorized full replacement and rollback; do not force it or remove/reinstall to evade the guard.
 
 Keep installation, preset membership and deployment separate. Presets organize reusable groups. Legacy exclusive sync/apply is not the daily owner of independent Agent choices. Removing a package deletes its central copy and managed projections; withdrawing one Agent is the smaller operation.
 
