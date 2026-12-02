@@ -186,5 +186,29 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree; ID, tags and deployments unchanged.",
     "supersedes": "distribution_source (this repository's mirror), removed in 8c8543d. Earlier publisher and notice facts remain history."
+  },
+  "publisher_update_20261202": {
+    "release": "0.6.18",
+    "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "publisher_revision_forge_verification": "unsigned",
+    "verified_signed_parent": "5695183d6b0aa4b1573498273fe45288b22442e1",
+    "file_git_blobs": {
+      "LICENSE": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "SKILL.md": "1c5ab78da82fc6965c0b57b295560327b19c6098",
+      "references/shared/performance-checklist.md": "81f754909440211c3a925a770abccf2da6d1d0fc",
+      "references/shared/security-checklist.md": "dbad3cc327ae035b64c762560ff779fae226ae48"
+    },
+    "retained_root_mit_notice": "LICENSE is the publisher's root MIT notice, unchanged.",
+    "host_adaptation": "None: complete publisher bytes plus the root notice.",
+    "source_binding": "The library entry c93d5026 keeps its ID and moves from addyosmani/agent-skills@0.6.13 to this repository's skills/code-review-and-quality (default branch): signed commit 3c6432fe held the exact live bytes, no-force set-source reported content_changed=false, then a same-ID update to this commit's content.",
+    "isolated_native_lifecycle": {
+      "path": "build/evidence/addy-0618-code-review-and-quality-rehearsal-20261202.json",
+      "bytes": 5414,
+      "sha256": "4f8a793ef572d26ae7e3c0c1a487a9f521e66ed93e886d85509032552b6470c8"
+    },
+    "rollback": "Revert this commit's package change and push; a same-ID update holds back references/; remove exactly the candidate-added files whose bytes and mode match this record, then update again (rehearsed). Returning the binding to addyosmani@0.6.13 directly needs force.",
+    "known_limit": "The 2026-11-25 record notes that the publisher's new security checklist differs from the copy kept by the retained shared-resources owner; this package carries its own package-local copy.",
+    "gate": "The owner-intent gate's D-3 trigger matched this package's name; the owner chose 2026-12-02 「1 临时收窄后改回」, so the trigger was narrowed to the official plugin's full name for this upgrade and restored afterwards.",
+    "decided_by": "the owner, 2026-12-02 「升」 and 「1 临时收窄后改回」"
   }
 }
