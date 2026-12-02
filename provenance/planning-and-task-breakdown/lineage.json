@@ -128,5 +128,27 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree; ID, tags and deployments unchanged.",
     "supersedes": "distribution_source (this repository's mirror), removed in 8c8543d. Earlier publisher and notice facts remain history."
+  },
+  "publisher_update_20261202": {
+    "release": "0.6.18",
+    "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "publisher_revision_forge_verification": "unsigned",
+    "verified_signed_parent": "5695183d6b0aa4b1573498273fe45288b22442e1",
+    "parent_equality": "The package subtree is identical at the release commit and at its signed parent (recorded 2026-11-25 in skills-recovery-map-20261118.json#/addy_direct_pins_0618_20261125).",
+    "file_git_blobs": {
+      "LICENSE": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "SKILL.md": "a30ecd63ffb7009dc9b4187918fc8838c5697354",
+      "references/shared/definition-of-done.md": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a"
+    },
+    "retained_root_mit_notice": "LICENSE is the publisher's root MIT notice, unchanged.",
+    "host_adaptation": "None: complete publisher bytes plus the root notice.",
+    "source_binding": "The library entry keeps its ID and moves from addyosmani/agent-skills@0.6.13 to this repository's skills/planning-and-task-breakdown (default branch): signed baseline commit 589975e7 with the exact live bytes, no-force set-source reported content_changed=false, then a same-ID update to this commit's content.",
+    "isolated_native_lifecycle": {
+      "path": "build/evidence/addy-0618-three-pins-rehearsal-20261202.json",
+      "bytes": 16053,
+      "sha256": "c49711f391707e5caecc82148e5e9694d475110ebc77d6100f47d02d125630de"
+    },
+    "rollback": "Revert this commit's package change and push; a same-ID update then holds back references/ (the candidate's only addition). Remove exactly the candidate-added files whose bytes and mode match this record, then update again. Rehearsed in the receipt above. Returning the binding to addyosmani@0.6.13 is not available without force, because that subtree lacks the retained notice.",
+    "decided_by": "this session (owner of T-35) on the owner's 2026-12-02 「继续，把 Addy 那 8 个也做了」, which lifts the 2026-11-25 hold for this package"
   }
 }
