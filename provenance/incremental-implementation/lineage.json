@@ -143,5 +143,28 @@
     "distribution_ref": "skills-source-incremental-implementation-0.6.18",
     "production_source_at_qualification": "https://github.com/addyosmani/agent-skills.git at explicit 0.6.13, with the installed MIT notice and four deployment links",
     "rollback_evidence": "../skill-stack-doctor/skills-recovery-map-20261118.json#/addy_direct_pins_0618_20261125/incremental_native_snapshot_followup/effective_source_control"
+  },
+  "publisher_update_20261202": {
+    "release": "0.6.18",
+    "publisher_revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "publisher_revision_forge_verification": "unsigned",
+    "verified_signed_parent": "5695183d6b0aa4b1573498273fe45288b22442e1",
+    "file_git_blobs": {
+      "LICENSE": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "SKILL.md": "141010b667e6771779c1cc50a1b7d3b39ad300a3",
+      "references/shared/definition-of-done.md": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a"
+    },
+    "package_commit_restored": "f661f4e7 (signed_candidate_20261125): these bytes, unchanged",
+    "retained_root_mit_notice": "LICENSE is the publisher's root MIT notice, unchanged.",
+    "host_adaptation": "None: complete publisher bytes plus the root notice.",
+    "source_binding": "The library entry ff0b4950 keeps its ID and moves from addyosmani/agent-skills@0.6.13 to this repository's skills/incremental-implementation (default branch): signed commit c07e319d held the exact live bytes, no-force set-source reported content_changed=false, then this commit restores 0.6.18 for a same-ID update.",
+    "isolated_native_lifecycle": {
+      "path": "build/evidence/addy-0618-incremental-implementation-rehearsal-20261202.json",
+      "bytes": 5489,
+      "sha256": "6aaf7eb47a2f1768ba5a8624dbcbc886156bc0b9e22aa17725100e91c6bb6a3c"
+    },
+    "rollback": "Revert this commit's package change and push; a same-ID update holds back references/; remove exactly the candidate-added file whose bytes and mode match this record, then update again (rehearsed). Returning the binding to addyosmani@0.6.13 directly needs force.",
+    "correction": "Commit 3bdb627d copied the baseline into a nested skills/incremental-implementation/incremental-implementation by mistake; c07e319d removed it. The first production dry run therefore compared against the 11-25 candidate and reported content_changed=true.",
+    "decided_by": "this session (owner of T-35) on the owner's 2026-12-02 「incremental-implementation 也一起做了」"
   }
 }
