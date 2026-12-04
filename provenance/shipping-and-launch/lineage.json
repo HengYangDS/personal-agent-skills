@@ -271,9 +271,8 @@
     "publisher_original": null,
     "installed_preimage_commit": "c409404bf923ceaf35ef39054118ca304da33cae",
     "distribution_commit": "cd932a013a7046914798b5ffbfd3393a9a1712f3",
-    "scope": "Follows publisher release 0.6.19. These files are not the release's bytes: references/shared/accessibility-checklist.md, references/shared/security-checklist.md. Every other publisher file is identical; the batch receipt states each verdict.",
+    "scope": "Follows publisher release 0.6.19. Every publisher file of this package is byte-identical to the release in the local tree, plus the publisher root notice as LICENSE.",
     "local_receipt_owner": "provenance/publisher-release-20261204-addy-0.6.19.json",
-    "local_receipt_sha256": "555f56658852e138943d25baa824d8430917dc4e06cfa0be915f97fffd7345d3",
-    "host_adaptation": "Two shared references are not the publisher's 0.6.19 bytes: references/shared/accessibility-checklist.md (publisher 48f15da2526662bf14c3f0703c2920b5b0e40ce5, local 214ab49b504869227015bfd8eaaeb44e4355467e) and references/shared/security-checklist.md (publisher dbad3cc327ae035b64c762560ff779fae226ae48, local 910fbff3ff3ee67e343ef308fe224f95edb5b5ce). The publisher's text names WCAG 2.2, OWASP Top 10:2025 and pinned audit-tool versions; the local text names WCAG 2.1, unnumbered OWASP categories and unpinned tools. The same two documents are carried at publisher bytes in this repository by skills/security-and-hardening and, for accessibility, by provenance/frontend-ui-engineering/publisher-0.6.18-accessibility-checklist.md. Nothing on this host records why the local text was edited, so the divergence is stated, not explained."
+    "local_receipt_sha256": "0d513884eb190ed9db5574bda8b5ee45215deb43cacbcc49b34522be370aa26e"
   }
 }

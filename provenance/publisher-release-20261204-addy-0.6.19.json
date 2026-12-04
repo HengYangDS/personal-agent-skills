@@ -1,6 +1,6 @@
 {
   "schema_version": "personal-agent-skill-publisher-release-batch-v1",
-  "observed_at_utc": "2026-12-04T13:38:23+00:00",
+  "observed_at_utc": "2026-12-04T13:46:10+00:00",
   "owner": "HengYang",
   "publisher": {
     "repository": "https://github.com/addyosmani/agent-skills",
@@ -21,7 +21,7 @@
     "message": "skills: take nine Addy packages to 0.6.19"
   },
   "measurement": {
-    "measured_at_utc": "2026-12-04T13:38:23+00:00",
+    "measured_at_utc": "2026-12-04T13:46:10+00:00",
     "method": "Publisher: gh api repos/addyosmani/agent-skills/git/trees/<0.6.19 commit>?recursive=1, with the tag dereferenced through git/ref/tags and git/tags. Local: git hash-object and SHA-256 of every file in each package, compared blob against blob. A file counts as identical only when the two git blobs are equal.",
     "packages_measured": 9,
     "library_bytes": "The nine library SKILL.md files hash equal to the repository copies; compared one by one by SHA-256 in this session."
@@ -333,17 +333,8 @@
       "publisher_entry_git_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
       "local_entry_git_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
       "entry_verdict": "identical",
-      "package_verdict": "divergent_unexplained",
-      "files_divergent_from_publisher": {
-        "references/shared/accessibility-checklist.md": {
-          "publisher": "48f15da2526662bf14c3f0703c2920b5b0e40ce5",
-          "local": "214ab49b504869227015bfd8eaaeb44e4355467e"
-        },
-        "references/shared/security-checklist.md": {
-          "publisher": "dbad3cc327ae035b64c762560ff779fae226ae48",
-          "local": "910fbff3ff3ee67e343ef308fe224f95edb5b5ce"
-        }
-      },
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
       "files_only_local": [
         "LICENSE"
       ],
@@ -362,10 +353,10 @@
           "git_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4"
         },
         "references/shared/accessibility-checklist.md": {
-          "sha256": "bf6448af1a98833dcd5974ca4a823aef3c5d99873446fdfe9e64020d3fb8cd2f",
-          "bytes": 5332,
+          "sha256": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+          "bytes": 5569,
           "mode": 33188,
-          "git_blob": "214ab49b504869227015bfd8eaaeb44e4355467e"
+          "git_blob": "48f15da2526662bf14c3f0703c2920b5b0e40ce5"
         },
         "references/shared/definition-of-done.md": {
           "sha256": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
@@ -380,13 +371,12 @@
           "git_blob": "81f754909440211c3a925a770abccf2da6d1d0fc"
         },
         "references/shared/security-checklist.md": {
-          "sha256": "84ed77cbba419c95390618f857eca2fadfeec12f2e5d39af4cc1833b94d82a39",
-          "bytes": 14503,
+          "sha256": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+          "bytes": 14993,
           "mode": 33188,
-          "git_blob": "910fbff3ff3ee67e343ef308fe224f95edb5b5ce"
+          "git_blob": "dbad3cc327ae035b64c762560ff779fae226ae48"
         }
-      },
-      "host_adaptation": "Two shared references are not the publisher's 0.6.19 bytes: references/shared/accessibility-checklist.md (publisher 48f15da2526662bf14c3f0703c2920b5b0e40ce5, local 214ab49b504869227015bfd8eaaeb44e4355467e) and references/shared/security-checklist.md (publisher dbad3cc327ae035b64c762560ff779fae226ae48, local 910fbff3ff3ee67e343ef308fe224f95edb5b5ce). The publisher's text names WCAG 2.2, OWASP Top 10:2025 and pinned audit-tool versions; the local text names WCAG 2.1, unnumbered OWASP categories and unpinned tools. The same two documents are carried at publisher bytes in this repository by skills/security-and-hardening and, for accessibility, by provenance/frontend-ui-engineering/publisher-0.6.18-accessibility-checklist.md. Nothing on this host records why the local text was edited, so the divergence is stated, not explained."
+      }
     },
     {
       "name": "source-driven-development",
@@ -421,6 +411,14 @@
           "git_blob": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a"
         }
       }
+    }
+  ],
+  "follow_up_commits": [
+    {
+      "commit": "6721c970ef22d0951e3f8b4d1ea40344476bb582",
+      "committed_at": "2026-12-04T21:44:31+08:00",
+      "package": "shipping-and-launch",
+      "action": "Restored the publisher's 0.6.19 bytes at references/shared/accessibility-checklist.md and references/shared/security-checklist.md, which had carried the library shared-resources copies (214ab49b5 and 910fbff3f) since 11-25. The owner chose the publisher bytes on 12-04. frontend-ui-engineering keeps its own WCAG 2.1 AA copy, recorded in its publisher_refresh_20261125."
     }
   ],
   "unproved": [
