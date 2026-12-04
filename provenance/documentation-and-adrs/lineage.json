@@ -231,5 +231,18 @@
       "native-same-id-lifecycle.json": "b4c2927a8e9f0f2bf709552032fc9cc9c2c5e2c2bd4d12f3b8572ef2347ed1ad",
       "isolated-source-history.bundle": "d04f06c0097eb0628ccb769606798e00c76df269f6486711689d4a412aa8c672"
     }
+  },
+  "publisher_refresh_20261204": {
+    "release": "0.6.19",
+    "publisher_revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "publisher_entry_git_blob": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
+    "installed_entry_git_blob": "cae694735f4b79f24ab5678957a15f297130e23e",
+    "publisher_original": "provenance/documentation-and-adrs/publisher-0.6.19-SKILL.md",
+    "installed_preimage_commit": "c409404bf923ceaf35ef39054118ca304da33cae",
+    "distribution_commit": "cd932a013a7046914798b5ffbfd3393a9a1712f3",
+    "scope": "Follows publisher release 0.6.19. These files are not the release's bytes: SKILL.md. Every other publisher file is identical; the batch receipt states each verdict.",
+    "local_receipt_owner": "provenance/publisher-release-20261204-addy-0.6.19.json",
+    "local_receipt_sha256": "555f56658852e138943d25baa824d8430917dc4e06cfa0be915f97fffd7345d3",
+    "host_adaptation": "Local bytes are the 0.6.19 entry with the Documentation Drift section rewritten to the Verified / Stale / Unverified verdict form and the description line changed to match. Measured: the 20261119 patch applies 4 of its 5 hunks to the 0.6.19 entry and fails on the Drift hunk, which the rewrite replaces. The publisher original is preserved beside this record."
   }
 }

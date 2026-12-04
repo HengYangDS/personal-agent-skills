@@ -1,0 +1,431 @@
+{
+  "schema_version": "personal-agent-skill-publisher-release-batch-v1",
+  "observed_at_utc": "2026-12-04T13:38:23+00:00",
+  "owner": "HengYang",
+  "publisher": {
+    "repository": "https://github.com/addyosmani/agent-skills",
+    "release": "0.6.19",
+    "revision": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "published_at": "2026-12-03T05:46:21Z",
+    "previous_release": {
+      "release": "0.6.18",
+      "revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+    },
+    "files_changed_from_previous_release": 50
+  },
+  "distribution": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills",
+    "commit": "cd932a013a7046914798b5ffbfd3393a9a1712f3",
+    "parent": "c409404bf923ceaf35ef39054118ca304da33cae",
+    "committed_at": "2026-12-04T17:42:27+08:00",
+    "message": "skills: take nine Addy packages to 0.6.19"
+  },
+  "measurement": {
+    "measured_at_utc": "2026-12-04T13:38:23+00:00",
+    "method": "Publisher: gh api repos/addyosmani/agent-skills/git/trees/<0.6.19 commit>?recursive=1, with the tag dereferenced through git/ref/tags and git/tags. Local: git hash-object and SHA-256 of every file in each package, compared blob against blob. A file counts as identical only when the two git blobs are equal.",
+    "packages_measured": 9,
+    "library_bytes": "The nine library SKILL.md files hash equal to the repository copies; compared one by one by SHA-256 in this session."
+  },
+  "packages": [
+    {
+      "name": "browser-testing-with-devtools",
+      "skill_id": "5eca554b-dcc7-47a3-a96f-d329766d23dc",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/browser-testing-with-devtools",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "2603f1b55e40d007fdd5cd4be2c1356497abda65",
+      "local_entry_git_blob": "2603f1b55e40d007fdd5cd4be2c1356497abda65",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "16375691721c2dd26b36037d2090509ea5c10628f336161a591900e25ca3fd00",
+          "bytes": 14684,
+          "mode": 33188,
+          "git_blob": "2603f1b55e40d007fdd5cd4be2c1356497abda65"
+        }
+      }
+    },
+    {
+      "name": "code-review-and-quality",
+      "skill_id": "c93d5026-175a-4371-88e6-9721ad2968a7",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/code-review-and-quality",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "24607e441094e345150cdf714bc86c11f928d987",
+      "local_entry_git_blob": "24607e441094e345150cdf714bc86c11f928d987",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "56a436f56ccc9863081f57ea779f7a8c5b043eab13c3031240d23582d849313d",
+          "bytes": 21762,
+          "mode": 33188,
+          "git_blob": "24607e441094e345150cdf714bc86c11f928d987"
+        },
+        "references/shared/agent-first-clis.md": {
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "bytes": 4812,
+          "mode": 33188,
+          "git_blob": "b10dcb010c66f22d8db94e13e5189ca460c2cee0"
+        },
+        "references/shared/performance-checklist.md": {
+          "sha256": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+          "bytes": 13292,
+          "mode": 33188,
+          "git_blob": "81f754909440211c3a925a770abccf2da6d1d0fc"
+        },
+        "references/shared/security-checklist.md": {
+          "sha256": "594615c28ae13b90c53bf723aa5d43fd96dc2f0e707b3f56727dc91243a2815a",
+          "bytes": 14993,
+          "mode": 33188,
+          "git_blob": "dbad3cc327ae035b64c762560ff779fae226ae48"
+        }
+      }
+    },
+    {
+      "name": "context-engineering",
+      "skill_id": "3580596c-84bd-46a0-a7e4-23d16e5fa500",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/context-engineering",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "7c8084e595107679326e5beed531f2cd3a1a8b84",
+      "local_entry_git_blob": "7c8084e595107679326e5beed531f2cd3a1a8b84",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "aaa46e0956c9c46a303772134fde44aab75db05a36b851b0b72526fb545650a7",
+          "bytes": 15734,
+          "mode": 33188,
+          "git_blob": "7c8084e595107679326e5beed531f2cd3a1a8b84"
+        },
+        "references/shared/agent-first-clis.md": {
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "bytes": 4812,
+          "mode": 33188,
+          "git_blob": "b10dcb010c66f22d8db94e13e5189ca460c2cee0"
+        }
+      }
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "skill_id": "b6d4c384-80dd-4a58-abff-e7d5fc125650",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/debugging-and-error-recovery",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "cd94378e451f46a1a51469c82047b8e72d232247",
+      "local_entry_git_blob": "cd94378e451f46a1a51469c82047b8e72d232247",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "1d3cf0730acb9d03f924689c9cde5f4f1afdc3d05cc6153a5e318299f8aa8db4",
+          "bytes": 11317,
+          "mode": 33188,
+          "git_blob": "cd94378e451f46a1a51469c82047b8e72d232247"
+        },
+        "references/shared/agent-first-clis.md": {
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "bytes": 4812,
+          "mode": 33188,
+          "git_blob": "b10dcb010c66f22d8db94e13e5189ca460c2cee0"
+        }
+      }
+    },
+    {
+      "name": "documentation-and-adrs",
+      "skill_id": "aa714448-f47a-4f31-b1c1-4f0f21f64cad",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/documentation-and-adrs",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
+      "local_entry_git_blob": "cae694735f4b79f24ab5678957a15f297130e23e",
+      "entry_verdict": "host_adaptation",
+      "package_verdict": "host_adaptation",
+      "files_divergent_from_publisher": {
+        "SKILL.md": {
+          "publisher": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
+          "local": "cae694735f4b79f24ab5678957a15f297130e23e"
+        }
+      },
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "fcfc25eab74b9ceb87d0f11e48d316e7379f52c0c013e1eb55fcb7259513eda3",
+          "bytes": 13257,
+          "mode": 33188,
+          "git_blob": "cae694735f4b79f24ab5678957a15f297130e23e"
+        }
+      },
+      "host_adaptation": "Local bytes are the 0.6.19 entry with the Documentation Drift section rewritten to the Verified / Stale / Unverified verdict form and the description line changed to match. Measured: the 20261119 patch applies 4 of its 5 hunks to the 0.6.19 entry and fails on the Drift hunk, which the rewrite replaces. The publisher original is preserved beside this record."
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "skill_id": "63a2d1be-c2dd-473e-a271-873bd48f49ed",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/git-workflow-and-versioning",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "29032bb413f69037f13a3a0c1b0ecea2336be514",
+      "local_entry_git_blob": "29032bb413f69037f13a3a0c1b0ecea2336be514",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "eda099c54b9fd33ae280b315dba346d6ef56f3cba93f5f1940b71888ef794dd1",
+          "bytes": 14668,
+          "mode": 33188,
+          "git_blob": "29032bb413f69037f13a3a0c1b0ecea2336be514"
+        },
+        "references/shared/agent-first-clis.md": {
+          "sha256": "3ed1e7200a9abde33a251b9b3f3df5d0886145cf89858829c915f70c9203cb60",
+          "bytes": 4812,
+          "mode": 33188,
+          "git_blob": "b10dcb010c66f22d8db94e13e5189ca460c2cee0"
+        }
+      }
+    },
+    {
+      "name": "performance-optimization",
+      "skill_id": "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
+      "agents": [
+        "claude_code",
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/performance-optimization",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "f0f266ca3f07f012718876d7575adecedd10de44",
+      "local_entry_git_blob": "f0f266ca3f07f012718876d7575adecedd10de44",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "4faf8222e2f1adf55458501bb3ab16fee81b229041421a8b733feb545af26853",
+          "bytes": 16904,
+          "mode": 33188,
+          "git_blob": "f0f266ca3f07f012718876d7575adecedd10de44"
+        },
+        "references/optimization-patterns.md": {
+          "sha256": "2960077018e29187de159ba026ce4e7e74fd18d52fdef7046f352fc184f78b80",
+          "bytes": 9694,
+          "mode": 33188,
+          "git_blob": "253a88544de596b1506e37bfed9825909b3c2d4c"
+        },
+        "references/shared/performance-checklist.md": {
+          "sha256": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+          "bytes": 13292,
+          "mode": 33188,
+          "git_blob": "81f754909440211c3a925a770abccf2da6d1d0fc"
+        }
+      }
+    },
+    {
+      "name": "shipping-and-launch",
+      "skill_id": "abace1d4-0732-49eb-b99d-101d87dc9441",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/shipping-and-launch",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
+      "local_entry_git_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
+      "entry_verdict": "identical",
+      "package_verdict": "divergent_unexplained",
+      "files_divergent_from_publisher": {
+        "references/shared/accessibility-checklist.md": {
+          "publisher": "48f15da2526662bf14c3f0703c2920b5b0e40ce5",
+          "local": "214ab49b504869227015bfd8eaaeb44e4355467e"
+        },
+        "references/shared/security-checklist.md": {
+          "publisher": "dbad3cc327ae035b64c762560ff779fae226ae48",
+          "local": "910fbff3ff3ee67e343ef308fe224f95edb5b5ce"
+        }
+      },
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "ba569d7e9252c3c946794fd310dff3adc5361ba16e8062a03a8ae73a9fe84b08",
+          "bytes": 11721,
+          "mode": 33188,
+          "git_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4"
+        },
+        "references/shared/accessibility-checklist.md": {
+          "sha256": "bf6448af1a98833dcd5974ca4a823aef3c5d99873446fdfe9e64020d3fb8cd2f",
+          "bytes": 5332,
+          "mode": 33188,
+          "git_blob": "214ab49b504869227015bfd8eaaeb44e4355467e"
+        },
+        "references/shared/definition-of-done.md": {
+          "sha256": "d1c75d2ae65d2c7a9cd01f93fa8de63e00e75f2fe5d08be224d576157054dcee",
+          "bytes": 3798,
+          "mode": 33188,
+          "git_blob": "35e39f9e15f6dd0ff4725a6e5cbce7f2aa69064a"
+        },
+        "references/shared/performance-checklist.md": {
+          "sha256": "ce946457d4a502846e781a2747cf6af50bcc79b1957a66dc024f50557e8982e1",
+          "bytes": 13292,
+          "mode": 33188,
+          "git_blob": "81f754909440211c3a925a770abccf2da6d1d0fc"
+        },
+        "references/shared/security-checklist.md": {
+          "sha256": "84ed77cbba419c95390618f857eca2fadfeec12f2e5d39af4cc1833b94d82a39",
+          "bytes": 14503,
+          "mode": 33188,
+          "git_blob": "910fbff3ff3ee67e343ef308fe224f95edb5b5ce"
+        }
+      },
+      "host_adaptation": "Two shared references are not the publisher's 0.6.19 bytes: references/shared/accessibility-checklist.md (publisher 48f15da2526662bf14c3f0703c2920b5b0e40ce5, local 214ab49b504869227015bfd8eaaeb44e4355467e) and references/shared/security-checklist.md (publisher dbad3cc327ae035b64c762560ff779fae226ae48, local 910fbff3ff3ee67e343ef308fe224f95edb5b5ce). The publisher's text names WCAG 2.2, OWASP Top 10:2025 and pinned audit-tool versions; the local text names WCAG 2.1, unnumbered OWASP categories and unpinned tools. The same two documents are carried at publisher bytes in this repository by skills/security-and-hardening and, for accessibility, by provenance/frontend-ui-engineering/publisher-0.6.18-accessibility-checklist.md. Nothing on this host records why the local text was edited, so the divergence is stated, not explained."
+    },
+    {
+      "name": "source-driven-development",
+      "skill_id": "08c15bd6-b4e1-4a87-9d21-381c235b89bc",
+      "agents": [
+        "codex",
+        "hermes",
+        "opencode"
+      ],
+      "publisher_package_path": "skills/source-driven-development",
+      "capture_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+      "publisher_entry_git_blob": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a",
+      "local_entry_git_blob": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a",
+      "entry_verdict": "identical",
+      "package_verdict": "identical",
+      "files_divergent_from_publisher": {},
+      "files_only_local": [
+        "LICENSE"
+      ],
+      "files_only_publisher": [],
+      "complete_manifest": {
+        "LICENSE": {
+          "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+          "bytes": 1068,
+          "mode": 33188,
+          "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+        },
+        "SKILL.md": {
+          "sha256": "36d95022095067b424c533041132e03577be99d4eb8165d30d76f1bb719e04c8",
+          "bytes": 10313,
+          "mode": 33188,
+          "git_blob": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a"
+        }
+      }
+    }
+  ],
+  "unproved": [
+    "No running consumer session was refreshed or re-read after this batch. That a live agent picks up these bytes on its next Skill invocation is the platform's documented behaviour, not something measured here.",
+    "Withdrawal and restoration of these nine packages were not rehearsed in this session. The earlier batch's rehearsal records cover the binding, not these exact bytes.",
+    "The library repository commit e35dab2 comes from the batch record at handoffs/2026-12-04-skills-upgrade/README.md. The library directory on this host is not a git checkout, so that commit could not be read back from it."
+  ]
+}
