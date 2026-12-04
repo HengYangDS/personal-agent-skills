@@ -206,5 +206,13 @@
     "supersedes": "publisher_refresh_20261125.distribution_checklist",
     "effect": "The package now matches the publisher release file for file. The publisher entry says WCAG 2.1 AA at its Accessibility heading while the released checklist says 2.2 AA; the restoration keeps that publisher inconsistency rather than smoothing it.",
     "scope": "This package only. The library shared-resources copy and its other consumers are unchanged."
+  },
+  "entry_consent_alignment_20261204": {
+    "path": "SKILL.md",
+    "change": "Line 180 heading \"Accessibility (WCAG 2.1 AA)\" -> \"Accessibility (WCAG 2.2 AA)\". One line; no other text of the entry moved.",
+    "why": "The published entry says 2.1 AA while the published checklist it points at says 2.2 AA. The owner asked on 2026-12-04 to fix the published inconsistency, after choosing publisher bytes for both files.",
+    "publisher_entry_git_blob": "cdb6a19a02b75761dc535a16b3b741fb4bd2d1fb",
+    "note": "This is the first byte of the package that is neither the published text nor the pre-11-25 distribution; the divergence from the publisher is exactly this one heading line and is recorded here.",
+    "supersedes": null
   }
 }
