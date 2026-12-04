@@ -191,5 +191,20 @@
       "bytes": 3192,
       "sha256": "f40c5d1313e32ff6eebcf9748e5f6ad3085e02b124ad88745be7515455327831"
     }
+  },
+  "publisher_restoration_20261204": {
+    "package": "frontend-ui-engineering",
+    "path": "references/shared/accessibility-checklist.md",
+    "previous_git_blob": "214ab49b504869227015bfd8eaaeb44e4355467e",
+    "restored_git_blob": "48f15da2526662bf14c3f0703c2920b5b0e40ce5",
+    "publisher": {
+      "repository": "https://github.com/addyosmani/agent-skills",
+      "release": "0.6.18",
+      "revision": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+    },
+    "decision": "The owner chose the publisher bytes on 2026-12-04, after the drift report showed this file carried the library shared-resources copy.",
+    "supersedes": "publisher_refresh_20261125.distribution_checklist",
+    "effect": "The package now matches the publisher release file for file. The publisher entry says WCAG 2.1 AA at its Accessibility heading while the released checklist says 2.2 AA; the restoration keeps that publisher inconsistency rather than smoothing it.",
+    "scope": "This package only. The library shared-resources copy and its other consumers are unchanged."
   }
 }
