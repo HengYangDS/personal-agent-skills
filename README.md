@@ -29,7 +29,7 @@ deno task test
 
 The [declared tasks](deno.jsonc) use original Prettier on the same explicit owned files, with width 100, preserved prose wrapping and ambient configuration disabled. Publisher Skills, shared references, captured originals and generated evidence are excluded. Do not format them to satisfy this guide.
 
-The [real-file regression](tests/markdown-spacing_test.ts) covers structural spacing, unchanged second-pass output, refusal without mutation and owned-process deadlines. Its current acceptance is macOS/POSIX, not Windows or detached processes.
+The [real-file regression](tests/markdown-spacing_test.ts) covers structural spacing, unchanged second-pass output, refusal without mutation and owned-process deadlines. Its current acceptance is macOS/POSIX, not Windows or detached processes. The [source contract regression](tests/source-contract_test.ts) checks that every package carries a parsing `provenance/<name>/lineage.json` and that no two packages share a frontmatter name.
 
 ## Original Python Playwright runtime
 

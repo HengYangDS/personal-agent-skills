@@ -1,0 +1,55 @@
+{
+  "package": "omh-buzz",
+  "observed_at_utc": "2026-12-14T13:33:14Z",
+  "source_class": "Complete unmodified official OMH package carried with one unchanged official root notice; maintained distribution for notice custody, not local authorship.",
+  "publisher": {
+    "repo": "https://github.com/rlaope/oh-my-hermes",
+    "release": "v5.0.1",
+    "commit": "61fcc33ba054331bfde535033313f09b31d5fb4e",
+    "subpath": "skills/omh-buzz"
+  },
+  "distribution_reason": "The official standalone subdirectory has no package-local notice and the original Skills Manager copies only the selected directory, so the notice would not travel with a direct install.",
+  "complete_record": {
+    "commit": "e41b266973ac257d7b9e907bf99d9e3360e23224",
+    "path": "provenance/oh-my-hermes/lineage.json",
+    "json_pointers": [
+      "/publisher_content",
+      "/notice"
+    ],
+    "scope": "Publisher file set, blobs and hashes for all ten OMH packages, plus the shared root notice."
+  },
+  "local_additions": [
+    "LICENSE"
+  ],
+  "this_package_files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1082,
+      "sha256": "51a61c8602b3b1ae26985cc16b90adfe3f98c9791b7d22e296f385aa6c85971a"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7965,
+      "sha256": "9b6fe5d37a2434c5b44899f147a38ce9543f910f16861b05c282523ea65e4b44"
+    },
+    {
+      "path": "references/media.md",
+      "bytes": 2912,
+      "sha256": "df259f2a9ae960a074baba6b52fb3ce3d00f8a521879b800a08577bc25fe9895"
+    },
+    {
+      "path": "references/self-host.md",
+      "bytes": 1963,
+      "sha256": "5049145a783c70e999d13406242f329d67017c40ae46561f8e71aaa99edd2073"
+    },
+    {
+      "path": "references/setup.md",
+      "bytes": 3292,
+      "sha256": "ee7ef90852cd339735d8d44adfcab16fcde7b8fc9285ce47175613d5c114f483"
+    }
+  ],
+  "retirement_condition": "Retire this distribution once the official source ships a per-package notice and a qualified native direct-source lifecycle exists.",
+  "unproved": [
+    "Byte parity of this package against the recorded publisher tree after any upstream release change; the complete record is the owner of that comparison."
+  ]
+}

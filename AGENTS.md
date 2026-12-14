@@ -39,6 +39,14 @@ Apply the existing [source and acquisition priority](provenance/agents-installed
 
 Parity with a capture, Add or manifest does not settle missing instructions. Restore complete role-matched sources after identity/reference/notice/native-read/rollback checks without a superiority gate. New workflows need useful tasks and relevant failure controls; matched comparisons are for claimed model advantage or reliable triggering. Keep useful complete native/standalone entries unless demonstrated duplication, broken routing or safety/privacy risk justifies withdrawal. A short original route is valid when its task supports it; retirement for a built-in command requires exact equivalence and proof of the entrypoint used.
 
+## Keep one source class per package
+
+Every published package states one source class in `provenance/<name>/lineage.json`: a publisher, when a public Git URL, subpath and revision the original Manager can track hold its complete bytes; a generator, when an installed tool produces the package, named with its version and regeneration command; an adaptation, when publisher bytes carry declared local changes; or local authorship, when the record names the owner here instead of borrowing a publisher. A package without a lineage record is not published, and a record that does not parse is not evidence. Two packages never share one frontmatter `name`: the name is how every native consumer addresses the package, so it is unique and it belongs to the package rather than to an install label.
+
+A maintained distribution in this repository exists only for a need its record states, and the record states its retirement condition. Where the package body is byte-identical to a publisher's, the library entry points at that publisher and this repository keeps no copy to relay; a notice, a host policy file or a renamed identity is packaging that has to name itself as the need. Because the frontmatter name belongs to the package, a renamed package stays a maintained distribution and cannot point back at a publisher whose name differs.
+
+`deno task test` checks the portable part of this contract against this checkout alone: every package has a parsing lineage record, and no two packages claim one name. It does not read the Manager library, prove a record's publisher currency, or replace the consumer acceptance below.
+
 ## Change and restore one native owner
 
 1. Inventory exact source, physical library, destination parent/root, IDs, pins, selections, presets, full files/modes, foreign siblings and holders. Preview the original operation and retain full rollback before writes. Admit demonstrated resolver/catalog build or reindex effects. Check installation ownership and stable releases separately from pinned `skills check --all`, which may report only an unmoved ref.
