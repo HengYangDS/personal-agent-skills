@@ -5,7 +5,7 @@ Scripts referenced below live in this skill's scripts/ directory.
 
 For DOCX: see the `microsoft-office` skill (create/edit) or use `python-docx` for structured reads.
 For PPTX: see the `microsoft-office` skill (full create/read/edit support).
-For PDF manipulation (merge, split, forms, watermarks, creation): see the `pdf` skill.
+For PDF manipulation (merge, split, forms, watermarks, creation): see the `pdf-ocr` skill.
 This skill covers **text extraction from PDFs and scanned documents**.
 
 > **Coming from a `read_file` EXTRACTION COVERAGE WARNING?** `read_file` auto-converts local PDFs but reads the text layer only; the warning footer lists the pages that yielded no text (scanned images). For a handful of pages, render + vision is fastest: `pdftoppm -jpeg -r 150 -f N -l N file.pdf $TMPDIR/page` then `vision_analyze` each image. For bulk OCR of many pages, use marker-pdf below (Step 2).

@@ -1,5 +1,5 @@
 ---
-name: pdf
+name: pdf-ocr
 description: "PDF files: create, read, merge, fill, OCR, edit text."
 version: 1.1.0
 author: Nous Research

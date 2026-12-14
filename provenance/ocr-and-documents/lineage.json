@@ -358,5 +358,21 @@
       "library_backup_commit": "9261310956d428363cef6236c93b3365534a6e05",
       "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-set-source-mechanism.json (local, git-ignored): the same steps on a public repository, all_ok with one ID; the private repository could not be cloned from the fixture HOME, which cannot reach the keychain credentials (rehearsal-set-source-ocr.json)."
     }
+  },
+  "rename_20261214": {
+    "at_utc": "2026-12-14T12:28:49Z",
+    "owner_words": "2026-12-14 「改名 pdf-ocr」",
+    "change": "Skill frontmatter name pdf -> pdf-ocr, to distinguish this entry from the OpenAI pdf (cada786b) in the Manager catalog. The central physical directory skills/ocr-and-documents, Manager ID 0168c835, tags, the Hermes link and skills.external_dirs reference stay unchanged; only the catalog name and the in-package references to it change.",
+    "why_still_a_maintained_distribution": "A custom name cannot be bound to the authoritative NousResearch/hermes-agent source: set-source resets the catalog name to the package frontmatter. The publishing repository therefore remains the source of this one-line derivative.",
+    "upstream_parity": "Byte-identical to NousResearch/hermes-agent v0.23.4 skills/productivity/pdf except the frontmatter name line and the previously added root LICENSE notice.",
+    "references_updated": [
+      "references/ocr-extraction.md: see the pdf-ocr skill",
+      "references/nano-pdf-editing.md: see the pdf-ocr skill and its ocr-extraction.md"
+    ],
+    "not_changed": "arxiv, grounded-citations and document-to-action-items keep related_skills [pdf]: they bind to NousResearch/hermes-agent and are undeployed, so their reference is the upstream pdf.",
+    "unproved": [
+      "a running Hermes session reading the renamed package",
+      "an OCR task run through Hermes after the rename"
+    ]
   }
 }
