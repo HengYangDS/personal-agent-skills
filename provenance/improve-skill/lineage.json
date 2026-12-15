@@ -193,5 +193,15 @@
     "original_resources_andUI_unchanged": true,
     "native_acceptance": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/remaining-instruction-source-fit-20261002/proportional-owning3Skills-native-acceptance.json",
     "same_ID_live_update_and_three_native_fullreads": true
+  },
+  "source_state_2026_12_15": {
+    "state": "owned",
+    "reason": "upstream unusable here",
+    "upstream": {
+      "repository": "openai/plugins",
+      "subpath": "plugins/plugin-eval/skills/improve-skill"
+    },
+    "defect": "It requires the plugin-eval CLI, which is not on PATH here, so it cannot run on Hermes, its only deployment; Codex gets the official skill from its plugin-eval plugin.",
+    "decided": "2026-12-15, the owner approved the per-package handling table"
   }
 }

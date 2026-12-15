@@ -189,5 +189,15 @@
     "recovery_HEAD": "13268857fe79b6a7eed0558694923b8f75085339",
     "snapshot_tag": "sm-v-20261006-044510-1326885",
     "durable_evidence_HEAD": "3df711002322bdc9ab122e67a9a267bc0554b7e5"
+  },
+  "source_state_2026_12_15": {
+    "state": "owned",
+    "reason": "upstream unusable here",
+    "upstream": {
+      "repository": "JaimeParker/stable-jarvis",
+      "subpath": "skills/knowledge-distillation-from-discussion"
+    },
+    "defect": "It hard-codes an Obsidian MCP that this host does not have and automatically moves the source notes into an archive.",
+    "decided": "2026-12-15, the owner approved the per-package handling table"
   }
 }

@@ -285,5 +285,15 @@
       "retained_public_callers_and_inputs": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/migration-lineage-native-completion-20261002/native-finite-callers",
       "native_key_database_config_logs": "metadata-only; never read/hashed/copied"
     }
+  },
+  "source_state_2026_12_15": {
+    "state": "owned",
+    "reason": "upstream unusable here",
+    "upstream": {
+      "repository": "alirezarezvani/claude-skills",
+      "subpath": "engineering/skills/migration-architect"
+    },
+    "defect": "Its exit-0 field-presence checker approves a migration without the contract diff or consumer checks, a false pass.",
+    "decided": "2026-12-15, the owner approved the per-package handling table"
   }
 }

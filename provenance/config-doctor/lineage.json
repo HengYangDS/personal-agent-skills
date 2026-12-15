@@ -250,5 +250,15 @@
       "retained_finite_public_callers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/configuration-native-completion-20261002/native-finite-callers",
       "native_key_database_config_logs": "Metadata only; never read, hashed or copied."
     }
+  },
+  "source_state_2026_12_15": {
+    "state": "owned",
+    "reason": "upstream unusable here",
+    "upstream": {
+      "repository": "aj-geddes/useful-ai-prompts",
+      "subpath": "skills/configuration-management"
+    },
+    "defect": "Its bundled scripts/validate-schema.sh fails with \"bad substitution\" yet prints \"Schema validation complete.\", a false pass.",
+    "decided": "2026-12-15, the owner approved the per-package handling table"
   }
 }

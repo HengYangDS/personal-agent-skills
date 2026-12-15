@@ -202,5 +202,15 @@
       "hermes"
     ],
     "note": "v84.1.0 changed one rule: work from what is given, fill a missing input with an assumption marked (assumed, confirm) and list them at the end, ask first only when the subject is missing. Ported into the host-rewritten Required Inputs line. Not taken: the new closing link to the publisher's hosted page."
+  },
+  "source_state_2026_12_15": {
+    "state": "owned",
+    "reason": "upstream unusable here",
+    "upstream": {
+      "repository": "mohitagw15856/pm-claude-skills",
+      "subpath": "plugins/pm-design/skills/accessibility-audit"
+    },
+    "defect": "It treats 18px as large text (WCAG large text is 18pt, about 24px, or 14pt bold), so contrast verdicts are silently wrong, and it tells the agent to run npx --yes notugly without confirmation.",
+    "decided": "2026-12-15, the owner approved the per-package handling table"
   }
 }
