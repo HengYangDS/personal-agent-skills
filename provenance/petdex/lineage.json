@@ -73,5 +73,11 @@
       "same_name_equivalence_proven": false
     },
     "decision": "Keep the complete selected Hermes procedure. Do not swap it for the distinct author Petdex CLI Skill by name."
+  },
+  "retired_2026_12_15": {
+    "retired": "2026-12-15",
+    "reason": "Upstream merged the body into skills/autonomous-ai-agents/hermes-agent/references/petdex.md (identical apart from the title), and Hermes ships that skill built in. The standalone package could not be tracked: the path no longer exists on any branch or release tag.",
+    "rollback": "skills-audit/rollback-own44-imports-20261215.tgz",
+    "decided": "2026-12-15, the owner approved removal after the conversion to a tracked upstream proved impossible"
   }
 }

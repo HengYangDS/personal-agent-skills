@@ -74,5 +74,11 @@
     "state": "open, non-draft; not merged/released/deployed",
     "central_source_ID_and_selection_unchanged": true,
     "policy": "Existing historical page retry/size-only guidance remains unqualified; no paid upload or automatic retry is authorized. Preserve complete original until an official role-matched source and native consumer transaction qualify."
+  },
+  "retired_2026_12_15": {
+    "retired": "2026-12-15",
+    "reason": "Upstream merged the body into skills/productivity/pdf/references/nano-pdf-editing.md (identical apart from the heading), and Hermes ships that skill built in. The standalone package could not be tracked: the path no longer exists on any branch or release tag, and Manager cannot pin a commit.",
+    "rollback": "skills-audit/rollback-own44-imports-20261215.tgz",
+    "decided": "2026-12-15, the owner approved removal after the conversion to a tracked upstream proved impossible"
   }
 }

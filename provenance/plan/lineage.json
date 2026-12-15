@@ -76,5 +76,11 @@
     "historical_parent_declared_ancestry_retained": true,
     "native_command_equivalence_proven": false,
     "decision": "Preserve complete selected historical Hermes planning workflow. Generic planning entries and built-in /plan require actual equivalent-entry acceptance before retirement or replacement."
+  },
+  "retired_2026_12_15": {
+    "retired": "2026-12-15",
+    "reason": "Upstream records the function as graduated into its built-in plan mode and no longer publishes this skill. It stayed a local import that could never update; the package is archived and can be restored if the built-in replacement proves insufficient.",
+    "rollback": "skills-audit/rollback-own44-imports-20261215.tgz",
+    "decided": "2026-12-15, the owner approved removal after the conversion to a tracked upstream proved impossible"
   }
 }

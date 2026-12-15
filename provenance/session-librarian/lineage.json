@@ -68,5 +68,11 @@
     "evidence": "../agents-installed-2026-09-30.json#native_20261025_Hermes_import_publisher_retirement_and_complete_native_source_task",
     "status": "Explicit publisher retirement verified by original complete PR98539 read and merged commit c49fa88b80753071e7b7bb83e2882232e43e87c0,not only HTTP404 or search absence",
     "decision": "Preserve the human-selected complete historical package/ID/consumer. Native session_search covers discovery according to the maintainer; exact full workflow and retained-consumer migration remain unqualified."
+  },
+  "retired_2026_12_15": {
+    "retired": "2026-12-15",
+    "reason": "Upstream no longer publishes this skill; its content is a quick reference for the native hermes sessions commands, which the CLI provides directly.",
+    "rollback": "skills-audit/rollback-own44-imports-20261215.tgz",
+    "decided": "2026-12-15, the owner approved removal after the conversion to a tracked upstream proved impossible"
   }
 }
