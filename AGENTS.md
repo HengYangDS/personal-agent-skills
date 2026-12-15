@@ -50,6 +50,10 @@ There is no third state. Local changes to an upstream package are not kept: a ho
 
 `deno task test` checks the portable part of this contract against this checkout alone: every package has a parsing lineage record, and no two packages claim one name. It does not read the Manager library, prove a record's publisher currency, or replace the consumer acceptance below.
 
+## Scope and channel
+
+Every package also carries a scope: portable, or bound to one harness. Scope is declared by the package — its `compatibility` frontmatter naming an intended product, or body references to facilities only that harness has — not inferred from the publishing repository. When evidence is insufficient, classify as portable and let acceptance determine fit; record the outcome in the workstation standard's registry. Owned packages are written portable unless the need itself binds them to one harness; a bound package's lineage states that need, and it deploys only to that harness. A publisher that ships a cross-harness plugin with hooks, commands or servers is distributed through each harness's plugin channel, not duplicated here; the workstation standard (the rules repository's `skills.md`) owns the channel table, sync rules and acceptance.
+
 ## Change and restore one native owner
 
 1. Inventory exact source, physical library, destination parent/root, IDs, pins, selections, presets, full files/modes, foreign siblings and holders. Preview the original operation and retain full rollback before writes. Admit demonstrated resolver/catalog build or reindex effects. Check installation ownership and stable releases separately from pinned `skills check --all`, which may report only an unmoved ref.
