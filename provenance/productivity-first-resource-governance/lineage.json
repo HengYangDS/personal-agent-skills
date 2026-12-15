@@ -95,5 +95,11 @@
     "reason": "created here",
     "evidence": "Its name and content come from the owner's 2026-07-11 workstation decision of the same name; the writing step itself was not found.",
     "decided": "2026-12-15, the owner approved the per-package handling table"
+  },
+  "retired_2026_12_15": {
+    "retired": "2026-12-15",
+    "reason": "The policy is the owner's, so it moved into the shared rules (rules/AGENTS.md, Resource governance) where every agent always reads it, instead of a Skill that fires only when triggered.",
+    "rollback": "skills-audit/rollback-own44-retire2-20261215.tgz and the package still in this repository.",
+    "decided": "2026-12-15, the owner approved the effectiveness evaluation"
   }
 }
