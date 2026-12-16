@@ -1,0 +1,46 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "hermes-local-maintenance",
+  "state": "Owned",
+  "owned_reason": "created on this host: Hermes Agent's background review wrote the content into the bundled hermes-agent skill under ~/.hermes/skills/autonomous-ai-agents/hermes-agent between 2026-10 and 2026-12-15; the owner confirmed on 2026-12-16 that it was written by Hermes' background review, not by hand.",
+  "no_upstream_evidence": "On 2026-12-16 the official hermes-agent skill (v1.0.3 and origin/main e84079c395) and the official docs under apps/docs/content/en were searched for each topic; the cron guide covers delivery targets, nothing sent, failure_deliver and catch-up, and the skills guide covers /skills pending|approve, but none carries the runtime location, doctor false positives, partial-download triage, health-check baseline, gateway ticket, stuck download job or queue-apply procedures kept here.",
+  "scope": "portable: every step is a shell command; Hermes-only tool calls carry a shell equivalent in SKILL.md",
+  "moved_from": {
+    "path": "~/.hermes/skills/autonomous-ai-agents/hermes-agent",
+    "backup": "/tmp/sk-own44/backup-hermes-agent-20261216/hermes-agent.local",
+    "verbatim_files": [
+      "references/local-maintenance.md",
+      "references/local-model-runtime.md",
+      "scripts/apply-pending-skill.py"
+    ],
+    "relocated_paragraphs": "references/bundled-skill-notes.md holds, word for word, the lines added to stock SKILL.md, references/background-systems.md, references/configuration.md and references/security-privacy.md; only whitespace was reflowed by the repository formatter."
+  },
+  "observed_at_utc": "2026-12-16T12:41:34+00:00",
+  "files": {
+    "SKILL.md": {
+      "sha256": "eaa0598b98a777c8581401cf70f17b4b8bf98ff274b1e64a4d24bd849b956faa",
+      "bytes": 3251,
+      "mode": "0644"
+    },
+    "references/bundled-skill-notes.md": {
+      "sha256": "f122311bb9eba0e1707ef05f72231e9fc2769a5195a2bcc9c221fd65ce310f83",
+      "bytes": 7613,
+      "mode": "0644"
+    },
+    "references/local-maintenance.md": {
+      "sha256": "6f6d7e450d58d175f0cac44f1893c30edcc52e4c12acd71e7d7255ef99622222",
+      "bytes": 22723,
+      "mode": "0644"
+    },
+    "references/local-model-runtime.md": {
+      "sha256": "a6489c6d397e7c6cea18481b77e9995ad6c249d71ba0301768259017665387dc",
+      "bytes": 8388,
+      "mode": "0644"
+    },
+    "scripts/apply-pending-skill.py": {
+      "sha256": "2e9fe4b598059ed481150cb197ead8a25f53887e6ffafb0114ddc2e8c4463633",
+      "bytes": 8337,
+      "mode": "0755"
+    }
+  }
+}
