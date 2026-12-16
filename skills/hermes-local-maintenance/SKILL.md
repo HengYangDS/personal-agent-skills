@@ -20,6 +20,9 @@ so any agent can follow it; where a step names a Hermes-only tool, its shell equ
 | Reviewing and applying the skill-approval queue (`$HERMES_HOME/pending/skills/`)                                                                       | `references/local-maintenance.md` §7, then the script |
 | Local GGUF models: download, a job stuck at `running`, load, probe, eject, gateway API tickets                                                         | `references/local-model-runtime.md`                   |
 | Cron delivery targets, batched approvals, `hermes tools disable` side effects                                                                          | `references/bundled-skill-notes.md`                   |
+| Driving a desktop app with `computer_use`: state before clicks, coordinate space, foreground, symptoms                                                 | `references/computer-use-notes.md`                    |
+| The user is away from the machine: QR or code handoff, cropping, freshness                                                                             | `references/macos-gui-remote-handoff.md`              |
+| "Can you see X on this platform?": what a messaging adapter delivers or drops (Weixin)                                                                 | `references/gateway-inbound-capability.md`            |
 
 ## Outside Hermes
 

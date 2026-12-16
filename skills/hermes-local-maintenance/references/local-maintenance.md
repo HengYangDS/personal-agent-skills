@@ -189,6 +189,13 @@ silent unless something is new relative to an accepted baseline.
    or moved), the age of its last successful run, and whether its output reached
    the off-site store. A counter that only trips at zero misses every
    intermediate loss — and the loss of coverage is exactly what stays silent.
+   Then prove the status line it reads can carry a non-zero counter at all. In
+   bash a counter incremented inside `producer | while …` is lost, because the
+   `while` runs in a subshell: the script writes `failed=0` however many items
+   failed, and the branch watching `failed≠0` is dead for good. Feed the loop by
+   process substitution instead — `while … done < <(producer)` — and make one
+   item fail on purpose once to watch the counter move. A gate that cannot fire
+   reads exactly like a clean machine.
 9. `hermes doctor` dominates the runtime (tens of seconds against seconds for
    the rest). Time the components before attributing a slow run to new code.
 10. Regenerate the baseline after an upgrade changes doctor wording.
