@@ -1,0 +1,25 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "backup-and-restore-verification",
+  "state": "Owned",
+  "owned_reason": "created on this host on 2026-12-10 by Hermes Agent's skill writer (Hermes usage record created_at 2026-12-10T14:30:09Z); its body was extended on 2026-12-16 by merging 11 queued background-review proposals, approved by the owner (「按建议处理」「写入」).",
+  "no_upstream_evidence": "On 2026-12-16 `skills-manager-cli skills search` returned no same-purpose package, and Hermes Agent origin/main ships no skill of this name.",
+  "scope": "portable: every step is a shell, git or kopia command; it names Hermes only as one observed tool (hermes doctor's size figure)",
+  "moved_from": {
+    "path": "~/.hermes/skills/backup-and-restore-verification",
+    "backup": "/tmp/sk-own44/backup-hermes-backupskills-20261216/backup-and-restore-verification"
+  },
+  "observed_at_utc": "2026-12-16T13:35:01+00:00",
+  "files": {
+    "SKILL.md": {
+      "sha256": "efe100df6188af64e5c9f6e6e5033a04fd80539d7f8153c3a5db228376fbeb71",
+      "bytes": 16537,
+      "mode": "0644"
+    },
+    "references/kopia-repository.md": {
+      "sha256": "36ba49f1370cc954c50b8330cbd84d8927e3f1712f7f2ca79a5589238cc21159",
+      "bytes": 5603,
+      "mode": "0644"
+    }
+  }
+}

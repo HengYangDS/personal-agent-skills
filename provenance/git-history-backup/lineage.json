@@ -1,0 +1,35 @@
+{
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "git-history-backup",
+  "state": "Owned",
+  "owned_reason": "created on this host on 2026-12-10 by Hermes Agent's skill writer (Hermes usage record created_at 2026-12-10T14:29:45Z); its body was extended on 2026-12-16 by merging 16 queued background-review proposals, approved by the owner (「按建议处理」「写入」).",
+  "no_upstream_evidence": "On 2026-12-16 `skills-manager-cli skills search` returned no same-purpose package, and Hermes Agent origin/main ships no skill of this name.",
+  "scope": "portable: every step is a shell, git or kopia command; it names Hermes only as one observed tool (hermes doctor's size figure)",
+  "moved_from": {
+    "path": "~/.hermes/skills/git-history-backup",
+    "backup": "/tmp/sk-own44/backup-hermes-backupskills-20261216/git-history-backup"
+  },
+  "observed_at_utc": "2026-12-16T13:35:01+00:00",
+  "files": {
+    "SKILL.md": {
+      "sha256": "e2520e92c1d9b09a3c6e071ecb48415fe6d2f22576037fee837ddd55fb99174e",
+      "bytes": 13553,
+      "mode": "0644"
+    },
+    "references/partial-clones.md": {
+      "sha256": "d30a36d43d8f7ed8d33272fa006955450559270439b66c44299df1f6c778e74b",
+      "bytes": 2397,
+      "mode": "0644"
+    },
+    "references/uncommitted-work-archives.md": {
+      "sha256": "4ea3224c2f1f0f24b44f32ace493513bebf5e9085b3249ec612168cb42ef1efc",
+      "bytes": 5068,
+      "mode": "0644"
+    },
+    "scripts/verify-bundles.sh": {
+      "sha256": "2ee8c240fee40e27a88949337436cde0b9f22d818a4b5931229ac65afa7ed46d",
+      "bytes": 1812,
+      "mode": "0755"
+    }
+  }
+}
