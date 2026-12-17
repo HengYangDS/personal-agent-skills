@@ -120,5 +120,11 @@
     "live_closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/live-package-closeout-acceptance.json",
     "housekeeping": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/release-notes/owned-housekeeping-acceptance.json"
   },
-  "admission_status": "Complete pinned stable original, source-mapped adaptation, bounded coordinator parity, same-ID native transition/rollback and original full readers accepted; no independent model benefit, natural trigger or running UI claim."
+  "admission_status": "Complete pinned stable original, source-mapped adaptation, bounded coordinator parity, same-ID native transition/rollback and original full readers accepted; no independent model benefit, natural trigger or running UI claim.",
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of phuryn/pm-skills pm-execution/skills/release-notes @ 18468a95b427e70e258b51389796367c6f684e7d (v2.1.0); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is phuryn/pm-skills pm-execution/skills/release-notes @ 18468a95b427e70e258b51389796367c6f684e7d and the local changes are documented in this record (provenance/release-notes/full-pm-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

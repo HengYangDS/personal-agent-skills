@@ -255,5 +255,12 @@
       "hermes"
     ],
     "note": "The package embeds promptfoo plugins/promptfoo/skills verbatim (17 files equal to 34f74d34e1). Release 0.126.0 changed three of them and added scripts/openapi-helpers.mjs; this package takes them. Its local SKILL.md is unchanged. Rollback removes the added helper through the verified-removal path."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of promptfoo/promptfoo plugins/promptfoo/skills @ aa4e2c6baa89f616bb361459a0410f330e16f7c7 (0.126.0); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is promptfoo/promptfoo plugins/promptfoo/skills @ aa4e2c6baa89f616bb361459a0410f330e16f7c7 and the local changes are documented in this record (provenance/prompt-red-team/promptfoo-complete-root-UI.patch, provenance/prompt-red-team/promptfoo-complete-root-entry.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

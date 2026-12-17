@@ -151,5 +151,12 @@
     "rollback": "Revert this commit's package change and push; a same-ID update then holds back references/ (the candidate's only addition). Remove exactly the candidate-added files whose bytes and mode match this record, then update again. Rehearsed in the receipt above. Returning the binding to addyosmani@0.6.13 is not available without force, because that subtree lacks the retained notice.",
     "known_limit": "using-agent-skills 0.6.18 routes accessibility reviews to accessibility-engineering, which is not installed here; the selected accessibility-audit Skill is separate.",
     "decided_by": "this session (owner of T-35) on the owner's 2026-12-02 「继续，把 Addy 那 8 个也做了」, which lifts the 2026-11-25 hold for this package"
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/addyosmani/agent-skills",
+  "publisher_subpath": "skills/using-agent-skills",
+  "publisher_pin": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
 }

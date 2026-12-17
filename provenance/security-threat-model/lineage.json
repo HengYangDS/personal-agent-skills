@@ -257,5 +257,12 @@
     },
     "original22template_controls": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/governance-security-closeout-full-procedure-20261003/original-native-threat-complete22-control-acceptance.json",
     "important_source_qualifications": "Generic STRIDE type map omitted unknownedge; numeric/top10 threats are not proof; unmapped threat can escape get_gaps; coverage average and zero-price optimizer not calibrated; raw examples unchanged and limitations explicit. No real scanning/probing/compliance claim."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of openai/skills skills/.curated/security-threat-model @ 49f948faa9258a0c61caceaf225e179651397431; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is openai/skills skills/.curated/security-threat-model @ 49f948faa9258a0c61caceaf225e179651397431 and the local changes are documented in this record (provenance/security-threat-model/full-procedure-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

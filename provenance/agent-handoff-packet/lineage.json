@@ -194,5 +194,11 @@
     "no_reinstall_or_unnecessary_source_rebind": true,
     "historical_provenance_preserved": true,
     "comparison_receipt": "provenance/native-stable-supply-20261006.json"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of EveryInc/compound-engineering-plugin skills/ce-handoff @ 0bad48863a53a9eb0c996dbf0a6d2bfe243c9689; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is EveryInc/compound-engineering-plugin skills/ce-handoff @ 0bad48863a53a9eb0c996dbf0a6d2bfe243c9689 and the local changes are documented in this record (provenance/agent-handoff-packet/full-publisher-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

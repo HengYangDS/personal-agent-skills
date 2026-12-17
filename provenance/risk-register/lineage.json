@@ -200,5 +200,12 @@
       "hermes"
     ],
     "note": "v84.1.0 changed one rule (produce the complete output, mark assumptions (assumed, confirm) and list them at the end). Ported while keeping the local rule to mark gaps unknown or unassigned rather than invent them. Not taken: the closing link to the publisher's hosted page."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of mohitagw15856/pm-claude-skills plugins/pm-operations/skills/risk-register @ 41a899dac443be7a0ec24820d0ac9924b9887759 (v84.1.0); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is mohitagw15856/pm-claude-skills plugins/pm-operations/skills/risk-register @ 41a899dac443be7a0ec24820d0ac9924b9887759 and the local changes are documented in this record (provenance/risk-register/full-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

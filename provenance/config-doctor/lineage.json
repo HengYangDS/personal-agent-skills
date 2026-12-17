@@ -260,5 +260,11 @@
     },
     "defect": "Its bundled scripts/validate-schema.sh fails with \"bad substitution\" yet prints \"Schema validation complete.\", a false pass.",
     "decided": "2026-12-15, the owner approved the per-package handling table"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Upstream aj-geddes/useful-ai-prompts (skills/configuration-management) is unusable on this host, so this package is maintained here.",
+  "no_upstream_evidence": "Defect recorded on 2026-12-15: Its bundled scripts/validate-schema.sh fails with \"bad substitution\" yet prints \"Schema validation complete.\", a false pass.",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

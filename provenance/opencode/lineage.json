@@ -144,5 +144,14 @@
       "observed_installed_revision": "4678f893c88a03389eae4f40b93b4776e3f9ca7a"
     },
     "acceptance_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_relocated_notice_preserving_source_routes"
-  }
+  },
+  "package": "opencode",
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L38 `terminal(command=\"which -a opencode\")`; terminal and process is a Hermes Agent tool with no shell equivalent in the other harnesses",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "optional-skills/autonomous-ai-agents/opencode",
+  "publisher_pin": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"
 }

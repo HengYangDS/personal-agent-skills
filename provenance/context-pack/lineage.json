@@ -303,5 +303,11 @@
     "unchanged_UI": true,
     "historical_ancestry_proven": false,
     "native_lifecycle_acceptance": "Original isolated Codex/Claude/Hermes full read, same-ID update, withdrawal/refusal, restoration and exact two-file rollback accepted; live promotion pending."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of nimrodfisher/data-analytics-skills 06-workflow-optimization/context-packager @ 9449d363e1ae43cf1706c73bebc16774e339c427; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is nimrodfisher/data-analytics-skills 06-workflow-optimization/context-packager @ 9449d363e1ae43cf1706c73bebc16774e339c427 and the local changes are documented in this record (provenance/context-pack/full-publisher-host-adaptation.patch, provenance/context-pack/previous-entry-to-complete.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

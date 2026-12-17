@@ -383,5 +383,12 @@
       "hermes"
     ],
     "note": "The embedded copy of daymade promptfoo-evaluation drops the .security-scan-passed marker the publisher removed; the wshobson/agents evals changes (new fixtures) are reference material this package does not copy."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of daymade/claude-code-skills promptfoo-evaluation @ f9d3dec9af740d5114db5eca0db06eff27bcb263 (v3.24.0); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is daymade/claude-code-skills promptfoo-evaluation @ f9d3dec9af740d5114db5eca0db06eff27bcb263 and the local changes are documented in this record (provenance/router-benchmark-curator/full-procedure-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

@@ -241,5 +241,11 @@
     "rehearsal": "~/.local/state/skills-upgrade-20261127/c112/four/rehearsal/update.json (all steps pass; framework-designer's rollback via removal-framework-designer.json, pass)",
     "deployed": true,
     "note": "addyosmani/agent-skills 0.6.18's release commit e997ac5b is unsigned; the folder bytes are taken from its GitHub-verified signed parent 5695183d, identical at every path (2026-11-25 Addy decision). The host entry names the new revision."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of addyosmani/agent-skills skills/ci-cd-and-automation @ 5695183d6b0aa4b1573498273fe45288b22442e1 (0.6.18); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/ci-cd-and-automation @ 5695183d6b0aa4b1573498273fe45288b22442e1 and the local changes are documented in this record (provenance/nightly-runner/full-procedure-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

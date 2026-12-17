@@ -213,5 +213,11 @@
       "patch_reproduces_distribution": true,
       "inverse_returns_publisher_original": true
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of alibaba/open-code-review plugins/open-code-review/skills/open-code-review-delegate @ d4f568f71d3a9d5c5ec972791b1509e40cd31ad1 (v1.14.4); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is alibaba/open-code-review plugins/open-code-review/skills/open-code-review-delegate @ d4f568f71d3a9d5c5ec972791b1509e40cd31ad1 and the local changes are documented in this record (blocks: update_boundary, target_revision_adaptation_20261125, stable_source_review_20261006, stable_source_review_20261011).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "Apache-2.0"
 }

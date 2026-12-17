@@ -193,5 +193,11 @@
     "scope": "Preserve the publisher body and notice. Adopt inventory member comparison, exact ref reachability, and recovery-pin verification in the maintained host procedure.",
     "verification": "A focused Git fixture verified branch reachability, combined mode and content changes, and literal paths containing spaces and newlines. Original Manager update, rollback and reapply passed against the exact production preimage.",
     "native_lifecycle": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/native-hermes-reviewed-candidate-lifecycle.json"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of obra/superpowers @ 8ca22dba9a94f28898bbce59f2537ff4d87c747d (v6.4.2); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is obra/superpowers @ 8ca22dba9a94f28898bbce59f2537ff4d87c747d and the local changes are documented in this record (provenance/evidence-auditor/full-procedure-host-adaptation.patch, provenance/evidence-auditor/production-capture-20261121.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

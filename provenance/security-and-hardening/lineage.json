@@ -201,5 +201,11 @@
       "bytes": 4210,
       "sha256": "b04748eb82d4ff6512f8ddc00a00c2bf242efa46dbafaaddf45f6678ada7eb1a"
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of addyosmani/agent-skills skills/security-and-hardening @ 2686b620fc1fed2e8f60c704839c766b8594c6b6; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/security-and-hardening @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (provenance/security-and-hardening/publisher-refresh-20261125.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

@@ -166,5 +166,12 @@
     "rollback": "Revert this commit's package change and push; a same-ID update holds back references/; remove exactly the candidate-added file whose bytes and mode match this record, then update again (rehearsed). Returning the binding to addyosmani@0.6.13 directly needs force.",
     "correction": "Commit 3bdb627d copied the baseline into a nested skills/incremental-implementation/incremental-implementation by mistake; c07e319d removed it. The first production dry run therefore compared against the 11-25 candidate and reported content_changed=true.",
     "decided_by": "this session (owner of T-35) on the owner's 2026-12-02 「incremental-implementation 也一起做了」"
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/addyosmani/agent-skills",
+  "publisher_subpath": "skills/incremental-implementation",
+  "publisher_pin": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
 }

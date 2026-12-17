@@ -217,5 +217,12 @@
       "status": "exact original17 implementation files now in native managed package, two local extras preserved in historical evidence,14derived caches removed; no callers/holders",
       "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/native-import-full-source-20261002/legacy-helper-retirement-acceptance.json"
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of openai/skills skills/.curated/migrate-to-codex @ 49f948faa9258a0c61caceaf225e179651397431; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is openai/skills skills/.curated/migrate-to-codex @ 49f948faa9258a0c61caceaf225e179651397431 and the local changes are documented in this record (provenance/migrate-to-codex/complete-native-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "Apache-2.0",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

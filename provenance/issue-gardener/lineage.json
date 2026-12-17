@@ -149,5 +149,12 @@
     "closeout": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/live-package-closeout-acceptance.json",
     "publication": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/engineering-upstream-replacements/publication-acceptance.json",
     "native_reader_model_turns": 0
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of riekelt/technical-writer @ 85e53729dd959a2795d593d6769068e342cf3486 (v1.8.4); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is riekelt/technical-writer @ 85e53729dd959a2795d593d6769068e342cf3486 and the local changes are documented in this record (provenance/issue-gardener/full-publisher-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

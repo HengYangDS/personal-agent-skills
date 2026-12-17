@@ -226,5 +226,12 @@
       "method": "Exact no-follow hash/mode/inode/metadata manifest; files then deepest-empty directories; no private generated content or hashes read",
       "foreign_user_sessions_or_live_bindings_removed": false
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of xcrrr/claude-skills @ 145342ceff6318d2f5ffe8f95473fecc8b27d1e9; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is xcrrr/claude-skills @ 145342ceff6318d2f5ffe8f95473fecc8b27d1e9 and the local changes are documented in this record (provenance/data-cleaner/full-publisher-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

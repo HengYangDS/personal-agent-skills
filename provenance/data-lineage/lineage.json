@@ -236,5 +236,12 @@
       "retained_public_callers_and_inputs": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/migration-lineage-native-completion-20261002/native-finite-callers",
       "native_key_database_config_logs": "metadata-only; never read/hashed/copied"
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of j4flmao/agent-skills skills/data/data-lineage @ bee4cfce58544ee4cb602cd12a4be61ee8956886; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is j4flmao/agent-skills skills/data/data-lineage @ bee4cfce58544ee4cb602cd12a4be61ee8956886 and the local changes are documented in this record (provenance/data-lineage/complete-native-host-adaptation.patch, provenance/data-lineage/publisher-refresh-20261119.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

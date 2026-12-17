@@ -370,5 +370,11 @@
       "hermes"
     ],
     "note": "SKILL.md three-way merged without conflict (git merge-file: local, base, publisher)."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of Henrique-All/skills repo-cartographer @ 3fe0ae33812e8893fd27aeaeb448e1c9686dea7a (v2.8.1); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is Henrique-All/skills repo-cartographer @ 3fe0ae33812e8893fd27aeaeb448e1c9686dea7a and the local changes are documented in this record (blocks: same_name_source_review_2026_10_01, complete_publisher_replacement_20261006, stable_currency_review_20261006, publisher_update_20261128).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

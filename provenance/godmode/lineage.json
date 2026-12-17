@@ -299,5 +299,14 @@
     "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-h8.json (same-ID update, withdraw, restore, rollback, reapply; google-workspace's rollback, which removes its added scripts/_secure_storage.py, in rehearsal-gws-removal-reversed.json); local, git-ignored; all ok",
     "deployed": false,
     "note": "Live SKILL.md equals upstream 9f2ba1b74de (2026-09-21); the other six publisher files already equal v0.23.4; 303b2ce86be (2026-11-10) stopped telling the agent to load the Hermes .env."
-  }
+  },
+  "package": "godmode",
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L64 `# In execute_code — use the loader to avoid exec-scoping issues:`; execute_code is a Hermes Agent tool with no shell equivalent in the other harnesses",
+  "license_spdx": "AGPL-3.0-only",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "optional-skills/security/godmode",
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
 }

@@ -214,5 +214,11 @@
     "publisher_entry_git_blob": "cdb6a19a02b75761dc535a16b3b741fb4bd2d1fb",
     "note": "This is the first byte of the package that is neither the published text nor the pre-11-25 distribution; the divergence from the publisher is exactly this one heading line and is recorded here.",
     "supersedes": null
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of addyosmani/agent-skills skills/frontend-ui-engineering @ 2686b620fc1fed2e8f60c704839c766b8594c6b6; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/frontend-ui-engineering @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (blocks: host_adaptation, stable_currency_review_20261006, stable_source_review_20261015, stable_source_review_20261119).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

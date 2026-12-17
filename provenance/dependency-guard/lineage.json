@@ -168,5 +168,11 @@
     "origin": "Edited directly in the Skills Manager library by an authorized writer whose identity is not recorded; captured by the Manager's automatic backup f85a88bf8901512741ac2e4a53ce0207a7f31820.",
     "method": "Exact library bytes copied into this source; no reformatting. Not Root's or this session's authorship.",
     "reason": "Restore source and central parity, so consumers and the source agree and a native same-ID update cannot overwrite the edits."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of soumyaRauth/skills-hub @ 04afa1acf361dd21e8480d1e75e345d2b84120f1; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is soumyaRauth/skills-hub @ 04afa1acf361dd21e8480d1e75e345d2b84120f1 and the local changes are documented in this record (provenance/dependency-guard/full-publisher-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

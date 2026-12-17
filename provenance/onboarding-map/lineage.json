@@ -156,5 +156,12 @@
     "rehearsal": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/takeover-20261127/rehearsal-onboarding-map.json",
     "deployed": true,
     "note": "Between v2.12.0 and v2.14.18 the publisher changed only this folder's SKILL.md front-matter description (body, templates and analyzer byte-identical). The host entry replaces the publisher's name and description, so the three-way merge keeps the local front matter and moves the host-integration line to v2.14.18 at d3cc4c62; the existing host patch (heading, absolute script paths) is unchanged."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of alirezarezvani/claude-skills engineering/skills/codebase-onboarding @ d3cc4c620288c571a95efc898edc91f522acaa7f (v2.14.18); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is alirezarezvani/claude-skills engineering/skills/codebase-onboarding @ d3cc4c620288c571a95efc898edc91f522acaa7f and the local changes are documented in this record (provenance/onboarding-map/full-onboarding-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

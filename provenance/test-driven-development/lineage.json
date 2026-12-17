@@ -194,5 +194,11 @@
       "native-consumer-read.json": "fe27ffc66aab23ac9b7f1dd0b76d092049b19f398949128f7b8345a2d12dab1d",
       "isolated-source-history.bundle": "2bffe536871e34ac5a186a991b3158f6a3d3019f49b1df46509c7bf44f063f38"
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of addyosmani/agent-skills skills/test-driven-development @ 2686b620fc1fed2e8f60c704839c766b8594c6b6; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/test-driven-development @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (blocks: host_adaptation, stable_currency_review_20261006, stable_source_review_20261015, publisher_refresh_20261125).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

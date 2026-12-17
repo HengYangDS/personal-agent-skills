@@ -221,5 +221,11 @@
     "rehearsal": "~/.local/state/skills-upgrade-20261127/c112/four/rehearsal/update.json (all steps pass; framework-designer's rollback via removal-framework-designer.json, pass)",
     "deployed": true,
     "note": "v1.3.2's grilling SKILL.md adds one sentence and one phrase; both are ported into the host entry, which carries the grilling body. The two guides are the publisher's docs/productivity/grill-me.md and grilling.md."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of mattpocock/skills skills/productivity/grill-me @ d1478fcb140db0b93c0c8df17bcfd311844749d0 (v1.3.2); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is mattpocock/skills skills/productivity/grill-me @ d1478fcb140db0b93c0c8df17bcfd311844749d0 and the local changes are documented in this record (blocks: complete_source_adaptation_20261006, publisher_update_20261128).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

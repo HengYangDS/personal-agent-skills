@@ -41,5 +41,12 @@
   "retirement_condition": "Retire this distribution once the official source ships a per-package notice and a qualified native direct-source lifecycle exists.",
   "unproved": [
     "Byte parity of this package against the recorded publisher tree after any upstream release change; the complete record is the owner of that comparison."
-  ]
+  ],
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L30 `- Shared product, routing, compatibility, and evidence rules: `skill_view(name='omh-routing', file_path='re...`; skill_view is a Hermes Agent tool only (the omh plugin tools also exist only in Hermes Agent)",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/rlaope/oh-my-hermes",
+  "publisher_subpath": "skills/omh-cancel",
+  "publisher_pin": "61fcc33ba054331bfde535033313f09b31d5fb4e"
 }

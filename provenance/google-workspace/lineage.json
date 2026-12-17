@@ -302,5 +302,14 @@
     ],
     "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-h8.json (same-ID update, withdraw, restore, rollback, reapply; google-workspace's rollback, which removes its added scripts/_secure_storage.py, in rehearsal-gws-removal-reversed.json); local, git-ignored; all ok",
     "deployed": false
-  }
+  },
+  "package": "google-workspace",
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L323 `3. **Use the Gmail search syntax reference** for complex queries — load it with `skill_view(\"google-workspa...`; skill_view is a Hermes Agent tool with no shell equivalent in the other harnesses",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "skills/productivity/google-workspace",
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
 }

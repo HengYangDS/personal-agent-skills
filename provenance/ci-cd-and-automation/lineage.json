@@ -160,5 +160,11 @@
       "bytes": 2581,
       "sha256": "604c2277378bb10f9d961c3a4e4c55fab19f11373d0a980ede041f2bffa27e0c"
     }
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of addyosmani/agent-skills skills/ci-cd-and-automation @ 2686b620fc1fed2e8f60c704839c766b8594c6b6; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/ci-cd-and-automation @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (provenance/ci-cd-and-automation/publisher-refresh-20261119.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

@@ -335,5 +335,12 @@
       "hermes"
     ],
     "note": "The package embeds the publisher SKILL.md and references/openlineage-integration.md verbatim under references/data-lineage/; both replaced with the latest text. Local SKILL.md unchanged."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of j4flmao/agent-skills skills/data/data-lineage @ bee4cfce58544ee4cb602cd12a4be61ee8956886 (main); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is j4flmao/agent-skills skills/data/data-lineage @ bee4cfce58544ee4cb602cd12a4be61ee8956886 and the local changes are documented in this record (provenance/quant-data-lineage/full-procedure-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

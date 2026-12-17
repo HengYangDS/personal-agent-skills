@@ -166,5 +166,11 @@
     "historical_ancestry_or_comparative_gain_not_claimed": true,
     "native_consumers": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/ci-fixer/native-consumer-acceptance.json",
     "native_update": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/ci-fixer/live-native-update-acceptance.json"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of warpdotdev/common-skills .agents/skills/diagnose-ci-failures @ 69b4753651ab7fab518c82be087b9f1d5b966631; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is warpdotdev/common-skills .agents/skills/diagnose-ci-failures @ 69b4753651ab7fab518c82be087b9f1d5b966631 and the local changes are documented in this record (provenance/ci-fixer/warp-full-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

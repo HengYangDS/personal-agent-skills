@@ -172,5 +172,12 @@
       "hermes"
     ],
     "note": "Ponytail 5 (publisher PR #1061, 2026-10-08) redefined ponytail-review from an over-engineering-only review to a full quality review (correct, safe, holds under load, tested, fast, lean). The embedded publisher body is replaced; the local description now states the new scope and keeps the local trigger phrases; references/operating-contract.md is rewritten for the new procedure, keeping its evidence and no-edit boundaries. Changes the Skill's behaviour in Claude Code, Codex and Hermes."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of DietrichGebert/ponytail .openclaw/skills/ponytail-review @ 7801d061243d7b753bad0e0b3c057cd250b11755 (v5.3.3); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is DietrichGebert/ponytail .openclaw/skills/ponytail-review @ 7801d061243d7b753bad0e0b3c057cd250b11755 and the local changes are documented in this record (blocks: stable_upstream_review_2026_09_28, complete_publisher_restoration_2026_10_06, publisher_update_20261128).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

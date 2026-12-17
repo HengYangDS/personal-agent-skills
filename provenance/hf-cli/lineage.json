@@ -24,5 +24,12 @@
   "retirement_condition": "Retire this distribution if the CLI gains a repository-hosted source that the original Skills Manager can track directly.",
   "unproved": [
     "Byte parity with a fresh `hf skills add` output was not tested on this host; the `hf` name resolves to an unrelated `helmfile` alias here, so the generator was not run."
-  ]
+  ],
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "Apache-2.0",
+  "publisher_url": "https://github.com/huggingface/huggingface_hub",
+  "publisher_subpath": "",
+  "publisher_pin": "v2.4.0"
 }

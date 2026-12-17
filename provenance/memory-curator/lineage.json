@@ -265,5 +265,12 @@
       "codex"
     ],
     "note": "SKILL.md three-way merged without conflict (git merge-file: local, base, publisher); the publisher moved the review steps into the new references/review-procedure.md. Rollback removes that added file through the verified-removal path (rehearsal-memory-curator-removal-reversed.json)."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of stark-ai-de/agent-skills skills/codex-operations/codex-memory-curator @ af1b328c769621d8ee41f47f5331a0cdf3fd4b7f (v0.35.0); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is stark-ai-de/agent-skills skills/codex-operations/codex-memory-curator @ af1b328c769621d8ee41f47f5331a0cdf3fd4b7f and the local changes are documented in this record (provenance/memory-curator/complete-native-host-adaptation.patch, provenance/memory-curator/episodic-retirement-20261016.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "Apache-2.0",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

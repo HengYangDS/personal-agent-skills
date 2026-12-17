@@ -163,5 +163,12 @@
     "owner_words": "2026-11-28 08:02:39 「同意退役原作者已删掉的」",
     "change": "related_skills drops notion, retired from the library; SKILL.md now equals hermes-agent v0.23.4 skills/productivity/document-to-action-items/SKILL.md (the publisher_update_20261128 merge had kept notion only because the Skill existed)",
     "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-d2a.json (local, git-ignored; all ok)"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of NousResearch/hermes-agent skills/productivity/document-to-action-items @ 8fc0374447313e276f6b9a2764bfc750190c966a (v0.23.4); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is NousResearch/hermes-agent skills/productivity/document-to-action-items @ 8fc0374447313e276f6b9a2764bfc750190c966a and the local changes are documented in this record (blocks: publisher_update_20261128).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

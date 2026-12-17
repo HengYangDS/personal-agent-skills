@@ -106,5 +106,11 @@
     "recovery_HEAD": "bf41e409c4dfa09f1882c05bb284c1c2a8d83bf3",
     "snapshot_tag": "sm-v-20261006-011857-bf41e40",
     "durable_evidence_HEAD": "891f849e22bc523dd598a07501948e65a55533f3"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of imtiazrayhan/agentscamp-library skills/analysis-memo-writer @ 6a09b584ac3b1a8c1fc4f96844141b6260d6926c; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is imtiazrayhan/agentscamp-library skills/analysis-memo-writer @ 6a09b584ac3b1a8c1fc4f96844141b6260d6926c and the local changes are documented in this record (blocks: complete_source_repair_2026_10_06).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

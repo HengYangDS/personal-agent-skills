@@ -186,5 +186,11 @@
     "root_notice_sha256_unchanged": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
     "frontmatter_manual_only_preserved": "disable-model-invocation: true; agents/openai.yaml unchanged",
     "isolated_rehearsal": "build/runtime/work/takeover-20261127/pick-ui-cdc447ac/rehearsal-update.json (local, git-ignored; Manager 1.44.0 under a fixture HOME: install, update, withdraw, restore, roll back, reapply; same ID; claude_code and codex reads matched at every step)"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of emilkowalski/skills skills/pick-ui-library @ cdc447ac47ade70daa931b5134a56f9ba0b26e95; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is emilkowalski/skills skills/pick-ui-library @ cdc447ac47ade70daa931b5134a56f9ba0b26e95 and the local changes are documented in this record (provenance/pick-ui-library/native-codex-manual-policy.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

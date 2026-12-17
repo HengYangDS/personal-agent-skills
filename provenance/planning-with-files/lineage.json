@@ -1039,5 +1039,12 @@
     "deployed": [
       "codex"
     ]
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of OthmanAdi/planning-with-files .codex/skills/planning-with-files @ fcd8e8c (v3.29.3); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is OthmanAdi/planning-with-files .codex/skills/planning-with-files @ fcd8e8c and the local changes are documented in this record (provenance/planning-with-files/host-adaptation-v3.21.0.patch, provenance/planning-with-files/host-adaptation.patch, provenance/planning-with-files/native-execution-owner.patch, provenance/planning-with-files/native-review-fix.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

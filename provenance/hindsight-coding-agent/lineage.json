@@ -303,5 +303,12 @@
     "split": "0.9.0 splits the Skill: this one is everyday use and names hindsight-coding-agent-setup for installing, configuring and troubleshooting, which the 0.8.8 text held. The setup Skill is published beside it (skills/hindsight-coding-agent-setup) and deployed to the same nine agents, so they keep that content.",
     "rehearsal": "build/runtime/work/takeover-20261127/ninth-20261129/rehearsal-update.json steps 1-4 (install, update, withdraw, restore) and rehearsal-hca-removal-reversed.json (roles swapped: update that drops LICENSE.Hindsight by verified removal, withdraw, restore, rollback, reapply), all ok with one ID",
     "rollback": "Remove LICENSE.Hindsight from the library copy after checking its bytes, then same-ID update from a commit holding the 0.8.8 SKILL.md alone."
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/vectorize-io/hindsight",
+  "publisher_subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent",
+  "publisher_pin": "bd3ecdde448909a1b8af02a69c81618991a4c3f3"
 }

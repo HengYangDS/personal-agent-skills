@@ -203,5 +203,11 @@
     },
     "defect": "It requires the plugin-eval CLI, which is not on PATH here, so it cannot run on Hermes, its only deployment; Codex gets the official skill from its plugin-eval plugin.",
     "decided": "2026-12-15, the owner approved the per-package handling table"
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Upstream openai/plugins (plugins/plugin-eval/skills/improve-skill) is unusable on this host, so this package is maintained here.",
+  "no_upstream_evidence": "Defect recorded on 2026-12-15: It requires the plugin-eval CLI, which is not on PATH here, so it cannot run on Hermes, its only deployment; Codex gets the official skill from its plugin-eval plugin.",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

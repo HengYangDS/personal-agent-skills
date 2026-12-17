@@ -2542,5 +2542,12 @@
         "adaptation_patch_sha256": "25dd584b162e6730186e92431376208d5170576d5a9b1ab693cd375749655253"
       }
     }
-  ]
+  ],
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of remotion-dev/skills skills/remotion-best-practices @ a3f4098a2afd0e13f6a6f8c8760e275f75457ea9 (main snapshot declaring 4.0.547); local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is remotion-dev/skills skills/remotion-best-practices @ a3f4098a2afd0e13f6a6f8c8760e275f75457ea9 and the local changes are documented in this record (provenance/remotion-best-practices/full-host-adaptation.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }

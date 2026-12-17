@@ -28,5 +28,12 @@
     "necessity": "The plugin installs this Skill only in the agents it syncs (claude_code, codex, cursor, qwen_code). The nine other agents that read hindsight-coding-agent (hermes, jetbrains_codex, junie, muse_code, omp_agent, opencode, qoder, trae_cn, workbuddy) had its content inside the 0.8.8 text; 0.9.0 moves it here and the everyday Skill names it.",
     "rehearsal": "build/runtime/work/takeover-20261127/ninth-20261129/rehearsal-new-deploy.json (install, deploy, withdraw, restore, rollback, reapply) and rehearsal-new-remove.json (remove from the library and restore), all ok",
     "update_route": "Take the publisher file unchanged at each npm release, keep the notice, sign, then same-ID update in the library."
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/vectorize-io/hindsight",
+  "publisher_subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup",
+  "publisher_pin": "bd3ecdde448909a1b8af02a69c81618991a4c3f3"
 }

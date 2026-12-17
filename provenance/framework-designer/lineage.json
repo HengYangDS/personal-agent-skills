@@ -254,5 +254,11 @@
     "rehearsal": "~/.local/state/skills-upgrade-20261127/c112/four/rehearsal/update.json (all steps pass; framework-designer's rollback via removal-framework-designer.json, pass)",
     "deployed": true,
     "note": "framework-builder has no releases; main 2fa7dbd9 (2026-11-15) is unsigned. All 28 source files are kept below references/framework-builder/ (SKILL.md as publisher-SKILL.md); the Film & Audio example is three-way merged keeping its local entry link, its original refreshed; the host entry and NOTICE follow (1,250+, new commit and blob)."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of framework-creator/framework-builder @ 2fa7dbd93f091819b8dbb5d31c77e2ece83fb1ea; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is framework-creator/framework-builder @ 2fa7dbd93f091819b8dbb5d31c77e2ece83fb1ea and the local changes are documented in this record (blocks: observed_replacement_context, publisher_update_20261128).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

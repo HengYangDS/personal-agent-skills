@@ -244,5 +244,11 @@
     "local_receipt_owner": "provenance/publisher-release-20261204-addy-0.6.19.json",
     "local_receipt_sha256": "0d513884eb190ed9db5574bda8b5ee45215deb43cacbcc49b34522be370aa26e",
     "host_adaptation": "Local bytes are the 0.6.19 entry with the Documentation Drift section rewritten to the Verified / Stale / Unverified verdict form and the description line changed to match. Measured: the 20261119 patch applies 4 of its 5 hunks to the 0.6.19 entry and fails on the Drift hunk, which the rewrite replaces. The publisher original is preserved beside this record."
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of addyosmani/agent-skills skills/documentation-and-adrs @ 2686b620fc1fed2e8f60c704839c766b8594c6b6; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/documentation-and-adrs @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (provenance/documentation-and-adrs/publisher-refresh-20261119.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT"
 }

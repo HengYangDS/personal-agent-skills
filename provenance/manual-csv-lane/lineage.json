@@ -212,5 +212,12 @@
     ],
     "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/short-entry-upstream-replacements/data-quant-complete-source-fit-20261002/complete-original-package-capture-dry-run.json",
     "no_miss_originality_orpopularity_only_admission": true
-  }
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of duckdb/duckdb-skills skills/convert-file @ 7feda8e01e22bc0886c86123f3884947e36d8c69; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is duckdb/duckdb-skills skills/convert-file @ 7feda8e01e22bc0886c86123f3884947e36d8c69 and the local changes are documented in this record (provenance/manual-csv-lane/complete-native-host-integration.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z"
 }
