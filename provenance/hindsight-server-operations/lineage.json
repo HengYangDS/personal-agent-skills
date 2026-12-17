@@ -4,7 +4,9 @@
   "state": "Owned",
   "owned_reason": "created on this host on 2026-12-11 (SKILL.md birth time 13:58 local; no Hermes usage record) by Hermes Agent's background skill review; collected into this repository on 2026-12-17 at the owner's instruction (「全按建议」).",
   "no_upstream_evidence": "On 2026-12-17 the official hindsightai/hindsight repository ships hindsight-self-hosted (store, recall and reflect against a self-hosted server) and the coding-agent setup skills; none covers operating the server itself (launchd daemon, profile env, attributing jobs to models, repairing paused mental models). Hermes Agent origin/main ships no skill of this name.",
-  "scope": "portable: curl against the local Hindsight API, launchd and Ollama checks; no Hermes-only tool",
+  "scope": "portable",
+  "scope_evidence": "portable: curl against the local Hindsight API, launchd and Ollama checks; no Hermes-only tool",
+  "license_spdx": "unknown",
   "moved_from": {
     "path": "~/.hermes/skills/hindsight-server-operations",
     "backup": "/tmp/sk-own44/backup-hermes-40batch-20261217/hindsight-server-operations"

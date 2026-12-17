@@ -4,7 +4,9 @@
   "state": "Owned",
   "owned_reason": "created on this host on 2026-12-10 by Hermes Agent's skill writer (Hermes usage record created_at 2026-12-10T14:30:09Z); its body was extended on 2026-12-16 by merging 11 queued background-review proposals, approved by the owner (「按建议处理」「写入」).",
   "no_upstream_evidence": "On 2026-12-16 `skills-manager-cli skills search` returned no same-purpose package, and Hermes Agent origin/main ships no skill of this name.",
-  "scope": "portable: every step is a shell, git or kopia command; it names Hermes only as one observed tool (hermes doctor's size figure)",
+  "scope": "portable",
+  "scope_evidence": "portable: every step is a shell, git or kopia command; it names Hermes only as one observed tool (hermes doctor's size figure)",
+  "license_spdx": "unknown",
   "moved_from": {
     "path": "~/.hermes/skills/backup-and-restore-verification",
     "backup": "/tmp/sk-own44/backup-hermes-backupskills-20261216/backup-and-restore-verification"

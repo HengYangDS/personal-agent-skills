@@ -66,3 +66,61 @@ Deno.test("no two packages claim the same skill name", async () => {
     );
   }
 });
+
+// Lineage minimal schema (AGENTS.md, "Keep one source class per package"):
+// new packages, Owned packages, and any legacy record whose bytes changed since
+// the 2026-12-17 baseline must carry these fields.
+const LINEAGE_MINIMAL_FIELDS = [
+  "package",
+  "state",
+  "scope",
+  "scope_evidence",
+  "license_spdx",
+  "observed_at_utc",
+];
+const STATES = new Set(["Upstream", "Owned"]);
+const SCOPES = new Set(["portable", "bound"]);
+
+async function sha256Hex(text: string): Promise<string> {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+Deno.test("new and changed lineage records carry the minimal schema", async () => {
+  const baseline = await Deno.readTextFile(
+    new URL("provenance/lineage-legacy-20261217.txt", repository),
+  );
+  const legacy = new Map(
+    baseline.split(/\r?\n/).filter((line) => line && !line.startsWith("#")).map((line) => {
+      const [name, digest] = line.trim().split(/\s+/);
+      return [name, digest] as const;
+    }),
+  );
+  const problems: string[] = [];
+  for (const name of await skillDirectories()) {
+    const text = await Deno.readTextFile(new URL(`provenance/${name}/lineage.json`, repository));
+    if (legacy.get(name) === await sha256Hex(text)) continue;
+    const record = JSON.parse(text);
+    const requireString = (field: string, allowEmpty = false) => {
+      const value = record[field];
+      if (typeof value !== "string" || (!allowEmpty && value.trim() === "")) {
+        problems.push(`${name}: ${field}`);
+      }
+    };
+    for (const field of LINEAGE_MINIMAL_FIELDS) requireString(field);
+    if (!STATES.has(record.state)) problems.push(`${name}: state must be Upstream or Owned`);
+    if (!SCOPES.has(record.scope)) problems.push(`${name}: scope must be portable or bound`);
+    if (record.state === "Owned") {
+      requireString("owned_reason");
+      requireString("no_upstream_evidence");
+    }
+    if (record.state === "Upstream") {
+      requireString("publisher_url");
+      requireString("publisher_subpath", true);
+      requireString("publisher_pin");
+    }
+  }
+  if (problems.length > 0) {
+    throw new Error(`Lineage records missing the minimal schema: ${problems.join("; ")}`);
+  }
+});

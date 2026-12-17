@@ -4,7 +4,9 @@
   "state": "Owned",
   "owned_reason": "created on this host: Hermes Agent's background review wrote the content into the bundled hermes-agent skill under ~/.hermes/skills/autonomous-ai-agents/hermes-agent between 2026-10 and 2026-12-15; the owner confirmed on 2026-12-16 that it was written by Hermes' background review, not by hand.",
   "no_upstream_evidence": "On 2026-12-16 the official hermes-agent skill (v1.0.3 and origin/main e84079c395) and the official docs under apps/docs/content/en were searched for each topic; the cron guide covers delivery targets, nothing sent, failure_deliver and catch-up, and the skills guide covers /skills pending|approve, but none carries the runtime location, doctor false positives, partial-download triage, health-check baseline, gateway ticket, stuck download job or queue-apply procedures kept here.",
-  "scope": "portable: every step is a shell command; Hermes-only tool calls carry a shell equivalent in SKILL.md",
+  "scope": "portable",
+  "scope_evidence": "portable: every step is a shell command; Hermes-only tool calls carry a shell equivalent in SKILL.md",
+  "license_spdx": "unknown",
   "moved_from": {
     "path": "~/.hermes/skills/autonomous-ai-agents/hermes-agent",
     "backup": "/tmp/sk-own44/backup-hermes-agent-20261216/hermes-agent.local",

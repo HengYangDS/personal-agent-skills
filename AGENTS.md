@@ -50,9 +50,16 @@ There is no third state. Local changes to an upstream package are not kept: a ho
 
 `deno task test` checks the portable part of this contract against this checkout alone: every package has a parsing lineage record, and no two packages claim one name. It does not read the Manager library, prove a record's publisher currency, or replace the consumer acceptance below.
 
+Lineage minimal schema (recorded 2026-12-17): every package added from that date, every `Owned` record, and any legacy record whose bytes change is held to these fields in `provenance/<name>/lineage.json`:
+
+- `package` — the `skills/<name>` directory name; `state` — `Upstream` or `Owned`; `scope` — `portable` or `bound`; `scope_evidence` — the declaration or exact body reference behind the scope; `license_spdx` — an SPDX identifier, or `unknown` when no licence is declared; `observed_at_utc` — ISO 8601 UTC time of the observation.
+- `Owned` also needs `owned_reason` and `no_upstream_evidence`, both non-empty; `Upstream` also needs `publisher_url`, `publisher_subpath` (may be empty) and `publisher_pin` (commit SHA or tag).
+
+The 199 legacy records not yet backfilled are listed with their record digests in `provenance/lineage-legacy-20261217.txt`; backfill a record and remove its line in the same change. Tree hashes and file tables are computed from the pin when needed, not added for this schema.
+
 ## Scope and channel
 
-Every package also carries a scope: portable, or bound to one harness. Scope is declared by the package — its `compatibility` frontmatter naming an intended product, or body references to facilities only that harness has — not inferred from the publishing repository. When evidence is insufficient, classify as portable and let acceptance determine fit; record the outcome in the workstation standard's registry. Owned packages are written portable unless the need itself binds them to one harness; a bound package's lineage states that need, and it deploys only to that harness. A publisher that ships a cross-harness plugin with hooks, commands or servers is distributed through each harness's plugin channel, not duplicated here; the workstation standard (the rules repository's `skills.md`) owns the channel table, sync rules and acceptance.
+Every package also carries a scope: portable, or bound to one harness. Scope is declared by the package — its `compatibility` frontmatter naming an intended product, or body references to facilities only that harness has — not inferred from the publishing repository. When evidence is insufficient, classify as portable and let acceptance determine fit; record the outcome in the workstation standard's registry. Owned packages are written portable unless the need itself binds them to one harness; a bound package's lineage states that need, and it deploys only to that harness. A publisher that ships a cross-harness plugin with hooks, commands or servers is distributed through each harness's plugin channel, not duplicated here; the workstation standard (`~/projects/agent-skills/STANDARD.md`) owns the channel table, sync rules and acceptance.
 
 ## Change and restore one native owner
 
