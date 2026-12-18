@@ -113,5 +113,14 @@
     "reviewed_entry_sha256": "62f102e8554b25716dccef0ffab4572d4e3eaf05ccc76562d33a065bc9c521fb",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
-  }
+  },
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L30-31 resolves its bundled script only as `$CODEX_HOME/skills/jupyter-notebook/scripts/new_notebook.py`, and L34 says skills install under `$CODEX_HOME/skills`; no other host path is given",
+  "scope_harness": "codex",
+  "license_spdx": "Apache-2.0",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/openai/skills",
+  "publisher_subpath": "skills/.curated/jupyter-notebook",
+  "publisher_pin": "49f948faa9258a0c61caceaf225e179651397431"
 }

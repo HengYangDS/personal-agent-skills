@@ -152,5 +152,13 @@
     },
     "reason": "No Manager row or consumer used this skills/ copy. Publisher packages install from their official source, not from this repository.",
     "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `writing-clearly-and-concisely`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "unknown",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/obra/the-elements-of-style",
+  "publisher_subpath": "skills/writing-clearly-and-concisely",
+  "publisher_pin": "05fc4f0d2b97b7c042dd9949ad658568e4a1324e"
 }

@@ -1,0 +1,12 @@
+{
+  "package": "codex-memory-curator",
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: agents/openai.yaml L9 declares `policy.products: [CODEX]`, and SKILL.md L61 inspects the memories under `${CODEX_HOME:-$HOME/.codex}`",
+  "scope_harness": "codex",
+  "license_spdx": "Apache-2.0",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/stark-ai-de/agent-skills",
+  "publisher_subpath": "skills/codex-operations/codex-memory-curator",
+  "publisher_pin": "328438df3e77cb837c1f976dd4c49bbe54bf0940"
+}

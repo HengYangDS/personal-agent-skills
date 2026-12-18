@@ -6141,5 +6141,13 @@
         "next_action": "Publish this existing source lineage and current progress update, verify full affected remote bodies, then close only this changed batch without repeating accepted trials."
       }
     }
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `fireworks-tech-graph`) names no managed harness as its product and calls no tool or path that only one managed harness has; `~/.claude/skills` appears in README install notes; SKILL.md says to substitute the skill directory path on other hosts (2026-12-15 review); tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
+  "publisher_subpath": "skills/fireworks-tech-graph",
+  "publisher_pin": "ea534c2d2817d43e4c02fe0ea9f67dfced6dece3",
+  "scope_observed_at_utc": "2026-12-18T21:11:54Z"
 }

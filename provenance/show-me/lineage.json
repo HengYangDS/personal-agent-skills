@@ -89,5 +89,13 @@
     },
     "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
     "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `show-me`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/humanlayer/skills",
+  "publisher_subpath": "plugins/show-me/skills/show-me",
+  "publisher_pin": "4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329",
+  "scope_observed_at_utc": "2026-12-18T21:11:54Z"
 }

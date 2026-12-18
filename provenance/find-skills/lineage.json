@@ -336,5 +336,13 @@
       "all_safe_unique_CRC_bytes_modes_verified": true
     },
     "supersedes_current_summary_only": "The20261017 direct-author binding supersedes the older notice-only PAS distribution. The mirror remains retired. Current entry and root notice already equal official stable1.7.4; native no-force tag retarget is held for the root-notice packaging gap. No publisher text, source choice, ID, license, Agent policy or runtime changed."
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `find-skills`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/vercel-labs/skills",
+  "publisher_subpath": "skills/find-skills",
+  "publisher_pin": "671e8c320810d36fed80fac5f1a2c1bf7e82d812",
+  "scope_observed_at_utc": "2026-12-18T21:11:54Z"
 }

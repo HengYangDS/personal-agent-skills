@@ -141,5 +141,13 @@
     "budget": "2/2 closed",
     "old_receipts_and_full_package_preserved": true,
     "otherAgent_model_UI_and_keyring_no_prompt_boundaries_unproved": true
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `humanizer-zh`) names no managed harness as its product and calls no tool or path that only one managed harness has; `~/.claude/skills` appears only in README install notes; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/op7418/Humanizer-zh",
+  "publisher_subpath": "",
+  "publisher_pin": "f4518a8eab97b8bfebc66a89d34320a89bef6930"
 }

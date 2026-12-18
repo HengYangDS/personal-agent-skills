@@ -137,5 +137,14 @@
     },
     "reason": "No Manager row or consumer used this skills/ copy. Publisher packages install from their official source, not from this repository.",
     "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
-  }
+  },
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: the need itself is a Codex tool: the description is 'Build a composable CLI for Codex…', and SKILL.md L146 writes the companion skill at `$CODEX_HOME/skills/<tool-name>/SKILL.md` for future Codex threads",
+  "scope_harness": "codex",
+  "license_spdx": "Apache-2.0",
+  "publisher_url": "https://github.com/openai/skills",
+  "publisher_subpath": "skills/.curated/cli-creator",
+  "publisher_pin": "49f948faa9258a0c61caceaf225e179651397431",
+  "scope_observed_at_utc": "2026-12-18T21:11:54Z"
 }

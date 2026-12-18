@@ -309,5 +309,15 @@
     "complete_original_entry_unchanged": true,
     "root_notice_retained_in_original_provenance_not_direct_subtree": true,
     "new_installation_deployment_or_warm_lifecycle_claim": false
-  }
+  },
+  "package": "manage-skills",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `manage-skills`) names no managed harness as its product and calls no tool or path that only one managed harness has; `~/.claude/skills` in SKILL.md L211-217 is an example adopt target; the CLI serves every agent; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "license_source": "this record's earlier publisher fields",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/xingkongliang/skills-manager",
+  "publisher_subpath": "skills/manage-skills",
+  "publisher_pin": "172ba80bf2fba235be32a5ee508c7e2556a1da8c"
 }

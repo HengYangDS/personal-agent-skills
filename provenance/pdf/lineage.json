@@ -152,5 +152,15 @@
     "every_publisher_file_and_selected_file_sha256_blob_mode_verified": true,
     "adaptation_replay_exact": "Unmodified official package",
     "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/bilingual-writing-media-capabilities/closeout-full-package-and-link-verification.json"
-  }
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `ocr-and-documents`) names no managed harness as its product and calls no tool or path that only one managed harness has; SKILL.md runs its bundled Python scripts; `web_extract` in references/ocr-extraction.md L15-18 is a first try for URL inputs, with local extractors as the stated fallback; frontmatter `metadata.hermes` holds tags only; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "skills/productivity/pdf",
+  "publisher_pin": "df9014d778a53498d6caa23b635a5ae5a13f25b9",
+  "library_folder": "ocr-and-documents",
+  "library_package_20261219": "The Manager name pdf now refers to the Hermes Agent skills/productivity/pdf package at library folder ocr-and-documents. The fields above this note describe the retired openai/skills pdf package, removed from the library on 2026-12-16; provenance/ocr-and-documents/ describes this repository's own ocr-and-documents copy, not the library package."
 }

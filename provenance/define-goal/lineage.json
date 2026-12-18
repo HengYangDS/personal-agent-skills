@@ -88,5 +88,14 @@
     "reviewed_entry_sha256": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30",
     "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
     "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
-  }
+  },
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L42-43 calls `get_goal` and `create_goal`, Codex's goal tools (`codex features list` on 2026-12-19: goals stable, true); no other managed harness has them",
+  "scope_harness": "codex",
+  "license_spdx": "Apache-2.0",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/openai/skills",
+  "publisher_subpath": "skills/.curated/define-goal",
+  "publisher_pin": "49f948faa9258a0c61caceaf225e179651397431"
 }
