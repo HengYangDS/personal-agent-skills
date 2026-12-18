@@ -221,8 +221,9 @@
   "state": "Owned",
   "owned_reason": "Owned as a local host adaptation of openai/skills skills/.curated/migrate-to-codex @ 49f948faa9258a0c61caceaf225e179651397431; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is openai/skills skills/.curated/migrate-to-codex @ 49f948faa9258a0c61caceaf225e179651397431 and the local changes are documented in this record (provenance/migrate-to-codex/complete-native-host-adaptation.patch).",
-  "scope": "portable",
-  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "scope": "bound",
+  "scope_harness": "codex",
+  "scope_evidence": "bound: the need itself is bound to Codex. The description is \"Migrate supported instruction files, skills, agents, and MCP config into Codex project and global files\" and the body starts by using Codex's built-in TODO/task list tool and writes Codex artifacts only; deployed only on codex. Owner's 12-15 rule: an Owned package is bound only when the need itself is bound to one harness (skills-audit/review-per-spec-20261215.md called it portable; corrected 2026-12-18 under STANDARD.md)",
   "license_spdx": "Apache-2.0",
-  "observed_at_utc": "2026-12-17T21:21:48Z"
+  "observed_at_utc": "2026-12-18T15:56:33Z"
 }
