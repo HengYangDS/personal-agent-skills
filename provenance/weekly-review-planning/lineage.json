@@ -135,11 +135,12 @@
     "deployed": false
   },
   "state": "Upstream",
-  "scope": "portable",
-  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "scope": "bound",
+  "scope_evidence": "bound: frontmatter L8-L9 `metadata: hermes:` names Hermes Agent, and the skill ships from NousResearch/hermes-agent skills/productivity/weekly-review-planning; deployed only on hermes (skills-audit/review-per-spec-20261215.md L284).",
   "license_spdx": "MIT",
-  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "observed_at_utc": "2026-12-18T14:27:32Z",
   "publisher_url": "https://github.com/NousResearch/hermes-agent",
   "publisher_subpath": "skills/productivity/weekly-review-planning",
-  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a",
+  "scope_harness": "hermes"
 }

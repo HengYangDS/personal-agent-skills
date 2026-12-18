@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-lineage-v1",
   "package": "codex-thread-messaging",
-  "observed_at_utc": "2026-10-15T14:53:48.314Z",
+  "observed_at_utc": "2026-12-18T14:27:32Z",
   "source_class": "Local handoff and necessary local maintenance, not vendor Skill restoration.",
   "publisher_original_proven": false,
   "authorship": {
@@ -264,7 +264,8 @@
   "state": "Owned",
   "owned_reason": "Created on this host (2026-12-15 source-state decision): Added as a new package by commit 94cf814d (2026-10-15) after on-host tests by a Claude Code session.",
   "no_upstream_evidence": "No upstream source found: the 2026-12-15 source-state review recorded reason created here, and the creation evidence above found no prior download, clone, copy or web search of the name.",
-  "scope": "portable",
-  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "unknown"
+  "scope": "bound",
+  "scope_evidence": "bound: Owned; description (SKILL.md L3) names the consumer: 'Use when Claude Code needs to send an authorized question to an existing local Codex thread and read its correlated final reply'; deployed only on claude_code (skills-audit/review-per-spec-20261215.md L85).",
+  "license_spdx": "unknown",
+  "scope_harness": "claude_code"
 }

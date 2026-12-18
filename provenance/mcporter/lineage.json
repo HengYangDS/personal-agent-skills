@@ -113,11 +113,10 @@
     "running_Agent_use_or_whole_goal_acceptance": false
   },
   "state": "Upstream",
-  "scope": "bound",
-  "scope_evidence": "bound: SKILL.md L123 `- OAuth auth may require interactive browser flow — use `terminal(command=\"mcporter auth <server>\", pty=tru...`; terminal (pty=true) is a Hermes Agent tool with no shell equivalent in the other harnesses",
-  "scope_harness": "hermes",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed Manager copy (source openclaw/openclaw since 2026-12-15, handover.md entry 31) declares metadata.openclaw and calls only shell CLIs; no managed harness is named and no harness-only tool call appears; classified like the other openclaw-source packages (apple-notes, github, openhue, songsee, xurl). The 2026-12-17 bound/hermes evidence quoted personal-agent-skills/skills/mcporter/SKILL.md, the Hermes 2.0.0 copy, not the installed copy.",
   "license_spdx": "MIT",
-  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "observed_at_utc": "2026-12-18T14:27:32Z",
   "publisher_url": "https://github.com/NousResearch/hermes-agent",
   "publisher_subpath": "optional-skills/mcp/mcporter",
   "publisher_pin": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"

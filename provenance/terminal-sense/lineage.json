@@ -1,7 +1,7 @@
 {
   "schema_version": "personal-agent-skill-active-provenance-capture-v1",
   "package": "terminal-sense",
-  "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
+  "observed_at_utc": "2026-12-18T14:27:32Z",
   "admission_status": "exact active one-file package source-selected and Manager-deployed to Codex without content change",
   "source_class": "exact current active package locally versioned; historical authorship and publisher ancestry unresolved",
   "publisher_original_proven": false,
@@ -126,7 +126,8 @@
   "state": "Owned",
   "owned_reason": "Created on this host (2026-12-15 source-state decision): First written on this host at 2026-07-03T15:57Z: a Codex agent wrote it with apply_patch in the Codex session archive that starts 2026-07-03 (see the archive path already in this record); no download, clone, copy or web search of the name preceded the write.",
   "no_upstream_evidence": "Name search on 2026-09-26 via installed skills CLI skills.sh catalog search, authenticated GitHub code search, pinned primary-source readback for exact-name leads: Name searches did not select a publisher source; the later exact-byte local source selection is recorded below. Exact-name leads examined: 0.",
-  "scope": "portable",
-  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "unknown"
+  "scope": "bound",
+  "scope_evidence": "bound: Owned; body L17-L19 routes repository, process and host work through `exec_command` and Codex App tools; deployed only on codex (skills-audit/review-per-spec-20261215.md L274).",
+  "license_spdx": "unknown",
+  "scope_harness": "codex"
 }
