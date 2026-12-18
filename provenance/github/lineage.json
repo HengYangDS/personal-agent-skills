@@ -533,8 +533,23 @@
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
   "license_spdx": "MIT",
-  "observed_at_utc": "2026-12-17T21:21:48Z",
-  "publisher_url": "https://github.com/NousResearch/hermes-agent",
-  "publisher_subpath": "skills/software-development/github",
-  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
+  "observed_at_utc": "2026-12-18T20:25:06Z",
+  "publisher_url": "https://github.com/openclaw/openclaw",
+  "publisher_subpath": "skills/github",
+  "publisher_pin": "f344db3cbb2f3e5ab0dbcafc537d54db38a7e729",
+  "publisher_binding_20261218": {
+    "publisher": "openclaw/openclaw, chosen as the official source by the owner on 2026-12-15 (side-session handover entry 31, 「尽量用上游原始官方源」)",
+    "manager_source": {
+      "ref": "https://github.com/openclaw/openclaw",
+      "subpath": "skills/github",
+      "revision": "f344db3cbb2f3e5ab0dbcafc537d54db38a7e729"
+    },
+    "verified": "every file in the installed library package has the same git blob id as the openclaw tree at f344db3cbb2f3e5ab0dbcafc537d54db38a7e729 (gh api git/trees, 2026-12-18T20:25:06Z)",
+    "previous_publisher": {
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "subpath": "skills/software-development/github",
+      "pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
+    },
+    "history": "distribution, official_source_binding_20261017 and native_complete_notice_route_20261103 describe the earlier Hermes-distributed copy and stay as history"
+  }
 }
