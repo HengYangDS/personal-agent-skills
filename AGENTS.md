@@ -52,7 +52,7 @@ There is no third state. Local changes to an upstream package are not kept: a ho
 
 Lineage minimal schema (recorded 2026-12-17): every package added from that date, every `Owned` record, and any legacy record whose bytes change is held to these fields in `provenance/<name>/lineage.json`:
 
-- `package` — the `skills/<name>` directory name; `state` — `Upstream` or `Owned`; `scope` — `portable` or `bound`; `scope_evidence` — the declaration or exact body reference behind the scope; `license_spdx` — an SPDX identifier, or `unknown` when no licence is declared; `observed_at_utc` — ISO 8601 UTC time of the observation.
+- `package` — the `skills/<name>` directory name; `state` — `Upstream` or `Owned`; `scope` — `portable` or `bound`; `scope_evidence` — the declaration or exact body reference behind the scope; `scope_harness` — required when `scope` is `bound`: the one harness the package is bound to; `license_spdx` — an SPDX identifier, or `unknown` when no licence is declared; `observed_at_utc` — ISO 8601 UTC time of the observation.
 - `Owned` also needs `owned_reason` and `no_upstream_evidence`, both non-empty; `Upstream` also needs `publisher_url`, `publisher_subpath` (may be empty) and `publisher_pin` (commit SHA or tag).
 
 The 199 legacy records not yet backfilled are listed with their record digests in `provenance/lineage-legacy-20261217.txt`; backfill a record and remove its line in the same change. Tree hashes and file tables are computed from the pin when needed, not added for this schema.

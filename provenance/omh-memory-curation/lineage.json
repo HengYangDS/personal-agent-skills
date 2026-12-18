@@ -6,6 +6,7 @@
   "no_upstream_evidence": "On 2026-12-17 `skills-manager-cli skills search \"OMH memory curation\"` returned omh-memory-sync and omh-memory-new from rlaope/oh-my-hermes; those cover capturing and reviewing Hermes USER.md/MEMORY.md entries, not the `omh memory review/approve` queue with review revisions that this package covers. Hermes Agent origin/main ships no skill of this name.",
   "scope": "bound",
   "scope_evidence": "bound: it drives the OMH (oh-my-hermes) memory review loop, whose `omh_memory` plugin tool exists only in Hermes Agent; deployed to Hermes only",
+  "scope_harness": "hermes",
   "license_spdx": "unknown",
   "moved_from": {
     "path": "~/.hermes/skills/omh-memory-curation",

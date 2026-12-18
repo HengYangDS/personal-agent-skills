@@ -110,6 +110,7 @@ Deno.test("new and changed lineage records carry the minimal schema", async () =
     for (const field of LINEAGE_MINIMAL_FIELDS) requireString(field);
     if (!STATES.has(record.state)) problems.push(`${name}: state must be Upstream or Owned`);
     if (!SCOPES.has(record.scope)) problems.push(`${name}: scope must be portable or bound`);
+    if (record.scope === "bound") requireString("scope_harness");
     if (record.state === "Owned") {
       requireString("owned_reason");
       requireString("no_upstream_evidence");
