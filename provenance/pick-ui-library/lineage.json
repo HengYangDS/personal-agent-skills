@@ -192,5 +192,18 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is emilkowalski/skills skills/pick-ui-library @ cdc447ac47ade70daa931b5134a56f9ba0b26e95 and the local changes are documented in this record (provenance/pick-ui-library/native-codex-manual-policy.patch).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/emilkowalski/skills.git",
+    "library": {
+      "id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
+      "source": "https://github.com/emilkowalski/skills.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/pick-ui-library removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/pick-ui-library",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/pick-ui-library into a directory, then skills install --local <dir>"
+  }
 }

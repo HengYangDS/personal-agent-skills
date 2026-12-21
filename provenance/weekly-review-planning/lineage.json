@@ -142,5 +142,20 @@
   "publisher_url": "https://github.com/NousResearch/hermes-agent",
   "publisher_subpath": "skills/productivity/weekly-review-planning",
   "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a",
-  "scope_harness": "hermes"
+  "scope_harness": "hermes",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/NousResearch/hermes-agent.git",
+    "library": {
+      "id": "ca9ae56f-af60-49c2-85f1-0a1b97292803",
+      "source": "https://github.com/NousResearch/hermes-agent.git",
+      "deployments": [
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/weekly-review-planning removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/weekly-review-planning",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/weekly-review-planning into a directory, then skills install --local <dir>"
+  }
 }

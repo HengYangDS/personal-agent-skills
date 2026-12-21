@@ -208,5 +208,22 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/spec-driven-development @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (provenance/spec-driven-development/publisher-refresh-20261119.patch).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/addyosmani/agent-skills.git",
+    "library": {
+      "id": "8c782234-1c0c-412d-ad92-c20217d78929",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/spec-driven-development removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/spec-driven-development",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/spec-driven-development into a directory, then skills install --local <dir>"
+  }
 }

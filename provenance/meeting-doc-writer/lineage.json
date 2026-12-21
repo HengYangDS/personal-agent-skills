@@ -256,7 +256,7 @@
         "to": "Apply the following extraction to the complete selected transcript or notes in the current task:"
       },
       {
-        "from": "No owner = no action \u2014 flag instead.",
+        "from": "No owner = no action — flag instead.",
         "to": "If an owner or deadline is missing, retain the action and flag the missing assignment; do not invent or drop it."
       },
       {
@@ -264,8 +264,8 @@
         "to": "Verify every owner against the explicit source assignment and available attendee/context records. Mark unsupported names or assignments unknown rather than inventing them."
       },
       {
-        "from": "**Three sections only.** Decisions \u00b7 Actions \u00b7 Open.",
-        "to": "**Default compact recap: three sections.** Decisions \u00b7 Actions \u00b7 Open. Preserve a requested richer minutes or meeting format."
+        "from": "**Three sections only.** Decisions · Actions · Open.",
+        "to": "**Default compact recap: three sections.** Decisions · Actions · Open. Preserve a requested richer minutes or meeting format."
       },
       {
         "from": "**Every action: owner + verb + artifact + date.** No owner = flag, not assign.",
@@ -284,8 +284,8 @@
         "to": "- [ ] Recap prepared promptly; any authorized send separately verified, otherwise delivery remains an inline draft."
       },
       {
-        "from": "Once per cadence \u2014 monthly, or every 4-6 occurrences \u2014 produce a *second*, private companion:",
-        "to": "If the user requests analysis for an authorized cadence \u2014 for example monthly or every 4-6 occurrences \u2014 produce a *second*, private companion:"
+        "from": "Once per cadence — monthly, or every 4-6 occurrences — produce a *second*, private companion:",
+        "to": "If the user requests analysis for an authorized cadence — for example monthly or every 4-6 occurrences — produce a *second*, private companion:"
       },
       {
         "from": "**Pull the signals** from the transcripts in the window. Ask Copilot for each as a number, not a vibe:",
@@ -312,7 +312,7 @@
         "to": "**Every agenda item names its intended outcome.** For a decision-making meeting, identify the decision; for status, alignment or review, preserve that legitimate meeting purpose."
       },
       {
-        "from": "- [ ] Sent 24\u201348h ahead.",
+        "from": "- [ ] Sent 24–48h ahead.",
         "to": "- [ ] Brief prepared for the actual lead time; only an explicitly authorized send can be reported as sent."
       },
       {
@@ -370,5 +370,13 @@
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
   "license_spdx": "MIT",
-  "observed_at_utc": "2026-12-17T21:21:48Z"
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/meeting-doc-writer removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/meeting-doc-writer",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/meeting-doc-writer into a directory, then skills install --local <dir>"
+  }
 }

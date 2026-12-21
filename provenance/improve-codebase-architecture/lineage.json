@@ -146,5 +146,20 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/mattpocock/skills",
   "publisher_subpath": "skills/engineering/improve-codebase-architecture",
-  "publisher_pin": "d1478fcb140db0b93c0c8df17bcfd311844749d0"
+  "publisher_pin": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/mattpocock/skills.git",
+    "library": {
+      "id": "ab975519-debc-4602-8db5-2a124d4630c6",
+      "source": "https://github.com/mattpocock/skills.git",
+      "deployments": [
+        "claude_code"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/improve-codebase-architecture removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/improve-codebase-architecture",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/improve-codebase-architecture into a directory, then skills install --local <dir>"
+  }
 }

@@ -392,5 +392,22 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/mattpocock/skills",
   "publisher_subpath": "skills/engineering/codebase-design",
-  "publisher_pin": "d1478fcb140db0b93c0c8df17bcfd311844749d0"
+  "publisher_pin": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/mattpocock/skills.git",
+    "library": {
+      "id": "654e9c47-19fb-471f-b819-3400d5bec4e4",
+      "source": "https://github.com/mattpocock/skills.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/codebase-design removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/codebase-design",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/codebase-design into a directory, then skills install --local <dir>"
+  }
 }

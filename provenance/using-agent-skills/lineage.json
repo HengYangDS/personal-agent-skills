@@ -158,5 +158,21 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/addyosmani/agent-skills",
   "publisher_subpath": "skills/using-agent-skills",
-  "publisher_pin": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+  "publisher_pin": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/addyosmani/agent-skills.git",
+    "library": {
+      "id": "cda30d3f-86df-49a8-88a8-406959608fd7",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "deployments": [
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/using-agent-skills removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/using-agent-skills",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/using-agent-skills into a directory, then skills install --local <dir>"
+  }
 }

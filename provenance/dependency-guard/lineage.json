@@ -174,5 +174,22 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is soumyaRauth/skills-hub @ 04afa1acf361dd21e8480d1e75e345d2b84120f1 and the local changes are documented in this record (provenance/dependency-guard/full-publisher-host-adaptation.patch).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/soumyaRauth/skills-hub.git",
+    "library": {
+      "id": "3ed360b7-2c83-4512-b9a1-9e6ede5c4b61",
+      "source": "https://github.com/soumyaRauth/skills-hub.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/dependency-guard removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/dependency-guard",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/dependency-guard into a directory, then skills install --local <dir>"
+  }
 }

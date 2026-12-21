@@ -183,5 +183,22 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/QingYunA/answer-me-with-html",
   "publisher_subpath": "skills/answer-me-with-html",
-  "publisher_pin": "4ad397361bcb59b0791b84783ed99ef91d4b2f07"
+  "publisher_pin": "4ad397361bcb59b0791b84783ed99ef91d4b2f07",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/QingYunA/answer-me-with-html.git",
+    "library": {
+      "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+      "source": "https://github.com/QingYunA/answer-me-with-html.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/answer-me-with-html removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/answer-me-with-html",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/answer-me-with-html into a directory, then skills install --local <dir>"
+  }
 }

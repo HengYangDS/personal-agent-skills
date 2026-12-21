@@ -479,5 +479,22 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/mattpocock/skills",
   "publisher_subpath": "skills/engineering/domain-modeling",
-  "publisher_pin": "24fe0ef7737efae15c87225755e9f6f5965e4888"
+  "publisher_pin": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/mattpocock/skills.git",
+    "library": {
+      "id": "19f7308f-204e-4e5b-83b6-31320997ee21",
+      "source": "https://github.com/mattpocock/skills.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/domain-modeling removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/domain-modeling",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/domain-modeling into a directory, then skills install --local <dir>"
+  }
 }

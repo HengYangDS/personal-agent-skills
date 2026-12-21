@@ -347,5 +347,21 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/addyosmani/agent-skills",
   "publisher_subpath": "skills/code-simplification",
-  "publisher_pin": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+  "publisher_pin": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/addyosmani/agent-skills.git",
+    "library": {
+      "id": "e77d5c8a-8c67-4099-861a-5c62ea929f62",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "deployments": [
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/code-simplification removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/code-simplification",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/code-simplification into a directory, then skills install --local <dir>"
+  }
 }

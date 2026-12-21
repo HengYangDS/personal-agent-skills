@@ -200,5 +200,13 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is addyosmani/agent-skills skills/test-driven-development @ 2686b620fc1fed2e8f60c704839c766b8594c6b6 and the local changes are documented in this record (blocks: host_adaptation, stable_currency_review_20261006, stable_source_review_20261015, publisher_refresh_20261125).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/test-driven-development removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/test-driven-development",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/test-driven-development into a directory, then skills install --local <dir>"
+  }
 }

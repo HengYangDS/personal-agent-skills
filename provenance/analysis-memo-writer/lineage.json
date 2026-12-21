@@ -112,5 +112,22 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is imtiazrayhan/agentscamp-library skills/analysis-memo-writer @ 6a09b584ac3b1a8c1fc4f96844141b6260d6926c and the local changes are documented in this record (blocks: complete_source_repair_2026_10_06).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/imtiazrayhan/agentscamp-library.git",
+    "library": {
+      "id": "22d74b77-5059-4d62-9d70-885d86896e86",
+      "source": "https://github.com/imtiazrayhan/agentscamp-library.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/analysis-memo-writer removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/analysis-memo-writer",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/analysis-memo-writer into a directory, then skills install --local <dir>"
+  }
 }

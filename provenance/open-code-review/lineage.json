@@ -236,5 +236,22 @@
   "license_spdx": "Apache-2.0",
   "publisher_url": "https://github.com/alibaba/open-code-review",
   "publisher_subpath": "plugins/open-code-review/skills/open-code-review",
-  "publisher_pin": "f6379f71edba1e59dbc056e8f455df1f84396498"
+  "publisher_pin": "f6379f71edba1e59dbc056e8f455df1f84396498",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/alibaba/open-code-review.git",
+    "library": {
+      "id": "e68c7001-84e9-471c-8ec4-8e2e8ffdd2cc",
+      "source": "https://github.com/alibaba/open-code-review.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/open-code-review removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/open-code-review",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/open-code-review into a directory, then skills install --local <dir>"
+  }
 }

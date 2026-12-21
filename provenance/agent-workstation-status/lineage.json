@@ -152,5 +152,13 @@
   "no_upstream_evidence": "Name search on 2026-09-26 via installed skills CLI skills.sh catalog search, authenticated GitHub code search, pinned primary-source readback for exact-name leads: Name matches are candidate leads, not proof of derivation. No current active package was replaced. Exact-name leads examined: 0.",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "unknown"
+  "license_spdx": "unknown",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/agent-workstation-status removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/agent-workstation-status",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/agent-workstation-status into a directory, then skills install --local <dir>"
+  }
 }

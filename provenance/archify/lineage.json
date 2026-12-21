@@ -263,5 +263,22 @@
   "license_spdx": "Apache-2.0",
   "publisher_url": "https://github.com/tt-a1i/archify",
   "publisher_subpath": "archify",
-  "publisher_pin": "208acba8d412335185b2056fedf54b3405df43fb"
+  "publisher_pin": "208acba8d412335185b2056fedf54b3405df43fb",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/tt-a1i/archify/tree/main/archify",
+    "library": {
+      "id": "fa69de8c-e51a-40a9-bf85-2998b6d03029",
+      "source": "https://github.com/tt-a1i/archify/tree/main/archify",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/archify removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/archify",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/archify into a directory, then skills install --local <dir>"
+  }
 }

@@ -173,5 +173,22 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/addyosmani/agent-skills",
   "publisher_subpath": "skills/incremental-implementation",
-  "publisher_pin": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+  "publisher_pin": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/addyosmani/agent-skills.git",
+    "library": {
+      "id": "ff0b4950-c7b3-4535-98af-19425727f6c4",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/incremental-implementation removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/incremental-implementation",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/incremental-implementation into a directory, then skills install --local <dir>"
+  }
 }

@@ -130,8 +130,16 @@
       "package-lock.json",
       "package.json"
     ],
-    "package_file_counts": {"selected": 218, "signed_parent": 218, "release": 220},
-    "delta_against_selected": {"added": 2, "modified": 37, "removed": 0},
+    "package_file_counts": {
+      "selected": 218,
+      "signed_parent": 218,
+      "release": 220
+    },
+    "delta_against_selected": {
+      "added": 2,
+      "modified": 37,
+      "removed": 0
+    },
     "dependency_comparison": {
       "nonroot_publisher_lock_records_equal": 40,
       "selected_and_signed_parent_lock_sha256": "daaca164b42c1aa802acc3d06d6216226994cc36bcbefa40d1cb4a335fe76ee5",
@@ -140,13 +148,24 @@
       "test_runtime": "Node 26.13.1 with a disposable local copy of the retained runtime, with networking and writes outside the fixture denied. No npm install ran."
     },
     "native_checks": {
-      "doctor": {"selected": 0, "signed_parent": 0, "release": 0},
+      "doctor": {
+        "selected": 0,
+        "signed_parent": 0,
+        "release": 0
+      },
       "source_quote_validated_render": {
         "selected_schema_2_sha256": "993209d761656916d086e7f5f1a5368f68565ac9da368d58578718f28fba51bb",
         "signed_parent_schema_3_sha256": "c38490cb7fcbb6e5b87e098ec495065ad55a7a89a550c24bd5723f261bab0e94",
         "release_schema_3_sha256": "2b3191c7bfcd05b10a3a2425e45754154df4cba3495b83c3042b72a68c235462"
       },
-      "release_with_selected_schema_2": {"exit": 1, "refused_fields": ["verdict", "schemaVersion"], "output_created": false},
+      "release_with_selected_schema_2": {
+        "exit": 1,
+        "refused_fields": [
+          "verdict",
+          "schemaVersion"
+        ],
+        "output_created": false
+      },
       "fixture_corrections": "The first doctor call failed because the renderer reads icons at package-relative node_modules. A link to the disposable runtime supplied that directory. The first source-quote checks used mismatched repository snapshots or blocked the Git subprocess from opening /dev/null. The passing checks paired each report with its publisher worktree and allowed /dev/null. The original package and examples were preserved."
     },
     "production_readback": {
@@ -173,5 +192,22 @@
   "observed_at_utc": "2026-12-17T21:21:48Z",
   "publisher_url": "https://github.com/Qiuner/birdview",
   "publisher_subpath": "",
-  "publisher_pin": "cdea5340f9710d71c9375e1ca99910c6f59c9704"
+  "publisher_pin": "cdea5340f9710d71c9375e1ca99910c6f59c9704",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/Qiuner/birdview.git",
+    "library": {
+      "id": "08761f50-abb0-4a62-9f3b-a75c1eb76654",
+      "source": "https://github.com/Qiuner/birdview.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/birdview removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/birdview",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/birdview into a directory, then skills install --local <dir>"
+  }
 }

@@ -35,5 +35,18 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/vectorize-io/hindsight",
   "publisher_subpath": "hindsight-integrations/coding-agents/skill/hindsight-coding-agent-setup",
-  "publisher_pin": "bd3ecdde448909a1b8af02a69c81618991a4c3f3"
+  "publisher_pin": "bd3ecdde448909a1b8af02a69c81618991a4c3f3",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/vectorize-io/hindsight.git",
+    "library": {
+      "id": "ffe6f430-b6b0-45cd-9f62-50568a6b856c",
+      "source": "https://github.com/vectorize-io/hindsight.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/hindsight-coding-agent-setup removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hindsight-coding-agent-setup",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hindsight-coding-agent-setup into a directory, then skills install --local <dir>"
+  }
 }

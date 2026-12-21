@@ -266,5 +266,22 @@
   "license_spdx": "MIT",
   "publisher_url": "https://github.com/addyosmani/agent-skills",
   "publisher_subpath": "skills/performance-optimization",
-  "publisher_pin": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+  "publisher_pin": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/addyosmani/agent-skills.git",
+    "library": {
+      "id": "f526df73-27ac-4a13-8d39-1f12c0e4d6e9",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/performance-optimization removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/performance-optimization",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/performance-optimization into a directory, then skills install --local <dir>"
+  }
 }

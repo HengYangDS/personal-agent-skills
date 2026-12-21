@@ -180,5 +180,13 @@
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
   "license_spdx": "MIT",
-  "observed_at_utc": "2026-12-17T21:21:48Z"
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/prompt-harness removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/prompt-harness",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/prompt-harness into a directory, then skills install --local <dir>"
+  }
 }

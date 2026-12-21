@@ -541,5 +541,21 @@
   "observed_at_utc": "2026-12-18T14:27:32Z",
   "publisher_url": "https://github.com/NousResearch/hermes-agent",
   "publisher_subpath": "skills/autonomous-ai-agents/hermes-agent",
-  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/NousResearch/hermes-agent.git",
+    "library": {
+      "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+      "source": "https://github.com/NousResearch/hermes-agent.git",
+      "deployments": [
+        "claude_code",
+        "codex"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/hermes-agent removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hermes-agent",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hermes-agent into a directory, then skills install --local <dir>"
+  }
 }

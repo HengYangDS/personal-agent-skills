@@ -138,5 +138,18 @@
   "observed_at_utc": "2026-12-17T21:21:48Z",
   "publisher_url": "https://github.com/NousResearch/hermes-agent",
   "publisher_subpath": "optional-skills/research/llm-wiki",
-  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a"
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/NousResearch/hermes-agent.git",
+    "library": {
+      "id": "026cfabb-fcfa-42c2-83d8-01556802243a",
+      "source": "https://github.com/NousResearch/hermes-agent.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/llm-wiki removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/llm-wiki",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/llm-wiki into a directory, then skills install --local <dir>"
+  }
 }

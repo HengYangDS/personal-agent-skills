@@ -148,5 +148,18 @@
   "observed_at_utc": "2026-12-17T21:21:48Z",
   "publisher_url": "https://github.com/NousResearch/hermes-agent",
   "publisher_subpath": "optional-skills/software-development/hermes-agent-skill-authoring",
-  "publisher_pin": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"
+  "publisher_pin": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/NousResearch/hermes-agent.git",
+    "library": {
+      "id": "1dccc437-fe4a-4344-8315-65c1e240852b",
+      "source": "https://github.com/NousResearch/hermes-agent.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/hermes-agent-skill-authoring removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hermes-agent-skill-authoring",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hermes-agent-skill-authoring into a directory, then skills install --local <dir>"
+  }
 }

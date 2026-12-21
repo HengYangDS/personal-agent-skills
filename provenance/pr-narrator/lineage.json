@@ -141,5 +141,13 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is warpdotdev/common-skills .agents/skills/write-pr-description @ 69b4753651ab7fab518c82be087b9f1d5b966631 and the local changes are documented in this record (provenance/pr-narrator/warp-full-host-adaptation.patch).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/pr-narrator removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/pr-narrator",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/pr-narrator into a directory, then skills install --local <dir>"
+  }
 }

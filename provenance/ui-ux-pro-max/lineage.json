@@ -262,5 +262,22 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max @ a38d04c3d5c298c851dbe5e6ee1965ee3de42cb5 and the local changes are documented in this record (provenance/ui-ux-pro-max/host-adaptation-v2.15.0.patch).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+    "library": {
+      "id": "cc7a1808-f812-49d7-b86b-22c0a5268f25",
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/ui-ux-pro-max removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/ui-ux-pro-max",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/ui-ux-pro-max into a directory, then skills install --local <dir>"
+  }
 }

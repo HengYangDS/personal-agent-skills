@@ -189,7 +189,10 @@
   },
   "reviewed_hermes_changes_20261121": {
     "original_backup_commit": "f4c0fb8745d69685f11eba298883b923246edbf4",
-    "matching_hermes_ledger_entries": ["13fbc7cab4e8", "96626e1498e9"],
+    "matching_hermes_ledger_entries": [
+      "13fbc7cab4e8",
+      "96626e1498e9"
+    ],
     "scope": "Preserve the publisher body and notice. Adopt inventory member comparison, exact ref reachability, and recovery-pin verification in the maintained host procedure.",
     "verification": "A focused Git fixture verified branch reachability, combined mode and content changes, and literal paths containing spaces and newlines. Original Manager update, rollback and reapply passed against the exact production preimage.",
     "native_lifecycle": "build/runtime/work/skills-recovery-map-20261118/current-signed-replay-07ff7f6/native-hermes-reviewed-candidate-lifecycle.json"
@@ -199,5 +202,13 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is obra/superpowers @ 8ca22dba9a94f28898bbce59f2537ff4d87c747d and the local changes are documented in this record (provenance/evidence-auditor/full-procedure-host-adaptation.patch, provenance/evidence-auditor/production-capture-20261121.patch).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/evidence-auditor removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/evidence-auditor",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/evidence-auditor into a directory, then skills install --local <dir>"
+  }
 }

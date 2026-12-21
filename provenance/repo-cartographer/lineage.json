@@ -376,5 +376,22 @@
   "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is Henrique-All/skills repo-cartographer @ 3fe0ae33812e8893fd27aeaeb448e1c9686dea7a and the local changes are documented in this record (blocks: same_name_source_review_2026_10_01, complete_publisher_replacement_20261006, stable_currency_review_20261006, publisher_update_20261128).",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/Henrique-All/skills.git",
+    "library": {
+      "id": "a5519297-dcf5-4b77-b1eb-012e532827cf",
+      "source": "https://github.com/Henrique-All/skills.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/repo-cartographer removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/repo-cartographer",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/repo-cartographer into a directory, then skills install --local <dir>"
+  }
 }
