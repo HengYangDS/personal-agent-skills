@@ -1,0 +1,83 @@
+{
+  "package": "rust-anything",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: SKILL.md names no managed harness as its product and calls no facility only one harness has; the upgrade paths are the rust-anything CLI and MCP tools; its only harness names (SKILL.md:53, 'Claude Code on the web, Codex cloud') are examples of cloud sessions where the MCP server needs rust-anything on PATH; tokens scanned: Claude Code (${CLAUDE_SKILL_DIR}, AskUserQuestion, TodoWrite, Skill or Task tool, $ARGUMENTS, mcp__, ~/.claude/), Codex ($CODEX_HOME, ~/.codex/, update_plan, apply_patch, goal tools, products: CODEX) and Hermes (delegate_task, kanban_*, web_extract, skill_view, ~/.hermes/, metadata.hermes)",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-21T03:55:28Z",
+  "publisher_url": "https://github.com/erkamyaman/rust-anything",
+  "publisher_subpath": "skills/rust-anything",
+  "publisher_pin": "eb1940ff64a678511e25e2cc1d4f883b210fcd73",
+  "files": {
+    "SKILL.md": {
+      "sha256": "8ceb9c6f7ce61cc6ed781f40b3d0ed31b31ccb3c1eb60ec10630ec303305357d",
+      "bytes": 32238,
+      "mode": "0644"
+    },
+    "languages/c.md": {
+      "sha256": "d70657ec56baa983763fddf8a81b10b97b698255d758c1c5ca43ca9d6c72ef1c",
+      "bytes": 3412,
+      "mode": "0644"
+    },
+    "languages/csharp.md": {
+      "sha256": "3b100035ce6be98223bfb8142fcf7f096b4eeced9adde126395b137c1789e397",
+      "bytes": 3826,
+      "mode": "0644"
+    },
+    "languages/go.md": {
+      "sha256": "4d6669be4ffcc04a37f7ff0d13a407b65aed78e9bd82428bbaf89dea9f171fe5",
+      "bytes": 3203,
+      "mode": "0644"
+    },
+    "languages/java.md": {
+      "sha256": "4a01c261fa8dd8ad55fda0bcfe2e0765647d839325a8e087a54d013c4f65f698",
+      "bytes": 5532,
+      "mode": "0644"
+    },
+    "languages/kotlin.md": {
+      "sha256": "f2342565d572807acbcc43e1549c5a950e1a387b43a445ae61a4bdd274e03b1f",
+      "bytes": 1831,
+      "mode": "0644"
+    },
+    "languages/php.md": {
+      "sha256": "7cd2d24a12ec5911429d62b535fdfc8cf06b460004b73fcec6919f9575363073",
+      "bytes": 3761,
+      "mode": "0644"
+    },
+    "languages/powershell.md": {
+      "sha256": "1c53a84d1fc6a189434b1955ca9bca683c33737d5f4a87127421849e2ea23583",
+      "bytes": 3756,
+      "mode": "0644"
+    },
+    "languages/python.md": {
+      "sha256": "c33cfd14161b25c23459df282f4ef86c1a920b3ab1f6e718f1c0890b7989f621",
+      "bytes": 5326,
+      "mode": "0644"
+    },
+    "languages/ruby.md": {
+      "sha256": "f0500e126c9b797642817ea3e96c0a5083ecb908ef7e51df5548eb58297cb2b0",
+      "bytes": 3080,
+      "mode": "0644"
+    },
+    "languages/swift.md": {
+      "sha256": "d6dd37e9ecaf8befe8e135057e64f6bf9994ee5a0f460fb92fe414233095499e",
+      "bytes": 4009,
+      "mode": "0644"
+    },
+    "languages/typescript.md": {
+      "sha256": "051bfd98098a54bc9f094d376e979c519927e9b93c84758b6186832131d51881",
+      "bytes": 10566,
+      "mode": "0644"
+    },
+    "new-app.md": {
+      "sha256": "59aa5395ac0750a902de3cf10dc3b771c9b3c6882d572ba9ed54abb045424c6d",
+      "bytes": 4203,
+      "mode": "0644"
+    },
+    "whole-app.md": {
+      "sha256": "7cb2780ac7c475a20f410c09fbb734aa59cc8c1186b915b683e0f20973148e9b",
+      "bytes": 25534,
+      "mode": "0644"
+    }
+  }
+}
