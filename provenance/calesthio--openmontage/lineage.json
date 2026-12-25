@@ -1,0 +1,251 @@
+{
+  "source_type": "Existing foreign native toolkit generated entry, full fixed official source and independent native runtime dependencies",
+  "repository": "https://github.com/calesthio/OpenMontage",
+  "fixed_commit": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+  "full_original_source": "Complete existing original installation and fixed-source manifest retained; no shortened Skill or managed vendor fork.",
+  "native_runtime_recovery": {
+    "observed_at_utc": "2026-10-02T02:47:56.005177+00:00",
+    "package_ID": "9a135173-5f2d-4eec-8777-bd12c03ba0c4",
+    "package_name": "openmontage",
+    "source_owner": "Existing separately user-authorized OpenMontage native installation; Skills Manager owns only its generated discovery entry and selected links.",
+    "source_repository": "https://github.com/calesthio/OpenMontage",
+    "selected_source_commit": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+    "destination_relative_runtime_dir": ".local/share/openmontage/08e2151fa02de28a5d6a312b3d575692bf147ad7",
+    "source_original_archive_digest_boundary": "Prior codeload wire hash difference resolved against all original fixed Git files/blobs/modes, not archive-string equality. Full source archive manifests are retained by existing owner.",
+    "versioned_runtime_materials": {
+      "provenance/openmontage/runtime-08e2151f/python-core.lock": {
+        "sha256": "7e65e67cb790beca198be81177384a186590482e179632fe8642b5ca331690eb",
+        "bytes": 100400,
+        "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+      },
+      "provenance/openmontage/runtime-08e2151f/python-piper.lock": {
+        "sha256": "0c3365ae1068bca776026cd5164f165cf33294f037e7350c2d5d2411b4739e65",
+        "bytes": 9990,
+        "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+      },
+      "provenance/openmontage/runtime-08e2151f/remotion-package-lock.json": {
+        "sha256": "16ce49060a4de2ff94e491b4ba7fdabd123a5569b3adead69aec36edd3112e1d",
+        "bytes": 112111,
+        "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+      },
+      "provenance/openmontage/runtime-08e2151f/hyperframes-package.json": {
+        "sha256": "fe6b1ff6f97176dff8595a64975a1af5f9988157cd815247526906c566d1d6e1",
+        "bytes": 100,
+        "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+      },
+      "provenance/openmontage/runtime-08e2151f/hyperframes-package-lock.json": {
+        "sha256": "dbdf7831b6930067814dc6a5d7b5de1e25d8d7c300fe6346ed59c23ed776d70a",
+        "bytes": 62083,
+        "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+      },
+      "provenance/openmontage/runtime-08e2151f/native-mise-tasks.toml": {
+        "sha256": "cc5ece0d99eb690ab33da5ea464814d251dec4df3d46938a8d2501d68e78bb6f",
+        "bytes": 1940,
+        "owner": "Existing native installer artifact retained verbatim; not new runtime configuration or source code."
+      }
+    },
+    "Python_restore": "Resolve destination Homebrew/Python3.12 owner and fixed complete source. Native uv venv --python <destination_python> --no-python-downloads <owned_destination>; uv --no-config pip install --python <destination_venv/bin/python> --no-deps --require-hashes --only-binary :all: --no-python-downloads --link-mode copy -r <retained_core_lock> -r <retained_Piper_lock>. Run native check and exact payload/mode/distribution proof; no source-build backends, extra Python or copied venv.",
+    "Node_restore": "Restore each existing native runtime from its complete package manifest and retained exact lock in an owned destination; run original npm audit first, then npm ci --ignore-scripts --no-audit --no-fund. Keep two distinct empty native npm user/global configs and caller cache, no install scripts/browser downloads/private config. Stop on identity/integrity/advisory mismatch.",
+    "Remotion_manifest_source": "Full original remotion-composer/package.json at fixed toolkit commit; byte-identical to native runtime manifest, no duplicated manifest retained.",
+    "Remotion_lock_boundary": {
+      "at_utc": "2026-10-02T02:44:42.952134+00:00",
+      "publisher_manifest_literal_equal": true,
+      "publisher_lock_unchanged": "Fixed upstream original source lock is preserved; current native runtime has its separately installed exact lock.",
+      "current_runtime_lock_differences": {
+        "node_modules/electron-to-chromium": {
+          "publisher_version": "1.5.380",
+          "runtime_version": "1.5.443",
+          "complete_fields_equal": false
+        },
+        "node_modules/caniuse-lite": {
+          "publisher_version": "1.0.30001799",
+          "runtime_version": "1.0.30001814",
+          "complete_fields_equal": false
+        },
+        "node_modules/node-releases": {
+          "publisher_version": "2.0.50",
+          "runtime_version": "2.0.57",
+          "complete_fields_equal": false
+        },
+        "node_modules/baseline-browser-mapping": {
+          "publisher_version": "2.10.40",
+          "runtime_version": "2.11.26",
+          "complete_fields_equal": false
+        },
+        "node_modules/fast-uri": {
+          "publisher_version": "3.1.5",
+          "runtime_version": "3.1.8",
+          "complete_fields_equal": false
+        },
+        "node_modules/browserslist": {
+          "publisher_version": "4.28.4",
+          "runtime_version": "4.29.3",
+          "complete_fields_equal": false
+        },
+        "node_modules/update-browserslist-db": {
+          "publisher_version": "1.2.3",
+          "runtime_version": "1.3.3",
+          "complete_fields_equal": false
+        }
+      },
+      "must_retain_runtime_lock": true,
+      "initial_assertion_failure": "Incorrect assumption that identical package.json implied identical dependency locks was rejected; no live mutation occurred."
+    },
+    "native_derived_refs": "Resolve destination HOME/source and install holders first; restore only destination .venv, .runtime/remotion, .runtime/hyperframes, remotion-composer/node_modules and top-level node_modules native references. The test links only within its owned fixture; no current reference was changed. Do not expose dependencies before full native tests or overwrite foreign modifications.",
+    "Mise_restore": "Retained full original declarative task file uses destination HOME; inspect exact task parent/path collisions, preserve destination unrelated tasks and native ownership, then restore only this file. All four original definitions and global catalog were verified through original Mise in a scratch HOME. Board/Studio were not launched. No new wrapper, installer, service or scheduler.",
+    "browser_owner": "Existing native Google Chrome from Homebrew. No browser is copied or installed; resolve destination installed original browser, signature and executable independently. Native Remotion chrome-for-testing mode uses mock-keychain/basic password store and a disposable headless profile.",
+    "macOS_temp_contract": "Chromium154 original file_util_apple.mm GetTempDir reads MAC_CHROMIUM_TMPDIR then NSTemporaryDirectory, not ordinary TMPDIR. For bounded no-live-write tests set both process variables to an exact caller-owned short directory; do not grant live native temp/Chrome/Crashpad/Keychain writes or create a browser wrapper. Two refused controls and source evidence are retained.",
+    "counts": {
+      "current_source_files": 2115,
+      "Python_package_versions": 52,
+      "Python_native_destination_paths": 6002,
+      "Python_only_relocated_launcher_files": 21,
+      "Python_only_regenerated_RECORD_files": 15,
+      "Python_missing_generated_bytecode": 513,
+      "Remotion_exact_distribution_paths": 16406,
+      "Remotion_missing_generated_webpack_caches": 7,
+      "HyperFrames_exact_distribution_paths": 4855,
+      "original_source_contract_tests": 109,
+      "original_framework_budget_checkpoint_tests": 35,
+      "original_full_HyperFrames_QA_tests": 1
+    },
+    "native_checks": [
+      "Native current52 distribution/dual-lock union, UV compatibility and hashlocked wheel restoration",
+      "Exact native Remotion/HyperFrames script-free dependency trees with all notices/modes; Python package payloads/launcher/RECORD rules",
+      "Original145 source/contract/runtime/budget/checkpoint/fullQA tests, without model/provider call",
+      "Original Remotion750frame and HyperFrames150frame outputs, actual ffprobe and representative rendered-frame inspection",
+      "Original HyperFrames full contrast/layout/current unified check, with one original nested-structure warning and disabled motion assertions explicitly retained",
+      "Missing exact owned Remotion dependency reference then same target restoration; explicit unusable HyperFrames browser refused then original browser restored",
+      "Original Piper help and missing-voice refusal, no voice inference; original Mise4 task definitions plus no-install catalog"
+    ],
+    "rendered_outputs": {
+      "Remotion": {
+        "path": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/Remotion-original-demo.mp4",
+        "bytes": 4464073,
+        "sha256": "76fe1c5e6767dfb07967591e6925e29670574cfee9c6bca1e0dc32b23c51f8fb",
+        "video_frames": 750,
+        "duration": "25.045333",
+        "codec": "h264",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": "30/1"
+      },
+      "HyperFrames": {
+        "path": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/HyperFrames-original-smoke.mp4",
+        "bytes": 224974,
+        "sha256": "a41c5c056c9270829105461f80f991e686b2cecc3c87259d308792c99a53c5ba",
+        "video_frames": 150,
+        "duration": "5.000000",
+        "codec": "h264",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "fps": "30/1"
+      }
+    },
+    "visual_scope": "Source/native renderer recovery only. HyperFrames original QA has a blue-card scene and a coarse side-by-side heading/subtitle despite zero layout errors; this is not publication-quality or faithful/elegant creative design acceptance. No source or fixture look was patched to hide it.",
+    "advisories": "Fresh current OSV querybatch returned no known advisories for all52 exact PyPI versions; original native npm audit reports zero for each exact runtime lock. Date/scope only, not a guarantee.",
+    "original_live_source_exceptions": [
+      {
+        "path": "config.yaml",
+        "owner": "Exact native link to separately owned current host config; unchanged; only full public original copied to owned fixture, not live values."
+      },
+      {
+        "path": "scripts/wan_disk_cleanup.sh",
+        "state": "Official content bytes match, live mode0644 differs from official0755; preserve foreign live choice, restore official mode only in unexposed fixture; script never executed."
+      }
+    ],
+    "full_original_notices": "Fixed complete toolkit LICENSE is AGPL3; native Python/npm payload notices retained by exact distribution parity. Retained locks/TOML are existing nonsecret metadata, not a copied maintained software fork.",
+    "voice_source_recovery": {
+      "repository": "https://huggingface.co/rhasspy/piper-voices",
+      "fixed_revision": "c10ece1aade47bb51c153c893d14e5bf8e5b7117",
+      "voices": [
+        {
+          "name": "en_US-lessac-medium",
+          "subpath": "en/en_US/lessac/medium",
+          "model_sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f",
+          "model_bytes": 63201294,
+          "config_sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0",
+          "config_bytes": 4885,
+          "fixed_model_card": "en/en_US/lessac/medium/MODEL_CARD"
+        },
+        {
+          "name": "zh_CN-huayan-medium",
+          "subpath": "zh/zh_CN/huayan/medium",
+          "model_sha256": "9929917bf8cabb26fd528ea44d3a6699c11e87317a14765312420be230be0f3d",
+          "model_bytes": 63201294,
+          "config_sha256": "d521dc45504a8ccc99e325822b35946dd701840bfb07e3dbb31a40929ed6a82b",
+          "config_bytes": 4822,
+          "fixed_model_card": "zh/zh_CN/huayan/medium/MODEL_CARD"
+        }
+      ],
+      "license_hold": "Chinese original model card declares dataset License: Unknown; English card links a third-party dataset license whose read timed out. Root MIT does not supersede dataset requirements; model bytes/config match, no commercial clearance or download/inference claimed.",
+      "effect": "Existing voice models were only hash/content matched against fixed public source; no new model installed or generated audio."
+    },
+    "unproved": [
+      "Actual production pipeline/canonical stage approvals, audio generation and audible quality",
+      "Commercial dataset/license eligibility",
+      "Live configured provider/memory/model task and reliable spontaneous Skill invocation",
+      "Running Backlot/Studio/App UI loading",
+      "Independent-host/offsite full runtime/plugins/voice recovery"
+    ],
+    "no_live_source_dependencies_providerbudget_config_models_orselections_changed": true,
+    "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/native-runtime-recovery-acceptance.json",
+    "dependency_parity_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/complete-native-dependency-parity-acceptance.json",
+    "advisory_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/full52-andtwo-native-beforeinstall-advisory-acceptance.json",
+    "full_output_andnative_ref_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/native-reference-withdrawrestore-acceptance.json",
+    "cleanup_pending": false,
+    "whole_goal_complete": false,
+    "native_registry_discovery": {
+      "source": "Unmodified complete original registry through restored52 dependencies in credential-free source, private env absent",
+      "composition_runtimes": {
+        "ffmpeg": true,
+        "remotion": true,
+        "hyperframes": true
+      },
+      "capability_statuses": "Metadata only; availability of unexecuted providers/3D/transcription/capture is not task qualification.",
+      "runtime_warnings": [
+        "comfyui_video: The top-level resource_profile is a ComfyUI provider floor, not a promise that every workflow fits 8GB VRAM. Bundled WAN 2.2 14B FP8 workflows recommend 16GB VRAM; custom low-VRAM workflows can target 8GB-12GB depending on model, quantization, resolution, and frame count."
+      ],
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/original-full-restored-registry-provider-menu.stdout"
+    },
+    "native_doctor_scope": {
+      "exit": 0,
+      "ok": false,
+      "required_engine_binary_checks": "Node/FFmpeg/FFprobe/Chrome/startup passed; full native renders qualify required runtime separately.",
+      "unmet_optional": "whisper-cpp/Kokoro/MusicGen and inactive Docker were reported, not installed or hidden.",
+      "source_boundary": "Original OpenMontage _probe_cli checks doctor exit only; do not treat native AVAILABLE or exit0 as full feature/service acceptance."
+    },
+    "restored_path_comparison_boundary": "Native full destination path inventory includes generated venv metadata. All common non-bytecode regular/native payloads except21 relocated launchers15 regenerated RECORDs match exactly; not a claim that every filesystem path is publisher-owned.",
+    "risk": {
+      "level": "medium",
+      "effects": "Original runtime can render/download/source-media and provider calls under task/budget gates. Current batch only restores dependencies and renders public fictional fixtures; no paid provider, capture, frontend or model.",
+      "remaining": "Foreign script mode, source-config runtime link, voice dataset licensing, template aesthetics, optional runtime availability, native instruction side effects and natural routing each retain own boundary."
+    },
+    "housekeeping": {
+      "exact_roots": [
+        "/private/tmp/skills-openmontage-native-20261002-8r7l_diq",
+        "/private/tmp/om-38j8bqur"
+      ],
+      "fixture_absent": true,
+      "removed_files": 37149,
+      "removed_regular_bytes": 1092952041,
+      "removed_unfollowed_links": 136,
+      "private_generated_state_metadata_only": 2,
+      "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/exact-native-fixture-housekeeping-acceptance.json"
+    },
+    "preflight_method_correction": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/openmontage-native-dependency-recovery-20261002/initial-source-link-inventory-correction.json"
+  },
+  "ownership": "Native installer keeps toolkit/pipeline/providers/config/voices; shared Skills Manager owns the unchanged generated entry and exact selected consumers. This provenance folder retains only indispensable existing recovery artifacts and record, not another tool/controller.",
+  "package": "calesthio--openmontage",
+  "state": "Owned",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `openmontage`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "unknown",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "owned_reason": "no source found: the entry skill for the installed OpenMontage checkout was written locally (the runtime folder .runtime/agent-skill dates from 2026-12-17 23:44 CST); OpenMontage itself ships no such skill, so the question stays open",
+  "no_upstream_evidence": "gh api repos/calesthio/OpenMontage/contents/.runtime at 08e2151fa02de28a5d6a312b3d575692bf147ad7 returned 404 on 2026-12-19, and the checkout's Makefile and scripts name no agent-skill target; the earlier record's 'generated entry' names no generator"
+}

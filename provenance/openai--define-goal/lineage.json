@@ -1,0 +1,101 @@
+{
+  "schema_version": "personal-agent-skill-publisher-projection-v1",
+  "package": "openai--define-goal",
+  "source_class": "exact active package match to immutable publisher package",
+  "admission_status": "Complete pinned publisher package manager-deployed to Codex without content change; bounded CLI consumer accepted, broad task benefit and Desktop reload unverified.",
+  "publisher": {
+    "repository": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_path": "skills/.curated/define-goal",
+    "url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/define-goal",
+    "license": "Apache-2.0 LICENSE.txt retained",
+    "file_count": 3,
+    "files_sha256": {
+      "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "SKILL.md": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30",
+      "agents/openai.yaml": "9d870a5d594130261173d7a4bd3fd9221a71eff34c347a7c782da5046fd23cb9"
+    },
+    "stage_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/define-goal-official-admission/package-manifest.json",
+    "stage_manifest_sha256": "98928a528f70602993b8cc6e68369e0177ee9804e21660ae1575fa617564b6d0"
+  },
+  "active_readback": {
+    "observed_at_utc": "2026-09-26T13:00:58.053072+00:00",
+    "consumer": "Codex user Skill root",
+    "path": "/Users/yheng/.codex/skills/define-goal",
+    "file_count": 3,
+    "files_sha256": {
+      "SKILL.md": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30",
+      "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "agents/openai.yaml": "9d870a5d594130261173d7a4bd3fd9221a71eff34c347a7c782da5046fd23cb9"
+    },
+    "full_package_matches_pinned_stage": true,
+    "reference_validator": "skills-ref==0.1.1: valid"
+  },
+  "admission_evidence": {
+    "official_installer_stage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/define-goal-official-admission/git-staging-result.json",
+    "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/define-goal-official-admission/promotion-result.json",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/define-goal-official-admission/admission-decision.json",
+    "consumer_readback": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/define-goal-official-admission/admission-decision.json",
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/define-goal-official-admission/live-preimage-define-goal"
+  },
+  "management_boundary": {
+    "publisher_authority": "pinned openai/skills package",
+    "personal_repository_role": "provenance metadata only; no copied publisher package under skills/",
+    "current_lock": "not listed in the two-entry SkillsGate v3 universal lock at this readback",
+    "updates": "recheck publisher revision, stage with official pinned installer, compare complete package and real task, guard target preimage, verify installed consumer; never auto-update"
+  },
+  "limits": [
+    "The short-card historical ancestry before the pinned official promotion is unresolved.",
+    "One bounded comparison did not prove general model-output gain.",
+    "Current Codex Desktop UI reload and already-running session loading are not verified by this record.",
+    "This metadata record does not authorize a future runtime overwrite or SkillsGate write."
+  ],
+  "historical_direct_download_proven": true,
+  "historical_direct_install": {
+    "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
+    "transaction_id": "openai_core",
+    "current_bytes_derived_from_historical_install_proven": false
+  },
+  "managed_distribution_2026_09_27": {
+    "observed_at_utc": "2026-09-27T01:52:03.864104+00:00",
+    "manager": "Skills Manager CLI 1.40.1",
+    "manager_library_commit": "df106ed86d9dd592dc87396562746cbe6c44c6d8",
+    "source_type": "git",
+    "source_url": "https://github.com/openai/skills.git",
+    "source_subpath": "skills/.curated/define-goal",
+    "tracked_branch": "main",
+    "selected_immutable_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "active_path": "/Users/yheng/.codex/skills/define-goal",
+    "active_kind": "symlink to explicit manager library",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/define-goal",
+    "retained_physical_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/retired-active/define-goal",
+    "file_count": 3,
+    "content_and_mode_unchanged": true,
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/decision.md",
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/preflight.json",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/fresh-consumers.json",
+    "final_readback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-managed-cohort-2026-09-27/final-readback.json",
+    "limits": [
+      "Manager follows a branch; provenance pins the selected commit and package manifest.",
+      "No unattended upstream update, broad task-quality gain, existing Desktop-session reload, or other-host projection is proven."
+    ]
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Creating a durable goal changes agent work state and continuation behavior even though it does not edit project files.",
+    "controls": "Create only on the user's explicit goal request; verify the exact objective and avoid a duplicate progress ledger.",
+    "reviewed_entry_sha256": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L42-43 calls `get_goal` and `create_goal`, Codex's goal tools (`codex features list` on 2026-12-19: goals stable, true); no other managed harness has them",
+  "scope_harness": "codex",
+  "license_spdx": "Apache-2.0",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/openai/skills",
+  "publisher_subpath": "skills/.curated/define-goal",
+  "publisher_pin": "49f948faa9258a0c61caceaf225e179651397431"
+}

@@ -1,0 +1,204 @@
+{
+  "complete_distribution_20261120": {
+    "publisher_tag": "v0.6.1",
+    "publisher_revision": "9908ace6ee9254d51cb88e3b6db93738f2a90b53",
+    "publisher_package_path": "skills/answer-me-with-html",
+    "distribution_ref": "refs/tags/skills-source-answer-me-with-html-0.6.1",
+    "distribution_package_path": "skills/answer-me-with-html",
+    "packaging_difference": "The five unmodified publisher Skill files travel with the byte-identical original repository-root MIT LICENSE. The original OFL notice stays at licenses/OFL-Bangers.txt. The direct native Git binding cannot include the parent MIT notice.",
+    "candidate_acceptance": "provenance/skill-stack-doctor/skills-recovery-map-20261118.json#/answer_me_with_html_candidate_20261120",
+    "live_promotion": "provenance/skill-stack-doctor/skills-recovery-map-20261118.json#/answer_me_with_html_live_update_20261120",
+    "scope": "Complete published source and native same-ID production binding. The exact runtime verification limits remain in the promotion receipt."
+  },
+  "official_source_update_20261102": {
+    "observed_at_utc": "2026-11-02T09:53:38.602014+00:00",
+    "source": {
+      "type": "git",
+      "ref": "https://github.com/QingYunA/answer-me-with-html.git",
+      "subpath": "skills/answer-me-with-html",
+      "branch": "v0.5.10",
+      "selected_revision": "f82dd6dce3ca95b0e565f8cffaf5eba23f4c995f"
+    },
+    "same_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+    "agents": [
+      "claude_code",
+      "codex"
+    ],
+    "complete_publisher_bytes_modes_and_original_notice_equal": true,
+    "receipt": "provenance/official-source-updates-20261102.json#/packages/1",
+    "supersedes": "Earlier dated current-source/version/selection descriptions are history; original publisher captures and previous acceptance remain intact.",
+    "limits": "No running-Agent refresh, useful task, natural trigger or consumer withdrawal/restoration acceptance."
+  },
+  "schema_version": "personal-agent-skill-lineage-v1",
+  "package": "qingyuna--answer-me-with-html",
+  "observed_at_utc": "2026-11-26T12:10:00+00:00",
+  "source_class": "Complete unmodified stable publisher package with the original root MIT notice copied into its redistributable package",
+  "publisher_original_proven": true,
+  "runtime_owner": "Original Skills Manager",
+  "publisher_source": {
+    "repository": "https://github.com/QingYunA/answer-me-with-html",
+    "tag": "v0.6.4",
+    "commit": "4ad397361bcb59b0791b84783ed99ef91d4b2f07",
+    "package_path": "skills/answer-me-with-html",
+    "license_path": "LICENSE",
+    "release_url": "https://github.com/QingYunA/answer-me-with-html/releases/tag/v0.6.4",
+    "complete_files": [
+      {
+        "path": "SKILL.md",
+        "bytes": 29406,
+        "sha256": "db90d3957fe19aebfc7a3ff86a52366a52d10a39e070f6d774bc57ff5767dd4a",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/am.mjs",
+        "bytes": 1186077,
+        "sha256": "44e4610c22917cfd760e35619c394726b69e57881a3f211c2797cb973e41fa88",
+        "mode": "0755"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1089,
+        "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+        "mode": "0644"
+      },
+      {
+        "path": "references/settings.md",
+        "bytes": 3511,
+        "sha256": "5bd7371ad64479dbc0adb4734ca964332de4c11fd28ddda9182eabcf99c11996",
+        "mode": "0644"
+      },
+      {
+        "path": "references/video.md",
+        "bytes": 4850,
+        "sha256": "07bc890d308519a55a385790955acf192132889711d7075368a112e5905b2e4d",
+        "mode": "0644"
+      },
+      {
+        "path": "references/codebase.md",
+        "bytes": 4390,
+        "sha256": "73cf0cae118a2bdb7e109b058e2d96761fa6a8c99d6d7215b7811666c23b93cf",
+        "mode": "0644"
+      },
+      {
+        "path": "licenses/OFL-Bangers.txt",
+        "bytes": 4386,
+        "sha256": "09ef36fcae68a2ba21cc319fd44c09ba40f43163076bcafc14fdfe4cc033e7a2",
+        "mode": "0644"
+      }
+    ]
+  },
+  "distribution_owner": "Existing personal-agent-skills source repository; one complete package through original Manager, no parallel installation",
+  "original_manager_id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+  "explicit_consumers": [
+    "claude_code",
+    "codex"
+  ],
+  "promotion_status": "Complete v0.6.4 source published in this repository; native same-ID update, both native reader reads and the renderer acceptance recorded in the candidate receipt. Running-session refresh and model use remain unverified.",
+  "reason": "Original native Git subpath importer omits the repository-root MIT notice; the existing complete-source maintenance repository retains all three original files for native same-ID updates",
+  "publisher_content_formatted_or_shortened": false,
+  "limits": [
+    "This is a publisher source update, not proof of historical authorship, running-session reload or natural-trigger reliability."
+  ],
+  "acceptance_receipt": "provenance/native-stable-supply-20261006.json",
+  "current_maintenance": {
+    "owner": "Original Skills Manager1.40.3",
+    "physical_library": "/Users/yheng/.skills-manager/external/library-0e7f75ac1f/skills",
+    "source_ref": "https://github.com/HengYangDS/personal-agent-skills/tree/main/skills/answer-me-with-html",
+    "source_commit_at_promotion": "5678f3db8484cbe968923bcdcf6b877b26e2400c",
+    "same_ID_and_explicit_consumers_preserved": true,
+    "reason": "Complete byte-identical publisher package with its MIT notice; publisher direct subpath omits root notice"
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-17T02:18:44Z",
+    "current_source": {
+      "ref": "https://github.com/QingYunA/answer-me-with-html.git",
+      "subpath": "skills/answer-me-with-html",
+      "branch": "v0.5.5",
+      "selected_revision": "bc3798a87c5721b296b2d0f464c8fc4a0bcea2a5"
+    },
+    "method": "Same-ID skills set-source --force from this mirror (v0.4.12) to official v0.5.5; the library package equals the official subtree plus the unchanged publisher root LICENSE; ID, tags and the Claude Code and Codex deployments unchanged.",
+    "upgrade_review": "v0.5.5 moves settings and video guidance into references, adds charts, er, ask, image and code-quote components, a theme catalog and user-started am serve, and adds guidance that page content is data, not instructions. node --check accepts the bundled scripts/am.mjs.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history.",
+    "complete_source_retained_at_commit": "20dea6b209d25c55bc2b9a761ff431ecf6586247"
+  },
+  "complete_distribution_20261126": {
+    "publisher_tag": "v0.6.4",
+    "publisher_revision": "4ad397361bcb59b0791b84783ed99ef91d4b2f07",
+    "publisher_package_path": "skills/answer-me-with-html",
+    "distribution_ref": "refs/tags/skills-source-answer-me-with-html-0.6.4",
+    "distribution_package_path": "skills/answer-me-with-html",
+    "packaging_difference": "The six unmodified publisher Skill files travel with the byte-identical original repository-root MIT LICENSE. The original OFL notice stays at licenses/OFL-Bangers.txt. references/codebase.md is new in this release. The direct native Git binding cannot include the parent MIT notice.",
+    "complete_files": [
+      {
+        "path": "SKILL.md",
+        "bytes": 29406,
+        "sha256": "db90d3957fe19aebfc7a3ff86a52366a52d10a39e070f6d774bc57ff5767dd4a",
+        "mode": "0644"
+      },
+      {
+        "path": "scripts/am.mjs",
+        "bytes": 1186077,
+        "sha256": "44e4610c22917cfd760e35619c394726b69e57881a3f211c2797cb973e41fa88",
+        "mode": "0755"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1089,
+        "sha256": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+        "mode": "0644"
+      },
+      {
+        "path": "references/settings.md",
+        "bytes": 3511,
+        "sha256": "5bd7371ad64479dbc0adb4734ca964332de4c11fd28ddda9182eabcf99c11996",
+        "mode": "0644"
+      },
+      {
+        "path": "references/video.md",
+        "bytes": 4850,
+        "sha256": "07bc890d308519a55a385790955acf192132889711d7075368a112e5905b2e4d",
+        "mode": "0644"
+      },
+      {
+        "path": "references/codebase.md",
+        "bytes": 4390,
+        "sha256": "73cf0cae118a2bdb7e109b058e2d96761fa6a8c99d6d7215b7811666c23b93cf",
+        "mode": "0644"
+      },
+      {
+        "path": "licenses/OFL-Bangers.txt",
+        "bytes": 4386,
+        "sha256": "09ef36fcae68a2ba21cc319fd44c09ba40f43163076bcafc14fdfe4cc033e7a2",
+        "mode": "0644"
+      }
+    ],
+    "supersedes": "complete_distribution_20261120 (v0.6.1). That record and its acceptance receipts remain historical evidence, not current source.",
+    "candidate_acceptance": "provenance/skill-stack-doctor/skills-recovery-map-20261118.json#/answer_me_with_html_064_candidate_20261126",
+    "scope": "Complete published source and native same-ID production binding. Running-session refresh and model use remain unverified.",
+    "distribution_commit": "5678f3db8484cbe968923bcdcf6b877b26e2400c"
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/QingYunA/answer-me-with-html",
+  "publisher_subpath": "skills/answer-me-with-html",
+  "publisher_pin": "4ad397361bcb59b0791b84783ed99ef91d4b2f07",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/QingYunA/answer-me-with-html.git",
+    "library": {
+      "id": "e9a48652-4932-4f7b-a412-bb70bbd81091",
+      "source": "https://github.com/QingYunA/answer-me-with-html.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/answer-me-with-html removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/answer-me-with-html",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/answer-me-with-html into a directory, then skills install --local <dir>"
+  }
+}

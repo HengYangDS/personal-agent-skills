@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "package_name": "hermes-agent",
+  "recorded_at_utc": "2026-11-02T20:34:29.831624+00:00",
+  "source_qualification": "Complete unchanged official Hermes v0.22.6 Skill v3.3.0 with the complete original root MIT notice; necessary licensed distribution, not runtime upgrade, exclusive authorship, GUI or model-task acceptance.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.22.6",
+    "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+    "subpath": "skills/autonomous-ai-agents/hermes-agent",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "9b9bb8dd96a135cc14544aae0f3b03ffa794f39a"
+      },
+      "references/background-systems.md": {
+        "mode": "100644",
+        "git_blob_oid": "8fd32fbcacc5c34e298499e69ed58feb3bab2f18"
+      },
+      "references/cli-reference.md": {
+        "mode": "100644",
+        "git_blob_oid": "f336c9c69d5529412478954d4b281d6e86c690fa"
+      },
+      "references/configuration.md": {
+        "mode": "100644",
+        "git_blob_oid": "599ff4e3394a9ca0b275cc3b825d9c9c4fa59cb6"
+      },
+      "references/contributor-guide.md": {
+        "mode": "100644",
+        "git_blob_oid": "02bdf928c910d065d03074211645369d8da0a037"
+      },
+      "references/delegate-task-concurrency-diagnosis.md": {
+        "mode": "100644",
+        "git_blob_oid": "34851bb0ed5a20ea66b9ee15e4aa2866e3ca391f"
+      },
+      "references/desktop-plugins.md": {
+        "mode": "100644",
+        "git_blob_oid": "31552801022b1f99286e397e4b520f169b0563f4"
+      },
+      "references/native-mcp.md": {
+        "mode": "100644",
+        "git_blob_oid": "0fed2652193019efbcd5d5209014ea2ce1760ce2"
+      },
+      "references/petdex.md": {
+        "mode": "100644",
+        "git_blob_oid": "4fc564f240a31c3910a8dd4fb8ce88caa81b842e"
+      },
+      "references/portal-auth-for-third-party-apps.md": {
+        "mode": "100644",
+        "git_blob_oid": "37a8feba9516168f87f48326727438268b889d03"
+      },
+      "references/project-context-files.md": {
+        "mode": "100644",
+        "git_blob_oid": "7a6d8ee190719bc4355d6dc34f190009968ddb6d"
+      },
+      "references/projects-and-folders.md": {
+        "mode": "100644",
+        "git_blob_oid": "5125fc7114266053a7b997531ab12ebe1b8d6989"
+      },
+      "references/providers-and-models.md": {
+        "mode": "100644",
+        "git_blob_oid": "0e75c231ab061ecf95ff9650fdbd089574ab0c75"
+      },
+      "references/security-privacy.md": {
+        "mode": "100644",
+        "git_blob_oid": "4465fef93a2b0578fc740d32ca5e21c0ebe82d5e"
+      },
+      "references/slash-commands.md": {
+        "mode": "100644",
+        "git_blob_oid": "e501fa00c659a807feff61421c505b5dc6cb60d1"
+      },
+      "references/themes.md": {
+        "mode": "100644",
+        "git_blob_oid": "b4ded40cb0caf6cbff4d0618d6abe8153746835c"
+      },
+      "references/troubleshooting.md": {
+        "mode": "100644",
+        "git_blob_oid": "1a70d3c13945aba6b3b65571e77d3af82ccfb131"
+      },
+      "references/tui-widgets.md": {
+        "mode": "100644",
+        "git_blob_oid": "c9eb6717f05e3a40179296692e8e61670e327807"
+      },
+      "references/webhooks.md": {
+        "mode": "100644",
+        "git_blob_oid": "78b0d12c4b7de28c03ba4d800a5ced4d26b0f009"
+      },
+      "references/windows-quirks.md": {
+        "mode": "100644",
+        "git_blob_oid": "b94595ed82f70a6eb961b5efdce0c443f1dab300"
+      },
+      "templates/clock.mjs": {
+        "mode": "100644",
+        "git_blob_oid": "fea22af3499f5ef518718f49d343253933b2b62e"
+      },
+      "templates/plugin.js": {
+        "mode": "100644",
+        "git_blob_oid": "e3e75ed474aa59883d413a671ad85536be77cb79"
+      },
+      "templates/skin.yaml": {
+        "mode": "100644",
+        "git_blob_oid": "1316511413b71dfa14e20bf8b208ea415f487564"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "SKILL.md",
+        "bytes": 15952,
+        "sha256": "c14f545a0a0dd00cb009408faedad563878d78039a7c7a80369aac847cdfb7f8",
+        "git_blob_oid": "9b9bb8dd96a135cc14544aae0f3b03ffa794f39a",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/SKILL.md"
+      },
+      {
+        "path": "references/background-systems.md",
+        "bytes": 5210,
+        "sha256": "6fcab147215c2e52716fe1ae650ed8972e3ad13f7a50477fb5ca6082adca143b",
+        "git_blob_oid": "8fd32fbcacc5c34e298499e69ed58feb3bab2f18",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/background-systems.md"
+      },
+      {
+        "path": "references/cli-reference.md",
+        "bytes": 6915,
+        "sha256": "d1ceaa55fd1cb0ed11c1b15dde254ea755850924b477fbdac0a2a3fe5a537f27",
+        "git_blob_oid": "f336c9c69d5529412478954d4b281d6e86c690fa",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/cli-reference.md"
+      },
+      {
+        "path": "references/configuration.md",
+        "bytes": 5087,
+        "sha256": "60e98213eda62521ec21fdc10dc916fb30858025de34e52437482ef68a2fcfe1",
+        "git_blob_oid": "599ff4e3394a9ca0b275cc3b825d9c9c4fa59cb6",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/configuration.md"
+      },
+      {
+        "path": "references/contributor-guide.md",
+        "bytes": 5931,
+        "sha256": "c92ea1a35fff35a665bfd19618198960d3afac10dab793f9372e16fb45895059",
+        "git_blob_oid": "02bdf928c910d065d03074211645369d8da0a037",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/contributor-guide.md"
+      },
+      {
+        "path": "references/delegate-task-concurrency-diagnosis.md",
+        "bytes": 4660,
+        "sha256": "41019dd37c0c048b002d3639fe01455513b5c9aba142a21ff9c3bd4c7718a77b",
+        "git_blob_oid": "34851bb0ed5a20ea66b9ee15e4aa2866e3ca391f",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/delegate-task-concurrency-diagnosis.md"
+      },
+      {
+        "path": "references/desktop-plugins.md",
+        "bytes": 15157,
+        "sha256": "5f043c22ee1fc72cac041c3ef060b5bb6b6cc6dc36de0040319ad2107d493fe7",
+        "git_blob_oid": "31552801022b1f99286e397e4b520f169b0563f4",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/desktop-plugins.md"
+      },
+      {
+        "path": "references/native-mcp.md",
+        "bytes": 12581,
+        "sha256": "ded08718d2eb141262a31b323f8e66eeb40f35e074e1f0e70abb76860891ec92",
+        "git_blob_oid": "0fed2652193019efbcd5d5209014ea2ce1760ce2",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/native-mcp.md"
+      },
+      {
+        "path": "references/petdex.md",
+        "bytes": 3244,
+        "sha256": "2254eabf40c360efb54e4df482f3b84820b54a15e6954c4a7e9e7fee4eb90f77",
+        "git_blob_oid": "4fc564f240a31c3910a8dd4fb8ce88caa81b842e",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/petdex.md"
+      },
+      {
+        "path": "references/portal-auth-for-third-party-apps.md",
+        "bytes": 6579,
+        "sha256": "4890617a80d8c70fc388a49201d5a718049a64c0ddd5fac3f35754641f063b99",
+        "git_blob_oid": "37a8feba9516168f87f48326727438268b889d03",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/portal-auth-for-third-party-apps.md"
+      },
+      {
+        "path": "references/project-context-files.md",
+        "bytes": 3285,
+        "sha256": "20b51406102e6498f62ed837978e5c67ebd91a917b985de7bbddfaaf23c1f593",
+        "git_blob_oid": "7a6d8ee190719bc4355d6dc34f190009968ddb6d",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/project-context-files.md"
+      },
+      {
+        "path": "references/projects-and-folders.md",
+        "bytes": 9079,
+        "sha256": "3ef1588e84a454b4cb3c08dc11519eca3c46208dd4d443124cafbb5d4ec0d55a",
+        "git_blob_oid": "5125fc7114266053a7b997531ab12ebe1b8d6989",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/projects-and-folders.md"
+      },
+      {
+        "path": "references/providers-and-models.md",
+        "bytes": 3410,
+        "sha256": "7eb85c6f7c70685b2684964fd8978e3a3a29b71e2aa5806380736a9a95bce317",
+        "git_blob_oid": "0e75c231ab061ecf95ff9650fdbd089574ab0c75",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/providers-and-models.md"
+      },
+      {
+        "path": "references/security-privacy.md",
+        "bytes": 3393,
+        "sha256": "f27913f7775915d8065b2dea782197907ff90cf37f07b865135c7f61aee98e83",
+        "git_blob_oid": "4465fef93a2b0578fc740d32ca5e21c0ebe82d5e",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md"
+      },
+      {
+        "path": "references/slash-commands.md",
+        "bytes": 5379,
+        "sha256": "690dc6c2543dfa028bbf2918c229f27f4962e9d897fce25ebb1de67d56f3b822",
+        "git_blob_oid": "e501fa00c659a807feff61421c505b5dc6cb60d1",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/slash-commands.md"
+      },
+      {
+        "path": "references/themes.md",
+        "bytes": 6887,
+        "sha256": "f5a8269a7312173f0caa6736156a3f76d32e56b4e15511e84dc2e902f48e8157",
+        "git_blob_oid": "b4ded40cb0caf6cbff4d0618d6abe8153746835c",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/themes.md"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "bytes": 3807,
+        "sha256": "41be52557d43230ff64d78a57c41c592fbd178cab6072ee3a436940d4a078306",
+        "git_blob_oid": "1a70d3c13945aba6b3b65571e77d3af82ccfb131",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/troubleshooting.md"
+      },
+      {
+        "path": "references/tui-widgets.md",
+        "bytes": 6484,
+        "sha256": "20e21aabb757a9d3c7d895db8f05a3782fe8b28feef3768ac5550c8860b4a3db",
+        "git_blob_oid": "c9eb6717f05e3a40179296692e8e61670e327807",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/tui-widgets.md"
+      },
+      {
+        "path": "references/webhooks.md",
+        "bytes": 8466,
+        "sha256": "f668c57d1900e249cb4b54e5d624e9aacb399ecf1452f9b258a1bf857ffa8a42",
+        "git_blob_oid": "78b0d12c4b7de28c03ba4d800a5ced4d26b0f009",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/webhooks.md"
+      },
+      {
+        "path": "references/windows-quirks.md",
+        "bytes": 2671,
+        "sha256": "4af2c0907983376f1b21d2164de17f1229faeb0609c61762cfc026b806bc5501",
+        "git_blob_oid": "b94595ed82f70a6eb961b5efdce0c443f1dab300",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/references/windows-quirks.md"
+      },
+      {
+        "path": "templates/clock.mjs",
+        "bytes": 1423,
+        "sha256": "44ec25d560e16c7815a633039a783ddbba2d8e8cf1659560c0cd1cddec83f89d",
+        "git_blob_oid": "fea22af3499f5ef518718f49d343253933b2b62e",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/templates/clock.mjs"
+      },
+      {
+        "path": "templates/plugin.js",
+        "bytes": 3141,
+        "sha256": "a63c8f879756854b45373f5d6b1ae0a7fefcdd4a5af840be8a60d83b64724744",
+        "git_blob_oid": "e3e75ed474aa59883d413a671ad85536be77cb79",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/templates/plugin.js"
+      },
+      {
+        "path": "templates/skin.yaml",
+        "bytes": 1389,
+        "sha256": "bc8fddd7e5373b074c1c7dd423bb59d6e04769977e8a18354e3a6b3983209994",
+        "git_blob_oid": "1316511413b71dfa14e20bf8b208ea415f487564",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/autonomous-ai-agents/hermes-agent/templates/skin.yaml"
+      },
+      {
+        "path": "LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "0o644",
+        "additional_complete_original_notice": true
+      }
+    ],
+    "whole_official_tree_parity_evidence": "official-stable-20261103.json#/publisher"
+  },
+  "user_import": {
+    "manager_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+    "display_name_before": "hermes-agent",
+    "physical_basename": "hermes-agent",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/hermes-agent",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 51458,
+        "sha256": "c46b433283b3588f80949f22aab4079e348ac33dfbe27ab1c28831ae3864afa7",
+        "git_blob_oid": "1f3b13f96b1214684e048a0174fc2ad2122ed3e6",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/native-mcp.md",
+        "kind": "file",
+        "bytes": 12094,
+        "sha256": "46406b679c0c2dca6aa0a3285a167951e39696203806793991ad2c3a3f7ced1b",
+        "git_blob_oid": "2d9133d8bffda71e9bc8c50386b6b54d9cef7fcb",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/webhooks.md",
+        "kind": "file",
+        "bytes": 6607,
+        "sha256": "3c5fc1a7192e2638ba7bec45e90dfbacd701aa065af112afab9250400a140722",
+        "git_blob_oid": "0af935ea23c6f15f175d720464bfe5d0455f3330",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/hermes-agent",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [
+      "references/background-systems.md",
+      "references/cli-reference.md",
+      "references/configuration.md",
+      "references/contributor-guide.md",
+      "references/delegate-task-concurrency-diagnosis.md",
+      "references/desktop-plugins.md",
+      "references/petdex.md",
+      "references/portal-auth-for-third-party-apps.md",
+      "references/project-context-files.md",
+      "references/providers-and-models.md",
+      "references/security-privacy.md",
+      "references/slash-commands.md",
+      "references/themes.md",
+      "references/troubleshooting.md",
+      "references/tui-widgets.md",
+      "references/windows-quirks.md",
+      "templates/clock.mjs",
+      "templates/plugin.js",
+      "templates/skin.yaml"
+    ],
+    "native_update": "Existing unchanged Git source; original same-ID check/update after signed full source publication. Original isolated local-source upgrade/withdraw/refusal/restore and exact23-file rollback accepted.",
+    "source_currency": "Official Hermes stable v0.22.6 Skill v3.3.0 publisher bytes; native Hermes runtime and running-session acceptance are separate.",
+    "forge_visibility": "Existing private GitHub source repository; native authenticated distribution, not anonymous public availability.",
+    "accepted_native_source_binding": {
+      "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+      "name": "hermes-agent",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes225-native-closeout-20261102/live-source/hermes-agent",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/hermes-agent",
+      "branch": null,
+      "revision": "325a3523f4093067a8d38ed9f247336b83e490cd",
+      "content_changed": false,
+      "dry_run": false
+    },
+    "duplicate_native_import_notice_only_20261013": {
+      "ID": "b6f0a3f4-761c-4f5d-9170-a803cbd223ab",
+      "display_name": "hermes-agent",
+      "physical_name": "hermes-agent-2",
+      "publisher_original_22_files_complete_equal": true,
+      "added_only": "LICENSE.Hermes",
+      "source_entry_full_bytes": 13190,
+      "original_import_source": "/Users/yheng/.hermes/skills/autonomous-ai-agents/hermes-agent",
+      "original_native_snapshot_rollback_complete": true,
+      "same_ID_source_type_ref_name_physical_path_files_modes_restoration_and_exact_ID_refusal": true,
+      "selected_consumers": [],
+      "preset_ids": [],
+      "final_content_identical_binding": {
+        "skill_id": "b6f0a3f4-761c-4f5d-9170-a803cbd223ab",
+        "name": "hermes-agent",
+        "previous_source_type": "git",
+        "previous_source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/hermes-agent",
+        "branch": null,
+        "revision": "2efcbaeedbc20b093aca5fe951a55dcdcf76a06d",
+        "content_changed": false,
+        "dry_run": false
+      },
+      "no_force_no_vendor_patch_no_reimport_no_new_source_package": true,
+      "receipt": "provenance/skill-stack-doctor/native-import-complete-maintenance-20261013.json",
+      "current_running_GUI_or_model_task": false,
+      "remote_backup_and_exact_housekeeping": {
+        "backup_HEAD": "d4998b6573e4c660a738643d9ca13402c48ac8f1",
+        "all_remote_leaf_IDs_modes": 2956,
+        "complete_changed_remote_bodies": 3,
+        "exact_cleanup": "complete: exact stage and generated namespace absent; local and remote branch absent; all native IDs/choices/links/public sources and recovery preserved",
+        "receipt_key": "native_20261013_remaining_official_origin_and_two_complete_updates.post_batch_duplicate_hermes_import_notice_only",
+        "source_custody_signed_HEAD": "4bc2ef47c8596ee5853023ea6fcd9b16e28c793a",
+        "temporary_local_remote_branch_absent": true,
+        "final_cleanup_custody_signed_HEAD": "6ff0b2c6d5176e8aaa3068ed840d47ef1f0513e1"
+      }
+    },
+    "packaging_necessity": "Direct official subtree omits the original root LICENSE. Previously qualified original Manager whole-directory source replacement has no ancestor-notice preservation path. Keep only this complete24-file licensed distribution; all23 publisher Skill files and the root notice are unmodified."
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": true
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/hermes-agent",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/autonomous-ai-agents/hermes-agent",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "current_source_binding_20261102": {
+    "at_utc": "2026-11-01T16:55:43.074612+00:00",
+    "native_binding": {
+      "skill_id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+      "name": "hermes-agent",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/build/evidence/hermes225-native-closeout-20261102/live-source/hermes-agent",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/hermes-agent",
+      "branch": null,
+      "revision": "325a3523f4093067a8d38ed9f247336b83e490cd",
+      "content_changed": false,
+      "dry_run": false
+    },
+    "primary_publisher": {
+      "repository": "https://github.com/NousResearch/hermes-agent",
+      "stable_tag": "v0.22.5",
+      "commit": "bf0203a794a07aac3ff764972ab9087baa4e4f4e",
+      "subpath": "skills/autonomous-ai-agents/hermes-agent"
+    },
+    "same_ID": true,
+    "zero_deployments_preserved": true,
+    "previous_complete_lineage": "9cf6969d35f578a4a389895fc8389b5a65946163:provenance/hermes-agent/lineage.json",
+    "supersedes": "Current distribution and maintenance fields; dated historical records remain unchanged.",
+    "receipt": "provenance/native-stable-supply-20261006.json#/native_20261102_Hermes225_complete_source_and_recovery"
+  },
+  "current_source_binding_20261103": {
+    "at_utc": "2026-11-02T20:34:29.831624+00:00",
+    "native_source": {
+      "type": "git",
+      "ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/hermes-agent",
+      "branch": null
+    },
+    "primary_publisher": {
+      "primary_repository": "https://github.com/NousResearch/hermes-agent",
+      "stable_tag": "v0.22.6",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "subpath": "skills/autonomous-ai-agents/hermes-agent"
+    },
+    "skill_version": "3.3.0",
+    "live_update": "Accepted same-ID original update; selected source revision 0cbea3b65010df2bff63c34b88858a77b21fbe37; original source metadata bytes and all272 catalog rows/all591 pairs unchanged.",
+    "previous_complete_lineage": "e36d9b81bb369f7079ef1074c1ea5f9884972312:provenance/hermes-agent/lineage.json",
+    "receipt": "provenance/hermes-agent/official-stable-20261103.json",
+    "supersedes": "Current distribution/maintenance/runtime fields only; complete previous source and lineage remain in signed Git history.",
+    "source_publication_HEAD": "0cbea3b65010df2bff63c34b88858a77b21fbe37",
+    "library_backup_HEAD": "989fa98082e26664acdd7df0fa22bbeef5fa4a70"
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:36:50+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit_matching_live": "f0d94882e8",
+      "path": "skills/autonomous-ai-agents/hermes-agent"
+    },
+    "to": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "package_path": "skills/autonomous-ai-agents/hermes-agent"
+    },
+    "files_taken_from_publisher": [
+      "references/configuration.md",
+      "references/contributor-guide.md",
+      "references/delegate-task-concurrency-diagnosis.md",
+      "references/desktop-plugins.md",
+      "references/native-mcp.md",
+      "references/slash-commands.md",
+      "references/troubleshooting.md",
+      "references/webhooks.md"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE.Hermes"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-h8.json (same-ID update, withdraw, restore, rollback, reapply; google-workspace's rollback, which removes its added scripts/_secure_storage.py, in rehearsal-gws-removal-reversed.json); local, git-ignored; all ok",
+    "deployed": false
+  },
+  "package": "nousresearch--hermes-agent",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: owner decided on 2026-12-16 to deploy the library copy to every agent (handover.md entry 57, 「优选用官方源，agent agnostic 然后部署给各个 agents」); deployed to claude_code and codex, while Hermes runs its own bundled 3.3.0. The Hermes tool examples in the body describe Hermes Agent, the subject of the skill.",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-18T14:27:32Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "skills/autonomous-ai-agents/hermes-agent",
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/NousResearch/hermes-agent.git",
+    "library": {
+      "id": "3001b5bf-2809-436b-9d76-a8da3dc74fba",
+      "source": "https://github.com/NousResearch/hermes-agent.git",
+      "deployments": [
+        "claude_code",
+        "codex"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/hermes-agent removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hermes-agent",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/hermes-agent into a directory, then skills install --local <dir>"
+  }
+}

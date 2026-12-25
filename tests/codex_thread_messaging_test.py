@@ -21,7 +21,7 @@ from unittest.mock import patch
 
 SCRIPT = (
     Path(__file__).resolve().parents[1]
-    / "skills/codex-thread-messaging/scripts/read_codex_thread.py"
+    / "skills/hengyangds--codex-thread-messaging/scripts/read_codex_thread.py"
 )
 SPEC = importlib.util.spec_from_file_location("thread_reader", SCRIPT)
 READER = importlib.util.module_from_spec(SPEC)

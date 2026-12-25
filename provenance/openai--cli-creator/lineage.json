@@ -1,0 +1,150 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "openai--cli-creator",
+  "source_class": "complete unmodified official OpenAI cli-creator; original Manager direct-author Git source",
+  "admission_status": "complete official source restored, same-ID native update and fixture rollback/withdrawal/refusal/restoration accepted; natural task selection and active-session reload remain unproved",
+  "observed_at_utc": "2026-09-26T13:48:16.952332+00:00",
+  "publisher": {
+    "repository": "openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "package_path": "skills/.curated/cli-creator",
+    "release": "pinned commit",
+    "url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cli-creator",
+    "stage_path": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/stage/cli-creator",
+    "file_count": 4,
+    "files_sha256": {
+      "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "SKILL.md": "24058eabf0aafce6def3fb937ac93cbe3fa341c653c658dc589edb77f73d6152",
+      "agents/openai.yaml": "356c648dcdd7e10d65df0c348175344b36f28c7da51e031010a7385124a89f4c",
+      "references/agent-cli-patterns.md": "ac11612b780a80a97b15a5ffca23b21a182f854003911cce2363dd69b6126272"
+    },
+    "stage_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/package-manifest.json",
+    "stage_manifest_sha256": "df6d32d7fd651593cdb04a51150be6e6aaae97a57fe679fde82c7ea86f8c40f8"
+  },
+  "host_projection": {
+    "consumer": "Codex user Skill root",
+    "path": "/Users/yheng/.codex/skills/cli-creator",
+    "file_count": 4,
+    "files_sha256": {
+      "LICENSE.txt": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "SKILL.md": "c200c40aff5cbcee5e28f93300a9e8f74cfa0a6ba41047c15968618d7e7c6277",
+      "agents/openai.yaml": "356c648dcdd7e10d65df0c348175344b36f28c7da51e031010a7385124a89f4c",
+      "references/agent-cli-patterns.md": "ac11612b780a80a97b15a5ffca23b21a182f854003911cce2363dd69b6126272"
+    },
+    "modified_from_publisher": [
+      "SKILL.md"
+    ],
+    "retained_byte_identical_count": 3,
+    "adaptation_manifest": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/local-delta-manifest.json",
+    "adaptation_manifest_sha256": "4901e08d6e5440a0551337f343e1b722afcfa9294fbec146a2873f942fd1e285"
+  },
+  "admission_evidence": {
+    "promotion": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/promotion-result.json",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/acceptance.json",
+    "fresh_cli_consumer": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/installed-consumer-readback.json",
+    "rollback_preimage": "/Users/yheng/.codex/visualizations/2026/09/26/skills-convergence/cli-creator-official-admission/preimage/cli-creator"
+  },
+  "management_boundary": {
+    "publisher_authority": "OpenAI official complete original source; production main branch and observed immutable commit",
+    "personal_repository_role": "Retained exact publisher snapshot and historical provenance only; no required runtime update hop",
+    "updates": "Use original Manager check/update against direct openai/skills source. Compare complete content and preserve selections, notices and affected native consumer acceptance; do not patch or format publisher sources."
+  },
+  "limits": [
+    "The former compressed card is preserved in task evidence; historical derivation from this publisher is unproven.",
+    "Bounded tasks do not prove general model-task superiority.",
+    "Codex Desktop, existing sessions, and other host consumers have not been shown to reload these exact bytes.",
+    "This metadata record is not approval for future runtime writes."
+  ],
+  "historical_direct_download_proven": true,
+  "historical_direct_install": {
+    "evidence_manifest": "provenance/direct-install-history-2026-07-03.json",
+    "transaction_id": "openai_cli_notion",
+    "current_bytes_derived_from_historical_install_proven": false
+  },
+  "source_selection_2026_09_27": {
+    "status": "source-committed and Manager-deployed; fresh installed CLI consumer accepted",
+    "source_package": "skills/cli-creator",
+    "file_count": 4,
+    "file_manifest_field": "host_projection.files_sha256",
+    "file_manifest_sha256": "963da6bae55352f5c100689e5ec2f1733b5d139b5e1e8d332e4de8c3fa202688",
+    "pinned_publisher_field": "publisher",
+    "host_delta": "provenance/cli-creator/host-delta.patch",
+    "host_delta_forward_reverse_zero_fuzz": true,
+    "license_evidence": "skills/cli-creator/LICENSE.txt (Apache-2.0, pinned publisher package)",
+    "active_content_delta": "none in controlled package files",
+    "task_evidence": "existing package-specific comparison and fresh CLI consumer; broad gain unverified",
+    "update_boundary": "Pin and compare full publisher package and host patch; do not run unattended Manager update."
+  },
+  "managed_distribution_2026_09_27": {
+    "source_type": "local",
+    "selected_publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "source_commit": "0136446878e1a6945abeeb8df4b0f33e63217aab",
+    "manager_library_commit": "06390145c6f24278929c4763491a931b1a438aee",
+    "native_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/cli-creator",
+    "active_target": "/Users/yheng/.codex/skills/cli-creator",
+    "retained_exact_preimage": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/retired-active/cli-creator",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/cutover.json",
+    "fresh_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/publisher-source-managed-next-2026-09-27/cli-creator.consumer.json",
+    "distribution_claim": "complete selected package bytes and modes match library and active Codex symlink; locally maintained adaptations also match versioned source",
+    "limits": "Explicit fresh CLI task only; broad task gain, existing Desktop reload, and unattended updates are unverified."
+  },
+  "runtime_risk": {
+    "level": "high",
+    "basis": "A durable globally callable CLI may hold API credentials and expose remote create, update, delete, upload, or schedule verbs.",
+    "controls": "Prefer an existing CLI; isolate credentials, expose narrow write verbs, and prove rollback before global installation.",
+    "reviewed_entry_sha256": "c200c40aff5cbcee5e28f93300a9e8f74cfa0a6ba41047c15968618d7e7c6277",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "current_official_restoration": {
+    "at_utc": "2026-10-14T18:19:51Z",
+    "publisher_repository": "openai/skills",
+    "publisher_commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "publisher_package_path": "skills/.curated/cli-creator",
+    "file_count": 4,
+    "package_bytes": 26802,
+    "entry_bytes": 10502,
+    "entry_sha256": "24058eabf0aafce6def3fb937ac93cbe3fa341c653c658dc589edb77f73d6152",
+    "modified_files": [],
+    "added_files": [],
+    "removed_files": [],
+    "manager_skill_id": "1c1341f7-4f75-4c3e-9d59-9aab41605a51",
+    "manager_source_type": "git",
+    "manager_source_ref": "https://github.com/openai/skills.git",
+    "manager_source_subpath": "skills/.curated/cli-creator",
+    "manager_selected_branch": "main",
+    "selected_agents": [
+      "codex"
+    ],
+    "active_patch": null,
+    "retired_patch_history": "git:7bca595a5f2167f0a1f8222c8c0354d75a527cac:provenance/cli-creator/host-delta.patch",
+    "complete_native_evidence": "provenance/skill-stack-doctor/native-openai-official-restoration-20261015.json",
+    "publisher_sources_not_formatted": true,
+    "remaining_limits": [
+      "Natural triggering, generated CLI task benefit and active user-session reload were not requalified by source restoration.",
+      "Historical records above remain historical and are not current runtime authority."
+    ]
+  },
+  "skills_copy_removal_20261017": {
+    "at_utc": "2026-10-16T18:51:33Z",
+    "current_state": {
+      "installed_from": {
+        "ref": "https://github.com/openai/skills.git",
+        "subpath": "skills/.curated/cli-creator",
+        "branch": "main"
+      },
+      "bound_before_this_change": true
+    },
+    "reason": "No Manager row or consumer used this skills/ copy. Publisher packages install from their official source, not from this repository.",
+    "complete_source_retained_at_commit": "4616f081cd7f91e70759560636ac016b94df23f3"
+  },
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: the need itself is a Codex tool: the description is 'Build a composable CLI for Codex…', and SKILL.md L146 writes the companion skill at `$CODEX_HOME/skills/<tool-name>/SKILL.md` for future Codex threads",
+  "scope_harness": "codex",
+  "license_spdx": "Apache-2.0",
+  "publisher_url": "https://github.com/openai/skills",
+  "publisher_subpath": "skills/.curated/cli-creator",
+  "publisher_pin": "49f948faa9258a0c61caceaf225e179651397431",
+  "scope_observed_at_utc": "2026-12-18T21:11:54Z"
+}

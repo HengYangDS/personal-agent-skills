@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "package_name": "ai-sdk",
+  "recorded_at_utc": "2026-10-13T02:53:22.558098+00:00",
+  "source_qualification": "Exact current complete primary-publisher Git subtree bodies and modes independently verified. Native Git source type is not a claim of local originality or task performance.",
+  "publisher": {
+    "repository": "vercel/ai",
+    "selected_ref": "ai@7.0.128",
+    "commit": "92e2a4b31bd7982e960c142de1081be3e112cea7",
+    "tree": "6f7e75910778ca983747d5edf4b7c21aaccd8413",
+    "subpath": "skills/use-ai-sdk",
+    "complete_original_file_count": 1,
+    "complete_original_bytes": 5839,
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "publisher_path": "skills/use-ai-sdk/SKILL.md",
+        "git_blob_oid": "728d06bbcea6cb2c128c01e114a123ebcc20e638",
+        "bytes": 5839,
+        "sha256": "6bc642319c4ecbf9fbd59cef783b02174d4bd663c010703a6a6b80bda855b32d",
+        "git_mode": "100644",
+        "installed_full_bytes_equal": true
+      }
+    ]
+  },
+  "installed_preimage": {
+    "manager_id": "2983236d-cd93-4dc0-9fa4-ffc37a2826f4",
+    "complete_manifest": {
+      "SKILL.md": {
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 5839,
+        "sha256": "6bc642319c4ecbf9fbd59cef783b02174d4bd663c010703a6a6b80bda855b32d",
+        "git_blob_oid": "728d06bbcea6cb2c128c01e114a123ebcc20e638"
+      }
+    },
+    "native_source": {
+      "type": "git",
+      "ref": "https://github.com/vercel/ai.git",
+      "subpath": "skills/use-ai-sdk",
+      "branch": "ai@7.0.128"
+    },
+    "explicit_deployments": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ],
+    "preset_ids": [],
+    "tags": []
+  },
+  "notices": [
+    {
+      "publisher_path": "LICENSE",
+      "git_blob_oid": "6c16c29f41168411dbf6e3ba3a063ce789c27334",
+      "bytes": 552,
+      "sha256": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529",
+      "git_mode": "100644",
+      "already_inside_selected_subtree": false
+    }
+  ],
+  "native_read": {
+    "complete_entry_body_equal": true,
+    "receipt": "provenance/skill-stack-doctor/native-three-direct-publisher-lineage-20261013.json"
+  },
+  "maintenance": {
+    "owner": "Original direct publisher and original Skills Manager; packaging-only distribution only where portable notice integrity requires it.",
+    "publisher_body_changes": [],
+    "same_ID_notice_repair": "Accepted original no-force complete-content-identical Git binding after notice-only update; all IDs/files/modes/choices preserved.",
+    "user_version_policy": "Preserve ai-sdk original ai@7.0.128 source freeze; latest stable framework preference does not amend this selected Skill ref or project lockfiles.",
+    "distribution_revision": "0d1bd060aaa137717f4799219500a4b3d4012c9d",
+    "distribution_branch": "skills-source-ai-sdk-7.0.128-notices-2026-10-13"
+  },
+  "task_position": {
+    "specialty": "Version-matched Vercel AI SDK APIs, tools, agents, provider integrations and UI hooks.",
+    "not_for": "Model routing authority or default installation/upgrading of project dependencies; current project scope and explicit pins govern."
+  },
+  "runtime_acceptance": {
+    "selected_consumer_choices_preserved": true,
+    "running_user_session_refresh": false,
+    "natural_triggering": false,
+    "useful_model_task_this_batch": false,
+    "no_dependency_examples_or_models_executed": true
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/vercel/ai.git",
+      "subpath": "skills/use-ai-sdk",
+      "branch": null
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "package": "vercel--ai-sdk",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `ai-sdk`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "unknown",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/vercel/ai",
+  "publisher_subpath": "skills/ai-sdk",
+  "publisher_pin": "478ce7f153a529dd656a92d732ae43407502bcef"
+}

@@ -1,0 +1,12 @@
+{
+  "package": "e-eight--run-provenance",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `run-provenance`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "MIT",
+  "license_source": "e-eight/scicomp-skills repository licence (gh api repos/e-eight/scicomp-skills/license, 2026-12-19)",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/e-eight/scicomp-skills",
+  "publisher_subpath": "skills/run-provenance",
+  "publisher_pin": "2401c9f165320fb0c1fdd879b3fb63e264f138d5"
+}

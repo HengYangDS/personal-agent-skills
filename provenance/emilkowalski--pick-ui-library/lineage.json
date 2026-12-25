@@ -1,0 +1,209 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "emilkowalski--pick-ui-library",
+  "observed_at_utc": "2026-10-03T02:04:19.970719+00:00",
+  "source_class": "Complete fixed publisher package with unmodified original root notice included; maintained distribution is not original authorship.",
+  "publisher": {
+    "repository": "https://github.com/emilkowalski/skills",
+    "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "package_path": "skills/pick-ui-library",
+    "license": "MIT",
+    "file_git_blobs": {
+      "SKILL.md": "0daa705dd8e988bebedbb9f5383667c421273c7e"
+    },
+    "root_license_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "current_selected_files_unchanged_at_observed_latest_Emil_HEAD": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "current_complete_selected_subtrees_androotnotice_verified_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "current_complete_read_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/current-two-original-publisher-content-fidelity-acceptance.json"
+  },
+  "host_adaptation": {
+    "selected_package_path": "skills/pick-ui-library",
+    "changed_local_paths": [
+      "agents/openai.yaml"
+    ],
+    "packaging_only": {
+      "LICENSE": "Complete byte-identical original publisher root notice added to each package distribution"
+    },
+    "procedure_andresources_unmodified": true,
+    "shared_original_references": null,
+    "consumer_native_policy": {
+      "source": "https://learn.chatgpt.com/docs/build-skills#optional-metadata",
+      "purpose": "Preserve original publisher manual-only invocation in Codex, without changing SKILL.md or resources.",
+      "policy": "allow_implicit_invocation: false",
+      "bytes": 43,
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+    },
+    "reversible_patch": "provenance/pick-ui-library/native-codex-manual-policy.patch"
+  },
+  "selected_package": {
+    "files": [
+      {
+        "path": "SKILL.md",
+        "bytes": 4726,
+        "sha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d",
+        "git_blob": "0daa705dd8e988bebedbb9f5383667c421273c7e",
+        "git_mode": "100644",
+        "mode": 420
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1070,
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+        "git_blob": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+        "git_mode": "100644",
+        "mode": 420,
+        "original_publisher_path": "LICENSE",
+        "packaging_addition": true
+      },
+      {
+        "path": "agents/openai.yaml",
+        "bytes": 43,
+        "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+        "git_blob": "5b1f887a9138416870f64ba2fe21602e4a59cfa7",
+        "git_mode": "100644",
+        "mode": 420,
+        "consumer_metadata_addition": true
+      }
+    ],
+    "file_count": 3,
+    "publisher_license_included": true
+  },
+  "native_deployment": {
+    "skill_id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
+    "current_source": {
+      "type": "git",
+      "source_relative_path": "skills/pick-ui-library",
+      "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
+      "maintenance": "Complete versioned distribution through original Manager content-identical same-ID Git source binding. Primary publisher identity, original bytes/notices and source adaptation remain separately recorded.",
+      "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/pick-ui-library",
+      "branch": null
+    },
+    "selected_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "current_maintained_distribution_not_yet_native_source": false,
+    "source_transition": "Original no-force set-source changes the current maintenance binding only; complete files/modes/owners/inodes, original ID and all explicit consumer selections remain equal. Original same-ID local rollback/restoration is qualified in the owned fixture; no live source update, deploy or user-session refresh is implied.",
+    "previous_source": {
+      "type": "git",
+      "ref": "https://github.com/emilkowalski/skills",
+      "subpath": "skills/pick-ui-library",
+      "branch": null,
+      "selected_revision": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128"
+    },
+    "previous_source_selection_boundary": "URL/subpath with branch=null was the native choice. selected_revision was a dated observed source/capture record, not a user-chosen immutable revision. Preserved as history, not a live pin."
+  },
+  "distribution_source": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills",
+    "path": "skills/pick-ui-library",
+    "version_reference": "Current public Git distribution default branch, resolved by the original Manager. Publisher commits and earlier recovery tags remain historical evidence; no explicit user pin was removed.",
+    "status": "Current original Manager follows the complete versioned Git distribution and exact skills subpath. Earlier selected sources, signed captures and local maintenance acceptance remain dated history, not current bindings.",
+    "upstream_updates": "Compare fresh official publisher complete subtrees/root notice by immutable blobs/modes; preserve native consumer metadata, update existing versioned source and apply original same-ID Manager update. No automatic upstream overwrite or new synchronizer.",
+    "publication_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/complete37-normal-source-publication-acceptance.json",
+    "original_native_same_ID_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/fixture37-complete-source-native-same-ID-acceptance.json",
+    "source_rollback_limit": "Superseded for this two-package transition by original native snapshot/next-CLI reindex proof restoring exact prior URL/subpath/nullbranch and selected targets with complete notice. No forced raw-subtree refresh or invented old cached pin.",
+    "source_recovery": "Qualified alternate complete pre-exposure recovery source. Native current_source and explicit selected_agents remain authoritative and unchanged.",
+    "previous_fixed_version_reference": "skills-source-2026-10-03",
+    "previous_published_commit": "264a1baba1d77c10dd5ace75b58a0ca038149885",
+    "current_baseline_commit": "0bdca6962f513d15775999981248a3bebf0baf6f",
+    "current_source_commit_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/final-source-andlibrary-normal-publication-acceptance.json",
+    "historical_signed_tag_object": "ea0d9d108b073c8a0cfa609dfef66e3c9f003a93"
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Instruction-guided task-owned source/design changes; unchanged helper resources and third-party task dependencies remain under native task authority.",
+    "controls": "Preserve original sources and user permission/model/consumer selections; no automatic dependency installation or execution from source capture."
+  },
+  "acceptance_limit": "Complete original bytes/modes/license capture is not new task benefit, natural triggering, runningGUI, future auto-update or original authorship proof.",
+  "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/37complete-fixed-publisher-source-manifests.json",
+  "Codex_manualonly_candidate": {
+    "observed_at_utc": "2026-10-04T00:05:09.821171+00:00",
+    "source": "https://learn.chatgpt.com/docs/build-skills#optional-metadata",
+    "publisher_frontmatter_preserved": "disable-model-invocation: true",
+    "installed_behavior": "Current original standalone0.160.0 and actual App-shipped native0.159.0-alpha.12.1 both omit automatic listing; original all144selectors and7fullfiles remain readable. Running user-thread explicit execution/refresh separate.",
+    "candidate": {
+      "path": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0725-original-codex-manual-policy/full-candidate-packages/pick-ui-library",
+      "addition": "agents/openai.yaml",
+      "bytes": 43,
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "full_original_procedure_resources_license_unchanged": true,
+      "original_native_listing_selector_read_qualified": true
+    },
+    "disposition": "Promoted through original Manager same-ID two-stage maintenance; full original package preserved. Previous candidate-only limits remain historical.",
+    "no_actual_explicit_Skill_model_execution_claimed": true,
+    "current_native_ID_andconsumer_choices_unchanged": true,
+    "evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0725-original-codex-manual-policy",
+    "live_promotion_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
+    "native_policy_listing_evidence": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-current-two-original-Codex-policy-listing-acceptance.json"
+  },
+  "current_native_source_maintenance_acceptance": {
+    "at_utc": "2026-10-04T00:51:13.383108+00:00",
+    "nativeManager": "1.40.3",
+    "sameID_two_stage": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/original-Git-to-local-andadditive-update-existing16-acceptance.json",
+    "source_selection_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/original-native-selected-source-snapshot-rollback-acceptance.json",
+    "content_guard_androllback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/original-two-stage-native-update-guard-rollback-acceptance.json",
+    "live_update": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-two-sameID-policy-source-update-acceptance.json",
+    "full_currentCLI": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-original-Codex144full7-native-source-acceptance.json",
+    "currentClaude_Hermes_full7files": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0818-original-manager-source-contract/live-exact-original-Claude-Hermes-native7file-read-operations.json",
+    "all_livechoices_preserved": true,
+    "Hermes_manualonly_policy": "Still unsupported; existing choices preserved pending exact user decision, no withdrawal.",
+    "runningusercatalog_andexplicitmodel_execution": "Unproved; no restart/preload or artificial modeltrial."
+  },
+  "upstream_update_20261127": {
+    "at_utc": "2026-11-27T11:48:14+00:00",
+    "maintainer": "Claude Code supply-chain session (owner decision 2026-11-27 19:35 CST)",
+    "predecessor_publisher_commit": "d16ebe60d09a5ba2afcb7054ede9d0a10c9f6128",
+    "candidate_publisher_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "last_commit_touching_package": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+    "publisher_signature": "GitHub verification valid for the candidate commit and the last package commit",
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "root_notice_sha256_unchanged": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "frontmatter_manual_only_preserved": "disable-model-invocation: true; agents/openai.yaml unchanged",
+    "isolated_rehearsal": "build/runtime/work/takeover-20261127/rehearsal-pick-ui-library.json (Manager 1.44.0 under a fixture HOME: install, update, withdraw, restore, roll back, reapply; same ID; claude_code and codex reads matched at every step)"
+  },
+  "upstream_update_20261201": {
+    "at_utc": "2026-12-01T05:20:24+00:00",
+    "maintainer": "Claude Code supply-chain session",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-30 11:01:16 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "predecessor_publisher_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+    "candidate_publisher_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+    "last_commit_touching_package": "3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad",
+    "publisher_signature": "GitHub verification valid for the candidate commit and the last package commit (read 2026-11-30 03:1x UTC)",
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "change": "One table row: drawers and bottom sheets recommend Base UI Drawer instead of Vaul (#55).",
+    "not_carried": "cdc447ac (#56) also adds .claude-plugin packaging and edits skills/gestures and README; none is part of this package.",
+    "root_notice_sha256_unchanged": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "frontmatter_manual_only_preserved": "disable-model-invocation: true; agents/openai.yaml unchanged",
+    "isolated_rehearsal": "build/runtime/work/takeover-20261127/pick-ui-cdc447ac/rehearsal-update.json (local, git-ignored; Manager 1.44.0 under a fixture HOME: install, update, withdraw, restore, roll back, reapply; same ID; claude_code and codex reads matched at every step)"
+  },
+  "state": "Owned",
+  "owned_reason": "Owned as a local host adaptation of emilkowalski/skills skills/pick-ui-library @ cdc447ac47ade70daa931b5134a56f9ba0b26e95; local changes to an upstream package are not kept upstream (AGENTS.md), so the maintained package is Owned.",
+  "no_upstream_evidence": "The unmodified upstream package does not serve this host's need: the source is emilkowalski/skills skills/pick-ui-library @ cdc447ac47ade70daa931b5134a56f9ba0b26e95 and the local changes are documented in this record (provenance/pick-ui-library/native-codex-manual-policy.patch).",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/emilkowalski/skills.git",
+    "library": {
+      "id": "1bbb083e-06f6-4435-9464-9091d431a3ad",
+      "source": "https://github.com/emilkowalski/skills.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/pick-ui-library removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/pick-ui-library",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/pick-ui-library into a directory, then skills install --local <dir>"
+  }
+}

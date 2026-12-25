@@ -1,0 +1,254 @@
+{
+  "schema_version": "personal-agent-skill-publisher-host-adaptation-v1",
+  "package": "addyosmani--idea-refine",
+  "observed_at_utc": "2026-10-03T02:04:19.942102+00:00",
+  "source_class": "Complete unchanged official publisher procedure and resources with original root notice; existing notice-complete distribution is not original authorship.",
+  "publisher": {
+    "repository": "https://github.com/addyosmani/agent-skills",
+    "commit": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+    "package_path": "skills/idea-refine",
+    "license": "MIT",
+    "file_git_blobs": {
+      "SKILL.md": "38955e8943f2ea68c041f10ef1902d94bdfb1cb9",
+      "examples.md": "a797d22c69cb248d718713633f42d4ee7a4d01d7",
+      "frameworks.md": "0e7fc8fe203bd6aabfba0f79cb6fa98c76d92e28",
+      "refinement-criteria.md": "53e79c725b7aa0a4a39389056bd71b1689aa8740",
+      "scripts/idea-refine.sh": "a53cb5a9dc00252003a04d485132d58a5260e9b6"
+    },
+    "root_license_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+  },
+  "host_adaptation": {
+    "selected_package_path": "skills/idea-refine",
+    "changed_local_paths": [],
+    "packaging_only": {
+      "LICENSE": "Complete byte-identical original publisher root notice added to each package distribution"
+    },
+    "procedure_andresources_unmodified": true,
+    "shared_original_references": "Original Addy parent references are preserved at root references/; their canonical deployed owner remains library shared-resources.",
+    "complete_original_procedure_and_resources_preserved": true,
+    "publisher_preimage": "provenance/idea-refine/before-native-execution-20261004",
+    "reason": "Optional publisher bootstrap is not needed or executed; higher-level native execution policy already controls the actual task. No local instruction rewrite is necessary."
+  },
+  "selected_package": {
+    "files": [
+      {
+        "path": "LICENSE",
+        "bytes": 1068,
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+        "git_mode": "100644"
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 9253,
+        "sha256": "21ef828e3a2144245b67f840cc3805f761e98c9acce9a96670b7cd7441353463",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "c35e693a114ba6b5de18ec58fa119992800915e2",
+        "git_mode": "100644"
+      },
+      {
+        "path": "examples.md",
+        "bytes": 20284,
+        "sha256": "563204bfbf2f80a444151695205af4cb759e722b3d1e5460e08f278a69c89ba1",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "a797d22c69cb248d718713633f42d4ee7a4d01d7",
+        "git_mode": "100644"
+      },
+      {
+        "path": "frameworks.md",
+        "bytes": 5404,
+        "sha256": "161ebc18fdf2d996bc62a87a2d747cf1bf53548354f8925de25c732c27f00309",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "0e7fc8fe203bd6aabfba0f79cb6fa98c76d92e28",
+        "git_mode": "100644"
+      },
+      {
+        "path": "refinement-criteria.md",
+        "bytes": 5738,
+        "sha256": "1ca2973a4d01b5cb37ab7ddb2eff77fa4e792634a33d0ce44961c068fc88d51a",
+        "mode": "0644",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "53e79c725b7aa0a4a39389056bd71b1689aa8740",
+        "git_mode": "100644"
+      },
+      {
+        "path": "scripts/idea-refine.sh",
+        "bytes": 342,
+        "sha256": "f02a52408a4218047c032d221483abfbb48d11f090bb4915965c7419bf2e0e47",
+        "mode": "0755",
+        "uid": 501,
+        "gid": 20,
+        "git_blob": "a53cb5a9dc00252003a04d485132d58a5260e9b6",
+        "git_mode": "100755"
+      }
+    ],
+    "file_count": 6,
+    "publisher_license_included": true
+  },
+  "native_deployment": {
+    "skill_id": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+    "current_source": {
+      "type": "git",
+      "source_relative_path": "skills/idea-refine",
+      "source_repository": "https://github.com/HengYangDS/personal-agent-skills",
+      "maintenance": "Complete versioned distribution through original Manager content-identical same-ID Git source binding. Primary publisher identity, original bytes/notices and source adaptation remain separately recorded.",
+      "source_ref": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/idea-refine",
+      "branch": null
+    },
+    "selected_agents": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "current_maintained_distribution_not_yet_native_source": false,
+    "source_transition": "Original no-force set-source changes the current maintenance binding only; complete files/modes/owners/inodes, original ID and all explicit consumer selections remain equal. Original same-ID local rollback/restoration is qualified in the owned fixture; no live source update, deploy or user-session refresh is implied.",
+    "previous_source": {
+      "type": "git",
+      "ref": "https://github.com/addyosmani/agent-skills",
+      "subpath": "skills/idea-refine",
+      "branch": null,
+      "selected_revision": "2686b620fc1fed2e8f60c704839c766b8594c6b6"
+    },
+    "previous_source_selection_boundary": "Original URL/subpath/branch=null was a floating native choice. The recorded revision is historical publisher/capture evidence, not an explicit immutable user pin."
+  },
+  "distribution_source": {
+    "repository": "https://github.com/HengYangDS/personal-agent-skills",
+    "path": "skills/idea-refine",
+    "version_reference": "Current public Git distribution default branch, resolved by the original Manager. Publisher commits and earlier recovery tags remain historical evidence; no explicit user pin was removed.",
+    "status": "Current original Manager follows the complete versioned Git distribution and exact skills subpath. Earlier selected sources, signed captures and local maintenance acceptance remain dated history, not current bindings.",
+    "upstream_updates": "Compare fresh primary publisher complete immutable package/blob/modes, references and root notice before updating the existing versioned source; use original same-ID Manager update with affected native reference/read/withdraw/restore acceptance. No blind branch overwrite, shortened sources, scheduler or new synchronizer.",
+    "commit": "264a1baba1d77c10dd5ace75b58a0ca038149885",
+    "signed_tag_object": "ea0d9d108b073c8a0cfa609dfef66e3c9f003a93",
+    "publication_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/complete37-normal-source-publication-acceptance.json",
+    "original_native_same_ID_evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/fixture37-complete-source-native-same-ID-acceptance.json",
+    "source_rollback_limit": "Previous raw-subtree no-force notice hold remains correct. Original full public native snapshot plus next original reindex now qualifies prior URL/subpath/branch/ID/eight choices restoration for this exact source transition; no live snapshot restore or notice removal.",
+    "source_recovery": "Current complete maintenance source is bound in place; native original35 source-selection rollback is accepted in an owned fixture."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "Instruction-guided task-owned source/design changes; unchanged helper resources and third-party task dependencies remain under native task authority.",
+    "controls": "Preserve original sources and user permission/model/consumer selections; no automatic dependency installation or execution from source capture."
+  },
+  "acceptance_limit": "Complete original bytes/modes/license capture is not new task benefit, natural triggering, runningGUI, future auto-update or original authorship proof.",
+  "evidence": "/Users/yheng/.codex/visualizations/2026/10/01/skills-convergence/exact-consumer-coverage/current-native-config-interface-task-20261003/source-binding-owner-closure-20261003/37complete-fixed-publisher-source-manifests.json",
+  "current_native_source_maintenance_acceptance": {
+    "observed_at_utc": "2026-10-04T01:29:41.238526+00:00",
+    "fixture": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/original35-existing280-sameID-sourcebinding-update-androllback-acceptance.json",
+    "live": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-original-sameID-maintenance-source-acceptance.json",
+    "complete_current_native_reads": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-0920-original35-maintenance-bindings/live35-full-source-native-reader-projection-acceptance.json",
+    "original_publisher_bytes_notices_modes_preserved": true,
+    "eight_consumer_choices_preserved": true,
+    "local_maintenance_not_original_authorship": true,
+    "whole_goal_complete": false
+  },
+  "native_execution_owner_2026_10_04": {
+    "at_utc": "2026-10-04T08:43:22.235333+00:00",
+    "source_owner": "Complete Addy Osmani publisher input and native maintenance source; no original authorship inference",
+    "reason": "Current workstation requires native execution; unnecessary Shell/PowerShell orchestration removed from the active recipe, not translated into another controller. Complete publisher resources/notices retained.",
+    "native_default": "Current Agent native file tools",
+    "complete_preimage": "provenance/idea-refine/before-native-execution-20261004",
+    "exact_patch": "provenance/idea-refine/native-execution-owner.patch",
+    "full_original_resources_UI_notices_preserved": true,
+    "changed_paths": [
+      "SKILL.md"
+    ],
+    "native_sameID_andallchoices_preserved": true,
+    "native_fullreader_source_rollback": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1640-native-Shell-owner-repair/native-live-complete-source-andselected-reader-acceptance.json",
+    "native_fixture_withdraw_refusal_restore_rollback": "Complete original42Codex/15Claude files and15Hermes decoded/resolver files; not active user reload",
+    "native_behavior": "/Users/yheng/projects/personal-agent-skills-records/evidence/20261004-1640-native-Shell-owner-repair/complete-public-fixture/outputs/native-filetools-anddirect-argv-useful-acceptance.json",
+    "no_paid_replay_newmanager_wrapper_orvendorpatch": true,
+    "model_naturaltrigger_runningUI_andWindows_execution": "Unproved; not amended by no-model native acceptance",
+    "whole_goal_complete": false
+  },
+  "stable_currency_review_20261006": {
+    "observed_at_utc": "2026-10-06T13:10:10.557714+00:00",
+    "publisher_repository": "addyosmani/agent-skills",
+    "latest_stable": "0.6.12",
+    "publisher_commit": "a06bc63b3f8b829c14b0bbf53d99fefc39d58092",
+    "complete_original_subtree_files": 5,
+    "complete_original_subtree_blobs_modes_unchanged": true,
+    "no_reinstall_or_unnecessary_source_rebind": true,
+    "historical_provenance_preserved": true,
+    "comparison_receipt": "provenance/native-stable-supply-20261006.json"
+  },
+  "metadata_correction_history": [
+    {
+      "at_utc": "2026-10-11T09:54:56.217710+00:00",
+      "preimage_source_commit": "ceb8f77709d7c7abf8a003f0185f3fb4687c95a3",
+      "reason": "The existing complete native file-tools adaptation was already recorded later in native_execution_owner_repair_20261004 but top-level selected manifest incorrectly retained publisher-only values. Package content is unchanged."
+    }
+  ],
+  "stable_source_review_20261015": {
+    "at_utc": "2026-10-15T00:36:02.063046+00:00",
+    "publisher_repository": "addyosmani/agent-skills",
+    "latest_stable": "0.6.13",
+    "publisher_commit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
+    "complete_procedure_and_resources_unmodified": true,
+    "root_notice_unchanged": true,
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "selected_ID": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+    "selected_consumers": [
+      "claude_code",
+      "codex",
+      "cursor",
+      "gemini_cli",
+      "github_copilot",
+      "hermes",
+      "kimi",
+      "opencode"
+    ],
+    "direct_source_gap": "Official skill subtree omits mandatory original root MIT notice; parent shared references are separately owned. Retain existing notice-complete distribution; not original authorship.",
+    "native_implementation": "Accepted complete same-ID 0.6.13 update, current original Codex/Claude/Hermes full reads, original no-force content-identical public Git return, complete signed-source/native-backup remote readback and exact owned cleanup. This source batch is closed; running-user refresh and useful model tasks remain separate.",
+    "receipt": "provenance/skill-stack-doctor/native-addy-0613-stable-20261015.json",
+    "retired_text_patch": "provenance/idea-refine/native-execution-owner.patch",
+    "complete_patch_preimage_commit": "39c629a9711ae032943b90c3d5a20986a5808a03"
+  },
+  "official_source_binding_20261016": {
+    "at_utc": "2026-10-16T15:40:00Z",
+    "current_source": {
+      "ref": "https://github.com/addyosmani/agent-skills.git",
+      "subpath": "skills/idea-refine",
+      "branch": null
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree; ID, tags and deployments unchanged.",
+    "supersedes": "distribution_source (this repository's mirror), removed in 8c8543d. Earlier publisher and notice facts remain history."
+  },
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/addyosmani/agent-skills",
+  "publisher_subpath": "skills/idea-refine",
+  "publisher_pin": "2686b620fc1fed2e8f60c704839c766b8594c6b6",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/addyosmani/agent-skills.git",
+    "library": {
+      "id": "5b560d07-e725-4c41-aa16-6370e7b7bfca",
+      "source": "https://github.com/addyosmani/agent-skills.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/idea-refine removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/idea-refine",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/idea-refine into a directory, then skills install --local <dir>"
+  }
+}

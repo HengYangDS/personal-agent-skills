@@ -1,0 +1,133 @@
+{
+  "schema_version": "personal-agent-skill-active-provenance-capture-v1",
+  "package": "hengyangds--terminal-sense",
+  "observed_at_utc": "2026-12-18T14:27:32Z",
+  "admission_status": "exact active one-file package source-selected and Manager-deployed to Codex without content change",
+  "source_class": "exact current active package locally versioned; historical authorship and publisher ancestry unresolved",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "active_capture": {
+    "path": "/Users/yheng/.codex/skills/terminal-sense",
+    "preserved_capture": "provenance/terminal-sense/active-at-2026-09-27",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3"
+    }
+  },
+  "name_search": {
+    "observed_date_utc": "2026-09-26",
+    "routes": [
+      "installed skills CLI skills.sh catalog search",
+      "authenticated GitHub code search",
+      "pinned primary-source readback for exact-name leads"
+    ],
+    "exact_name_leads": [],
+    "decision": "Name searches did not select a publisher source; the later exact-byte local source selection is recorded below.",
+    "coverage_limit": "Catalog and GitHub code search do not exhaust publisher sites, private repositories, plugin markets, or historical installations."
+  },
+  "limits": [
+    "The selected local source reproduces the exact prior active bytes; it does not establish the original publisher, independent authorship, or an automatic upstream update route.",
+    "The Kernel snapshot and completion candidate remain separate historical evidence, not selected runtime source.",
+    "One same-task pre/post CLI comparison and a fresh managed consumer show content preservation and a safe shell diagnosis, not broad task-benefit or natural-trigger reliability.",
+    "Other agents and already-running Desktop sessions were not reloaded or acceptance-tested; no remote publication is asserted."
+  ],
+  "kernel_historical_evidence": {
+    "kernel_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
+    "source_record": "provenance/content-fidelity.json",
+    "kernel_snapshot_path": "provenance/source-snapshots/local-sources/terminal-sense",
+    "preserved_snapshot": "provenance/terminal-sense/kernel-captured-source",
+    "captured_source_entry_sha256": "654a4dd60d9111f1844b44782aaa986e629db70b57d3d84abf118d66cad6abce",
+    "preserved_files_sha256": {
+      "SKILL.md": "654a4dd60d9111f1844b44782aaa986e629db70b57d3d84abf118d66cad6abce"
+    },
+    "candidate_entry_sha256": "6ed13c4cacd1ae33572b4b6269240a133c33e6701048b5af526c9fa27def67e9",
+    "candidate_is_current_source": false,
+    "relation_limit": "The Kernel source snapshot is a historical captured-local entrypoint; the candidate is a later Kernel completion. Neither proves ancestry of the currently installed bytes."
+  },
+  "selected_source": {
+    "path": "skills/terminal-sense",
+    "git_commit": "a863e131436709813e930e4c9aa8e1a03ba6bdfa",
+    "source_class": "exact active-at-2026-09-27 local package bytes; not an attributed publisher original",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3"
+    },
+    "matches_active_capture_bytes": true
+  },
+  "managed_projection": {
+    "manager": "Skills Manager CLI 1.40.1 with explicit --skills-root",
+    "skill_id": "cab147c2-a273-4130-bfdd-1e5ca7fc2faf",
+    "library_path": "/Users/yheng/.local/share/skills-manager/library/terminal-sense",
+    "library_git_commit": "678701df2d6e154b9f04b3cee328afc91cd4f1be",
+    "target_path": "/Users/yheng/.codex/skills/terminal-sense",
+    "target_kind": "symlink to Manager library",
+    "source_type": "local",
+    "source_ref": "/Users/yheng/projects/personal-agent-skills/skills/terminal-sense",
+    "deployed_to": [
+      "codex"
+    ],
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3"
+    },
+    "rollback_preimage": "provenance/terminal-sense/active-at-2026-09-27"
+  },
+  "admission_evidence": {
+    "observed_at_utc": "2026-09-27T06:31:54.978538+00:00",
+    "thread_id": "019f746f-26be-7f11-965a-4f75e4a8e257",
+    "reference_validation": "uvx --offline --from skills-ref==0.1.1 agentskills validate selected source package: pass",
+    "native_cutover": "Manager local import without sync; unmanaged target conflict rejected; exact physical preimage moved temporarily; one-pair dry-run and Codex-only deploy returned ok; temp preimage removed only after matching retained provenance backup.",
+    "same_task_cli_consumers": {
+      "case": "Observed zsh failure from unquoted word beginning with equals signs.",
+      "pre_cutover": {
+        "read_installed_skill": true,
+        "exit_code": 0,
+        "result": "Diagnosed zsh equals expansion and supplied a quoted printf correction."
+      },
+      "post_cutover": {
+        "read_managed_skill": true,
+        "exit_code": 0,
+        "result": "Diagnosed the same cause and supplied a quoted echo correction."
+      },
+      "scope": "One fresh ephemeral read-only CLI task per side; safe parity, not a general quality gain or Desktop reload."
+    }
+  },
+  "first_observed_generation_context": {
+    "archive_path": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "narrative_line": 2228,
+    "first_add_line": 2234,
+    "patch_success_line": 2235,
+    "finding": "The preceding assistant statement planned a local Skill addition, and the following successful patch added this package without deleting an existing same-path package in that patch.",
+    "boundary": "This establishes local assembly of the first observed file, not independent intellectual originality, absence of external inspiration or older installations, or task benefit of the current version."
+  },
+  "runtime_risk": {
+    "level": "medium",
+    "basis": "The installed instructions may run local code, tests, notebooks, model evaluations, or diagnostic commands with compute cost and generated output.",
+    "controls": "Use a bounded owned process and exact working directory; inspect effects and remove only proved disposable output.",
+    "reviewed_entry_sha256": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3",
+    "reviewed_at_utc": "2026-09-30T09:13:14.083717+00:00",
+    "scope": "Potential effects of the selected installed Skill instructions; not proof of task benefit, script security, current account authorization, or original intellectual authorship."
+  },
+  "native_20261102_help_route_reference_correction": {
+    "receipt": "../mcporter-native-help-recurrence-20261102.json",
+    "original_current_source": "d2e0c6f793087078000b82b49f289078d1ade738:skills/terminal-sense/SKILL.md",
+    "before_SHA256": "65e09b8263c25b270cc3580d8ca9e6f0bcac1b4c526fc725980e9965488a3bc3",
+    "candidate_SHA256": "b5aed1ae7ade55e7df2da7c6de4fe09d843b1a6f14db1c15fca38300d31d3967",
+    "publisher_authorship_not_reclassified": true,
+    "status": "Signed source383dbf0 and library5adfeaf have full remote blob/mode acceptance. Original same-ID update and actual Codex path full read/withdrawal refusal/restoration preserve the sole Codex choice; automatic user-session catalog/dispatch and native parser prevention are not claimed."
+  },
+  "source_state_2026_12_15": {
+    "state": "owned",
+    "reason": "created here",
+    "evidence": "First written on this host at 2026-07-03T15:57Z: a Codex agent wrote it with apply_patch in the Codex session archive that starts 2026-07-03 (see the archive path already in this record); no download, clone, copy or web search of the name preceded the write.",
+    "decided": "2026-12-15, the owner approved the per-package handling table"
+  },
+  "state": "Owned",
+  "owned_reason": "Created on this host (2026-12-15 source-state decision): First written on this host at 2026-07-03T15:57Z: a Codex agent wrote it with apply_patch in the Codex session archive that starts 2026-07-03 (see the archive path already in this record); no download, clone, copy or web search of the name preceded the write.",
+  "no_upstream_evidence": "Name search on 2026-09-26 via installed skills CLI skills.sh catalog search, authenticated GitHub code search, pinned primary-source readback for exact-name leads: Name searches did not select a publisher source; the later exact-byte local source selection is recorded below. Exact-name leads examined: 0.",
+  "scope": "bound",
+  "scope_evidence": "bound: Owned; body L17-L19 routes repository, process and host work through `exec_command` and Codex App tools; deployed only on codex (skills-audit/review-per-spec-20261215.md L274).",
+  "license_spdx": "unknown",
+  "scope_harness": "codex"
+}

@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "name": "cua-driver",
+  "maintainer_role": "Version-matched complete upstream Skill distribution and notice preservation; not original authorship or vendor modification",
+  "publisher": {
+    "repository": "https://github.com/trycua/cua.git",
+    "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+    "tag": "cua-driver-rs-v0.34.1",
+    "revision": "0c69d9a2c8abbb5051a2df4a23f0fa166d5385dc",
+    "release_url": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.34.1",
+    "release_prerelease": true,
+    "archive_sha256": "28bb3cd83f774ff18e7cf0f2a484fe501a9773b4f1b6e61a35cb822ad8c241db",
+    "archive_bytes": 78701,
+    "original_files": 11
+  },
+  "license": {
+    "spdx": "MIT",
+    "source_path": "LICENSE.md",
+    "source_revision": "0c69d9a2c8abbb5051a2df4a23f0fa166d5385dc",
+    "pack_notice": "LICENSE.md is the complete byte-exact publisher root notice; none of the eleven publisher files are changed"
+  },
+  "native_identity": {
+    "skill_id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+    "selected": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ]
+  },
+  "predecessor": {
+    "tag": "cua-driver-rs-v0.33.1",
+    "revision": "a9baa8d107fba8b0aef5a4ed6233e498e88d14d0",
+    "complete_files": 11,
+    "native_backup_commit": "9c0c4572998cdd9e019209311ed503f660c494b0",
+    "backup_repository": "https://github.com/HengYangDS/personal-agent-skills-library.git",
+    "path": "cua-driver"
+  },
+  "selection_boundary": "Historical 0.34.1 acquisition only: Original installed updater selected stable/current/latest 0.34.1; GitHub marks this release prerelease. Preserve native channel and executable. This record does not call it a GitHub stable release. Top-level publisher, source_files, predecessor, changed_original_files and acceptance_reference belong to that historical record. The current approved 0.38.0 source, full manifest and acceptance are identified by approved_complete_038_replacement_20261026 and its live_acceptance_receipt; current remaining operations belong to the inventory next_actions, not the historical preview.",
+  "changed_original_files": [
+    "SKILL.md",
+    "RUNTIME.md",
+    "MACOS.md"
+  ],
+  "source_files": {
+    "BROWSER.md": {
+      "bytes": 25843,
+      "sha256": "5359fee4550e9f8f605608a8e228fd2ad85fee54bb9ef03c7669ec550ff55dfe",
+      "git_blob": "b0d616871114db1d35b2449ad4c1c400b1437260",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "EMBEDDING.md": {
+      "bytes": 33869,
+      "sha256": "314ccec8fd7b96622149d7d0dbd3f7458cca0e80dcb4f0bd982c0b4b240de37b",
+      "git_blob": "a00eba98be7307b04b1ad3506727d28eff9d806f",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "LICENSE.md": {
+      "bytes": 1069,
+      "sha256": "c0779290c1d4783169aa3dbfb55feb505e563ef8a004bbf55298ceffcfbda8d9",
+      "git_blob": "b8b198ce3ebaa22c9f59588a80f9f1875d85b34a",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original root MIT notice"
+    },
+    "LINUX.md": {
+      "bytes": 27340,
+      "sha256": "98535c92944e753a5d2b3d98fe772d0ef44af4c2aae136de39f5f4d7ad38a1fe",
+      "git_blob": "56ab893861a0555306f96ac5ba05173c6d952c2e",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "MACOS.md": {
+      "bytes": 33905,
+      "sha256": "55859dfe38367e87be000629c224ba8cacef50b679162d60252c114df10f92f9",
+      "git_blob": "a8cf28bdb912bded6b9921748332d1d85230ba22",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "README.md": {
+      "bytes": 4695,
+      "sha256": "3e6e3266a0a8a7249ac57f9be6eaaeeee68336789c7c4556d14889d0e8a0ca65",
+      "git_blob": "f227b289447ec694d895403c9be15c7e0aab113c",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "RECORDING.md": {
+      "bytes": 7260,
+      "sha256": "6d1d5f8ff192f37bd9c67efcda59154f3242b0fae72e86ba7e2ba5a4899fd248",
+      "git_blob": "1090ef5929585101526add0cf3697dcd00cd4002",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "RUNTIME.md": {
+      "bytes": 9845,
+      "sha256": "77e051551346b5d59622bfea6a84c4026356e7a4153570ae9825a337271780ec",
+      "git_blob": "b5136aae55408d1ea72eb62378c1758b967d0d6d",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "SKILL.md": {
+      "bytes": 8922,
+      "sha256": "b67abadb68f3cb8331c6ff9722579bf41e55270103597b7497d505d269bad61c",
+      "git_blob": "ac1aefa21994387c4ab0588f57d93913f27ad70f",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "VISUAL.md": {
+      "bytes": 6225,
+      "sha256": "66aa0fadd643ee4cd0deda751af1f3ebc2cec0b77607eec61c9b2a4ee7d4a256",
+      "git_blob": "e3d3a430e942137a66d60a4ba5def7e4318f0b83",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "WINDOWS.md": {
+      "bytes": 47903,
+      "sha256": "c324a52d18cde6349c9f0cd2a2798130cfb34367cf70479ddff92fbb5814d6a7",
+      "git_blob": "10bc995f2e7a864d8ff78528a3ae2a96fa137bdb",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    },
+    "WORKFLOW.md": {
+      "bytes": 15286,
+      "sha256": "82cc769fcbcf60e30f39ad6bbf318ddef7056b16014e31d4273629c759e47223",
+      "git_blob": "dc6e0509f871b78dba40de46a355587ca78c77da",
+      "git_mode": "100644",
+      "file_mode": "0644",
+      "provenance": "Complete original versioned publisher Skill pack"
+    }
+  },
+  "acceptance_reference": "../skill-stack-doctor/native-three-current-maintenance-20261010/current-original-Cua-complete-source-maintenance-20261011.json",
+  "not_claimed": [
+    "GUI/background-input blocker repaired",
+    "Warm current session changed-payload refresh",
+    "Natural triggering or model advantage",
+    "Daemon or TCC permission readiness"
+  ],
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/trycua/cua.git",
+      "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+      "branch": "cua-driver-rs-v0.36.0"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_release_policy_20261026": {
+    "at_utc": "2026-10-25T18:44:25.587655+00:00",
+    "evidence": "provenance/cua-driver/native-release-policy-20261026.zip",
+    "archive_bytes": 53845,
+    "archive_sha256": "7def8906716eb8845e095b605bc76aa96771fd355d45de2bb00f47a2db23dc29",
+    "source_revision": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+    "source_contract": "ReleaseChannel::from_version uses exact x.y.z for stable, canonical -nightly.date.run for nightly. version_check explicitly ignores GitHub prerelease flags while this pre1.0 project publishes ordinary releases that way.",
+    "installer_contract": "release_source resolves the installer baked version first, then API/feed fallbacks, excluding explicitly withdrawn versions. The current installer pins0.37.0 and withdraws only0.28.3; it was read, not executed.",
+    "current_runtime": "Native original program0.38.0 is a stable-shaped version; latest_version0.37.0 is the published installer selection, not a reason to invent a beta defect or downgrade.",
+    "native_preview": {
+      "skill_id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+      "name": "cua-driver",
+      "previous_source_type": "git",
+      "previous_source_ref": "https://github.com/trycua/cua.git",
+      "clone_url": "https://github.com/trycua/cua.git",
+      "subpath": "libs/cua-driver/rust/Skills/cua-driver",
+      "branch": "cua-driver-rs-v0.38.0",
+      "revision": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+      "content_changed": true,
+      "dry_run": true
+    },
+    "notice_and_same_ID_boundary": "The candidate Git subtree has11 publisher files while the current12-file complete package also retains the root MIT notice. Direct wholesale force would not preserve that added notice under the documented resolver contract; no force/apply occurred. The complete release-package workflow requires explicit replacement confirmation and normal same-ID fixture/update/rollback with the notice and four selections preserved.",
+    "next_action": "Await the exact human source-replacement decision. On approval, qualify the complete notice-preserving normal same-ID update and rollback before any central cutover, then reconcile actual selected consumers through their existing writers. On refusal, preserve the current complete0.36 source and0.38 program. No unchanged updater/GUI trials, runtime downgrade, new daemon or automatic extra links.",
+    "review_date": "2026-10-27",
+    "whole_goal_complete": false,
+    "scope": "Historical read-only preview before the recorded human approval. Its next_action is superseded by approved_complete_038_replacement_20261026; it is not an outstanding approval request or installation instruction."
+  },
+  "approved_complete_038_replacement_20261026": {
+    "approved_at": "2026-10-26",
+    "user_decision": "Complete official0.38.0 same-ID Skill replacement with full notice and four existing selections; program/permissions unchanged",
+    "publisher_revision": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+    "version": "0.38.0",
+    "package_files": 12,
+    "package_bytes": 267252,
+    "publisher_files_unchanged": 11,
+    "preserved_notice_sha256": "c0779290c1d4783169aa3dbfb55feb505e563ef8a004bbf55298ceffcfbda8d9",
+    "distribution_necessity": "The official versioned Skill subtree omits the required root MIT notice; this packaging-only distribution preserves all11 official files unchanged plus that complete notice.",
+    "fixture": "Original installed Manager local-source normal same-ID upgrade/rollback/restoration; all12 bodies and modes plus full Manager reads match; no Agent deployment",
+    "receipt": "native038-approved-qualification-20261026.json",
+    "live_cutover": "Accepted original same-ID complete replacement; full Manager/Codex reads, all12 files/modes and four choices agree; signed source and library remote readback passed.",
+    "current_source_predecessor": "Previous literal official0.36 source and complete12-file package retained in the approved-originals archive; no global rollback or warm lifecycle claim.",
+    "live_acceptance_receipt": "native038-live-acceptance-20261026.json",
+    "current_distribution_source": {
+      "repository": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/cua-driver",
+      "branch": "main",
+      "selected_revision": "aa97df48fe90db1297bf380d8ea68ecaa9d8c5e9"
+    }
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-28T00:12:09+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "trycua/cua",
+      "commit_matching_live": "85e2b1318bd77ccf3cfa88ccdf875a4bb7eaed19",
+      "path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "to": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.63.2",
+      "commit": "ae3caac7efd46d80490e84023bd6713aa09c8027",
+      "package_path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "files_taken_from_publisher": [
+      "BROWSER.md",
+      "EMBEDDING.md",
+      "LINUX.md",
+      "MACOS.md",
+      "README.md",
+      "RECORDING.md",
+      "RUNTIME.md",
+      "SKILL.md",
+      "VISUAL.md",
+      "WINDOWS.md",
+      "WORKFLOW.md"
+    ],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.md"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-cua-dd.json (local, git-ignored; all ok for cua-driver)",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ],
+    "note": "Complete replacement of the 11 publisher files (all equal to 0.38.0 before; no local edits) with cua-driver-rs-v0.63.2, keeping LICENSE.md, as native_release_policy_20261026 and approved_complete_038_replacement_20261026 set: the Skill pack follows the installed program, 0.63.2 (cua-driver --version, 2026-11-28 08:1x). 0.63.3 and 0.64.x exist but are under 24 hours old and the program has not moved."
+  },
+  "publisher_update_20261128_0643": {
+    "observed_at_utc": "2026-11-28T06:23:53+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "trycua/cua",
+      "commit_matching_live": "ae3caac7efd46d80490e84023bd6713aa09c8027",
+      "path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "to": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.64.3",
+      "commit": "e8cb164b15cc9585088555bc6ee57c950539ec4d",
+      "package_path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md",
+      "WORKFLOW.md"
+    ],
+    "files_merged": [],
+    "embedded_publisher_text_replaced": [],
+    "files_removed_with_publisher": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.md"
+    ],
+    "rehearsal": "/Users/yheng/projects/personal-agent-skills/build/runtime/work/takeover-20261127/rehearsal-cua-0643.json",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ],
+    "note": "The pack follows the installed program, which the owner's Homebrew run of 2026-11-28 14:06 moved to 0.64.3 (cua-driver --version, 14:2x). From v0.63.2 to v0.64.3 only SKILL.md (metadata version) and WORKFLOW.md (the saved get_window_state.max_elements setting) change; the other 9 publisher files are byte-identical. Taken before the 24-hour wait ended (2026-11-29 08:31 +08) on the owner's words 2026-11-28 14:21:30 「cua-driver 现在就升吧」 (D-69). The publisher marks cua-driver-rs releases as GitHub prereleases; this follows native_release_policy_20261026."
+  },
+  "publisher_update_20261130": {
+    "observed_at_utc": "2026-11-30T01:39:30+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-29 23:0x 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "from": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.64.3",
+      "commit": "e8cb164b15cc9585088555bc6ee57c950539ec4d"
+    },
+    "to": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.68.0",
+      "commit": "cb4f8dbe279c9f815efdef888ec938fb89bab8d6",
+      "released_utc": "2026-11-28T18:12:06Z",
+      "package_path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md"
+    ],
+    "files_merged": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.md"
+    ],
+    "basis": "The pack follows the installed program, moved to 0.68.0 by the owner's Homebrew run of 2026-11-28 16:25 (cua-driver --version read 2026-11-29 23:2x). From v0.64.3 to v0.68.0 only SKILL.md changes, and only its metadata version line; the other 10 publisher files are byte-identical. The publisher marks cua-driver-rs releases as GitHub prereleases; this follows native_release_policy_20261026.",
+    "rehearsal": "build/runtime/work/takeover-20261127/cua-0680/rehearsal-update.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ]
+  },
+  "publisher_update_20261201": {
+    "observed_at_utc": "2026-12-01T05:20:24+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-30 12:1x 「还有哪些现在能做的」; C-7 「其他你自己做最佳决策」",
+    "from": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.68.0",
+      "commit": "cb4f8dbe279c9f815efdef888ec938fb89bab8d6"
+    },
+    "to": {
+      "publisher_repository": "trycua/cua",
+      "stable_release": "cua-driver-rs-v0.69.0",
+      "commit": "4faf963cb8744a104d920ad1a822a13d02a219d3",
+      "commit_signature": "GitHub verified (valid), read 2026-11-30 04:1x UTC",
+      "released_utc": "2026-11-29T22:04:00Z",
+      "package_path": "libs/cua-driver/rust/Skills/cua-driver"
+    },
+    "files_taken_from_publisher": [
+      "SKILL.md"
+    ],
+    "files_merged": [],
+    "files_edited_locally": [],
+    "local_files_kept": [
+      "LICENSE.md"
+    ],
+    "basis": "The pack follows the installed program, moved to 0.69.0 by the owner's Homebrew run of 2026-11-30 11:47 +08 (cua-driver --version read 12:1x). From v0.68.0 to v0.69.0 only SKILL.md's metadata version line changes in the pack (GitHub compare, 25 commits, 115 files). The publisher marks every cua-driver-rs release as a GitHub prerelease, the installed 0.68.0 included; this follows native_release_policy_20261026.",
+    "rehearsal": "build/runtime/work/takeover-20261127/cua-0690/rehearsal-update.json (local, git-ignored): same-ID update, withdraw, restore, rollback and reapply, all ok",
+    "deployed": [
+      "claude_code",
+      "codex",
+      "hermes",
+      "omp_agent"
+    ]
+  },
+  "package": "trycua--cua-driver",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/trycua/cua",
+  "publisher_subpath": "libs/cua-driver/rust/Skills/cua-driver",
+  "publisher_pin": "4faf963cb8744a104d920ad1a822a13d02a219d3",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/trycua/cua.git",
+    "library": {
+      "id": "d6f4b572-e20c-4939-ad75-18f8d364a00c",
+      "source": "https://github.com/trycua/cua.git",
+      "deployments": [
+        "claude_code",
+        "codex",
+        "hermes"
+      ],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/cua-driver removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/cua-driver",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/cua-driver into a directory, then skills install --local <dir>"
+  }
+}

@@ -66,7 +66,7 @@ not automatic Skill triggering, running-session availability or every template a
 
 Read the complete installed `manage-skills/SKILL.md` before a package change. Run its resolver and use the printed executable. An incomplete App-published stamp/binary pair returns `BRIDGE_BROKEN`: stop rather than selecting a different binary.
 
-For the app's configured library, follow the [Manager database and package-root checks](skills/skill-stack-doctor/SKILL.md#workflow) before using these examples.
+For the app's configured library, follow the [Manager database and package-root checks](skills/hengyangds--skill-stack-doctor/SKILL.md#workflow) before using these examples.
 
 These examples use the executable resolved on this host. Run the resolver again on another destination.
 

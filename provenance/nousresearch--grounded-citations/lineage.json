@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "package_name": "grounded-citations",
+  "recorded_at_utc": "2026-10-12T20:35:41.632243+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/research/grounded-citations",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "97c4bce66391e88129287aa0a8f7ed75236ff513"
+      },
+      "references/citation-formats.md": {
+        "mode": "100644",
+        "git_blob_oid": "cf7d3f7f5b07f98e56f0b66192b61fba1bc6d7b9"
+      },
+      "references/grounding-rationale.md": {
+        "mode": "100644",
+        "git_blob_oid": "7c25d6b29a4a2ebbe468db4cbc927cb204e1e930"
+      },
+      "scripts/_hermes_home.py": {
+        "mode": "100644",
+        "git_blob_oid": "072f4680c4fdf8059ca68c7930f303023ee92411"
+      },
+      "scripts/sources.py": {
+        "mode": "100644",
+        "git_blob_oid": "e824ef56bb7b4092e82c80af9cac0c957abd2caf"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "0o644",
+        "additional_complete_original_notice": true
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 12652,
+        "sha256": "19fba3a4ceedf768af6851e094b268a66b62af750d4d0689c5d62d5d50c032b6",
+        "git_blob_oid": "97c4bce66391e88129287aa0a8f7ed75236ff513",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/research/grounded-citations/SKILL.md"
+      },
+      {
+        "path": "references/citation-formats.md",
+        "bytes": 2418,
+        "sha256": "209312a46dd9516e44e78f617589f789e07d54660e347b6b3882e8ac60097d04",
+        "git_blob_oid": "cf7d3f7f5b07f98e56f0b66192b61fba1bc6d7b9",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/research/grounded-citations/references/citation-formats.md"
+      },
+      {
+        "path": "references/grounding-rationale.md",
+        "bytes": 3127,
+        "sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1",
+        "git_blob_oid": "7c25d6b29a4a2ebbe468db4cbc927cb204e1e930",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/research/grounded-citations/references/grounding-rationale.md"
+      },
+      {
+        "path": "scripts/_hermes_home.py",
+        "bytes": 817,
+        "sha256": "e2fba7b30ee22afdb21e8411b6a18431da6efc9ec3ef55e2223481bf906f4376",
+        "git_blob_oid": "072f4680c4fdf8059ca68c7930f303023ee92411",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/research/grounded-citations/scripts/_hermes_home.py"
+      },
+      {
+        "path": "scripts/sources.py",
+        "bytes": 25790,
+        "sha256": "0c216e29e092faedcaa1ebae129db15dfc100465169490704b3628446db96788",
+        "git_blob_oid": "e824ef56bb7b4092e82c80af9cac0c957abd2caf",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/research/grounded-citations/scripts/sources.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+    "display_name_before": "grounded-citations",
+    "physical_basename": "grounded-citations",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/grounded-citations",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 12652,
+        "sha256": "19fba3a4ceedf768af6851e094b268a66b62af750d4d0689c5d62d5d50c032b6",
+        "git_blob_oid": "97c4bce66391e88129287aa0a8f7ed75236ff513",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/citation-formats.md",
+        "kind": "file",
+        "bytes": 2418,
+        "sha256": "209312a46dd9516e44e78f617589f789e07d54660e347b6b3882e8ac60097d04",
+        "git_blob_oid": "cf7d3f7f5b07f98e56f0b66192b61fba1bc6d7b9",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/grounding-rationale.md",
+        "kind": "file",
+        "bytes": 3127,
+        "sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1",
+        "git_blob_oid": "7c25d6b29a4a2ebbe468db4cbc927cb204e1e930",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/_hermes_home.py",
+        "kind": "file",
+        "bytes": 836,
+        "sha256": "4bfa31ce48ffaca3ae3fdd2ba5f093a2bedc34b057eec22a38f46e2d68b333d4",
+        "git_blob_oid": "45ed49d377353383d9b8aef110eea46c958e70da",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/sources.py",
+        "kind": "file",
+        "bytes": 25808,
+        "sha256": "a867ae6ba99166b4114bfef1c15b57036e286fe22c48534caec28cc8335bde0c",
+        "git_blob_oid": "9584b8d106ac0cf19ad65a63895fc6444717d9f8",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/grounded-citations",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; existing private-forge content-identical no-force native Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh.",
+    "forge_visibility": "Existing private GitHub source repository; native authenticated distribution, not anonymous public availability.",
+    "accepted_native_source_binding": {
+      "skill_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+      "name": "grounded-citations",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/grounded-citations",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/grounded-citations",
+      "branch": null,
+      "revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb",
+      "content_changed": false,
+      "dry_run": false
+    }
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": true
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/grounded-citations",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/research/grounded-citations",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_20261103_complete_official0226_maintenance": {
+    "observed_at_utc": "2026-11-03T11:10:02.162895+00:00",
+    "publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_tag": "v0.22.6",
+      "commit": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "subpath": "skills/research/grounded-citations",
+      "complete_manifest": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1e022ba6244fc68825127183d4632263f47d64dc857ea8d65c5e86d605b74f38",
+          "bytes": 12644,
+          "mode": "0o644",
+          "publisher_git_blob": "558e2fcf037e620a7ac5b56a319de0dd35c4011a"
+        },
+        {
+          "path": "references/citation-formats.md",
+          "sha256": "0cf381542b4c636cc7e365f9213e41d284d346b14eebe0abea4cfa78e728b1ae",
+          "bytes": 2436,
+          "mode": "0o644",
+          "publisher_git_blob": "038ea1be89c08480f70922349c5c2136a2911826"
+        },
+        {
+          "path": "references/grounding-rationale.md",
+          "sha256": "2835754857ea05a1c801e88a50d4c2b4cc6ebd52cc4cc1f5741dba05f5af73c1",
+          "bytes": 3127,
+          "mode": "0o644",
+          "publisher_git_blob": "7c25d6b29a4a2ebbe468db4cbc927cb204e1e930"
+        },
+        {
+          "path": "scripts/_hermes_home.py",
+          "sha256": "e2fba7b30ee22afdb21e8411b6a18431da6efc9ec3ef55e2223481bf906f4376",
+          "bytes": 817,
+          "mode": "0o644",
+          "publisher_git_blob": "072f4680c4fdf8059ca68c7930f303023ee92411"
+        },
+        {
+          "path": "scripts/sources.py",
+          "sha256": "0c216e29e092faedcaa1ebae129db15dfc100465169490704b3628446db96788",
+          "bytes": 25790,
+          "mode": "0o644",
+          "publisher_git_blob": "e824ef56bb7b4092e82c80af9cac0c957abd2caf"
+        },
+        {
+          "path": "LICENSE.Hermes",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+          "bytes": 1070,
+          "mode": "0o644",
+          "publisher_path": "LICENSE"
+        }
+      ]
+    },
+    "necessity": "Original no-force Git source preview returns content_changed=true with a required package-local root notice even on unchanged apple-notes. Use this existing complete distribution owner; no vendor source patch or shortened procedure.",
+    "source_state": "Accepted original same-ID live update and content-identical no-force binding to the existing signed Git distribution.",
+    "manager_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+    "selected_consumers": [],
+    "fixture": "Original same-ID install/update, complete new/old read, snapshot rollback, remove/refusal and complete restore passed in an unserved namespace. No warm-user-session or model acceptance.",
+    "predecessor": "4a92ab6:provenance/grounded-citations/lineage.json",
+    "preserved": [
+      "complete old publisher/reference/notice bytes",
+      "all other270 package rows and all591 choices",
+      "native Hermes runtime/services/credentials/models/sessions"
+    ],
+    "evidence_owner": "Complete public recovery archive retained for the exact old Git-source rollback duty; disposable scratch and native fixture namespaces removed after current custody, no-follow and holder qualification.",
+    "native_result": {
+      "name": "grounded-citations",
+      "id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+      "native_update": [
+        {
+          "skill_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+          "name": "grounded-citations",
+          "source_type": "local",
+          "refreshed": true,
+          "error": null
+        }
+      ],
+      "source_preview": {
+        "skill_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+        "name": "grounded-citations",
+        "previous_source_type": "local",
+        "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/grounded-citations",
+        "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/grounded-citations",
+        "branch": "main",
+        "revision": "befe601b281aeb71f2a9f36163c07a69f3935420",
+        "content_changed": false,
+        "dry_run": true
+      },
+      "source_binding": {
+        "skill_id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+        "name": "grounded-citations",
+        "previous_source_type": "local",
+        "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/grounded-citations",
+        "clone_url": "git@github.com:HengYangDS/personal-agent-skills.git",
+        "subpath": "skills/grounded-citations",
+        "branch": "main",
+        "revision": "befe601b281aeb71f2a9f36163c07a69f3935420",
+        "content_changed": false,
+        "dry_run": false
+      },
+      "complete_entry_bytes": 12644,
+      "all_complete_files_and_modes_equal": true,
+      "selected_consumers": []
+    },
+    "source_publication": {
+      "commit": "befe601b281aeb71f2a9f36163c07a69f3935420",
+      "verified_remote_signature": true,
+      "all10_full_blob_mode_matches": true
+    },
+    "all272_IDs_and591_choices_preserved": true,
+    "unproved": [
+      "actual Skill invocation or natural triggering",
+      "warm-user-session transactions",
+      "exact original Git-source binding rollback",
+      "private-state/crash recovery"
+    ],
+    "receipt": "../skill-stack-doctor/Hermes-official-source-maintenance-20261103.json"
+  },
+  "package": "nousresearch--grounded-citations",
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L50 `Retrieval comes from whatever is configured: `web_search`, `web_extract`,`; web_search, web_extract, browser_exec and terminal is a Hermes Agent tool with no shell equivalent in the other harnesses",
+  "scope_harness": "hermes",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "skills/research/grounded-citations",
+  "publisher_pin": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not the live library source; the library tracks https://github.com/NousResearch/hermes-agent.git",
+    "library": {
+      "id": "74ebdae0-dea5-414a-9baa-440bc0951439",
+      "source": "https://github.com/NousResearch/hermes-agent.git",
+      "deployments": [],
+      "note": "library copy unchanged"
+    },
+    "package": "skills/grounded-citations removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/grounded-citations",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/grounded-citations into a directory, then skills install --local <dir>"
+  }
+}

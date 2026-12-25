@@ -1,0 +1,14 @@
+{
+  "package": "google-deepmind--literature-search-arxiv",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: the installed library copy (folder `arxiv`) names no managed harness as its product and calls no tool or path that only one managed harness has; tokens scanned: Claude Code (`${CLAUDE_SKILL_DIR}`, AskUserQuestion, TodoWrite, Skill or Task tool, `$ARGUMENTS`, `mcp__`, `~/.claude/`), Codex (`$CODEX_HOME`, `~/.codex/`, update_plan, apply_patch, goal tools, `products: CODEX`) and Hermes (delegate_task, kanban_*, web_extract, skill_view, `~/.hermes/`, `metadata.hermes`)",
+  "license_spdx": "Apache-2.0",
+  "license_source": "google-deepmind/science-skills repository licence (gh api repos/google-deepmind/science-skills/license, 2026-12-19)",
+  "observed_at_utc": "2026-12-18T21:11:54Z",
+  "publisher_url": "https://github.com/google-deepmind/science-skills",
+  "publisher_subpath": "skills/literature_search_arxiv",
+  "publisher_pin": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+  "library_folder": "arxiv",
+  "library_package_20261219": "The library stores this package in folder arxiv; provenance/arxiv/ describes a different copy (this repository's skills/arxiv or a retired package), so this record is kept under the Manager name, which deployment, the evidence ledger and intent.toml use."
+}
