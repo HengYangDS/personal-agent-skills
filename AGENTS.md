@@ -55,7 +55,7 @@ Lineage minimal schema (recorded 2026-12-17): every package added from that date
 - `package` — the `skills/<name>` directory name; `state` — `Upstream` or `Owned`; `scope` — `portable` or `bound`; `scope_evidence` — the declaration or exact body reference behind the scope; `scope_harness` — required when `scope` is `bound`: the one harness the package is bound to; `license_spdx` — an SPDX identifier, or `unknown` when no licence is declared; `observed_at_utc` — ISO 8601 UTC time of the observation.
 - `Owned` also needs `owned_reason` and `no_upstream_evidence`, both non-empty; `Upstream` also needs `publisher_url`, `publisher_subpath` (may be empty) and `publisher_pin` (commit SHA or tag).
 
-The legacy exemption list `provenance/lineage-legacy-20261217.txt` is empty: the 199 records it named were backfilled on 2026-12-18 (commit 8ee90c26), and `deno task test` now holds every record in `skills/` to this schema. Tree hashes and file tables are computed from the pin when needed, not added for this schema.
+The legacy exemption list `provenance/lineage-legacy-20261217.txt` is empty: the 199 records it named were backfilled on 2026-12-18 (commit 8ee90c26), and `deno task test` now holds every record in `skills/` to this schema. Tree hashes and file tables are computed from the pin when needed, not added for this schema. A lineage record that cites a path under the deleted `build/` tree also carries `evidence_retention`, saying the cited evidence was deleted on 2026-12-26 and is not retained; `deno task test` requires it.
 
 ## Scope and channel
 

@@ -218,5 +218,6 @@
   "no_upstream_evidence": "Defect recorded on 2026-12-15: It treats 18px as large text (WCAG large text is 18pt, about 24px, or 14pt bold), so contrast verdicts are silently wrong, and it tells the agent to run npx --yes notugly without confirmation.",
   "scope": "portable",
   "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
-  "license_spdx": "MIT"
+  "license_spdx": "MIT",
+  "evidence_retention": "The build/ evidence paths named in this record were deleted on 2026-12-26 and are not retained."
 }

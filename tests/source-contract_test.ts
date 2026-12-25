@@ -157,3 +157,25 @@ Deno.test("relative links in README.md and AGENTS.md resolve", async () => {
     throw new Error(`Relative links that do not resolve: ${missing.join("; ")}`);
   }
 });
+
+Deno.test("lineage records that cite the deleted build/ tree carry a retention note", async () => {
+  const problems: string[] = [];
+  for await (const entry of Deno.readDir(new URL("provenance/", repository))) {
+    if (!entry.isDirectory) continue;
+    const url = new URL(`provenance/${entry.name}/lineage.json`, repository);
+    let text: string;
+    try {
+      text = await Deno.readTextFile(url);
+    } catch {
+      continue;
+    }
+    if (!text.includes("build/")) continue;
+    const record = JSON.parse(text);
+    if (typeof record.evidence_retention !== "string" || record.evidence_retention.trim() === "") {
+      problems.push(entry.name);
+    }
+  }
+  if (problems.length > 0) {
+    throw new Error(`Lineage records citing build/ without evidence_retention: ${problems.join(", ")}`);
+  }
+});
