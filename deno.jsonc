@@ -2,7 +2,7 @@
   "tasks": {
     "fmt": "prettier --write --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts",
     "check": "prettier --check --no-config --no-editorconfig --ignore-path '' --print-width 100 --prose-wrap preserve AGENTS.md README.md provenance/agents-installed-2026-09-30.md deno.jsonc tests/markdown-spacing_test.ts",
-    "test": "deno test --allow-run=gtimeout,ps --allow-read=build,deno.jsonc,skills,provenance --allow-write=build tests/markdown-spacing_test.ts tests/source-contract_test.ts",
+    "test": "deno test --allow-run=gtimeout,ps --allow-read=AGENTS.md,README.md,build,deno.jsonc,skills,provenance,tests --allow-write=build tests/markdown-spacing_test.ts tests/source-contract_test.ts",
     "test:thread-messaging": "python3 -I -B tests/codex_thread_messaging_test.py",
   },
 }

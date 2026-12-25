@@ -91,15 +91,18 @@ Deno.test("new and changed lineage records carry the minimal schema", async () =
     new URL("provenance/lineage-legacy-20261217.txt", repository),
   );
   const legacy = new Map(
-    baseline.split(/\r?\n/).filter((line) => line && !line.startsWith("#")).map((line) => {
-      const [name, digest] = line.trim().split(/\s+/);
-      return [name, digest] as const;
-    }),
+    baseline
+      .split(/\r?\n/)
+      .filter((line) => line && !line.startsWith("#"))
+      .map((line) => {
+        const [name, digest] = line.trim().split(/\s+/);
+        return [name, digest] as const;
+      }),
   );
   const problems: string[] = [];
   for (const name of await skillDirectories()) {
     const text = await Deno.readTextFile(new URL(`provenance/${name}/lineage.json`, repository));
-    if (legacy.get(name) === await sha256Hex(text)) continue;
+    if (legacy.get(name) === (await sha256Hex(text))) continue;
     const record = JSON.parse(text);
     const requireString = (field: string, allowEmpty = false) => {
       const value = record[field];
@@ -123,5 +126,34 @@ Deno.test("new and changed lineage records carry the minimal schema", async () =
   }
   if (problems.length > 0) {
     throw new Error(`Lineage records missing the minimal schema: ${problems.join("; ")}`);
+  }
+});
+
+Deno.test("relative links in README.md and AGENTS.md resolve", async () => {
+  const missing: string[] = [];
+  for (const document of ["README.md", "AGENTS.md"]) {
+    const url = new URL(document, repository);
+    const text = await Deno.readTextFile(url);
+    for (const match of text.matchAll(/\]\(([^)\s]+)\)/g)) {
+      const target = match[1];
+      if (
+        target.startsWith("http:") ||
+        target.startsWith("https:") ||
+        target.startsWith("mailto:")
+      ) {
+        continue;
+      }
+      const path = target.split("#")[0];
+      if (path === "") continue;
+      const resolved = new URL(path, url);
+      try {
+        await Deno.stat(resolved);
+      } catch {
+        missing.push(`${document}: ${target}`);
+      }
+    }
+  }
+  if (missing.length > 0) {
+    throw new Error(`Relative links that do not resolve: ${missing.join("; ")}`);
   }
 });
