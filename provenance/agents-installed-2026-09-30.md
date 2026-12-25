@@ -1,5 +1,7 @@
 # Installed Agent consumers and Skills coverage
 
+> **Dated record.** This inventory was last written on 2026-11-27 and is kept as the dated record of that period, not as the current state. Current state is read from its owners: the Skills Manager library, `tools/skills-consistency.py` in `~/projects/agent-skills`, and the standard in `~/projects/agent-skills/governance/standard.md`. Later changes, such as the opencode withdrawal on 2026-12-18 and the publisher rename on 2026-12-25, are not reflected here.
+
 This is the sole progress record for workstation Skills/MCP work.
 The eight unresolved outcome commitments remain preserved, not resumed or completed.
 Installation, full reading, useful tasks, natural selection, running-session effects
