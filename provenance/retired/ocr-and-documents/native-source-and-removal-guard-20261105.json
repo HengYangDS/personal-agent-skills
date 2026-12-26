@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T17:05:22.086065+00:00",
+  "scope": "Complete official Nous PDF/OCR successor and terminal native same-ID removal guard only; no production migration or actual-consumer acceptance.",
+  "human_approval": {
+    "decision": "Hermes uses Nous current PDF including OCR only after migration, actual-read and rollback qualification; withdraw only OpenAI PDF Hermes projection.",
+    "retained_Nous_ID": "0168c835-5fa7-4a34-9aab-07e3ef76f4a2",
+    "retained_OpenAI_ID": "cada786b-f74d-4764-abeb-1039e8466121",
+    "preserved_OpenAI_Claude_selection": true,
+    "does_not_authorize_guard_bypass_foreground_vendor_patch_or_new_trial": true
+  },
+  "official_source": {
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "stable_release": "v0.22.7",
+    "commit": "b200f5bc60e31588ba2cb60e288029c4a54ba5fa",
+    "subpath": "skills/productivity/pdf",
+    "package_files": 20,
+    "complete_distribution_files": 21,
+    "complete_distribution_bytes": 111294,
+    "entry_complete_native_read_bytes": 15308,
+    "OCR_reference_complete_native_read_bytes": 8739,
+    "manifest_ref": {
+      "commit": "1ee57c3b344a9f1ecfa674af2f14ba871e6106f7",
+      "path": "provenance/retired/ocr-and-documents/lineage.json",
+      "pointer": "/native_name_probe_20261104/source_manifest"
+    },
+    "manifest_correction": {
+      "path": "LICENSE",
+      "old_recorded_sha256": "8aa3c7717d57a68490c31eef4b57b6887e892f0566ff866078ebd76113d357e2",
+      "current_original_sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "bytes": 1070,
+      "mode": "0o644",
+      "complete_authenticated_native_GitHub_contents_body_equals_Git_blob": true,
+      "interpretation": "All20 package records match the immutable predecessor; only its notice hash disagrees. Preserve that failed assertion instead of treating the old probe as current21-file parity."
+    }
+  },
+  "native_control": {
+    "observed_at_utc": "2026-11-04T17:05:22.086065+00:00",
+    "native_fixture_ID": "485a8bd9-045b-41ef-ba75-a852fece49b0",
+    "fixture_source_check": "update_available",
+    "native_update": "refreshed=false; held_back_removals=library: DESCRIPTION.md",
+    "all_five_baseline_complete_bytes_modes_preserved": true,
+    "restored_source_check": "up_to_date",
+    "native_fixture_removed": true,
+    "native_fixture_skill_count": 0,
+    "exact_fixture_namespace_and_library_and_duplicate_source_absent": true,
+    "namespace_private_store_metadata_only": true,
+    "all270_ID_source_selection_rows_equal": true,
+    "all_old_OCR_and_OpenAI_PDF_files_modes_and_three_literal_links_preserved": true,
+    "production_migration_applied": false,
+    "same_ID_update_accepted": false,
+    "consumer_read_withdraw_refuse_restore_qualified": false,
+    "original_Manager_App_observed_stopped": true,
+    "App_started_or_foreground_taken": false,
+    "original_Hermes_handoff_notice_queued": true,
+    "recipient_read_or_readiness_not_yet_verified": true
+  },
+  "full_original_custody": {
+    "archive_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-to-nous-pdf-20261105/qualification-and-preimages.tar.gz",
+    "bytes": 90737,
+    "sha256": "de2b843097f392ad1e190117c467959d5055f9f0e7bd669aed5b9d059da2bf54",
+    "mode": "0o600",
+    "all_archived_ordinary_file_bodies_and_modes_equal": true,
+    "originals": "preflight, all270 nonsecret selection rows, both full package and source-binding preimages, current21-file candidate, official complete notice and all native check/update/refusal/restoration/remove streams",
+    "excluded": "generated fixture native key/database state; never opened or hashed",
+    "candidate_live_path": "/Users/yheng/projects/personal-agent-skills/build/evidence/ocr-to-nous-pdf-20261105/candidate/ocr-and-documents",
+    "consumer": "Root original source/Manager transition and original Hermes reader/topology qualification",
+    "exit_condition": "Preserve complete unique failures and both old-package rollback until original Hermes reader and same-ID migration/read/rollback acceptance releases them; retire the exact candidate and duplicate originals only after durable custody and holder checks."
+  },
+  "next_operation": {
+    "Root": "Use the original supported Manager confirmation/source operation after actual topology and successful same-ID upgrade/rollback qualification; do not force the held update.",
+    "Hermes_owner": "Qualify Nous-only actual reader with native bundled candidates and exact profile-relative references/native extras; coordinate the cutover and actual same-consumer full read/withdraw/refuse/restore.",
+    "review_date": "2026-11-06",
+    "all_eight_goal_outcomes_remain_open": true
+  }
+}

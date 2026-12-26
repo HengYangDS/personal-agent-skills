@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "package_name": "notion",
+  "recorded_at_utc": "2026-10-13T00:54:46.564165+00:00",
+  "source_qualification": "Apply the complete official Hermes-distributed source including the corrected shell continuation; preserve unchanged complete block-types reference. Full-source update, not another API implementation.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "tree": "c22e626f5a5edd11174ba8ae2ade4080932c0080",
+    "subpath": "skills/productivity/notion",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "git_blob_oid": "a6c51b115b7a44576a4d1060c86a2ba4de9f6d43",
+        "git_mode": "100644",
+        "bytes": 14621,
+        "sha256": "e5aaf194f2688223890cb2eb6cf5ce866e6390082f1dff845c9e37a25fe0bfee"
+      },
+      "references/block-types.md": {
+        "git_blob_oid": "943b6a4f999b9467d02578a2453b73ba35ca956e",
+        "git_mode": "100644",
+        "bytes": 3021,
+        "sha256": "530379beca84804b53fe71834628f8d80ca14a6763dcbf53ff654a246fe67a78"
+      }
+    },
+    "official_release_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7"
+  },
+  "import_predecessor": {
+    "manager_id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+    "physical_basename": "notion",
+    "display_name": "notion",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/notion",
+    "preserved_complete_path": "provenance/retired/notion/manual-import-predecessor",
+    "complete_manifest": {
+      ".": {
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "kind": "directory"
+      },
+      "SKILL.md": {
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 14629,
+        "sha256": "798ad178ead72ad3056f5301e83b447fce3407de07d5ff8b0209b134b4eae866"
+      },
+      "references": {
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20,
+        "kind": "directory"
+      },
+      "references/block-types.md": {
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 3021,
+        "sha256": "530379beca84804b53fe71834628f8d80ca14a6763dcbf53ff654a246fe67a78"
+      }
+    },
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "acquisition": "Human manual Manager import, confirmed by user. Import maintenance state is not original authorship."
+  },
+  "notices": {
+    "LICENSE.Hermes": {
+      "repository": "NousResearch/hermes-agent",
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "git_mode": "100644",
+      "bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/notion",
+    "complete_primary_path": "provenance/retired/notion/primary-original",
+    "decision": "Apply the complete official Hermes-distributed source including the corrected shell continuation; preserve unchanged complete block-types reference. Full-source update, not another API implementation.",
+    "original_entry_changes": {
+      "SKILL.md": "--- complete-manual-import/SKILL.md\n+++ complete-official-Hermes/SKILL.md\n@@ -73,7 +73,8 @@\n ### Raw API calls (shorthand for curl)\n ```bash\n ntn api v1/users                                  # GET\n-ntn api v1/pages parent[page_id]=abc123 \\         # POST with inline body\n+# POST with inline body\n+ntn api v1/pages parent[page_id]=abc123 \\\n   properties[title][0][text][content]=\"Notes\"\n ntn api v1/pages/abc123 -X PATCH archived:=true   # PATCH; := is non-string (bool/num/null)\n ```\n"
+    },
+    "removed_paths": [],
+    "complete_primary_bytes_unmodified": true,
+    "publisher_formatting": false,
+    "same_id_native_update": true,
+    "current_native_complete_markdown_equal": true,
+    "current_consumer_choices": [],
+    "distribution_binding": {
+      "type": "git",
+      "url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/notion",
+      "selected_branch": null,
+      "recorded_native_revision": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+      "source_revision_not_user_pin": true,
+      "no_force_content_identical": true,
+      "original_same_ID": true
+    }
+  },
+  "runtime_acceptance": {
+    "complete_same_id_update_original_reads": true,
+    "reference_bytes_verified": true,
+    "reused_unchanged_original_update_rollback_and_Git_restoration_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "dependencies_installed": false,
+    "scope": "Original credential/environment/Keychain examples do not override the existing authoritative native credential store or consent. Source includes external page writes and Workers deployments; no token or account access, Worker or CLI install, network effect or scheduler performed.",
+    "owner": "Existing Skills task and affected native consumer; user choices remain zero deployment/preset membership",
+    "next_action": "Complete same-ID source/update/readback/publication/backup for this batch; qualify actual native task and consent only before a future separately chosen deployment",
+    "review_condition": "At the next safe active-work boundary and before actual runtime exposure, not a scheduler",
+    "native_backup_commit": "26b6980961b16e6f0f8c384a4ac130b662075ac1",
+    "full_native_backup_readback": true,
+    "source_publication_commit": "ba6cf633fdb96c808b6d450b8aae797d63fc5117",
+    "all_remote_source_leaf_modes_and_affected_full_bodies_equal": true
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/productivity/notion",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_relocated_notice_route_20261103": {
+    "status": "Original same-ID no-force source binding accepted; package remains undeployed",
+    "native_manager_id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+    "primary_publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.22.6",
+      "fixed_source": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "subpath": "optional-skills/productivity/notion"
+    },
+    "complete_package_files": 3,
+    "publisher_body_or_mode_edits": false,
+    "existing_notice_names": [
+      "LICENSE.Hermes"
+    ],
+    "source_path": "skills/notion",
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "predecessor": {
+      "commit": "a98049120fa7c93ecc3b935179f232db65f7b44b",
+      "path": "provenance/retired/notion/lineage.json",
+      "file_sha256": "0ef4d9c6e4fd8ada6b6b763813d8f952cb19215c9a96fc991200358e4d209d57"
+    },
+    "shared_original_recovery_and_distribution_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
+    "review_date": "2026-11-04",
+    "runtime_use_or_whole_goal_acceptance": false,
+    "distribution_source": {
+      "type": "git",
+      "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "branch": "main",
+      "subpath": "skills/notion",
+      "observed_installed_revision": "4678f893c88a03389eae4f40b93b4776e3f9ca7a"
+    },
+    "acceptance_receipt": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_ten_relocated_notice_preserving_source_routes"
+  },
+  "retired_20261128": {
+    "observed_at_utc": "2026-11-28T00:06:36+00:00",
+    "owner_words": "2026-11-28 08:02:39 「同意退役原作者已删掉的」",
+    "removed_upstream_by": "hermes-agent 183b5ddd5fb (2026-10-28) moved it to optional-skills; 8112254f8a9 (2026-11-03) dropped it",
+    "library": {
+      "id": "77c737f9-f8e5-44bc-888c-0c1d088e1f38",
+      "tags": [
+        "productivity"
+      ],
+      "presets": [],
+      "deployments": [],
+      "removed": "skills remove --yes after --dry-run; status now refuses the ID"
+    },
+    "package": "skills/notion removed in this commit; its last content is 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/notion",
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-retire3.json (local, git-ignored): install, tag, remove, restore by install --local with the same tags; all ok",
+    "restore": "git show 9d4a0b03cfb739a96fe421a2ad207fc764269ed2:skills/notion into a directory, then skills install --local <dir> and skills tag set <new-id> productivity; the ID will be new"
+  },
+  "evidence_retention": "The build/ evidence paths named in this record were deleted on 2026-12-26 and are not retained."
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "package_name": "youtube-content",
+  "recorded_at_utc": "2026-10-12T20:35:41.731041+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/media/youtube-content",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "1e87b467aa680f0449d2fabf13d21defc7ba1aa2"
+      },
+      "references/output-formats.md": {
+        "mode": "100644",
+        "git_blob_oid": "c47d6aa011bbf51c246a9c5df78bd62c609b61b3"
+      },
+      "scripts/fetch_transcript.py": {
+        "mode": "100644",
+        "git_blob_oid": "96c239e92b8c1c3eb0a580f074ef5742cf8ef6e5"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "0o644",
+        "additional_complete_original_notice": true
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 4377,
+        "sha256": "b556a0d2a220b46b80eb011619f0c951404f4d6e2edcc8b4847faec512b55132",
+        "git_blob_oid": "1e87b467aa680f0449d2fabf13d21defc7ba1aa2",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/media/youtube-content/SKILL.md"
+      },
+      {
+        "path": "references/output-formats.md",
+        "bytes": 1259,
+        "sha256": "f24e6939b47511a7dfc1257f3087c9dafd027fe7836d0e65b0feb3214f598cd1",
+        "git_blob_oid": "c47d6aa011bbf51c246a9c5df78bd62c609b61b3",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/media/youtube-content/references/output-formats.md"
+      },
+      {
+        "path": "scripts/fetch_transcript.py",
+        "bytes": 4107,
+        "sha256": "c4edb9f4fdf68e609ed57f22a07f8ef80cf3c00dcb2395a53e6aca99ab177d81",
+        "git_blob_oid": "96c239e92b8c1c3eb0a580f074ef5742cf8ef6e5",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/media/youtube-content/scripts/fetch_transcript.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
+    "display_name_before": "youtube-content",
+    "physical_basename": "youtube-content",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/youtube-content",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 3538,
+        "sha256": "52349e30ac74a3c2693c43588e9392a53236526b4b7d92769a64045a9782308e",
+        "git_blob_oid": "d9a981bc4aadbecc3e5d3bc4ff0c2113648534d4",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/output-formats.md",
+        "kind": "file",
+        "bytes": 1259,
+        "sha256": "f24e6939b47511a7dfc1257f3087c9dafd027fe7836d0e65b0feb3214f598cd1",
+        "git_blob_oid": "c47d6aa011bbf51c246a9c5df78bd62c609b61b3",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/fetch_transcript.py",
+        "kind": "file",
+        "bytes": 4054,
+        "sha256": "462f96320f641d3372fb54dd34d5e4892c185cb48096f9c5e97b05a77ac02467",
+        "git_blob_oid": "73c305cee5474a5881d1ea150e06979a1c3f7914",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/youtube-content",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; existing private-forge content-identical no-force native Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh.",
+    "forge_visibility": "Existing private GitHub source repository; native authenticated distribution, not anonymous public availability.",
+    "accepted_native_source_binding": {
+      "skill_id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
+      "name": "youtube-content",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/youtube-content",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/youtube-content",
+      "branch": null,
+      "revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb",
+      "content_changed": false,
+      "dry_run": false
+    }
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": true
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/youtube-content",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/media/youtube-content",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_complete_notice_route_20261103": {
+    "status": "Original same-ID complete notice-preserving Git source binding accepted; package remains undeployed",
+    "native_manager_id": "ccd08202-b1dc-455c-9b65-363da00a29a0",
+    "primary_publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.22.6",
+      "fixed_source": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "package_path": "skills/media/youtube-content",
+      "full_package_files": 3,
+      "complete_stable_blob_mode_match": true
+    },
+    "distribution_source": {
+      "type": "git",
+      "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "branch": "main",
+      "subpath": "skills/youtube-content",
+      "observed_installed_revision": "8a32fedac7ad14438b6a76554a122006b8d24f2c"
+    },
+    "complete_package_files": 4,
+    "publisher_body_or_mode_edits": false,
+    "all_existing_complete_notices_preserved": true,
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "complete_predecessor": {
+      "commit": "8a32fedac7ad14438b6a76554a122006b8d24f2c",
+      "path": "provenance/retired/youtube-content/lineage.json",
+      "pointer": "/native_complete_notice_route_20261103",
+      "file_sha256": "a120fe5c901d8160a012bde5cd6a9d7e1039231f613446c7dc806f394bbf7332"
+    },
+    "shared_acceptance_recovery_limits_and_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
+    "review_date": "2026-11-04",
+    "running_Agent_use_or_whole_goal_acceptance": false
+  },
+  "package": "youtube-content",
+  "state": "Upstream",
+  "scope": "portable",
+  "scope_evidence": "portable: frontmatter declares no intended product and SKILL.md and its references make no harness-only tool call",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "skills/media/youtube-content",
+  "publisher_pin": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/youtube-content removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/youtube-content",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/youtube-content into a directory, then skills install --local <dir>"
+  }
+}

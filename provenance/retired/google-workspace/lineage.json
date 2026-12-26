@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "package_name": "google-workspace",
+  "recorded_at_utc": "2026-10-12T20:35:41.625079+00:00",
+  "source_qualification": "Complete unchanged current official Hermes distribution; source maintenance update, not proof of exclusive first authorship or historical damage cause.",
+  "distribution": {
+    "repository": "NousResearch/hermes-agent",
+    "stable_tag": "v0.21.7",
+    "commit": "71d34bad1045610252eda02ee79549436896e784",
+    "subpath": "skills/productivity/google-workspace",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "5d72dd0b9bc5f13062a480962d13d8c64abc69c6"
+      },
+      "references/daily-brief.md": {
+        "mode": "100644",
+        "git_blob_oid": "aced18f4505320f55fceeaa89c21401471512f43"
+      },
+      "references/gmail-search-syntax.md": {
+        "mode": "100644",
+        "git_blob_oid": "f662346791b62eff1bd9907f4b48c95f5ce4ca55"
+      },
+      "scripts/_hermes_home.py": {
+        "mode": "100644",
+        "git_blob_oid": "b2d7606862b54b74525baf0190d3ace98f6af50b"
+      },
+      "scripts/google_api.py": {
+        "mode": "100644",
+        "git_blob_oid": "c418491030bfa80a9bc5b065e8b341c46cb9326d"
+      },
+      "scripts/gws_bridge.py": {
+        "mode": "100755",
+        "git_blob_oid": "857dabd3efed321941a8c624812fb32b102b17d6"
+      },
+      "scripts/setup.py": {
+        "mode": "100644",
+        "git_blob_oid": "eaffdee8a877c75fd96b6588d537ac5a1df9aacd"
+      }
+    },
+    "complete_distribution_and_notices_manifest": [
+      {
+        "path": "LICENSE.Hermes",
+        "bytes": 1070,
+        "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+        "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "mode": "0o644",
+        "additional_complete_original_notice": true
+      },
+      {
+        "path": "SKILL.md",
+        "bytes": 14241,
+        "sha256": "4ab062fe5131d123a6c4f1297e58c7f75b8d517fd282b68547da7ebfabb2a0b9",
+        "git_blob_oid": "5d72dd0b9bc5f13062a480962d13d8c64abc69c6",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/google-workspace/SKILL.md"
+      },
+      {
+        "path": "references/daily-brief.md",
+        "bytes": 3217,
+        "sha256": "d4b78bad4121fea470dfe1aa92b2fc0ae2368af6ffbdd0b29ef40c7c8f99067c",
+        "git_blob_oid": "aced18f4505320f55fceeaa89c21401471512f43",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/google-workspace/references/daily-brief.md"
+      },
+      {
+        "path": "references/gmail-search-syntax.md",
+        "bytes": 2150,
+        "sha256": "340b78000fba67b9c5373978185446eb549a474870decf8c439edb03b3883bc5",
+        "git_blob_oid": "f662346791b62eff1bd9907f4b48c95f5ce4ca55",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/google-workspace/references/gmail-search-syntax.md"
+      },
+      {
+        "path": "scripts/_hermes_home.py",
+        "bytes": 1594,
+        "sha256": "190126d124bf673dbb1f4d082013d6f64bd90907ac4ffe89b871ab6c01a1d1b6",
+        "git_blob_oid": "b2d7606862b54b74525baf0190d3ace98f6af50b",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/google-workspace/scripts/_hermes_home.py"
+      },
+      {
+        "path": "scripts/google_api.py",
+        "bytes": 47034,
+        "sha256": "7e21f8b277fce049ab833b90b2e3421a40db09e57c3fca39d102905330a30fc8",
+        "git_blob_oid": "c418491030bfa80a9bc5b065e8b341c46cb9326d",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/google-workspace/scripts/google_api.py"
+      },
+      {
+        "path": "scripts/gws_bridge.py",
+        "bytes": 4336,
+        "sha256": "dcc1541980b60c1b32b65da91e14900d7757cc53b1e3dc1cf8bbf6df721f5d94",
+        "git_blob_oid": "857dabd3efed321941a8c624812fb32b102b17d6",
+        "mode": "0o755",
+        "publisher_tracked_path": "skills/productivity/google-workspace/scripts/gws_bridge.py"
+      },
+      {
+        "path": "scripts/setup.py",
+        "bytes": 17414,
+        "sha256": "a5ba2941cca7e90d452ec08fb5ab8f5ed4bc5b50111f94acb7f56c6452c33f67",
+        "git_blob_oid": "eaffdee8a877c75fd96b6588d537ac5a1df9aacd",
+        "mode": "0o644",
+        "publisher_tracked_path": "skills/productivity/google-workspace/scripts/setup.py"
+      }
+    ],
+    "whole_official_tree_parity_evidence": "../skill-stack-doctor/native-import-complete-maintenance-20261013.json#complete_public_records/official-tree.json"
+  },
+  "user_import": {
+    "manager_id": "eaebde9e-c987-47c5-ba99-059e415534d4",
+    "display_name_before": "google-workspace",
+    "physical_basename": "google-workspace",
+    "source_type": "import",
+    "source_ref": "/Users/yheng/.hermes/skills/.archive/google-workspace",
+    "complete_predecessor": "manual-import-predecessor/",
+    "original_manifest": [
+      {
+        "path": "SKILL.md",
+        "kind": "file",
+        "bytes": 13926,
+        "sha256": "c22194d932d9d96f3b6d7001b5d7680348163279af64d4c2c12aa09e32ea2267",
+        "git_blob_oid": "7209418e7272c5fdcfbaf980acb7c564186a3346",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/daily-brief.md",
+        "kind": "file",
+        "bytes": 3217,
+        "sha256": "d4b78bad4121fea470dfe1aa92b2fc0ae2368af6ffbdd0b29ef40c7c8f99067c",
+        "git_blob_oid": "aced18f4505320f55fceeaa89c21401471512f43",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "references/gmail-search-syntax.md",
+        "kind": "file",
+        "bytes": 2150,
+        "sha256": "340b78000fba67b9c5373978185446eb549a474870decf8c439edb03b3883bc5",
+        "git_blob_oid": "f662346791b62eff1bd9907f4b48c95f5ce4ca55",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/_hermes_home.py",
+        "kind": "file",
+        "bytes": 1636,
+        "sha256": "4d0f4393059688353bf8a3cca8118f08548edbae6f3c6ed477ff9f2d1205cff0",
+        "git_blob_oid": "e50741fa6c7f3c0c466d9c8662a0cce73ae8836e",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/google_api.py",
+        "kind": "file",
+        "bytes": 47061,
+        "sha256": "a8f7f55db105155a8a5beda1558ede39e27c649150e2a412c31c78c203e832a6",
+        "git_blob_oid": "320ee5a3f31a27102aba0ae2029672bbd6943ad2",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/gws_bridge.py",
+        "kind": "file",
+        "bytes": 4368,
+        "sha256": "6bba56ab6d49ddab3cd16c2e189950633cbf1a9f4907cb7db5225ebe28313aee",
+        "git_blob_oid": "9cd33a7d373c52a9dc17110b58b7b3e4db313293",
+        "mode": "0o755",
+        "uid": 501,
+        "gid": 20
+      },
+      {
+        "path": "scripts/setup.py",
+        "kind": "file",
+        "bytes": 20231,
+        "sha256": "ace45d12de9bbc408f03b88e78b8d5ed2a37f36e992164bcbe9708c5ba49883d",
+        "git_blob_oid": "375fcd9737dc9917ef518a56d679529378b844e5",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human explicitly confirmed manual Manager import; maintenance/import type does not establish original authorship."
+  },
+  "notices": {
+    "Hermes": {
+      "bytes": 1070,
+      "git_blob_oid": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit": "71d34bad1045610252eda02ee79549436896e784"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/google-workspace",
+    "change": "Preserve complete unchanged stable publisher sources and full original notices; retain exact untouched user-import predecessor, IDs and explicit choices. No original formatting, shortening, padding or example execution.",
+    "added_original_resources": [],
+    "native_update": "Content-identical baseline local bind without sync followed by same-ID original update; existing private-forge content-identical no-force native Git source bind after signed publication.",
+    "source_currency": "Hermes stable v0.21.7 distribution, not primary-software runtime version or all-running-consumer refresh.",
+    "forge_visibility": "Existing private GitHub source repository; native authenticated distribution, not anonymous public availability.",
+    "accepted_native_source_binding": {
+      "skill_id": "eaebde9e-c987-47c5-ba99-059e415534d4",
+      "name": "google-workspace",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/google-workspace",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/google-workspace",
+      "branch": null,
+      "revision": "6c5ff87c36918b1a3ce221d8c8c5b50163451deb",
+      "content_changed": false,
+      "dry_run": false
+    }
+  },
+  "runtime_acceptance": {
+    "native_complete_source_read_in_fixture": true,
+    "exact_original_import_rollback_and_complete_restoration_in_fixture": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": true
+  },
+  "recovery": {
+    "owner": "Original Manager snapshots and complete retained import preimage",
+    "original_source_ref": "/Users/yheng/.hermes/skills/.archive/google-workspace",
+    "native_recipe": "In owned unexposed scope restore original snapshot; bind content-identical original source via original install --local without sync; restore original import-type snapshot and native reindex; verify exact ID/display name/type/ref/files/modes/choices. Never restore whole live library or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/NousResearch/hermes-agent.git",
+      "subpath": "skills/productivity/google-workspace",
+      "branch": "v0.22.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  },
+  "native_complete_notice_route_20261103": {
+    "status": "Original same-ID complete notice-preserving Git source binding accepted; package remains undeployed",
+    "native_manager_id": "eaebde9e-c987-47c5-ba99-059e415534d4",
+    "primary_publisher": {
+      "repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.22.6",
+      "fixed_source": "f0d94882e89ab8d4098b5bb2f166adfb9ee0a0ab",
+      "package_path": "skills/productivity/google-workspace",
+      "full_package_files": 7,
+      "complete_stable_blob_mode_match": true
+    },
+    "distribution_source": {
+      "type": "git",
+      "ref": "git@github.com:HengYangDS/personal-agent-skills.git",
+      "branch": "main",
+      "subpath": "skills/google-workspace",
+      "observed_installed_revision": "8a32fedac7ad14438b6a76554a122006b8d24f2c"
+    },
+    "complete_package_files": 8,
+    "publisher_body_or_mode_edits": false,
+    "all_existing_complete_notices_preserved": true,
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "complete_predecessor": {
+      "commit": "8a32fedac7ad14438b6a76554a122006b8d24f2c",
+      "path": "provenance/retired/google-workspace/lineage.json",
+      "pointer": "/native_complete_notice_route_20261103",
+      "file_sha256": "2893d3db4061cd651baed3c70699ace255d9eeaf8566448c9af1bad6bb57cd2a"
+    },
+    "shared_acceptance_recovery_limits_and_retirement_owner": "provenance/skill-stack-doctor/Hermes-official-source-maintenance-20261103.json#native_20261103_49_complete_notice_preserving_source_routes",
+    "review_date": "2026-11-04",
+    "running_Agent_use_or_whole_goal_acceptance": false
+  },
+  "publisher_update_20261128": {
+    "observed_at_utc": "2026-11-27T16:36:50+00:00",
+    "owner_words": "2026-11-27 16:43:56 「所有 skills 升级到最新稳定版」; 2026-11-27 23:49:26 「继续」",
+    "from": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "commit_matching_live": "71d34bad10",
+      "path": "skills/productivity/google-workspace"
+    },
+    "to": {
+      "publisher_repository": "NousResearch/hermes-agent",
+      "stable_release": "v0.23.4",
+      "commit": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "package_path": "skills/productivity/google-workspace"
+    },
+    "files_taken_from_publisher": [
+      "scripts/_secure_storage.py",
+      "scripts/google_api.py",
+      "scripts/gws_bridge.py",
+      "scripts/setup.py"
+    ],
+    "files_merged": [],
+    "local_files_kept": [
+      "LICENSE.Hermes"
+    ],
+    "rehearsal": "build/runtime/work/takeover-20261127/rehearsal-h8.json (same-ID update, withdraw, restore, rollback, reapply; google-workspace's rollback, which removes its added scripts/_secure_storage.py, in rehearsal-gws-removal-reversed.json); local, git-ignored; all ok",
+    "deployed": false
+  },
+  "package": "google-workspace",
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L323 `3. **Use the Gmail search syntax reference** for complex queries — load it with `skill_view(\"google-workspa...`; skill_view is a Hermes Agent tool with no shell equivalent in the other harnesses",
+  "scope_harness": "hermes",
+  "license_spdx": "MIT",
+  "observed_at_utc": "2026-12-17T21:21:48Z",
+  "publisher_url": "https://github.com/NousResearch/hermes-agent",
+  "publisher_subpath": "skills/productivity/google-workspace",
+  "publisher_pin": "8fc0374447313e276f6b9a2764bfc750190c966a",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/google-workspace removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/google-workspace",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/google-workspace into a directory, then skills install --local <dir>"
+  },
+  "evidence_retention": "The build/ evidence paths named in this record were deleted on 2026-12-26 and are not retained."
+}

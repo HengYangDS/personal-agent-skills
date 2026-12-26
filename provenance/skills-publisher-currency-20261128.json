@@ -127,7 +127,7 @@
     "names": [
       "hf-cli"
     ],
-    "note": "the omh-* entries have lineage in provenance/oh-my-hermes; hf-cli comes from Hugging Face's skills repository"
+    "note": "the omh-* entries have lineage in provenance/retired/oh-my-hermes; hf-cli comes from Hugging Face's skills repository"
   },
   "limits": [
     "The 2026-11-27 comparison compared whole repository trees where a lineage record had no folder path; the 2026-11-28 check reads every recorded folder (screenshot-qa and framework-designer had been compared with rejected candidates).",
@@ -191,7 +191,7 @@
     "grill-me": "mattpocock/skills:skills/productivity/grill-me（+ grilling 与 docs） at 24fe0ef7; latest v1.3.2，2026-10-29T10:27:41Z; differs: `skills/productivity/grilling/SKILL.md`、`docs/productivity/grill-me.md`、`docs/productivity/grilling.md`；grill-me 目录本身未变; brought to latest in 2680690 (library 16ce69a)",
     "nightly-runner": "addyosmani/agent-skills:skills/ci-cd-and-automation（实际采用的源）；MoniVibe/HeadlessRebuildTool:.agents/skills/nightly-runner-orchestrator 是被否候选 at a06bc63b（=0.6.12）; latest 0.6.18，2026-11-24T07:11:18Z; differs: `skills/ci-cd-and-automation/SKILL.md` (0.6.18's release commit is unsigned; its content equals the verified signed parent 5695183d, per the 2026-11-25 Addy decision); brought to latest in 2680690 (library 16ce69a)",
     "screenshot-qa": "TerminalSkills/skills:skills/image-compare at 2b499e11; latest 无 release；main 4228905，2026-11-07T11:50:22Z; differs: `skills/image-compare/SKILL.md`、`skills/image-compare/_scores.json`; brought to latest in 2680690 (library 16ce69a)",
-    "omh-*": "oh-my-hermes skills/omh-* equal v4.0.1 (7ceaf060; 27 publisher_content blobs in provenance/oh-my-hermes/lineage.json match); latest stable v5.0.1 (2026-11-26T09:58:13Z): all ten SKILL.md changed, references changed in omh-routing, omh-agent-ops-review, omh-plan and omh-buzz, full-contract.md added in seven; brought to latest in c330c87 (library 0351561)"
+    "omh-*": "oh-my-hermes skills/omh-* equal v4.0.1 (7ceaf060; 27 publisher_content blobs in provenance/retired/oh-my-hermes/lineage.json match); latest stable v5.0.1 (2026-11-26T09:58:13Z): all ten SKILL.md changed, references changed in omh-routing, omh-agent-ops-review, omh-plan and omh-buzz, full-contract.md added in seven; brought to latest in c330c87 (library 0351561)"
   },
   "pins_held_20261128": {
     "writing-plans": "SKILL.md blob 4cf0275d equals obra/superpowers v7.0.2 skills/writing-plans; the library copy also holds LICENSE.Superpowers, which the publisher folder lacks. `skills set-source --dry-run` to v7.0.2 (revision 22f0b463) reports content_changed true, so the entry stays recorded at v7.0.0.",

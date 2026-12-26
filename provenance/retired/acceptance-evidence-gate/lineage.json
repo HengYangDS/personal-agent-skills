@@ -1,0 +1,55 @@
+{
+  "schema_version": "personal-agent-skill-active-provenance-capture-v1",
+  "package": "acceptance-evidence-gate",
+  "observed_at_utc": "2026-09-26T19:58:33.402865+00:00",
+  "admission_status": "provenance inventory only; not source-approved or manager-deployed from this repository",
+  "source_class": "current installed package bytes captured; historical authorship and publisher ancestry unresolved",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "active_capture": {
+    "path": "/Users/yheng/.codex/skills/acceptance-evidence-gate",
+    "preserved_capture": "provenance/retired/acceptance-evidence-gate/active-at-2026-09-27",
+    "file_count": 1,
+    "files_sha256": {
+      "SKILL.md": "9efffb28eac8070d4c67d6ae4b1fee448461f8503336f5f9d62b9ec11efded73"
+    }
+  },
+  "name_search": {
+    "observed_date_utc": "2026-09-26",
+    "routes": [
+      "installed skills CLI skills.sh catalog search",
+      "authenticated GitHub code search",
+      "pinned primary-source readback for exact-name leads"
+    ],
+    "exact_name_leads": [],
+    "decision": "Name matches are candidate leads, not proof of derivation. No current active package was replaced.",
+    "coverage_limit": "Catalog and GitHub code search do not exhaust publisher sites, private repositories, plugin markets, or historical installations."
+  },
+  "limits": [
+    "This records current bytes and selected historical evidence only; it does not establish the original publisher or a new content authority.",
+    "The bounded 2026-09-27 task comparison found no unique gain and its attempted retirement failed fresh-consumer exact-count acceptance; the active package was restored unchanged.",
+    "Keep the active package unchanged until a source- and task-grounded decision selects its owner."
+  ],
+  "kernel_historical_evidence": {
+    "kernel_commit": "99165f88adbcd6d0ca9294543989f53d80402cfd",
+    "source_record": "provenance/content-fidelity.json",
+    "kernel_snapshot_path": "provenance/source-snapshots/local-sources/acceptance-evidence-gate",
+    "preserved_snapshot": "provenance/retired/acceptance-evidence-gate/kernel-captured-source",
+    "captured_source_entry_sha256": "4f5c3b353253e89ebdd441de8945c0cd24e7c9dfc9041f2d38141be63f13cf62",
+    "preserved_files_sha256": {
+      "SKILL.md": "4f5c3b353253e89ebdd441de8945c0cd24e7c9dfc9041f2d38141be63f13cf62"
+    },
+    "candidate_entry_sha256": "ac66cf1e1f62cc0306f0cb857ec9570b614754a161d217d54912cfea655695b6",
+    "candidate_is_current_source": false,
+    "relation_limit": "The Kernel source snapshot is a historical captured-local entrypoint; the candidate is a later Kernel completion. Neither proves ancestry of the currently installed bytes."
+  },
+  "task_comparison_2026_09_27": {
+    "decision": "hold source admission and retirement; attempted retirement was rolled back to the exact active preimage",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/acceptance-evidence-gate-native-overlap-2026-09-27/decision.md",
+    "comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/acceptance-evidence-gate-native-overlap-2026-09-27/comparison.json",
+    "rollback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/acceptance-evidence-gate-native-overlap-2026-09-27/rollback.json",
+    "result": "Both paired tasks preserved the correct high-level completion boundary, but the enabled arm and post-removal consumer miscounted directories as packages; the hidden arm used evidence-auditor and counted correctly. The error cannot be causally assigned to this Skill from one run per arm.",
+    "current_active_sha256": "9efffb28eac8070d4c67d6ae4b1fee448461f8503336f5f9d62b9ec11efded73",
+    "next_trigger": "Use the existing link-aware skill-stack-doctor count contract for Skills portfolio counts; reopen this package only on a task that shows attributable unique value or harm."
+  }
+}

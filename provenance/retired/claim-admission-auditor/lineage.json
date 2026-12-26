@@ -1,0 +1,47 @@
+{
+  "schema_version": "personal-agent-skill-historical-capture-v1",
+  "package": "claim-admission-auditor",
+  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "source_class": "successful local Add of this package version observed",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "first_observed_add": {
+    "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "record_line": 7308,
+    "timestamp": "2026-07-04T06:57:48.755Z",
+    "call_id": "call_7P1DKL30oQK2cPSu9t4inErN",
+    "files_sha256": {
+      "SKILL.md": "d6118fae82632cc01a397622a478999b1930f5800245a431ea6158b22f80d174"
+    },
+    "preserved_capture": "provenance/retired/claim-admission-auditor/first-observed"
+  },
+  "active_at_capture": {
+    "path": "/Users/yheng/.codex/skills/claim-admission-auditor/SKILL.md",
+    "sha256": "b806fdf8578ac80dadf482e7a0c48955d3376d630c34bd969ff99c1de6e8fa04",
+    "short_entrypoint": true,
+    "preserved_capture": "provenance/retired/claim-admission-auditor/active-at-2026-09-26-SKILL.md"
+  },
+  "limits": [
+    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
+    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
+    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
+  ],
+  "retirement_trial_2026_09_27": {
+    "status": "rolled back; seven-line active card remains exact preimage",
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/claim-audit-capability-2026-09-27/decision.md",
+    "post_verdict": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/claim-audit-capability-2026-09-27/post-verdict.json",
+    "reason": "Same-prompt post-removal run undercounted one manager-linked short Skill. The count error is not causally attributed to this card; independent source selection and task benefit remain open."
+  },
+  "retirement_retrial_2026_09_27": {
+    "status": "accepted reversible runtime retirement; historical first Add and exact rollback retained",
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/claim-audit-retirement-retrial-2026-09-27/decision.md",
+    "acceptance": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/claim-audit-retirement-retrial-2026-09-27/acceptance.json",
+    "rollback_path": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/claim-audit-retirement-retrial-2026-09-27/retired-active/claim-admission-auditor/SKILL.md",
+    "rollback_sha256": "b806fdf8578ac80dadf482e7a0c48955d3376d630c34bd969ff99c1de6e8fa04",
+    "post_retirement_active_count": 116,
+    "post_retirement_short_entrypoints_le_12": 45,
+    "replacement_capability": ["evidence-auditor", "acceptance-evidence-gate"],
+    "limit": "One successful synthetic same-task comparison with plugins disabled, followed by fresh installed CLI claim and inventory tasks. Broad real-task equivalence, plugin-enabled task outcome, and existing Desktop session reload remain unverified."
+  }
+}

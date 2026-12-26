@@ -59,6 +59,8 @@ Lineage minimal schema (recorded 2026-12-17): every package added from that date
 
 Pin ownership: the current pin of a library package has one owner, `[[pin]]` in agent-skills `governance/intent.toml`, which the consistency check compares with the Manager. A lineage `publisher_pin` is evidence, not a second current pin: it names the revision that record's captured evidence describes, so a retired record keeps its capture revision when the library pin later moves (the 15 retired `addyosmani--*` records carry an earlier capture pin or, as `Owned`, none; the library pin is `0.6.19` at `57d90c8b`). A legacy record may state the same pin in its `publisher` object (`stable_commit`), as `jimliu--baoyu-infographic` does.
 
+Retired packages' lineage and evidence live under `provenance/retired/<name>/`, outside the `provenance/*/lineage.json` glob that readers take for library packages; the 175 directories there are the old-name records of packages no longer in the library (moved 2026-12-27), and every cited path was updated to the new location.
+
 The legacy exemption list `provenance/lineage-legacy-20261217.txt` is empty: the 199 records it named were backfilled on 2026-12-18 (commit 8ee90c26), and `deno task test` now holds every record in `skills/` to this schema. Tree hashes and file tables are computed from the pin when needed, not added for this schema. A lineage record that cites a path under the deleted `build/` tree also carries `evidence_retention`, saying the cited evidence was deleted on 2026-12-26 and is not retained; `deno task test` requires it.
 
 ## Scope and channel

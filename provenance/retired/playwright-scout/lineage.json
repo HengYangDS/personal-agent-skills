@@ -1,0 +1,48 @@
+{
+  "schema_version": "personal-agent-skill-historical-capture-v1",
+  "package": "playwright-scout",
+  "admission_status": "historical capture retained; runtime short card retired in favor of managed Playwright",
+  "source_class": "successful local Add of this package version observed",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "first_observed_add": {
+    "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "record_line": 2848,
+    "timestamp": "2026-07-03T16:50:15.783Z",
+    "call_id": "call_pL2lQDSS9b0mtC4zDJSPof3I",
+    "files_sha256": {
+      "SKILL.md": "a2068044fe825e409be4087638ec9cdc9bac9a946a688553bb383de50a5dc706",
+      "agents/openai.yaml": "ef753bb76cc5d4bf2565a5d829aecc33b597f5a9cda0a0f167abf7d69036696f"
+    },
+    "preserved_capture": "provenance/retired/playwright-scout/first-observed"
+  },
+  "active_at_capture": {
+    "path": "/Users/yheng/.codex/skills/playwright-scout/SKILL.md",
+    "sha256": "c3772a48844a50cb66c06c3d9c06431a6229c15c01728b14fa8953872d2265ec",
+    "short_entrypoint": true,
+    "preserved_capture": "provenance/retired/playwright-scout/active-at-2026-09-26-SKILL.md"
+  },
+  "limits": [
+    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
+    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
+    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
+  ],
+  "runtime_retirement_2026_09_27": {
+    "status": "retired from Codex user Skill root; exact one-file card retained for rollback",
+    "reason": "The first local Add documents a reconnaissance workflow; managed Playwright covers the tested page, interaction, console, and request inspection paths.",
+    "scope": "Cutover targeted only the three named Codex user-Skill directories; publisher source, manager package, lock, config, and other host profiles were not deliberate targets.",
+    "preflight": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/preflight.json",
+    "cutover": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/cutover.json",
+    "baseline_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/baseline.run.json",
+    "installed_consumers": [
+      "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/post-interaction.run.json",
+      "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/post-scout.run.json"
+    ],
+    "rollback_package": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/browser-capability-consolidation-2026-09-27/retired-active/playwright-scout",
+    "limits": [
+      "Baseline also selected managed Playwright, so retirement is not proven to improve this task.",
+      "Fresh Codex CLI task evidence does not prove Desktop hot reload, every browser workflow, or an unchanged existing session."
+    ]
+  }
+}

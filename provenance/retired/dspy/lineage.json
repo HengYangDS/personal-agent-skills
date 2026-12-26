@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "package_name": "dspy",
+  "recorded_at_utc": "2026-10-12T22:42:14.311261+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor. Manual import is confirmed user operation, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "16-prompt-engineering/dspy",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "9e473d536887e0f6e2fbcc8fe393f583eb46164c",
+        "bytes": 15291,
+        "sha256": "cd01cee93a2228c199c23e77047e4444b0a6eeddd12dcf14104ca2a5de3fa8e2"
+      },
+      "references/examples.md": {
+        "mode": "100644",
+        "git_blob_oid": "2f568c7b5a3ad1233d2db7f24c1458cb23babe1c",
+        "bytes": 18983,
+        "sha256": "a617b7ed15a81fc460eb8e98d19565ce843828554b926265bc8571721258d2d0"
+      },
+      "references/modules.md": {
+        "mode": "100644",
+        "git_blob_oid": "aa373d0f9560e002687f0f9a193b78fe106d6bd9",
+        "bytes": 12363,
+        "sha256": "a2a1ba76f0b808c40d8d64be689954538ea00e1d53cd413e2a4951758b5aed6f"
+      },
+      "references/optimizers.md": {
+        "mode": "100644",
+        "git_blob_oid": "62bba9689b8a984df707c00b308869b941510d33",
+        "bytes": 14933,
+        "sha256": "ddf19b520df9741b7f3b5e5c9993a1c381d282608b4e3b2b9359a6a0b8595a78"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "565f5764-7d05-44aa-9230-81fb83f7a46c",
+    "physical_basename": "dspy",
+    "display_name": "dspy",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/research/dspy",
+    "preserved_complete_path": "provenance/retired/dspy/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 15316,
+        "sha256": "34194f4c10e2f87e3ea1f6aebcfee7c4c03760d8ae29f3b558f4fec2dff769b7",
+        "git_blob_oid": "20840199596d3c737e5a0cd4491d7a6cfe0b64d6"
+      },
+      {
+        "path": "references/examples.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 18983,
+        "sha256": "a617b7ed15a81fc460eb8e98d19565ce843828554b926265bc8571721258d2d0",
+        "git_blob_oid": "2f568c7b5a3ad1233d2db7f24c1458cb23babe1c"
+      },
+      {
+        "path": "references/modules.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 12363,
+        "sha256": "a2a1ba76f0b808c40d8d64be689954538ea00e1d53cd413e2a4951758b5aed6f",
+        "git_blob_oid": "aa373d0f9560e002687f0f9a193b78fe106d6bd9"
+      },
+      {
+        "path": "references/optimizers.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 14933,
+        "sha256": "ddf19b520df9741b7f3b5e5c9993a1c381d282608b4e3b2b9359a6a0b8595a78",
+        "git_blob_oid": "62bba9689b8a984df707c00b308869b941510d33"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/dspy",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Prompt Engineering, DSPy, Declarative Programming, RAG, Agents, Prompt Optimization, LM Programming, Stanford NLP, Automatic Optimization, Modular AI]\n dependencies: [dspy, openai, anthropic]\n-metadata:\n-  hermes:\n-    tags: [Prompt Engineering, DSPy, Declarative Programming, RAG, Agents, Prompt Optimization, LM Programming, Stanford NLP, Automatic Optimization, Modular AI]\n-\n ---\n \n # DSPy: Declarative Language Model Programming\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Accepted original content-identical baseline bind without sync followed by original same-ID complete-source update; remote no-force Git binding remains pending signed publication and complete remote acceptance."
+  },
+  "runtime_acceptance": {
+    "original_representative_update_and_original_import_rollback_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "live_native_full_read": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "selected_deployments": [],
+    "runtime_cautions": [
+      "eval and ProgramOfThought generated code execution",
+      "unverified historical LM constructors, TypedPredictor and optimizer APIs",
+      "one publisher training-data snippet has malformed string syntax; preserved byte-exact"
+    ]
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+      "subpath": "16-prompt-engineering/dspy",
+      "branch": "v1.7.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  }
+}

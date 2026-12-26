@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "package_name": "peft-fine-tuning",
+  "recorded_at_utc": "2026-10-12T22:42:14.318219+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor. Manual import is confirmed user operation, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "03-fine-tuning/peft",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "fee4108b968e2b295fa3df5debf66eb5fee93222",
+        "bytes": 12210,
+        "sha256": "acdb318f94624517c8cdb3c925c7a2e8b34c65e8ca02b301777c51eea9f0f73c"
+      },
+      "references/advanced-usage.md": {
+        "mode": "100644",
+        "git_blob_oid": "d23c0d422afc6a2b1b1efc8c590e109f15c1ead6",
+        "bytes": 12541,
+        "sha256": "8663cf75afa2e1048832f680c8594b2709c0205603133ab5e81561697c847659"
+      },
+      "references/troubleshooting.md": {
+        "mode": "100644",
+        "git_blob_oid": "2200f75c2f80f3c60a7eba508bdf90c18bebd1b5",
+        "bytes": 10344,
+        "sha256": "06645be59b9ad0461e837fce5a1b0a7121b19a1353635c04fdf9df5a13578738"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "96120396-6d44-4a7b-9201-3e966f1e2e5a",
+    "physical_basename": "peft-fine-tuning",
+    "display_name": "peft-fine-tuning",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/training/peft",
+    "preserved_complete_path": "provenance/retired/peft-fine-tuning/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 12235,
+        "sha256": "79ec7275734ceb97dedc22af22a826c81e8b738739059ff6486ab9189279152f",
+        "git_blob_oid": "6f920713034307123bd172b2828e2149bb0823b3"
+      },
+      {
+        "path": "references/advanced-usage.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 12541,
+        "sha256": "8663cf75afa2e1048832f680c8594b2709c0205603133ab5e81561697c847659",
+        "git_blob_oid": "d23c0d422afc6a2b1b1efc8c590e109f15c1ead6"
+      },
+      {
+        "path": "references/troubleshooting.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 10344,
+        "sha256": "06645be59b9ad0461e837fce5a1b0a7121b19a1353635c04fdf9df5a13578738",
+        "git_blob_oid": "2200f75c2f80f3c60a7eba508bdf90c18bebd1b5"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/peft-fine-tuning",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Fine-Tuning, PEFT, LoRA, QLoRA, Parameter-Efficient, Adapters, Low-Rank, Memory Optimization, Multi-Adapter]\n dependencies: [peft>=0.13.0, transformers>=4.45.0, torch>=2.0.0, bitsandbytes>=0.43.0]\n-metadata:\n-  hermes:\n-    tags: [Fine-Tuning, PEFT, LoRA, QLoRA, Parameter-Efficient, Adapters, Low-Rank, Memory Optimization, Multi-Adapter]\n-\n ---\n \n # PEFT (Parameter-Efficient Fine-Tuning)\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Accepted original content-identical baseline bind without sync followed by original same-ID complete-source update; remote no-force Git binding remains pending signed publication and complete remote acceptance."
+  },
+  "runtime_acceptance": {
+    "original_representative_update_and_original_import_rollback_receipt": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json",
+    "live_native_full_read": true,
+    "live_native_update": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "runtime_examples": false,
+    "selected_deployments": [],
+    "runtime_cautions": [
+      "training, model download, push_to_hub and inference exports",
+      "CUDA, bitsandbytes and numeric quality/memory claims not macOS-qualified",
+      "some incomplete snippets depend on undeclared imports/data; source repair is not execution qualification"
+    ]
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+      "subpath": "03-fine-tuning/peft",
+      "branch": "v1.7.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  }
+}

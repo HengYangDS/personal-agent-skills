@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "package_name": "whisper",
+  "recorded_at_utc": "2026-10-12T21:36:15.922427+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "18-multimodal/whisper",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "4d751897cc8c2da4ff2db200e4100aae2bc2d1f1",
+        "bytes": 7466,
+        "sha256": "acce14621ec8060db480fade27896a1fba0c99ba037c07684b876cc31027276c"
+      },
+      "references/languages.md": {
+        "mode": "100644",
+        "git_blob_oid": "dd17e123a0837ea3c1e333f4e6c7b1d14e86fbf0",
+        "bytes": 4786,
+        "sha256": "2803cd39805b989c465f5b6c1c1d1a4c825510fb5469d5f96eae9eb775b51f37"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "aaeae76e-695a-43fa-8d6b-eecebd09f0ca",
+    "physical_basename": "whisper",
+    "display_name": "whisper",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/models/whisper",
+    "preserved_complete_path": "provenance/retired/whisper/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 7491,
+        "sha256": "060e2cc18ff6531d88d3581f60122e24328364af1b0e97c82efc115a55ec420f",
+        "git_blob_oid": "ba963a8b76aab557e637b8381279044d2c6f6cdd"
+      },
+      {
+        "path": "references/languages.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 4786,
+        "sha256": "2803cd39805b989c465f5b6c1c1d1a4c825510fb5469d5f96eae9eb775b51f37",
+        "git_blob_oid": "dd17e123a0837ea3c1e333f4e6c7b1d14e86fbf0"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/whisper",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Whisper, Speech Recognition, ASR, Multimodal, Multilingual, OpenAI, Speech-To-Text, Transcription, Translation, Audio Processing]\n dependencies: [openai-whisper, transformers, torch]\n-metadata:\n-  hermes:\n-    tags: [Whisper, Speech Recognition, ASR, Multimodal, Multilingual, OpenAI, Speech-To-Text, Transcription, Translation, Audio Processing]\n-\n ---\n \n # Whisper - Robust Speech Recognition\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required.",
+    "accepted_native_source_binding": {
+      "skill_id": "aaeae76e-695a-43fa-8d6b-eecebd09f0ca",
+      "name": "whisper",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/whisper",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/whisper",
+      "branch": null,
+      "revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad",
+      "content_changed": false,
+      "dry_run": false
+    }
+  },
+  "runtime_acceptance": {
+    "representative_original_native_source_update_rollback_fixture": true,
+    "live_complete_native_markdown_read": true,
+    "live_native_update": true,
+    "all_selected_zero_deployments_preserved": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": true,
+    "not_runtime_admission": "Original includes Python 3.8-3.11 installation text and CUDA examples; current Python 3.12 host compatibility and model inference remain unqualified. No runtime changes.",
+    "post_Git_exact_original_import_rollback_representative": true
+  },
+  "recovery": {
+    "owner": "Original Manager native snapshots and complete retained original import",
+    "original_source_ref": "/Users/yheng/.hermes/skills/mlops/models/whisper",
+    "native_recipe": "Use owned unexposed scope; restore exact original native snapshot, content-identically rebind original ref without sync, restore original import-type snapshot and native reindex. For complete local source restoration content-identically rebind full current source after snapshot because portable snapshots omit absolute refs. Never restore whole live library, reimport changed sources, bypass removal guards or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+      "subpath": "18-multimodal/whisper",
+      "branch": "v1.7.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  }
+}

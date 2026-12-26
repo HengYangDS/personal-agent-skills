@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "package_name": "unsloth",
+  "recorded_at_utc": "2026-10-13T02:20:45.473702+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable distribution and root notice; complete human-import predecessor retained. This is an update, not proved short-card damage or local authorship.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "03-fine-tuning/unsloth",
+    "preserved_complete_path": "provenance/retired/unsloth/primary-original",
+    "complete_tracked_files": {
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "2cafc0fb699221a329734f30dd5a5b40040c07c1",
+        "bytes": 2307,
+        "sha256": "ac7f1d1f87d08d7f8713f07c1f6522268b814acea850f97bc986e00f8b461bc3"
+      },
+      "references/index.md": {
+        "mode": "100644",
+        "git_blob_oid": "96a4adb7610002d22fab55ca24ef8a9b881aa513",
+        "bytes": 98,
+        "sha256": "e0f799b2c5dea599a860ea50ae85eec3d89a2b9a5017511d426fb46c4a4806e1"
+      },
+      "references/llms-full.md": {
+        "mode": "100644",
+        "git_blob_oid": "76bc16a352c53916ea3a9494b61bcbbea8fd4948",
+        "bytes": 1077228,
+        "sha256": "1c05671e76bb26ab6a23a7c58c564cbdba9c3b1e6a95eaf0104f2baba1302248"
+      },
+      "references/llms-txt.md": {
+        "mode": "100644",
+        "git_blob_oid": "ed99f5bbff06ae27171ec3c9680337ce4dbabdd9",
+        "bytes": 813092,
+        "sha256": "5510ed5b3d3860a72013537e8ef98be7781f32f60369e26803cce597f0394e3c"
+      },
+      "references/llms.md": {
+        "mode": "100644",
+        "git_blob_oid": "041d3527995920f3ed03a24f85709207d68dc488",
+        "bytes": 12507,
+        "sha256": "b3a2fdaa1627383cda4b21127bac475528febf5207987deca9f0d928947e8533"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "3cf8b722-fed8-492c-a6d5-021f32232aeb",
+    "physical_basename": "unsloth",
+    "display_name": "unsloth",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/training/unsloth",
+    "preserved_complete_path": "provenance/retired/unsloth/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 2332,
+        "sha256": "792a4f32aa67b01fa1f5feb651a00d7e47533598112c3195f7085bb731113403",
+        "git_blob_oid": "a3ecd12da87d5beb307bb5416ec0009af790dabb"
+      },
+      {
+        "path": "references/index.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 98,
+        "sha256": "e0f799b2c5dea599a860ea50ae85eec3d89a2b9a5017511d426fb46c4a4806e1",
+        "git_blob_oid": "96a4adb7610002d22fab55ca24ef8a9b881aa513"
+      },
+      {
+        "path": "references/llms-full.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 1077228,
+        "sha256": "1c05671e76bb26ab6a23a7c58c564cbdba9c3b1e6a95eaf0104f2baba1302248",
+        "git_blob_oid": "76bc16a352c53916ea3a9494b61bcbbea8fd4948"
+      },
+      {
+        "path": "references/llms-txt.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 813092,
+        "sha256": "5510ed5b3d3860a72013537e8ef98be7781f32f60369e26803cce597f0394e3c",
+        "git_blob_oid": "ed99f5bbff06ae27171ec3c9680337ce4dbabdd9"
+      },
+      {
+        "path": "references/llms.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "bytes": 12507,
+        "sha256": "b3a2fdaa1627383cda4b21127bac475528febf5207987deca9f0d928947e8533",
+        "git_blob_oid": "041d3527995920f3ed03a24f85709207d68dc488"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; maintenance source type does not establish first authorship."
+  },
+  "notices": {
+    "filename": "LICENSE.Orchestra",
+    "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+    "bytes": 1095,
+    "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills source and original Skills Manager",
+    "canonical_source_path": "skills/unsloth",
+    "change": "Preserve complete unmodified stable publisher content and exact original root notice; no formatting, shortening, padding or example execution.",
+    "original_changes_from_import": {
+      "SKILL.md": "--- complete-import/SKILL.md\n+++ original-publisher/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Fine-Tuning, Unsloth, Fast Training, LoRA, QLoRA, Memory-Efficient, Optimization, Llama, Mistral, Gemma, Qwen]\n dependencies: [unsloth, torch, transformers, trl, datasets, peft]\n-metadata:\n-  hermes:\n-    tags: [Fine-Tuning, Unsloth, Fast Training, LoRA, QLoRA, Memory-Efficient, Optimization, Llama, Mistral, Gemma, Qwen]\n-\n ---\n \n # Unsloth Skill\n"
+    },
+    "preferred_source": "Direct official native binding when complete package/resources/notices survive; otherwise this packaging-only distribution with explicit primary-publisher lineage.",
+    "native_binding": "Accepted original no-force same-ID Git binding after complete remote source readback; content_changed=false, all complete native reads and explicit zero choices preserved.",
+    "forge_visibility": "Existing private authenticated distribution, not anonymous public availability.",
+    "observed_distribution_revision": "7831ca96cd098f378a743cf0e9534f678e9e379a"
+  },
+  "task_position": {
+    "specialty": "Unsloth-specific model loading and fine-tuning reference; complement, not generic replacement for Axolotl configuration.",
+    "limit": "Publisher speed/memory claims are not measurements on this Mac. The compact official entry remains backed by all original reference files.",
+    "default_selection": "Respect current zero deployment and preset choices; discovery guidance is not deployment authorization."
+  },
+  "runtime_acceptance": {
+    "complete_native_entry_read": true,
+    "same_ID_complete_update": true,
+    "same_ID_import_recovery_recipe": "provenance/skill-stack-doctor/native-import-primary-orchestra-source-updates-20261013.json#post_Git_original_import_rollback",
+    "batch_receipt": "provenance/skill-stack-doctor/native-three-complete-mlops-finance-sources-20261013.json",
+    "running_GUI": false,
+    "useful_model_task": false,
+    "natural_triggering": false,
+    "runtime_examples": false,
+    "selected_deployments": []
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+      "subpath": "03-fine-tuning/unsloth",
+      "branch": "v1.7.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  }
+}

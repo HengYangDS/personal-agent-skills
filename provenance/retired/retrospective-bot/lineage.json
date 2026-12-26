@@ -1,0 +1,113 @@
+{
+  "schema_version": "personal-agent-skill-historical-capture-v1",
+  "package": "retrospective-bot",
+  "admission_status": "Withdrawn from Codex default on 2026-09-30; historical captures retained, no full publisher replacement claimed.",
+  "source_class": "successful local Add of this package version observed",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "first_observed_add": {
+    "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "record_line": 2848,
+    "timestamp": "2026-07-03T16:50:15.783Z",
+    "call_id": "call_pL2lQDSS9b0mtC4zDJSPof3I",
+    "files_sha256": {
+      "SKILL.md": "9845b49b74a75e9035d2bedf2edfff6e18eee86f6d97fd384da30e4bb87a883f",
+      "agents/openai.yaml": "2b5b4a2a6789bf5da67adebb9bb51298ef3662461e9192faafcd39996488ee79"
+    },
+    "preserved_capture": "provenance/retired/retrospective-bot/first-observed"
+  },
+  "active_at_capture": {
+    "path": "/Users/yheng/.codex/skills/retrospective-bot/SKILL.md",
+    "sha256": "f6736267d86a48aace0f93fc93366ad02888fff9d912f8e73f7693ef21e883a1",
+    "short_entrypoint": true,
+    "preserved_capture": "provenance/retired/retrospective-bot/active-at-2026-09-26-SKILL.md"
+  },
+  "limits": [
+    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
+    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
+    "A bounded task comparison and failed fresh installed-consumer acceptance are recorded in source_review; the active short-card preimage was restored and candidate source selection withdrawn."
+  ],
+  "source_review": {
+    "observed_at_utc": "2026-09-27T01:00:10.302360+00:00",
+    "status": "hold after failed installed consumer; source selection withdrawn",
+    "compression_chain": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/design-sync-retrospective-source-restoration-2026-09-27/compression-chain.json",
+    "task_comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/design-sync-retrospective-source-restoration-2026-09-27/comparison.json",
+    "reason": "The explicit same-task candidate had a correct source link, but the fresh installed consumer miscopied the prompt's correct path, recovered the file, and still withheld the requested retrospective. This fails consumer acceptance; causality is not attributed to the Skill from one run.",
+    "limits": [
+      "One installed CLI failure does not prove the historical package is generally inferior.",
+      "The active short card is restored, not proven optimal.",
+      "Publisher ancestry, Desktop loading, and natural triggering across tasks remain unverified."
+    ],
+    "installed_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/design-sync-retrospective-source-restoration-2026-09-27/retrospective-bot/installed-consumer/run.json",
+    "rollback": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/design-sync-retrospective-source-restoration-2026-09-27/rollback.json",
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/design-sync-retrospective-source-restoration-2026-09-27/decision.md",
+    "post_rollback_consumer": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/design-sync-retrospective-source-restoration-2026-09-27/retrospective-bot/post-rollback-consumer/run.json",
+    "causal_boundary": "The fresh installed historical-package and post-rollback short-card consumers both initially miscopied the correct prompt path. The historical-package run found the right file but withheld the summary; the short-card run found it and completed a correctly cited summary. This is one-run task evidence, not proof that Skill text caused the initial path error."
+  },
+  "first_observed_generation_context": {
+    "narrative_line": 2847,
+    "first_add_line": 2848,
+    "finding": "The assistant planned a batch of lightweight local gap-filling Skills and immediately added this package in that patch.",
+    "boundary": "This proves local assembly of the first observed file in that session, not independent intellectual originality, absence of external inspiration, historical first-ever creation, source admission, or current active-version task benefit."
+  },
+  "marketplace_source_crosscheck_2026_09_28": {
+    "observed_date": "2026-09-28",
+    "scope": "Read-only source search; no package, credential, account, or installer changed.",
+    "queries": {
+      "github_legacy_code_exact_name": {
+        "query": "retrospective-bot filename:SKILL.md",
+        "hits": 0,
+        "limit": "Legacy GitHub code search is incomplete and does not prove absence."
+      },
+      "github_legacy_code_historical_phrase": {
+        "query": "\"Extract useful lessons without rewriting history\" filename:SKILL.md",
+        "hits": 0,
+        "limit": "Legacy GitHub code search is incomplete and does not prove absence."
+      },
+      "skills_cli_1_7_0": {
+        "query": "skills find retrospective-bot",
+        "result": "No skills found"
+      },
+      "hermes_multi_registry": {
+        "query": "hermes skills search retrospective-bot --source all --limit 20 --json",
+        "result_count": 0
+      },
+      "exa_public_search": {
+        "query": "\"retrospective-bot\" \"SKILL.md\" OR \"retrospective bot\" agent skill GitHub",
+        "result": "Found a same-name SkillDrop listing and unrelated Slack-bot repositories; search snippets were not treated as original-package bytes."
+      }
+    },
+    "same_name_skilldrop_lead": {
+      "url": "https://skilldrop.ai/skill/retrospective-bot",
+      "display_author": "windsurf-fan",
+      "display_version": "1.3.5",
+      "display_summary": "Run team retrospectives with prompts, voting, and action item tracking.",
+      "system_prompt_access": "Requires entering an email; content and package files were not accessed.",
+      "source_identity": "No pinned publisher repository, full package manifest, or license was established.",
+      "ancestry": "Unproven; page name and apparent earlier reviews cannot link it to the local Add bytes.",
+      "admission": "Not admitted as a drop-in source; no npx install or email submission."
+    },
+    "similar_primary_package": {
+      "url": "https://github.com/botminter/botminter/blob/45264ba2e69756ac5970f85bbc5bf107632e77be/profiles/agentic-sdlc-minimal/roles/chief-of-staff/coding-agent/skills/retrospective/SKILL.md",
+      "repository": "botminter/botminter",
+      "commit": "45264ba2e69756ac5970f85bbc5bf107632e77be",
+      "package_name": "retrospective",
+      "license": "GitHub repository metadata reports Apache-2.0; package-specific license was not separately verified.",
+      "fit": "Not a global replacement: it assumes BotMinter team boards and agreement paths and can create GitHub issues or norms."
+    },
+    "local_generation": "The archived successful Add contains the selected first-observed 22-line local package; this is evidence of local assembly, not independent intellectual originality or proof that no external influence existed.",
+    "decision": "Keep the active seven-line local card and preserved first-observed package; the longer candidate failed fresh installed-consumer acceptance in the recorded real Kernel retrospective task. Do not restore by length or install a same-name marketplace listing without inspectable immutable package bytes and distinct task gain."
+  },
+  "current_owner_decision_2026_09_30": {
+    "observed_at_utc": "2026-09-30T04:43:49.178216+00:00",
+    "status": "retired_from_default",
+    "consumer": null,
+    "runtime_owner": null,
+    "source": "Preserved per-package historical capture; original publisher ancestry remains at the confidence stated elsewhere in this record.",
+    "reason": "Generic one-line procedure; prior two-file candidate failed a fresh installed-consumer task, and the current stub has no demonstrated unique effect.",
+    "evidence": "/Users/yheng/.codex/visualizations/2026/09/30/skills-convergence/codex-physical-disposition-2026-09-30/retirement-acceptance.json",
+    "revisit": "Admit a complete source only after a real retrospective task passes exact-path and outcome checks.",
+    "limit": "No matched before/after task matrix attributes a quality change solely to this withdrawal."
+  }
+}

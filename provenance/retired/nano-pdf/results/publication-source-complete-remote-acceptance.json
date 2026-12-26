@@ -1,0 +1,4131 @@
+{
+  "observed_at_utc": "2026-10-13T17:51:11.720348+00:00",
+  "source_HEAD": "b50f2313088de1287cb27fd509590aca7d9ebfc4",
+  "remote_main": "b50f2313088de1287cb27fd509590aca7d9ebfc4",
+  "complete_remote_tree_leaves_equal": 5372,
+  "remote_tree_not_truncated": true,
+  "changed_paths": 298,
+  "unique_changed_blobs": 159,
+  "complete_changed_body_readback": [
+    {
+      "blob": "c2b148b5af46cdcdf9a65670d195980429d308c0",
+      "paths": [
+        "provenance/agents-installed-2026-09-30.md"
+      ],
+      "complete_remote_bytes": 152711,
+      "sha256": "4ff472271efeb1dd0ea6182323294e9b809e7d9c78db99042654e59943da945e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/agents-installed-2026-09-30.md",
+        "sha": "c2b148b5af46cdcdf9a65670d195980429d308c0",
+        "node_id": "B_kwDOUu_azdoAKGMyYjE0OGI1YWY0NmNkY2RmOWE2NTY3MGQxOTU5ODA0MjlkMzA4YzA",
+        "size": 152711,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/c2b148b5af46cdcdf9a65670d195980429d308c0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/c2b148b5af46cdcdf9a65670d195980429d308c0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "709129787cffeac533d6b805fb52b2a9f73c6539",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/.gitignore"
+      ],
+      "complete_remote_bytes": 66,
+      "sha256": "a9c6f026ec23ed4132d0ddff639a92cd31f8b4eedf90887f2a7d0fe1d305276d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/.gitignore",
+        "sha": "709129787cffeac533d6b805fb52b2a9f73c6539",
+        "node_id": "B_kwDOUu_azdoAKDcwOTEyOTc4N2NmZmVhYzUzM2Q2YjgwNWZiNTJiMmE5ZjczYzY1Mzk",
+        "size": 66,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/709129787cffeac533d6b805fb52b2a9f73c6539"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/709129787cffeac533d6b805fb52b2a9f73c6539"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "f026b63a4431e1fc4ae090b940135924fba68b9f",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/.skills-manager/protocol.json"
+      ],
+      "complete_remote_bytes": 49,
+      "sha256": "0e3fb35f69133d7043f7f01961df446dcaf4f26a28a916aa558b5aef4e010fec",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/.skills-manager/protocol.json",
+        "sha": "f026b63a4431e1fc4ae090b940135924fba68b9f",
+        "node_id": "B_kwDOUu_azdoAKGYwMjZiNjNhNDQzMWUxZmM0YWUwOTBiOTQwMTM1OTI0ZmJhNjhiOWY",
+        "size": 49,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/f026b63a4431e1fc4ae090b940135924fba68b9f"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/f026b63a4431e1fc4ae090b940135924fba68b9f"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/.skills-manager/scenario-skills/.gitkeep",
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-full-tree.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-HEAD.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-full-tree.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-status.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-status.stdout",
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-main.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-raw-deployment-targets.json.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__LICENSE.stderr",
+        "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__SKILL.md.stderr",
+        "provenance/retired/nano-pdf/results/before-native-agents.stderr",
+        "provenance/retired/nano-pdf/results/before-native-list.stderr",
+        "provenance/retired/nano-pdf/results/before-native-repo.stderr",
+        "provenance/retired/nano-pdf/results/before-native-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-before-native-HEAD.stderr",
+        "provenance/retired/nano-pdf/results/fixture-import-ref-repair-preflight.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-before-local-bind.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-complete-local-bind.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-complete-local-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-import-native-Git-tag.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-import-native-Git-tag.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-import-restore.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-import-snapshot.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-native-clone.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-native-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-native-repo.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-native-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-notice-check.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-one-notice-update.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-target-local-rebind.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-updated-complete-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-updated-snapshot.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-restore.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-native-tag.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-native-tag.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-tag-native-versions.stderr",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-tag-preimage.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-before-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-ID-refusal.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-withdraw.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-final-root.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-heads.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-full-restore.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-rollback.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-snapshot.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-restore.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-restore.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-empty.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-preview.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-remove.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-rollback-list.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-rollback-show.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-withdraw-empty.stderr",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-withdraw-preview.stderr",
+        "provenance/retired/nano-pdf/results/fixture-seed-native-add.stderr",
+        "provenance/retired/nano-pdf/results/fixture-seed-native-add.stdout",
+        "provenance/retired/nano-pdf/results/fixture-seed-native-init.stderr",
+        "provenance/retired/nano-pdf/results/fixture-seed-native-signature.stdout",
+        "provenance/retired/nano-pdf/results/live-before-backup-status.stderr",
+        "provenance/retired/nano-pdf/results/live-before-backup-status.stdout",
+        "provenance/retired/nano-pdf/results/live-before-source-status.stderr",
+        "provenance/retired/nano-pdf/results/live-before-source-status.stdout",
+        "provenance/retired/nano-pdf/results/live-immediate-before-list.stderr",
+        "provenance/retired/nano-pdf/results/live-native-original-backup-push.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-auto-only-diff.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-current-HEAD.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-final-preview.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-preview.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-native-full-show.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-native-list.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-clean.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-clean.stdout",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-final-HEAD.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-identity.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-map-commit.stderr",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-total-diff.stderr",
+        "provenance/retired/nano-pdf/results/source-native-diff-check.stderr",
+        "provenance/retired/nano-pdf/results/source-native-diff-check.stdout",
+        "provenance/retired/nano-pdf/results/source-native-forge-identity.stderr",
+        "provenance/retired/nano-pdf/results/source-native-stage-owned-files.stderr",
+        "provenance/retired/nano-pdf/results/source-native-stage-owned-files.stdout",
+        "provenance/retired/nano-pdf/results/source-native-staged-diff-check-initial.stderr",
+        "provenance/retired/nano-pdf/results/source-native-staged-scan.stdout"
+      ],
+      "complete_remote_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/.skills-manager/scenario-skills/.gitkeep",
+        "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "node_id": "B_kwDOUu_azdoAKGU2OWRlMjliYjJkMWQ2NDM0YjhiMjlhZTc3NWFkOGMyZTQ4YzUzOTE",
+        "size": 0,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "871aaaae6ee5235655209e4d3f553d7b483750b6",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/.skills-manager/scenarios/4d7f9850-680c-4482-80d0-d752df3a3c6f.json"
+      ],
+      "complete_remote_bytes": 184,
+      "sha256": "ceb9ed8c0ac18e8c50139de8f61698428c0fc335c01dd64f5ccd42a014f06a67",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/.skills-manager/scenarios/4d7f9850-680c-4482-80d0-d752df3a3c6f.json",
+        "sha": "871aaaae6ee5235655209e4d3f553d7b483750b6",
+        "node_id": "B_kwDOUu_azdoAKDg3MWFhYWFlNmVlNTIzNTY1NTIwOWU0ZDNmNTUzZDdiNDgzNzUwYjY",
+        "size": 184,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/871aaaae6ee5235655209e4d3f553d7b483750b6"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/871aaaae6ee5235655209e4d3f553d7b483750b6"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "57ba3435cbe0fa52d6696052683ec0f82ca1736e",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/.skills-manager/schema.json"
+      ],
+      "complete_remote_bytes": 90,
+      "sha256": "396f3f09bde65d886dd0efa6be20798a335262cd45e05cd7ec30d33b4e65f6e9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/.skills-manager/schema.json",
+        "sha": "57ba3435cbe0fa52d6696052683ec0f82ca1736e",
+        "node_id": "B_kwDOUu_azdoAKDU3YmEzNDM1Y2JlMGZhNTJkNjY5NjA1MjY4M2VjMGY4MmNhMTczNmU",
+        "size": 90,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/57ba3435cbe0fa52d6696052683ec0f82ca1736e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/57ba3435cbe0fa52d6696052683ec0f82ca1736e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "17912090b87e115a882780147b87d702b429c16b",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/.skills-manager/skills/00d55470-9f68-4849-aa25-b3d67ab70441.json"
+      ],
+      "complete_remote_bytes": 259,
+      "sha256": "1be32d24de27352a0c69a6fb7d8b6354f01d4b9768c11038d6b7790d6876505f",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/.skills-manager/skills/00d55470-9f68-4849-aa25-b3d67ab70441.json",
+        "sha": "17912090b87e115a882780147b87d702b429c16b",
+        "node_id": "B_kwDOUu_azdoAKDE3OTEyMDkwYjg3ZTExNWE4ODI3ODAxNDdiODdkNzAyYjQyOWMxNmI",
+        "size": 259,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/17912090b87e115a882780147b87d702b429c16b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/17912090b87e115a882780147b87d702b429c16b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "75410e73319c72cd3e991a501c5455eb78f38375",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/nano-pdf/LICENSE",
+        "provenance/retired/nano-pdf/publisher-original/LICENSE",
+        "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__LICENSE.stdout"
+      ],
+      "complete_remote_bytes": 1070,
+      "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/nano-pdf/LICENSE",
+        "sha": "75410e73319c72cd3e991a501c5455eb78f38375",
+        "node_id": "B_kwDOUu_azdoAKDc1NDEwZTczMzE5YzcyY2QzZTk5MWE1MDFjNTQ1NWViNzhmMzgzNzU",
+        "size": 1070,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/75410e73319c72cd3e991a501c5455eb78f38375"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/75410e73319c72cd3e991a501c5455eb78f38375"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a8022c8185f4f4e7a016437a738090df086ea267",
+      "paths": [
+        "provenance/retired/nano-pdf/fixture-final/nano-pdf/SKILL.md",
+        "provenance/retired/nano-pdf/publisher-original/SKILL.md",
+        "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__SKILL.md.stdout"
+      ],
+      "complete_remote_bytes": 1605,
+      "sha256": "e0bdce5fe2d2c8f657f520337cc1cd8d26b13edb60decaafdd9865d4567289ea",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/fixture-final/nano-pdf/SKILL.md",
+        "sha": "a8022c8185f4f4e7a016437a738090df086ea267",
+        "node_id": "B_kwDOUu_azdoAKGE4MDIyYzgxODVmNGY0ZTdhMDE2NDM3YTczODA5MGRmMDg2ZWEyNjc",
+        "size": 1605,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a8022c8185f4f4e7a016437a738090df086ea267"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a8022c8185f4f4e7a016437a738090df086ea267"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "5e689101da93e2b564e89fd820687527122ffd5a",
+      "paths": [
+        "provenance/retired/nano-pdf/lineage.json"
+      ],
+      "complete_remote_bytes": 2903,
+      "sha256": "9da690fcc9bd09c09fe41eb5fea1cad73557639a275b22b0330f4f1e2f7e545b",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/lineage.json",
+        "sha": "5e689101da93e2b564e89fd820687527122ffd5a",
+        "node_id": "B_kwDOUu_azdoAKDVlNjg5MTAxZGE5M2UyYjU2NGU4OWZkODIwNjg3NTI3MTIyZmZkNWE",
+        "size": 2903,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/5e689101da93e2b564e89fd820687527122ffd5a"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/5e689101da93e2b564e89fd820687527122ffd5a"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ed33a5a0cc5e6d53f474b95a0cffb2e6b961f1c5",
+      "paths": [
+        "provenance/retired/nano-pdf/notice-repair-20261014.json"
+      ],
+      "complete_remote_bytes": 24946,
+      "sha256": "cedc2ece484b4363b6bce8959ca15573b0c46b8b060dcb69ccdfd6020af00b30",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/notice-repair-20261014.json",
+        "sha": "ed33a5a0cc5e6d53f474b95a0cffb2e6b961f1c5",
+        "node_id": "B_kwDOUu_azdoAKGVkMzNhNWEwY2M1ZTZkNTNmNDc0Yjk1YTBjZmZiMmU2Yjk2MWYxYzU",
+        "size": 24946,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ed33a5a0cc5e6d53f474b95a0cffb2e6b961f1c5"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ed33a5a0cc5e6d53f474b95a0cffb2e6b961f1c5"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "2ca9080b0ef5639a1205cafb14ec77a4ace980e6",
+      "paths": [
+        "provenance/retired/nano-pdf/publisher-original/manager-LICENSE"
+      ],
+      "complete_remote_bytes": 1072,
+      "sha256": "85296e22a24b1af83b2f8e859052f71999dbdf0d631a1d118004b56c21e2f50d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/publisher-original/manager-LICENSE",
+        "sha": "2ca9080b0ef5639a1205cafb14ec77a4ace980e6",
+        "node_id": "B_kwDOUu_azdoAKDJjYTkwODBiMGVmNTYzOWExMjA1Y2FmYjE0ZWM3N2E0YWNlOTgwZTY",
+        "size": 1072,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/2ca9080b0ef5639a1205cafb14ec77a4ace980e6"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/2ca9080b0ef5639a1205cafb14ec77a4ace980e6"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "da131db9c82e66f03f7b760e0033be1d8cd472f7",
+      "paths": [
+        "provenance/retired/nano-pdf/publisher-original/manager-git-backup-original.rs"
+      ],
+      "complete_remote_bytes": 144674,
+      "sha256": "475bf71279e330295f811b6e72ec0f78dfc79777f630c79fce494b6e9feb3a74",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/publisher-original/manager-git-backup-original.rs",
+        "sha": "da131db9c82e66f03f7b760e0033be1d8cd472f7",
+        "node_id": "B_kwDOUu_azdoAKGRhMTMxZGI5YzgyZTY2ZjAzZjdiNzYwZTAwMzNiZTFkOGNkNDcyZjc",
+        "size": 144674,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/da131db9c82e66f03f7b760e0033be1d8cd472f7"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/da131db9c82e66f03f7b760e0033be1d8cd472f7"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "6854c525770acaa0a1b63fec9283e0d27aba3933",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-full-tree.json"
+      ],
+      "complete_remote_bytes": 219,
+      "sha256": "db8fe5725a893b31ac0f45a1dcf2e071121fbf3cf09045ea6ad3f9508bfd5a8f",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-full-tree.json",
+        "sha": "6854c525770acaa0a1b63fec9283e0d27aba3933",
+        "node_id": "B_kwDOUu_azdoAKDY4NTRjNTI1NzcwYWNhYTBhMWI2M2ZlYzkyODNlMGQyN2FiYTM5MzM",
+        "size": 219,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/6854c525770acaa0a1b63fec9283e0d27aba3933"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/6854c525770acaa0a1b63fec9283e0d27aba3933"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "4fc59613384ec96e18164a74adb0c19e5a054e70",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-full-tree.stdout"
+      ],
+      "complete_remote_bytes": 1025058,
+      "sha256": "940d4393e615b85910e0bce7a398c5d7b9c8d34061792bf96f6b0e3afd47ad99",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-full-tree.stdout",
+        "sha": "4fc59613384ec96e18164a74adb0c19e5a054e70",
+        "node_id": "B_kwDOUu_azdoAKDRmYzU5NjEzMzg0ZWM5NmUxODE2NGE3NGFkYjBjMTllNWEwNTRlNzA",
+        "size": 1025058,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/4fc59613384ec96e18164a74adb0c19e5a054e70"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/4fc59613384ec96e18164a74adb0c19e5a054e70"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "1a30968d9889ba37e78af9e61083c72ecfcfdc50",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-HEAD.json"
+      ],
+      "complete_remote_bytes": 184,
+      "sha256": "d818149b6ee8b6ef980795c739a15f4e83282b9cd890dbe7e55cf6295c644120",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-HEAD.json",
+        "sha": "1a30968d9889ba37e78af9e61083c72ecfcfdc50",
+        "node_id": "B_kwDOUu_azdoAKDFhMzA5NjhkOTg4OWJhMzdlNzhhZjllNjEwODNjNzJlY2ZjZmRjNTA",
+        "size": 184,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/1a30968d9889ba37e78af9e61083c72ecfcfdc50"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/1a30968d9889ba37e78af9e61083c72ecfcfdc50"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ad0fab4e050b2b693299442b56ea92bad776c3ef",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-HEAD.stdout",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-final-HEAD.stdout"
+      ],
+      "complete_remote_bytes": 41,
+      "sha256": "1689dda7bec5f668f4f004514d918b23489f99889aae0de1afd2b4fec3ef1f39",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-HEAD.stdout",
+        "sha": "ad0fab4e050b2b693299442b56ea92bad776c3ef",
+        "node_id": "B_kwDOUu_azdoAKGFkMGZhYjRlMDUwYjJiNjkzMjk5NDQyYjU2ZWE5MmJhZDc3NmMzZWY",
+        "size": 41,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ad0fab4e050b2b693299442b56ea92bad776c3ef"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ad0fab4e050b2b693299442b56ea92bad776c3ef"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "87f0993cfa235cbdd81271b2625d83b1ab8d17a0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-full-tree.json"
+      ],
+      "complete_remote_bytes": 238,
+      "sha256": "0d9dfd7bc602ac70010cec82a60d85341d0b5a801ddbfe0f9e5c6d70c1f1fe86",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-full-tree.json",
+        "sha": "87f0993cfa235cbdd81271b2625d83b1ab8d17a0",
+        "node_id": "B_kwDOUu_azdoAKDg3ZjA5OTNjZmEyMzVjYmRkODEyNzFiMjYyNWQ4M2IxYWI4ZDE3YTA",
+        "size": 238,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/87f0993cfa235cbdd81271b2625d83b1ab8d17a0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/87f0993cfa235cbdd81271b2625d83b1ab8d17a0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b270831ad42207f966f4a3d2d58202c7390df1f0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-full-tree.stdout"
+      ],
+      "complete_remote_bytes": 290181,
+      "sha256": "1cdb5574330c9917cb57677bf1a873e1f82e6c03d23435235350018247ace26b",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-full-tree.stdout",
+        "sha": "b270831ad42207f966f4a3d2d58202c7390df1f0",
+        "node_id": "B_kwDOUu_azdoAKGIyNzA4MzFhZDQyMjA3Zjk2NmY0YTNkMmQ1ODIwMmM3MzkwZGYxZjA",
+        "size": 290181,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b270831ad42207f966f4a3d2d58202c7390df1f0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b270831ad42207f966f4a3d2d58202c7390df1f0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "eb0340d4fff01a22b2907646e85792f5f23e8d24",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-status.json"
+      ],
+      "complete_remote_bytes": 191,
+      "sha256": "0920a8958015c69eab917c80ac862828dc564b00ebbe20f03b5e39747a81d5cf",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-local-status.json",
+        "sha": "eb0340d4fff01a22b2907646e85792f5f23e8d24",
+        "node_id": "B_kwDOUu_azdoAKGViMDM0MGQ0ZmZmMDFhMjJiMjkwNzY0NmU4NTc5MmY1ZjIzZThkMjQ",
+        "size": 191,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/eb0340d4fff01a22b2907646e85792f5f23e8d24"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/eb0340d4fff01a22b2907646e85792f5f23e8d24"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "cfe7328958776e59b05dffb2f14deff7e1882bda",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-main.json"
+      ],
+      "complete_remote_bytes": 175,
+      "sha256": "fa1db09565af3d70b66683c495f7b0d01dd653bc2a4546343ff02ef5695dc9e6",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-main.json",
+        "sha": "cfe7328958776e59b05dffb2f14deff7e1882bda",
+        "node_id": "B_kwDOUu_azdoAKGNmZTczMjg5NTg3NzZlNTliMDVkZmZiMmYxNGRlZmY3ZTE4ODJiZGE",
+        "size": 175,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/cfe7328958776e59b05dffb2f14deff7e1882bda"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/cfe7328958776e59b05dffb2f14deff7e1882bda"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "3692db3d128e0f717f7e89306ce356cfc703ade0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-acceptance-main.stdout"
+      ],
+      "complete_remote_bytes": 378,
+      "sha256": "53a8164309a067b1869b633f6b273981c73da66edf97bd370e5f996240937b94",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-acceptance-main.stdout",
+        "sha": "3692db3d128e0f717f7e89306ce356cfc703ade0",
+        "node_id": "B_kwDOUu_azdoAKDM2OTJkYjNkMTI4ZTBmNzE3ZjdlODkzMDZjZTM1NmNmYzcwM2FkZTA",
+        "size": 378,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/3692db3d128e0f717f7e89306ce356cfc703ade0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/3692db3d128e0f717f7e89306ce356cfc703ade0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "e8c3fd36c8720b0f02042f784f2ab015c10173a8",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-raw-deployment-targets.json.json"
+      ],
+      "complete_remote_bytes": 291,
+      "sha256": "6c12671dffebc368fbbb8c5927bd79b53ed555944dafc3970f6cedeb2e024f2c",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-raw-deployment-targets.json.json",
+        "sha": "e8c3fd36c8720b0f02042f784f2ab015c10173a8",
+        "node_id": "B_kwDOUu_azdoAKGU4YzNmZDM2Yzg3MjBiMGYwMjA0MmY3ODRmMmFiMDE1YzEwMTczYTg",
+        "size": 291,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/e8c3fd36c8720b0f02042f784f2ab015c10173a8"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/e8c3fd36c8720b0f02042f784f2ab015c10173a8"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "82bbad2303ed2a8fff74bae5516841fb0cb91462",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-raw-deployment-targets.json.stdout",
+        "provenance/retired/nano-pdf/results/live-recovery-map.candidate.json"
+      ],
+      "complete_remote_bytes": 520600,
+      "sha256": "b9fc6b5b443874e2992c058ede12a8791b7c80541d642d963f29b19b22e4355c",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-raw-deployment-targets.json.stdout",
+        "sha": "82bbad2303ed2a8fff74bae5516841fb0cb91462",
+        "node_id": "B_kwDOUu_azdoAKDgyYmJhZDIzMDNlZDJhOGZmZjc0YmFlNTUxNjg0MWZiMGNiOTE0NjI",
+        "size": 520600,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/82bbad2303ed2a8fff74bae5516841fb0cb91462"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/82bbad2303ed2a8fff74bae5516841fb0cb91462"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b01b09d2d82a713e76f8866175997237be0d9e3d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__LICENSE.json"
+      ],
+      "complete_remote_bytes": 284,
+      "sha256": "f8b821a863995ae6b876817e65aee2b1090c4a88bcef0f78572e0eab4c435b42",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__LICENSE.json",
+        "sha": "b01b09d2d82a713e76f8866175997237be0d9e3d",
+        "node_id": "B_kwDOUu_azdoAKGIwMWIwOWQyZDgyYTcxM2U3NmY4ODY2MTc1OTk3MjM3YmUwZDllM2Q",
+        "size": 284,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b01b09d2d82a713e76f8866175997237be0d9e3d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b01b09d2d82a713e76f8866175997237be0d9e3d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "1472323ab9d357d7cd6eef7c19baed80eddf908d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__SKILL.md.json"
+      ],
+      "complete_remote_bytes": 285,
+      "sha256": "5401ae1a1b1aa67aa317bc06c82677cdefc4bb6687321456ef9168e35597d996",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/backup-remote-raw-nano-pdf__SKILL.md.json",
+        "sha": "1472323ab9d357d7cd6eef7c19baed80eddf908d",
+        "node_id": "B_kwDOUu_azdoAKDE0NzIzMjNhYjlkMzU3ZDdjZDZlZWY3YzE5YmFlZDgwZWRkZjkwOGQ",
+        "size": 285,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/1472323ab9d357d7cd6eef7c19baed80eddf908d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/1472323ab9d357d7cd6eef7c19baed80eddf908d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "374e26e294d9f23e0c378981d53ce33f798f150d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-agents.json"
+      ],
+      "complete_remote_bytes": 254,
+      "sha256": "fe6d12ad4ea6e880f051a6a706fe46fe0985c28d8b0860cd1fd4f905c0a033e6",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-agents.json",
+        "sha": "374e26e294d9f23e0c378981d53ce33f798f150d",
+        "node_id": "B_kwDOUu_azdoAKDM3NGUyNmUyOTRkOWYyM2UwYzM3ODk4MWQ1M2NlMzNmNzk4ZjE1MGQ",
+        "size": 254,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/374e26e294d9f23e0c378981d53ce33f798f150d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/374e26e294d9f23e0c378981d53ce33f798f150d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "eba13c420686299bc6b62236feb53e90f830b1fa",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-agents.stdout"
+      ],
+      "complete_remote_bytes": 15027,
+      "sha256": "1296637e53a74b471eeb31131f82159c01ed80596f8b806e0b7a2752dbd7c6bc",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-agents.stdout",
+        "sha": "eba13c420686299bc6b62236feb53e90f830b1fa",
+        "node_id": "B_kwDOUu_azdoAKGViYTEzYzQyMDY4NjI5OWJjNmI2MjIzNmZlYjUzZTkwZjgzMGIxZmE",
+        "size": 15027,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/eba13c420686299bc6b62236feb53e90f830b1fa"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/eba13c420686299bc6b62236feb53e90f830b1fa"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "de42740bf9e274d13062de8c39cf891148bfa32b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-list.json"
+      ],
+      "complete_remote_bytes": 254,
+      "sha256": "7ad5b9130d5b840f5cc5f997493c8521b4d531fa8001bedeedb80cabba06c2f1",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-list.json",
+        "sha": "de42740bf9e274d13062de8c39cf891148bfa32b",
+        "node_id": "B_kwDOUu_azdoAKGRlNDI3NDBiZjllMjc0ZDEzMDYyZGU4YzM5Y2Y4OTExNDhiZmEzMmI",
+        "size": 254,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/de42740bf9e274d13062de8c39cf891148bfa32b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/de42740bf9e274d13062de8c39cf891148bfa32b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ce464457eebac099aed9348ea737258e403ef1cc",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-list.stdout",
+        "provenance/retired/nano-pdf/results/live-immediate-before-list.stdout",
+        "provenance/retired/nano-pdf/results/live-notice-native-list.stdout"
+      ],
+      "complete_remote_bytes": 160555,
+      "sha256": "f9101a36f30b164ff092b246173bf3c2b21af3f7da7553559d4f84694b180c6b",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-list.stdout",
+        "sha": "ce464457eebac099aed9348ea737258e403ef1cc",
+        "node_id": "B_kwDOUu_azdoAKGNlNDY0NDU3ZWViYWMwOTlhZWQ5MzQ4ZWE3MzcyNThlNDAzZWYxY2M",
+        "size": 160555,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ce464457eebac099aed9348ea737258e403ef1cc"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ce464457eebac099aed9348ea737258e403ef1cc"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "bb17619d0e482ac7686f39ae998ef6a19b632a89",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-repo.json"
+      ],
+      "complete_remote_bytes": 254,
+      "sha256": "012cf3dd3f35d831217666ce04f21637411b5674e6277336249325999fc428c1",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-repo.json",
+        "sha": "bb17619d0e482ac7686f39ae998ef6a19b632a89",
+        "node_id": "B_kwDOUu_azdoAKGJiMTc2MTlkMGU0ODJhYzc2ODZmMzlhZTk5OGVmNmExOWI2MzJhODk",
+        "size": 254,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/bb17619d0e482ac7686f39ae998ef6a19b632a89"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/bb17619d0e482ac7686f39ae998ef6a19b632a89"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "06e2ca4d1997ed86cfffbabfff938ffc07212be0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-repo.stdout"
+      ],
+      "complete_remote_bytes": 426,
+      "sha256": "348f1615ead8fd78b476f5870d3d006a35da5e0ed156cae2ce40d731600d5fc8",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-repo.stdout",
+        "sha": "06e2ca4d1997ed86cfffbabfff938ffc07212be0",
+        "node_id": "B_kwDOUu_azdoAKDA2ZTJjYTRkMTk5N2VkODZjZmZmYmFiZmZmOTM4ZmZjMDcyMTJiZTA",
+        "size": 426,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/06e2ca4d1997ed86cfffbabfff938ffc07212be0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/06e2ca4d1997ed86cfffbabfff938ffc07212be0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "d74c74f466ad4c194a0e1e4de517299884d21294",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-show.json"
+      ],
+      "complete_remote_bytes": 298,
+      "sha256": "b00f805f16743b078360712004578b1ba1b9eb4f5942093f73a7657e19452389",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-show.json",
+        "sha": "d74c74f466ad4c194a0e1e4de517299884d21294",
+        "node_id": "B_kwDOUu_azdoAKGQ3NGM3NGY0NjZhZDRjMTk0YTBlMWU0ZGU1MTcyOTk4ODRkMjEyOTQ",
+        "size": 298,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/d74c74f466ad4c194a0e1e4de517299884d21294"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/d74c74f466ad4c194a0e1e4de517299884d21294"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "85ea07c5bd74ad2fbe82bd2a6dab2992fd0912bf",
+      "paths": [
+        "provenance/retired/nano-pdf/results/before-native-show.stdout"
+      ],
+      "complete_remote_bytes": 2209,
+      "sha256": "20bddc183f178512484c8498e8e9218eae0bcd54c9c365d8c48aa8e79d31a600",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/before-native-show.stdout",
+        "sha": "85ea07c5bd74ad2fbe82bd2a6dab2992fd0912bf",
+        "node_id": "B_kwDOUu_azdoAKDg1ZWEwN2M1YmQ3NGFkMmZiZTgyYmQyYTZkYWIyOTkyZmQwOTEyYmY",
+        "size": 2209,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/85ea07c5bd74ad2fbe82bd2a6dab2992fd0912bf"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/85ea07c5bd74ad2fbe82bd2a6dab2992fd0912bf"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "029e18b13ea7508c4c28fb63bc5c1b30bdf713cf",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-acceptance.json"
+      ],
+      "complete_remote_bytes": 12901,
+      "sha256": "febdedb4be39de5c5de54638e558f4bb008a02691027d427952151a592ea3f27",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-acceptance.json",
+        "sha": "029e18b13ea7508c4c28fb63bc5c1b30bdf713cf",
+        "node_id": "B_kwDOUu_azdoAKDAyOWUxOGIxM2VhNzUwOGM0YzI4ZmI2M2JjNWMxYjMwYmRmNzEzY2Y",
+        "size": 12901,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/029e18b13ea7508c4c28fb63bc5c1b30bdf713cf"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/029e18b13ea7508c4c28fb63bc5c1b30bdf713cf"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "19b97cc23afa45228bd297e24c9fcce4f11dbd28",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-before-native-HEAD.json"
+      ],
+      "complete_remote_bytes": 237,
+      "sha256": "8119193cc3955969d9a77d9430f34e1c211e9653e1ff50700787c63f214947e3",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-before-native-HEAD.json",
+        "sha": "19b97cc23afa45228bd297e24c9fcce4f11dbd28",
+        "node_id": "B_kwDOUu_azdoAKDE5Yjk3Y2MyM2FmYTQ1MjI4YmQyOTdlMjRjOWZjY2U0ZjExZGJkMjg",
+        "size": 237,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/19b97cc23afa45228bd297e24c9fcce4f11dbd28"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/19b97cc23afa45228bd297e24c9fcce4f11dbd28"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "997e820daecf397bf98292b2ebf0f4b5a7f27337",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-before-native-HEAD.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-tag-preimage.stdout"
+      ],
+      "complete_remote_bytes": 41,
+      "sha256": "b27c8568bf71acab256530f35ac0177a5b942764e62b0417a86c2c78d47a8cd0",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-before-native-HEAD.stdout",
+        "sha": "997e820daecf397bf98292b2ebf0f4b5a7f27337",
+        "node_id": "B_kwDOUu_azdoAKDk5N2U4MjBkYWVjZjM5N2JmOTgyOTJiMmViZjBmNGI1YTdmMjczMzc",
+        "size": 41,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/997e820daecf397bf98292b2ebf0f4b5a7f27337"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/997e820daecf397bf98292b2ebf0f4b5a7f27337"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a92a814f5922c3afb3f1502119148f3ec5f89aea",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-import-ref-repair-preflight.json",
+        "provenance/retired/nano-pdf/results/fixture-original-before-local-bind.json",
+        "provenance/retired/nano-pdf/results/fixture-original-complete-local-list.json",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-list.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-before-list.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-list.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-list.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-list.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-empty.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-rollback-list.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-withdraw-empty.json"
+      ],
+      "complete_remote_bytes": 307,
+      "sha256": "cded1e4c2b946dd9f5059d9b0d0c4a057cbaf41243e8c6f7d75f18267d0b9cc7",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-import-ref-repair-preflight.json",
+        "sha": "a92a814f5922c3afb3f1502119148f3ec5f89aea",
+        "node_id": "B_kwDOUu_azdoAKGE5MmE4MTRmNTkyMmMzYWZiM2YxNTAyMTE5MTQ4ZjNlYzVmODlhZWE",
+        "size": 307,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a92a814f5922c3afb3f1502119148f3ec5f89aea"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a92a814f5922c3afb3f1502119148f3ec5f89aea"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "581f9f26aa7f2fb1f8ffe8b8a4a3bdacd5f80e44",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-import-ref-repair-preflight.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-list.stdout"
+      ],
+      "complete_remote_bytes": 501,
+      "sha256": "b8f62ca4ba1675800eb1319df9732887e87be21bbf53e06ff21bb035c1942789",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-import-ref-repair-preflight.stdout",
+        "sha": "581f9f26aa7f2fb1f8ffe8b8a4a3bdacd5f80e44",
+        "node_id": "B_kwDOUu_azdoAKDU4MWY5ZjI2YWE3ZjJmYjFmOGZmZThiOGE0YTNiZGFjZDVmODBlNDQ",
+        "size": 501,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/581f9f26aa7f2fb1f8ffe8b8a4a3bdacd5f80e44"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/581f9f26aa7f2fb1f8ffe8b8a4a3bdacd5f80e44"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "3be8a9e7f3b2cd103e49a8e2c140e14f93e5793b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-invalid-tag-source-restoration.json"
+      ],
+      "complete_remote_bytes": 327,
+      "sha256": "3a156bb57d2fb374b1824ab2d5b5a64addbd92e3ef23ace406cac92e75b58a08",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-invalid-tag-source-restoration.json",
+        "sha": "3be8a9e7f3b2cd103e49a8e2c140e14f93e5793b",
+        "node_id": "B_kwDOUu_azdoAKDNiZThhOWU3ZjNiMmNkMTAzZTQ5YThlMmMxNDBlMTRmOTNlNTc5M2I",
+        "size": 327,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/3be8a9e7f3b2cd103e49a8e2c140e14f93e5793b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/3be8a9e7f3b2cd103e49a8e2c140e14f93e5793b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "d30cdea80356446dc799c5a430ccaf90642ad7d4",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-native-history.bundle"
+      ],
+      "complete_remote_bytes": 6187,
+      "sha256": "162ce34a296430e81166af931c0a74909390e26a3e2cbcec9b0d28ed01af915f",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-native-history.bundle",
+        "sha": "d30cdea80356446dc799c5a430ccaf90642ad7d4",
+        "node_id": "B_kwDOUu_azdoAKGQzMGNkZWE4MDM1NjQ0NmRjNzk5YzVhNDMwY2NhZjkwNjQyYWQ3ZDQ",
+        "size": 6187,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/d30cdea80356446dc799c5a430ccaf90642ad7d4"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/d30cdea80356446dc799c5a430ccaf90642ad7d4"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "896f220ae997232a21266890fe1bb0c8633b5820",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-before-local-bind.stdout",
+        "provenance/retired/nano-pdf/results/fixture-original-native-list.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-before-list.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-list.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-list.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-list.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-rollback-list.stdout"
+      ],
+      "complete_remote_bytes": 386,
+      "sha256": "4c73ff27c6bf989fedfe80521e6b6f6d59307b2faaf6bbd7182eab48fea5b5da",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-before-local-bind.stdout",
+        "sha": "896f220ae997232a21266890fe1bb0c8633b5820",
+        "node_id": "B_kwDOUu_azdoAKDg5NmYyMjBhZTk5NzIzMmEyMTI2Njg5MGZlMWJiMGM4NjMzYjU4MjA",
+        "size": 386,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/896f220ae997232a21266890fe1bb0c8633b5820"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/896f220ae997232a21266890fe1bb0c8633b5820"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "78822e9c8b9a4a516cbfcb0d6bef959c7e362a30",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-complete-local-bind.json"
+      ],
+      "complete_remote_bytes": 450,
+      "sha256": "0a29f64703dcb3e8c916c50c70f69870a40e9724eaa4eb790216fab0e963b6d9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-complete-local-bind.json",
+        "sha": "78822e9c8b9a4a516cbfcb0d6bef959c7e362a30",
+        "node_id": "B_kwDOUu_azdoAKDc4ODIyZTljOGI5YTRhNTE2Y2JmY2IwZDZiZWY5NTljN2UzNjJhMzA",
+        "size": 450,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/78822e9c8b9a4a516cbfcb0d6bef959c7e362a30"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/78822e9c8b9a4a516cbfcb0d6bef959c7e362a30"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7632d3f692e06391e55a509bc53d35a77e3b493a",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-complete-local-bind.stdout"
+      ],
+      "complete_remote_bytes": 277,
+      "sha256": "57d7634ae27bf310779eba8cb08579406a534bc5178a8f5e2fe861133a8d9b40",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-complete-local-bind.stdout",
+        "sha": "7632d3f692e06391e55a509bc53d35a77e3b493a",
+        "node_id": "B_kwDOUu_azdoAKDc2MzJkM2Y2OTJlMDYzOTFlNTVhNTA5YmM1M2QzNWE3N2UzYjQ5M2E",
+        "size": 277,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7632d3f692e06391e55a509bc53d35a77e3b493a"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7632d3f692e06391e55a509bc53d35a77e3b493a"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "2563c0baaa15ad5840450862b6a69d70a0a70745",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-complete-local-list.stdout"
+      ],
+      "complete_remote_bytes": 500,
+      "sha256": "bba61c84fc867e58600af337eed2001aa7b5b924e2e42790c07b76ecddfee0bb",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-complete-local-list.stdout",
+        "sha": "2563c0baaa15ad5840450862b6a69d70a0a70745",
+        "node_id": "B_kwDOUu_azdoAKDI1NjNjMGJhYWExNWFkNTg0MDQ1MDg2MmI2YTY5ZDcwYTBhNzA3NDU",
+        "size": 500,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/2563c0baaa15ad5840450862b6a69d70a0a70745"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/2563c0baaa15ad5840450862b6a69d70a0a70745"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "53512c9051d73a1d9095c9182adbfa3581166bfa",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-native-Git-tag.json"
+      ],
+      "complete_remote_bytes": 668,
+      "sha256": "ea7cc50a59ced5726179126c2f159fdd8227f4adfd2d43124a9221d41e2422ff",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-native-Git-tag.json",
+        "sha": "53512c9051d73a1d9095c9182adbfa3581166bfa",
+        "node_id": "B_kwDOUu_azdoAKDUzNTEyYzkwNTFkNzNhMWQ5MDk1YzkxODJhZGJmYTM1ODExNjZiZmE",
+        "size": 668,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/53512c9051d73a1d9095c9182adbfa3581166bfa"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/53512c9051d73a1d9095c9182adbfa3581166bfa"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "89f4bb2a03c4a27290cc085ee82fadae478c60a2",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-native-tag-verify.json"
+      ],
+      "complete_remote_bytes": 348,
+      "sha256": "e3872d27d69785f3617fc397b8c82de7f35de3386a0a70e1ae82b99e308cce16",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-native-tag-verify.json",
+        "sha": "89f4bb2a03c4a27290cc085ee82fadae478c60a2",
+        "node_id": "B_kwDOUu_azdoAKDg5ZjRiYjJhMDNjNGEyNzI5MGNjMDg1ZWU4MmZhZGFlNDc4YzYwYTI",
+        "size": 348,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/89f4bb2a03c4a27290cc085ee82fadae478c60a2"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/89f4bb2a03c4a27290cc085ee82fadae478c60a2"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "09c90448db4c3555bae5977f90d155e3623b7c73",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-native-tag-verify.stderr",
+        "provenance/retired/nano-pdf/results/fixture-seed-native-signature.stderr"
+      ],
+      "complete_remote_bytes": 123,
+      "sha256": "99c21cac83558f72e8998f120c8d6547d119190675d5425a823b6b958feee8ff",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-native-tag-verify.stderr",
+        "sha": "09c90448db4c3555bae5977f90d155e3623b7c73",
+        "node_id": "B_kwDOUu_azdoAKDA5YzkwNDQ4ZGI0YzM1NTViYWU1OTc3ZjkwZDE1NWUzNjIzYjdjNzM",
+        "size": 123,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/09c90448db4c3555bae5977f90d155e3623b7c73"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/09c90448db4c3555bae5977f90d155e3623b7c73"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7145b6cddb2392f492be291f2e0da9e1bfbf6116",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-native-tag-verify.stdout"
+      ],
+      "complete_remote_bytes": 275,
+      "sha256": "37995dca8762af97bcb041bf098620b82fdb95ec75c5eb56804a0efc19c71c0d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-native-tag-verify.stdout",
+        "sha": "7145b6cddb2392f492be291f2e0da9e1bfbf6116",
+        "node_id": "B_kwDOUu_azdoAKDcxNDViNmNkZGIyMzkyZjQ5MmJlMjkxZjJlMGRhOWUxYmZiZjYxMTY",
+        "size": 275,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7145b6cddb2392f492be291f2e0da9e1bfbf6116"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7145b6cddb2392f492be291f2e0da9e1bfbf6116"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b1c6767d19b14297b7945a2d0ee1a0645ebbf9e9",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-restore.json"
+      ],
+      "complete_remote_bytes": 348,
+      "sha256": "3f40d99d9803c8158d58f61af854c96e444684bc9963e0cf5fdef987b0160961",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-restore.json",
+        "sha": "b1c6767d19b14297b7945a2d0ee1a0645ebbf9e9",
+        "node_id": "B_kwDOUu_azdoAKGIxYzY3NjdkMTliMTQyOTdiNzk0NWEyZDBlZTFhMDY0NWViYmY5ZTk",
+        "size": 348,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b1c6767d19b14297b7945a2d0ee1a0645ebbf9e9"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b1c6767d19b14297b7945a2d0ee1a0645ebbf9e9"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ea094fe37f919f104f3610a3b6a6cc91e294eac2",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-restore.stderr"
+      ],
+      "complete_remote_bytes": 101,
+      "sha256": "0f765ca7f9e90776588232a978f4aa2442201f3d24972ecaa2f45f1468b9244d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-restore.stderr",
+        "sha": "ea094fe37f919f104f3610a3b6a6cc91e294eac2",
+        "node_id": "B_kwDOUu_azdoAKGVhMDk0ZmUzN2Y5MTlmMTA0ZjM2MTBhM2I2YTZjYzkxZTI5NGVhYzI",
+        "size": 101,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ea094fe37f919f104f3610a3b6a6cc91e294eac2"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ea094fe37f919f104f3610a3b6a6cc91e294eac2"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ec3aa752f1d0890fb6758adc28d43c16e2129464",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-snapshot.json"
+      ],
+      "complete_remote_bytes": 467,
+      "sha256": "ddd00884b95d609989e4d7e831a2798d97c27d08208cd7912e901b48ba188297",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-snapshot.json",
+        "sha": "ec3aa752f1d0890fb6758adc28d43c16e2129464",
+        "node_id": "B_kwDOUu_azdoAKGVjM2FhNzUyZjFkMDg5MGZiNjc1OGFkYzI4ZDQzYzE2ZTIxMjk0NjQ",
+        "size": 467,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ec3aa752f1d0890fb6758adc28d43c16e2129464"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ec3aa752f1d0890fb6758adc28d43c16e2129464"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "68f76a5369668f88f977b84b79a6f5a2ef040377",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-import-snapshot.stderr"
+      ],
+      "complete_remote_bytes": 95,
+      "sha256": "e794cb7c0d350cc361640c7fe0600c35594d0aeb7a476968ca9183d33549a504",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-import-snapshot.stderr",
+        "sha": "68f76a5369668f88f977b84b79a6f5a2ef040377",
+        "node_id": "B_kwDOUu_azdoAKDY4Zjc2YTUzNjk2NjhmODhmOTc3Yjg0Yjc5YTZmNWEyZWYwNDAzNzc",
+        "size": 95,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/68f76a5369668f88f977b84b79a6f5a2ef040377"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/68f76a5369668f88f977b84b79a6f5a2ef040377"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "e93bf9520187f09f654923832f93356c0a92e29b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-clone.json"
+      ],
+      "complete_remote_bytes": 482,
+      "sha256": "8db46c23ec3bbb665861642647f6e05e439d76ed2b5f59d9b00607e25f23a649",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-clone.json",
+        "sha": "e93bf9520187f09f654923832f93356c0a92e29b",
+        "node_id": "B_kwDOUu_azdoAKGU5M2JmOTUyMDE4N2YwOWY2NTQ5MjM4MzJmOTMzNTZjMGE5MmUyOWI",
+        "size": 482,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/e93bf9520187f09f654923832f93356c0a92e29b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/e93bf9520187f09f654923832f93356c0a92e29b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "c0077ce4473e6d9aae648a7c9ffd0535bb66448d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-clone.stdout"
+      ],
+      "complete_remote_bytes": 452,
+      "sha256": "3cbb2970f592535721d6d486133ea5ade082f808c8f8c55e29d881807b533e09",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-clone.stdout",
+        "sha": "c0077ce4473e6d9aae648a7c9ffd0535bb66448d",
+        "node_id": "B_kwDOUu_azdoAKGMwMDc3Y2U0NDczZTZkOWFhZTY0OGE3YzlmZmQwNTM1YmI2NjQ0OGQ",
+        "size": 452,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/c0077ce4473e6d9aae648a7c9ffd0535bb66448d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/c0077ce4473e6d9aae648a7c9ffd0535bb66448d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "3c505099d6a536aa6ac314e33fd52f7b2c25edae",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-list.json"
+      ],
+      "complete_remote_bytes": 363,
+      "sha256": "247ce2f4ef08a35fbc74ec958cceb31ac521fb5a10527287c994c61f81246b92",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-list.json",
+        "sha": "3c505099d6a536aa6ac314e33fd52f7b2c25edae",
+        "node_id": "B_kwDOUu_azdoAKDNjNTA1MDk5ZDZhNTM2YWE2YWMzMTRlMzNmZDUyZjdiMmMyNWVkYWU",
+        "size": 363,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/3c505099d6a536aa6ac314e33fd52f7b2c25edae"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/3c505099d6a536aa6ac314e33fd52f7b2c25edae"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b12f318606ebde62db80b25b104d34b207d3655c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-repo.json"
+      ],
+      "complete_remote_bytes": 363,
+      "sha256": "7362fdf33db64e29f5b65e2d10dc24ffea1ce739e8274f23b189bd1168eaa7d8",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-repo.json",
+        "sha": "b12f318606ebde62db80b25b104d34b207d3655c",
+        "node_id": "B_kwDOUu_azdoAKGIxMmYzMTg2MDZlYmRlNjJkYjgwYjI1YjEwNGQzNGIyMDdkMzY1NWM",
+        "size": 363,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b12f318606ebde62db80b25b104d34b207d3655c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b12f318606ebde62db80b25b104d34b207d3655c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "bad441d08ef09c3c132ad794f4d29efd50f205f7",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-repo.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-final-root.stdout"
+      ],
+      "complete_remote_bytes": 530,
+      "sha256": "0502458a19e3d302ff19eb41f150e30954b939ddb88c5ae40d75bf58ea4c28d5",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-repo.stdout",
+        "sha": "bad441d08ef09c3c132ad794f4d29efd50f205f7",
+        "node_id": "B_kwDOUu_azdoAKGJhZDQ0MWQwOGVmMDljM2MxMzJhZDc5NGY0ZDI5ZWZkNTBmMjA1Zjc",
+        "size": 530,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/bad441d08ef09c3c132ad794f4d29efd50f205f7"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/bad441d08ef09c3c132ad794f4d29efd50f205f7"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ae32cc189e5279738fbe6ec458a02b7a2e9dbe7b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-show.json"
+      ],
+      "complete_remote_bytes": 407,
+      "sha256": "2d86570a3890638c1a31dfdaea2eb00cca130eb81b8c9a6228c523d8b3f9de10",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-show.json",
+        "sha": "ae32cc189e5279738fbe6ec458a02b7a2e9dbe7b",
+        "node_id": "B_kwDOUu_azdoAKGFlMzJjYzE4OWU1Mjc5NzM4ZmJlNmVjNDU4YTAyYjdhMmU5ZGJlN2I",
+        "size": 407,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ae32cc189e5279738fbe6ec458a02b7a2e9dbe7b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ae32cc189e5279738fbe6ec458a02b7a2e9dbe7b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "68da73912f94bd3f47fbe06c24514b8dff1858a5",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-native-show.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-rollback-show.stdout"
+      ],
+      "complete_remote_bytes": 2237,
+      "sha256": "dc82b931fbe0575a2c4dd861069546ef3394627aefb333412c9637709c46bc6d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-native-show.stdout",
+        "sha": "68da73912f94bd3f47fbe06c24514b8dff1858a5",
+        "node_id": "B_kwDOUu_azdoAKDY4ZGE3MzkxMmY5NGJkM2Y0N2ZiZTA2YzI0NTE0YjhkZmYxODU4YTU",
+        "size": 2237,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/68da73912f94bd3f47fbe06c24514b8dff1858a5"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/68da73912f94bd3f47fbe06c24514b8dff1858a5"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "e2a07a350f29782f3274cae82c69a0bd7eade7a3",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-notice-check.json"
+      ],
+      "complete_remote_bytes": 352,
+      "sha256": "654f24e0781aefd1897affd7a008ecdd6f6d0ca16c8621d468ae44134c34d7bc",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-notice-check.json",
+        "sha": "e2a07a350f29782f3274cae82c69a0bd7eade7a3",
+        "node_id": "B_kwDOUu_azdoAKGUyYTA3YTM1MGYyOTc4MmYzMjc0Y2FlODJjNjlhMGJkN2VhZGU3YTM",
+        "size": 352,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/e2a07a350f29782f3274cae82c69a0bd7eade7a3"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/e2a07a350f29782f3274cae82c69a0bd7eade7a3"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "3567b05c9af51bd7ca73d9c43f724244341284b6",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-notice-check.stdout"
+      ],
+      "complete_remote_bytes": 162,
+      "sha256": "741d40f773bb8343fd910b2930128d1ea22baa465bcb55262f20cb73ccac0f46",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-notice-check.stdout",
+        "sha": "3567b05c9af51bd7ca73d9c43f724244341284b6",
+        "node_id": "B_kwDOUu_azdoAKDM1NjdiMDVjOWFmNTFiZDdjYTczZDljNDNmNzI0MjQ0MzQxMjg0YjY",
+        "size": 162,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/3567b05c9af51bd7ca73d9c43f724244341284b6"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/3567b05c9af51bd7ca73d9c43f724244341284b6"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "6e20ce70dff42bd013ed2e390558abcf1fec40a7",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-one-notice-update.json"
+      ],
+      "complete_remote_bytes": 353,
+      "sha256": "388b9306975ca2085461cb7599a90f55c58a629bc6d16f28327be14013eb5721",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-one-notice-update.json",
+        "sha": "6e20ce70dff42bd013ed2e390558abcf1fec40a7",
+        "node_id": "B_kwDOUu_azdoAKDZlMjBjZTcwZGZmNDJiZDAxM2VkMmUzOTA1NThhYmNmMWZlYzQwYTc",
+        "size": 353,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/6e20ce70dff42bd013ed2e390558abcf1fec40a7"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/6e20ce70dff42bd013ed2e390558abcf1fec40a7"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b8904084b19dd0e5efdaf39ae10e7935154c27e4",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-one-notice-update.stdout"
+      ],
+      "complete_remote_bytes": 124,
+      "sha256": "2b9f4496c8b238fbffb004ba9bb1f76d3895a9f2dcefa1f9e16976ec822537ef",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-one-notice-update.stdout",
+        "sha": "b8904084b19dd0e5efdaf39ae10e7935154c27e4",
+        "node_id": "B_kwDOUu_azdoAKGI4OTA0MDg0YjE5ZGQwZTVlZmRhZjM5YWUxMGU3OTM1MTU0YzI3ZTQ",
+        "size": 124,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b8904084b19dd0e5efdaf39ae10e7935154c27e4"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b8904084b19dd0e5efdaf39ae10e7935154c27e4"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "1a2ef54da3884ad4fa13ec748379e45f9a4c5c97",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-rollback-notice-preview.json"
+      ],
+      "complete_remote_bytes": 389,
+      "sha256": "63d7a9fcb6b388a8d0b51819f502c6878d79f661d8b96bcb15e8376ff4ed1537",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-rollback-notice-preview.json",
+        "sha": "1a2ef54da3884ad4fa13ec748379e45f9a4c5c97",
+        "node_id": "B_kwDOUu_azdoAKDFhMmVmNTRkYTM4ODRhZDRmYTEzZWM3NDgzNzllNDVmOWE0YzVjOTc",
+        "size": 389,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/1a2ef54da3884ad4fa13ec748379e45f9a4c5c97"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/1a2ef54da3884ad4fa13ec748379e45f9a4c5c97"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b8be697a2639a1d6dc434ae0b5f731279b810f6f",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-target-local-rebind.json"
+      ],
+      "complete_remote_bytes": 458,
+      "sha256": "69467dcc1da293b3e1cf28c594759d18f0dd06f326973791d6435cb9f57fffbe",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-target-local-rebind.json",
+        "sha": "b8be697a2639a1d6dc434ae0b5f731279b810f6f",
+        "node_id": "B_kwDOUu_azdoAKGI4YmU2OTdhMjYzOWExZDZkYzQzNGFlMGI1ZjczMTI3OWI4MTBmNmY",
+        "size": 458,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b8be697a2639a1d6dc434ae0b5f731279b810f6f"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b8be697a2639a1d6dc434ae0b5f731279b810f6f"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "01b3fb6975246e8d6323b30f93514e7fba663867",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-target-local-rebind.stderr"
+      ],
+      "complete_remote_bytes": 437,
+      "sha256": "f90bde3ae64a497ce3a58433ff4d709c3eab9774c22ed1051e35d574d2c27fa1",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-target-local-rebind.stderr",
+        "sha": "01b3fb6975246e8d6323b30f93514e7fba663867",
+        "node_id": "B_kwDOUu_azdoAKDAxYjNmYjY5NzUyNDZlOGQ2MzIzYjMwZjkzNTE0ZTdmYmE2NjM4Njc",
+        "size": 437,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/01b3fb6975246e8d6323b30f93514e7fba663867"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/01b3fb6975246e8d6323b30f93514e7fba663867"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "082f05f7a037b50a5924df0f629a91c6fa36abd8",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-updated-complete-show.json",
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-show.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-show.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-show.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-rollback-show.json"
+      ],
+      "complete_remote_bytes": 351,
+      "sha256": "3046b8dd810c8ddd071c22a1bd4e67d93a051a7245cd5a93f87489570327a691",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-updated-complete-show.json",
+        "sha": "082f05f7a037b50a5924df0f629a91c6fa36abd8",
+        "node_id": "B_kwDOUu_azdoAKDA4MmYwNWY3YTAzN2I1MGE1OTI0ZGYwZjYyOWE5MWM2ZmEzNmFiZDg",
+        "size": 351,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/082f05f7a037b50a5924df0f629a91c6fa36abd8"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/082f05f7a037b50a5924df0f629a91c6fa36abd8"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "09353a3d681951ed9e81c5ca15b4a57d6c7dcabc",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-updated-complete-show.stdout"
+      ],
+      "complete_remote_bytes": 2361,
+      "sha256": "3d81d856d4d83e3b260b1cda95d1a5da96f5db0df6b3726684e3e5af5753ed8d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-updated-complete-show.stdout",
+        "sha": "09353a3d681951ed9e81c5ca15b4a57d6c7dcabc",
+        "node_id": "B_kwDOUu_azdoAKDA5MzUzYTNkNjgxOTUxZWQ5ZTgxYzVjYTE1YjRhNTdkNmM3ZGNhYmM",
+        "size": 2361,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/09353a3d681951ed9e81c5ca15b4a57d6c7dcabc"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/09353a3d681951ed9e81c5ca15b4a57d6c7dcabc"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ca38657fbb990887d6cee537fba34716de1511fb",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-updated-snapshot.json"
+      ],
+      "complete_remote_bytes": 401,
+      "sha256": "cd0edfbc976ab136be34795eb08f56b598ba10defafaa1beca863ae0ede770b4",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-updated-snapshot.json",
+        "sha": "ca38657fbb990887d6cee537fba34716de1511fb",
+        "node_id": "B_kwDOUu_azdoAKGNhMzg2NTdmYmI5OTA4ODdkNmNlZTUzN2ZiYTM0NzE2ZGUxNTExZmI",
+        "size": 401,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ca38657fbb990887d6cee537fba34716de1511fb"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ca38657fbb990887d6cee537fba34716de1511fb"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "793ae379e7945b1c661eebe83f2291281c94d1cf",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-updated-snapshot.stdout"
+      ],
+      "complete_remote_bytes": 49,
+      "sha256": "5f9473b2e7cdd6c9862efbeabd7ff37a076391e80646c9185809a87c100ee1a3",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-updated-snapshot.stdout",
+        "sha": "793ae379e7945b1c661eebe83f2291281c94d1cf",
+        "node_id": "B_kwDOUu_azdoAKDc5M2FlMzc5ZTc5NDViMWM2NjFlZWJlODNmMjI5MTI4MWM5NGQxY2Y",
+        "size": 49,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/793ae379e7945b1c661eebe83f2291281c94d1cf"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/793ae379e7945b1c661eebe83f2291281c94d1cf"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "af1fe7b60dc45e50ff06689a2c08045b5e74ea59",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-restore.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-rollback.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-restore.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-restore.json"
+      ],
+      "complete_remote_bytes": 343,
+      "sha256": "4342ceaf5dce72c99f61d73e680bc2a15c60fc244be3608db95a988d9818447e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-import-restore.json",
+        "sha": "af1fe7b60dc45e50ff06689a2c08045b5e74ea59",
+        "node_id": "B_kwDOUu_azdoAKGFmMWZlN2I2MGRjNDVlNTBmZjA2Njg5YTJjMDgwNDViNWU3NGVhNTk",
+        "size": 343,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/af1fe7b60dc45e50ff06689a2c08045b5e74ea59"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/af1fe7b60dc45e50ff06689a2c08045b5e74ea59"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "49ccb02ca475c044cada941b5311e0af9876c756",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-restore.stdout"
+      ],
+      "complete_remote_bytes": 460,
+      "sha256": "5eeef0b885c226a1cd0405e8c5cf8b9a57f2074e14461d56ea9966323143f113",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-import-restore.stdout",
+        "sha": "49ccb02ca475c044cada941b5311e0af9876c756",
+        "node_id": "B_kwDOUu_azdoAKDQ5Y2NiMDJjYTQ3NWMwNDRjYWRhOTQxYjUzMTFlMGFmOTg3NmM3NTY",
+        "size": 460,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/49ccb02ca475c044cada941b5311e0af9876c756"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/49ccb02ca475c044cada941b5311e0af9876c756"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "155fd1e6015a75fcc416727bf7f00a80cfcc8d69",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-import-show.stdout"
+      ],
+      "complete_remote_bytes": 2352,
+      "sha256": "d0d3a489cd16dc801827e0e04d39e7509071e0fbeb5226f2ae505acd0e2514a7",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-import-show.stdout",
+        "sha": "155fd1e6015a75fcc416727bf7f00a80cfcc8d69",
+        "node_id": "B_kwDOUu_azdoAKDE1NWZkMWU2MDE1YTc1ZmNjNDE2NzI3YmY3ZjAwYTgwY2ZjYzhkNjk",
+        "size": 2352,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/155fd1e6015a75fcc416727bf7f00a80cfcc8d69"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/155fd1e6015a75fcc416727bf7f00a80cfcc8d69"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "81f2a9953e367b5049c1b55e68e5ddadea65a271",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-native-tag.json"
+      ],
+      "complete_remote_bytes": 303,
+      "sha256": "bf25dd456019b929e6e78802087abad49b075950541a434b37dd5f76b1d22097",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-native-tag.json",
+        "sha": "81f2a9953e367b5049c1b55e68e5ddadea65a271",
+        "node_id": "B_kwDOUu_azdoAKDgxZjJhOTk1M2UzNjdiNTA0OWMxYjU1ZTY4ZTVkZGFkZWE2NWEyNzE",
+        "size": 303,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/81f2a9953e367b5049c1b55e68e5ddadea65a271"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/81f2a9953e367b5049c1b55e68e5ddadea65a271"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b0acdf4801e53943dea9f5d2bf79358561079b8f",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-tag-native-versions.json"
+      ],
+      "complete_remote_bytes": 333,
+      "sha256": "17722174fba9b487de55ca87e1fca398e9156fa49b43858faea403e39e4c8bcc",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-tag-native-versions.json",
+        "sha": "b0acdf4801e53943dea9f5d2bf79358561079b8f",
+        "node_id": "B_kwDOUu_azdoAKGIwYWNkZjQ4MDFlNTM5NDNkZWE5ZjVkMmJmNzkzNTg1NjEwNzliOGY",
+        "size": 333,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b0acdf4801e53943dea9f5d2bf79358561079b8f"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b0acdf4801e53943dea9f5d2bf79358561079b8f"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "2197a95e28c23fc4b5863d9a4c9f1cc8363fbc51",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-tag-native-versions.stdout"
+      ],
+      "complete_remote_bytes": 423,
+      "sha256": "0519df9c17f82d835929b13a78d9ead9f1983053756d3f29262aec1391ae7216",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-tag-native-versions.stdout",
+        "sha": "2197a95e28c23fc4b5863d9a4c9f1cc8363fbc51",
+        "node_id": "B_kwDOUu_azdoAKDIxOTdhOTVlMjhjMjNmYzRiNTg2M2Q5YTRjOWYxY2M4MzYzZmJjNTE",
+        "size": 423,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/2197a95e28c23fc4b5863d9a4c9f1cc8363fbc51"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/2197a95e28c23fc4b5863d9a4c9f1cc8363fbc51"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "25ca9c2108563cc476e66e8010bfc1090f2394e5",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-original-valid-tag-preimage.json"
+      ],
+      "complete_remote_bytes": 227,
+      "sha256": "1ca48ecb704cc3f1d35d842851c1459761d4814734d52973ec4eb197f514bec6",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-original-valid-tag-preimage.json",
+        "sha": "25ca9c2108563cc476e66e8010bfc1090f2394e5",
+        "node_id": "B_kwDOUu_azdoAKDI1Y2E5YzIxMDg1NjNjYzQ3NmU2NmU4MDEwYmZjMTA5MGYyMzk0ZTU",
+        "size": 227,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/25ca9c2108563cc476e66e8010bfc1090f2394e5"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/25ca9c2108563cc476e66e8010bfc1090f2394e5"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "72acd0f032f2a1bebc33e6eb942ccdb155525477",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-ID-refusal.json"
+      ],
+      "complete_remote_bytes": 351,
+      "sha256": "449dc48efb4e034e981e6de5a5ce28d3900424797383da04c1d44eb0dadaf30e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-ID-refusal.json",
+        "sha": "72acd0f032f2a1bebc33e6eb942ccdb155525477",
+        "node_id": "B_kwDOUu_azdoAKDcyYWNkMGYwMzJmMmExYmViYzMzZTZlYjk0MmNjZGIxNTU1MjU0Nzc",
+        "size": 351,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/72acd0f032f2a1bebc33e6eb942ccdb155525477"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/72acd0f032f2a1bebc33e6eb942ccdb155525477"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "245fc43096914a918198a5610ce5ca8c28403ac6",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-ID-refusal.stderr"
+      ],
+      "complete_remote_bytes": 167,
+      "sha256": "7e709c854b0438c4b5a1f2c6e3b8b2bc2b057e30596a2d88c115216a802ed130",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-ID-refusal.stderr",
+        "sha": "245fc43096914a918198a5610ce5ca8c28403ac6",
+        "node_id": "B_kwDOUu_azdoAKDI0NWZjNDMwOTY5MTRhOTE4MTk4YTU2MTBjZTVjYThjMjg0MDNhYzY",
+        "size": 167,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/245fc43096914a918198a5610ce5ca8c28403ac6"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/245fc43096914a918198a5610ce5ca8c28403ac6"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a07fc80ae0e07996b78da3527f9efde6cdee955c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-withdraw.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-remove.json"
+      ],
+      "complete_remote_bytes": 366,
+      "sha256": "d8900c8ec4380fd225cca577606436bc1780cfab80370ab13d0d822e19c7c91a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-withdraw.json",
+        "sha": "a07fc80ae0e07996b78da3527f9efde6cdee955c",
+        "node_id": "B_kwDOUu_azdoAKGEwN2ZjODBhZTBlMDc5OTZiNzhkYTM1MjdmOWVmZGU2Y2RlZTk1NWM",
+        "size": 366,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a07fc80ae0e07996b78da3527f9efde6cdee955c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a07fc80ae0e07996b78da3527f9efde6cdee955c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7d68966b689fc875cb52375b068e12c2ab398797",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-withdraw.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-remove.stdout"
+      ],
+      "complete_remote_bytes": 52,
+      "sha256": "75dbc451e0a3f1a349a29411df8b741a6c342f9436bc3cb6253ba64cb84146d9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-exact-withdraw.stdout",
+        "sha": "7d68966b689fc875cb52375b068e12c2ab398797",
+        "node_id": "B_kwDOUu_azdoAKDdkNjg5NjZiNjg5ZmM4NzVjYjUyMzc1YjA2OGUxMmMyYWIzOTg3OTc",
+        "size": 52,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7d68966b689fc875cb52375b068e12c2ab398797"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7d68966b689fc875cb52375b068e12c2ab398797"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "de5d339de65fddfa6e58cee92362ecc9e85942a0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-final-root.json"
+      ],
+      "complete_remote_bytes": 307,
+      "sha256": "cdc6dd470029cf8573b6d605fe1171f621073f69ae30c2cf262fc972e394ff72",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-final-root.json",
+        "sha": "de5d339de65fddfa6e58cee92362ecc9e85942a0",
+        "node_id": "B_kwDOUu_azdoAKGRlNWQzMzlkZTY1ZmRkZmE2ZTU4Y2VlOTIzNjJlY2M5ZTg1OTQyYTA",
+        "size": 307,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/de5d339de65fddfa6e58cee92362ecc9e85942a0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/de5d339de65fddfa6e58cee92362ecc9e85942a0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "11f258ab89f74f898213d22d2be2e8eed3b7c44c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-heads.json"
+      ],
+      "complete_remote_bytes": 387,
+      "sha256": "d0e7e90ca417ce0083cc8843821cc3cbe3ffa33d260f2a807abf8bfe028f13e9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-heads.json",
+        "sha": "11f258ab89f74f898213d22d2be2e8eed3b7c44c",
+        "node_id": "B_kwDOUu_azdoAKDExZjI1OGFiODlmNzRmODk4MjEzZDIyZDJiZTJlOGVlZDNiN2M0NGM",
+        "size": 387,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/11f258ab89f74f898213d22d2be2e8eed3b7c44c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/11f258ab89f74f898213d22d2be2e8eed3b7c44c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "806ed06a15060988cf4c3579e8aafd6cbaf2cb17",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-heads.stdout"
+      ],
+      "complete_remote_bytes": 800,
+      "sha256": "8cedd74bd8c53d9f48d38abd2d3104b92b16472d17093408ccdae76e51de0c64",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-heads.stdout",
+        "sha": "806ed06a15060988cf4c3579e8aafd6cbaf2cb17",
+        "node_id": "B_kwDOUu_azdoAKDgwNmVkMDZhMTUwNjA5ODhjZjRjMzU3OWU4YWFmZDZjYmFmMmNiMTc",
+        "size": 800,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/806ed06a15060988cf4c3579e8aafd6cbaf2cb17"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/806ed06a15060988cf4c3579e8aafd6cbaf2cb17"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "25c6fa52705f36406f2d88f7a24a0e5e3f708578",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-verify.json"
+      ],
+      "complete_remote_bytes": 383,
+      "sha256": "0bbc89e06e10b81f125fc30c0c1a8b06709278894c70f5b1889c07317707d458",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-verify.json",
+        "sha": "25c6fa52705f36406f2d88f7a24a0e5e3f708578",
+        "node_id": "B_kwDOUu_azdoAKDI1YzZmYTUyNzA1ZjM2NDA2ZjJkODhmN2EyNGEwZTVlM2Y3MDg1Nzg",
+        "size": 383,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/25c6fa52705f36406f2d88f7a24a0e5e3f708578"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/25c6fa52705f36406f2d88f7a24a0e5e3f708578"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "18293484e1608e597b1aeb787d6679c43a06b9f4",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-verify.stderr"
+      ],
+      "complete_remote_bytes": 148,
+      "sha256": "d867001ca49f1ba082a4cb4f78940f4cde44df6385d5aa25426e8eaf18772485",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-verify.stderr",
+        "sha": "18293484e1608e597b1aeb787d6679c43a06b9f4",
+        "node_id": "B_kwDOUu_azdoAKDE4MjkzNDg0ZTE2MDhlNTk3YjFhZWI3ODdkNjY3OWM0M2EwNmI5ZjQ",
+        "size": 148,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/18293484e1608e597b1aeb787d6679c43a06b9f4"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/18293484e1608e597b1aeb787d6679c43a06b9f4"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "f5cf3adec113805e6dd6873453815fa4ad171567",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-verify.stdout",
+        "provenance/retired/nano-pdf/results/source-native-recovery-bundle-verify.stdout"
+      ],
+      "complete_remote_bytes": 916,
+      "sha256": "b7a48b30b7da72dd49f5114d7617f40c07fed7044a9ce3de6b4e093a997c5e15",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle-verify.stdout",
+        "sha": "f5cf3adec113805e6dd6873453815fa4ad171567",
+        "node_id": "B_kwDOUu_azdoAKGY1Y2YzYWRlYzExMzgwNWU2ZGQ2ODczNDUzODE1ZmE0YWQxNzE1Njc",
+        "size": 916,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/f5cf3adec113805e6dd6873453815fa4ad171567"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/f5cf3adec113805e6dd6873453815fa4ad171567"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "5c44b2a8bc81dfdd87d9d80ff4d36980cee8131b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle.json"
+      ],
+      "complete_remote_bytes": 396,
+      "sha256": "92435e6f72374e6cc8e7ba4970fb9fd6d1d64dd0d1e7754ea1a870d591f30716",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-native-bundle.json",
+        "sha": "5c44b2a8bc81dfdd87d9d80ff4d36980cee8131b",
+        "node_id": "B_kwDOUu_azdoAKDVjNDRiMmE4YmM4MWRmZGQ4N2Q5ZDgwZmY0ZDM2OTgwY2VlODEzMWI",
+        "size": 396,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/5c44b2a8bc81dfdd87d9d80ff4d36980cee8131b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/5c44b2a8bc81dfdd87d9d80ff4d36980cee8131b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "88dffcf3664dba45290da29c0ec0597aba1bfb6e",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-show.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-show.stdout"
+      ],
+      "complete_remote_bytes": 2247,
+      "sha256": "16c446c1f68975a2b6c3440ce78db4ac79a90e3e4eaafaaba53ff3a5607b05a0",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-final-show.stdout",
+        "sha": "88dffcf3664dba45290da29c0ec0597aba1bfb6e",
+        "node_id": "B_kwDOUu_azdoAKDg4ZGZmY2YzNjY0ZGJhNDUyOTBkYTI5YzBlYzA1OTdhYmExYmZiNmU",
+        "size": 2247,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/88dffcf3664dba45290da29c0ec0597aba1bfb6e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/88dffcf3664dba45290da29c0ec0597aba1bfb6e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "2885ab0b0693489a605b7e698ed266b3f685aee7",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-full-restore.json"
+      ],
+      "complete_remote_bytes": 343,
+      "sha256": "a279ef11360b52a1eee8620a715385b762a75c3c3c9f92ddd8f35cbd7c1e352f",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-full-restore.json",
+        "sha": "2885ab0b0693489a605b7e698ed266b3f685aee7",
+        "node_id": "B_kwDOUu_azdoAKDI4ODVhYjBiMDY5MzQ4OWE2MDViN2U2OThlZDI2NmIzZjY4NWFlZTc",
+        "size": 343,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/2885ab0b0693489a605b7e698ed266b3f685aee7"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/2885ab0b0693489a605b7e698ed266b3f685aee7"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a339f48c056a9cffa7f80856c14483b6c5c7b4ac",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-full-restore.stdout"
+      ],
+      "complete_remote_bytes": 460,
+      "sha256": "6e96700bb01409a77cd898669f5d533d8306fd104a170fed380af73503ea1360",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-full-restore.stdout",
+        "sha": "a339f48c056a9cffa7f80856c14483b6c5c7b4ac",
+        "node_id": "B_kwDOUu_azdoAKGEzMzlmNDhjMDU2YTljZmZhN2Y4MDg1NmMxNDQ4M2I2YzVjN2I0YWM",
+        "size": 460,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a339f48c056a9cffa7f80856c14483b6c5c7b4ac"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a339f48c056a9cffa7f80856c14483b6c5c7b4ac"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "1b07bc3f8000fad6eebb727161a36c02cbeee89f",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-preview.json"
+      ],
+      "complete_remote_bytes": 1044,
+      "sha256": "78c140fb636602d3009117ef618086c3f018c7c16cb9b9e67d19b0772d60f9b4",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-preview.json",
+        "sha": "1b07bc3f8000fad6eebb727161a36c02cbeee89f",
+        "node_id": "B_kwDOUu_azdoAKDFiMDdiYzNmODAwMGZhZDZlZWJiNzI3MTYxYTM2YzAyY2JlZWU4OWY",
+        "size": 1044,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/1b07bc3f8000fad6eebb727161a36c02cbeee89f"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/1b07bc3f8000fad6eebb727161a36c02cbeee89f"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b37b6023d89aa76ba4d3e269894cc324be343f12",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-rollback.stdout"
+      ],
+      "complete_remote_bytes": 460,
+      "sha256": "f8fcb79cf27a0856ca33bd1061a3fe3922104819197de3e0ed193e6c28411ca3",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-rollback.stdout",
+        "sha": "b37b6023d89aa76ba4d3e269894cc324be343f12",
+        "node_id": "B_kwDOUu_azdoAKGIzN2I2MDIzZDg5YWE3NmJhNGQzZTI2OTg5NGNjMzI0YmUzNDNmMTI",
+        "size": 460,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b37b6023d89aa76ba4d3e269894cc324be343f12"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b37b6023d89aa76ba4d3e269894cc324be343f12"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7e6825be0ff377639d89af76286fd9c0e8c6ca7b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-snapshot.json"
+      ],
+      "complete_remote_bytes": 413,
+      "sha256": "5523699e5dfbc118b5939bdf6f08aa5342d386602c2af50f37f8fd4ccefb4830",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-snapshot.json",
+        "sha": "7e6825be0ff377639d89af76286fd9c0e8c6ca7b",
+        "node_id": "B_kwDOUu_azdoAKDdlNjgyNWJlMGZmMzc3NjM5ZDg5YWY3NjI4NmZkOWMwZThjNmNhN2I",
+        "size": 413,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7e6825be0ff377639d89af76286fd9c0e8c6ca7b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7e6825be0ff377639d89af76286fd9c0e8c6ca7b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "71734269398e765ca39c22f61fe37b1c957a3858",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-snapshot.stdout"
+      ],
+      "complete_remote_bytes": 49,
+      "sha256": "abfbb1401e90d389bc7171212d62d3f2616a23663029b3cdf946b7f72dfb8a40",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-notice-snapshot.stdout",
+        "sha": "71734269398e765ca39c22f61fe37b1c957a3858",
+        "node_id": "B_kwDOUu_azdoAKDcxNzM0MjY5Mzk4ZTc2NWNhMzljMjJmNjFmZTM3YjFjOTU3YTM4NTg",
+        "size": 49,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/71734269398e765ca39c22f61fe37b1c957a3858"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/71734269398e765ca39c22f61fe37b1c957a3858"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "e870375a09311db6f10dad92d27d56ff930bf47a",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-restore.stdout"
+      ],
+      "complete_remote_bytes": 460,
+      "sha256": "4bec79d9db2e1c8581869e1c05e667f4b61c6a89968fce1771925016fbf58970",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-original-after-refusal-restore.stdout",
+        "sha": "e870375a09311db6f10dad92d27d56ff930bf47a",
+        "node_id": "B_kwDOUu_azdoAKGU4NzAzNzVhMDkzMTFkYjZmMTBkYWQ5MmQyN2Q1NmZmOTMwYmY0N2E",
+        "size": 460,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/e870375a09311db6f10dad92d27d56ff930bf47a"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/e870375a09311db6f10dad92d27d56ff930bf47a"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "94e38bd5220b8e36ed0cc8c36e1e1fe8c90a97d1",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-original-restore.stdout"
+      ],
+      "complete_remote_bytes": 460,
+      "sha256": "bf89ebc2f0c899baec8ba67de8121feff111e91b9c408f45402fd799d3b183c9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-original-restore.stdout",
+        "sha": "94e38bd5220b8e36ed0cc8c36e1e1fe8c90a97d1",
+        "node_id": "B_kwDOUu_azdoAKDk0ZTM4YmQ1MjIwYjhlMzZlZDBjYzhjMzZlMWUxZmU4YzkwYTk3ZDE",
+        "size": 460,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/94e38bd5220b8e36ed0cc8c36e1e1fe8c90a97d1"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/94e38bd5220b8e36ed0cc8c36e1e1fe8c90a97d1"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-empty.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-withdraw-empty.stdout"
+      ],
+      "complete_remote_bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-empty.stdout",
+        "sha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+        "node_id": "B_kwDOUu_azdoAKGZlNTE0ODhjNzA2NmY2Njg3ZWY2ODBkNmJmYWE0Zjc3NjhlZjIwNWM",
+        "size": 3,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "d80e66d232bc9cbc580df389f604da8b0a1805c5",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-preview.json",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-withdraw-preview.json"
+      ],
+      "complete_remote_bytes": 370,
+      "sha256": "b0459cc109dfe24854757b55759a5fef315e2d3888a839463b78ce19ae1bdac4",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-preview.json",
+        "sha": "d80e66d232bc9cbc580df389f604da8b0a1805c5",
+        "node_id": "B_kwDOUu_azdoAKGQ4MGU2NmQyMzJiYzljYmM1ODBkZjM4OWY2MDRkYThiMGExODA1YzU",
+        "size": 370,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/d80e66d232bc9cbc580df389f604da8b0a1805c5"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/d80e66d232bc9cbc580df389f604da8b0a1805c5"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "32eee6a93470ae45e8ca69e9d3ae66c795642b72",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-preview.stdout",
+        "provenance/retired/nano-pdf/results/fixture-preserve-source-withdraw-preview.stdout"
+      ],
+      "complete_remote_bytes": 51,
+      "sha256": "b9e08480368e36b93e061c284d23d213a0a7d691add1fcef76b740f8020bc6f5",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-preserve-source-reset-preview.stdout",
+        "sha": "32eee6a93470ae45e8ca69e9d3ae66c795642b72",
+        "node_id": "B_kwDOUu_azdoAKDMyZWVlNmE5MzQ3MGFlNDVlOGNhNjllOWQzYWU2NmM3OTU2NDJiNzI",
+        "size": 51,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/32eee6a93470ae45e8ca69e9d3ae66c795642b72"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/32eee6a93470ae45e8ca69e9d3ae66c795642b72"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "469c9d7c4ccbced22593ac0ba9592064005e0be5",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-add.json"
+      ],
+      "complete_remote_bytes": 278,
+      "sha256": "bdf45d8e5b61da0278773d4621bec2eb0640c1cb15eb2884c173eacc568f9bc5",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-add.json",
+        "sha": "469c9d7c4ccbced22593ac0ba9592064005e0be5",
+        "node_id": "B_kwDOUu_azdoAKDQ2OWM5ZDdjNGNjYmNlZDIyNTkzYWMwYmE5NTkyMDY0MDA1ZTBiZTU",
+        "size": 278,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/469c9d7c4ccbced22593ac0ba9592064005e0be5"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/469c9d7c4ccbced22593ac0ba9592064005e0be5"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "3ba7d641c038bfdb0a50cdb7f63382e0de5b13a0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-init.json"
+      ],
+      "complete_remote_bytes": 285,
+      "sha256": "a81e5983aba42304fc2074868e77215e9a5050fa18fcf18de68bedc53979a5fc",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-init.json",
+        "sha": "3ba7d641c038bfdb0a50cdb7f63382e0de5b13a0",
+        "node_id": "B_kwDOUu_azdoAKDNiYTdkNjQxYzAzOGJmZGIwYTUwY2RiN2Y2MzM4MmUwZGU1YjEzYTA",
+        "size": 285,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/3ba7d641c038bfdb0a50cdb7f63382e0de5b13a0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/3ba7d641c038bfdb0a50cdb7f63382e0de5b13a0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "e332ef868ed7764402c5f930d777fbdc25ce9e9b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-init.stdout"
+      ],
+      "complete_remote_bytes": 149,
+      "sha256": "f038a4b653a969ca7775ce730e19fa04f74ccf98560cf20a5243f2ea2d19b1b8",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-init.stdout",
+        "sha": "e332ef868ed7764402c5f930d777fbdc25ce9e9b",
+        "node_id": "B_kwDOUu_azdoAKGUzMzJlZjg2OGVkNzc2NDQwMmM1ZjkzMGQ3NzdmYmRjMjVjZTllOWI",
+        "size": 149,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/e332ef868ed7764402c5f930d777fbdc25ce9e9b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/e332ef868ed7764402c5f930d777fbdc25ce9e9b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ac9bd0f4afeb00580b42d8a4eaad0aa96d6a78bc",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-signature.json"
+      ],
+      "complete_remote_bytes": 365,
+      "sha256": "5075f54065773a4e7076a5164dcb7adfe84a54eec53e8d991c9ca9640747906d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-signature.json",
+        "sha": "ac9bd0f4afeb00580b42d8a4eaad0aa96d6a78bc",
+        "node_id": "B_kwDOUu_azdoAKGFjOWJkMGY0YWZlYjAwNTgwYjQyZDhhNGVhYWQwYWE5NmQ2YTc4YmM",
+        "size": 365,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ac9bd0f4afeb00580b42d8a4eaad0aa96d6a78bc"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ac9bd0f4afeb00580b42d8a4eaad0aa96d6a78bc"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "40c8281beaae62a391b0505826e1448783179c47",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-signed-commit.json"
+      ],
+      "complete_remote_bytes": 598,
+      "sha256": "29b09b3e0aa9bc7ca453cb7774405d9adf1d656520d797df1eedbbe36684481e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-signed-commit.json",
+        "sha": "40c8281beaae62a391b0505826e1448783179c47",
+        "node_id": "B_kwDOUu_azdoAKDQwYzgyODFiZWFhZTYyYTM5MWIwNTA1ODI2ZTE0NDg3ODMxNzljNDc",
+        "size": 598,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/40c8281beaae62a391b0505826e1448783179c47"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/40c8281beaae62a391b0505826e1448783179c47"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7fc0b2204e7ef495c66468e984fa29b52da7c4c3",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-signed-commit.stderr"
+      ],
+      "complete_remote_bytes": 72,
+      "sha256": "02d71eb6b875f77a19aaf773b946f1ca4417d3629c0b8f344115946c49a5475a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-signed-commit.stderr",
+        "sha": "7fc0b2204e7ef495c66468e984fa29b52da7c4c3",
+        "node_id": "B_kwDOUu_azdoAKDdmYzBiMjIwNGU3ZWY0OTVjNjY0NjhlOTg0ZmEyOWI1MmRhN2M0YzM",
+        "size": 72,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7fc0b2204e7ef495c66468e984fa29b52da7c4c3"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7fc0b2204e7ef495c66468e984fa29b52da7c4c3"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ac77460243f6a801500264187aeb5ffce3e9ad47",
+      "paths": [
+        "provenance/retired/nano-pdf/results/fixture-seed-native-signed-commit.stdout"
+      ],
+      "complete_remote_bytes": 546,
+      "sha256": "98de27a90328227e30203f43ef35af3b94c604c789c61209166eda49b3a3d19e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/fixture-seed-native-signed-commit.stdout",
+        "sha": "ac77460243f6a801500264187aeb5ffce3e9ad47",
+        "node_id": "B_kwDOUu_azdoAKGFjNzc0NjAyNDNmNmE4MDE1MDAyNjQxODdhZWI1ZmZjZTNlOWFkNDc",
+        "size": 546,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ac77460243f6a801500264187aeb5ffce3e9ad47"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ac77460243f6a801500264187aeb5ffce3e9ad47"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "968318d7041fe4631d13092015319f26531c402d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/hermes-historical-complete-tree.json"
+      ],
+      "complete_remote_bytes": 2151823,
+      "sha256": "f22f427a5dd2d4d6af8778801961cec5b5783c26beb35b971281903cb9ea0d8b",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/hermes-historical-complete-tree.json",
+        "sha": "968318d7041fe4631d13092015319f26531c402d",
+        "node_id": "B_kwDOUu_azdoAKDk2ODMxOGQ3MDQxZmU0NjMxZDEzMDkyMDE1MzE5ZjI2NTMxYzQwMmQ",
+        "size": 2151823,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/968318d7041fe4631d13092015319f26531c402d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/968318d7041fe4631d13092015319f26531c402d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a5a3879a5913e50b78ef9b9bcd274b3d229f69d0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/hermes-standalone-removal.json"
+      ],
+      "complete_remote_bytes": 667072,
+      "sha256": "f0500e0866f7c0aba09fc49ef5a4b1503087a24fac998deb5e55a7008e13a377",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/hermes-standalone-removal.json",
+        "sha": "a5a3879a5913e50b78ef9b9bcd274b3d229f69d0",
+        "node_id": "B_kwDOUu_azdoAKGE1YTM4NzlhNTkxM2U1MGI3OGVmOWI5YmNkMjc0YjNkMjI5ZjY5ZDA",
+        "size": 667072,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a5a3879a5913e50b78ef9b9bcd274b3d229f69d0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a5a3879a5913e50b78ef9b9bcd274b3d229f69d0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ab3285a28e45a81670d38ba699e8a5c68749503e",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-acceptance.json"
+      ],
+      "complete_remote_bytes": 3332,
+      "sha256": "306baab1aca9d6b68fbbc4e0bb524e88ab438b4870fd79e0b90dd640defceb00",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-acceptance.json",
+        "sha": "ab3285a28e45a81670d38ba699e8a5c68749503e",
+        "node_id": "B_kwDOUu_azdoAKGFiMzI4NWEyOGU0NWE4MTY3MGQzOGJhNjk5ZThhNWM2ODc0OTUwM2U",
+        "size": 3332,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ab3285a28e45a81670d38ba699e8a5c68749503e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ab3285a28e45a81670d38ba699e8a5c68749503e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b0606bf2cc7f54b4d1f39eb48c1916e22146d258",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-before-backup-status.json"
+      ],
+      "complete_remote_bytes": 191,
+      "sha256": "fb46471dea34f6b2249f02d7df16bfc796dd97fd3c14d30530822f4fcc4b1bac",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-before-backup-status.json",
+        "sha": "b0606bf2cc7f54b4d1f39eb48c1916e22146d258",
+        "node_id": "B_kwDOUu_azdoAKGIwNjA2YmYyY2M3ZjU0YjRkMWYzOWViNDhjMTkxNmUyMjE0NmQyNTg",
+        "size": 191,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b0606bf2cc7f54b4d1f39eb48c1916e22146d258"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b0606bf2cc7f54b4d1f39eb48c1916e22146d258"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "4a7930f25d27cb4fa7033ab043e0b1735813c890",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-before-source-status.json"
+      ],
+      "complete_remote_bytes": 171,
+      "sha256": "ddfb9e3bd4c5b5c4bddfe4ef4878c33d79af4f898b0284561b6b6fa79bbccbc7",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-before-source-status.json",
+        "sha": "4a7930f25d27cb4fa7033ab043e0b1735813c890",
+        "node_id": "B_kwDOUu_azdoAKDRhNzkzMGYyNWQyN2NiNGZhNzAzM2FiMDQzZTBiMTczNTgxM2M4OTA",
+        "size": 171,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/4a7930f25d27cb4fa7033ab043e0b1735813c890"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/4a7930f25d27cb4fa7033ab043e0b1735813c890"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "30551a5fc7dbadcb030202f996715fc0eeec009f",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-immediate-before-list.json",
+        "provenance/retired/nano-pdf/results/live-notice-native-list.json"
+      ],
+      "complete_remote_bytes": 254,
+      "sha256": "d7cf1f4c984f24326c7505bf3ad1ce6f82561d7838f08f4d498426287c8e942e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-immediate-before-list.json",
+        "sha": "30551a5fc7dbadcb030202f996715fc0eeec009f",
+        "node_id": "B_kwDOUu_azdoAKDMwNTUxYTVmYzdkYmFkY2IwMzAyMDJmOTk2NzE1ZmMwZWVlYzAwOWY",
+        "size": 254,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/30551a5fc7dbadcb030202f996715fc0eeec009f"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/30551a5fc7dbadcb030202f996715fc0eeec009f"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b16fd4349dbe864933bb8cbbe48acf9690b59296",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-native-backup-acceptance.json"
+      ],
+      "complete_remote_bytes": 795,
+      "sha256": "97f2c21992c5b18f3947587a147dc5c52376b2edcacf7340a6046483d7961a22",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-native-backup-acceptance.json",
+        "sha": "b16fd4349dbe864933bb8cbbe48acf9690b59296",
+        "node_id": "B_kwDOUu_azdoAKGIxNmZkNDM0OWRiZTg2NDkzM2JiOGNiYmU0OGFjZjk2OTBiNTkyOTY",
+        "size": 795,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b16fd4349dbe864933bb8cbbe48acf9690b59296"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b16fd4349dbe864933bb8cbbe48acf9690b59296"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b7dc8073c3a827b1ab858ca017f810840cabc97d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-native-backup-remote-acceptance.json"
+      ],
+      "complete_remote_bytes": 4295,
+      "sha256": "91a4577c3593577abcde97db3b809e3a136fa868fbf3da442c4edee7bc97bae3",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-native-backup-remote-acceptance.json",
+        "sha": "b7dc8073c3a827b1ab858ca017f810840cabc97d",
+        "node_id": "B_kwDOUu_azdoAKGI3ZGM4MDczYzNhODI3YjFhYjg1OGNhMDE3ZjgxMDg0MGNhYmM5N2Q",
+        "size": 4295,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b7dc8073c3a827b1ab858ca017f810840cabc97d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b7dc8073c3a827b1ab858ca017f810840cabc97d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7e54c8aef23f1d4c18e33a2d50613878868c2c47",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-native-original-backup-push.json"
+      ],
+      "complete_remote_bytes": 251,
+      "sha256": "8f44700334487e7ba83075e46b67b920aa25005b423c3a42e7cdb2b1769942f7",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-native-original-backup-push.json",
+        "sha": "7e54c8aef23f1d4c18e33a2d50613878868c2c47",
+        "node_id": "B_kwDOUu_azdoAKDdlNTRjOGFlZjIzZjFkNGMxOGUzM2EyZDUwNjEzODc4ODY4YzJjNDc",
+        "size": 251,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7e54c8aef23f1d4c18e33a2d50613878868c2c47"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7e54c8aef23f1d4c18e33a2d50613878868c2c47"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7197c60e87a3508e3432299e5550ade787e6f3f0",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-native-original-backup-push.stdout"
+      ],
+      "complete_remote_bytes": 452,
+      "sha256": "070df742b500e1c7bf6da02ba81a92b30851f7c133b02855ee828b2916b9accc",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-native-original-backup-push.stdout",
+        "sha": "7197c60e87a3508e3432299e5550ade787e6f3f0",
+        "node_id": "B_kwDOUu_azdoAKDcxOTdjNjBlODdhMzUwOGUzNDMyMjk5ZTU1NTBhZGU3ODdlNmYzZjA",
+        "size": 452,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7197c60e87a3508e3432299e5550ade787e6f3f0"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7197c60e87a3508e3432299e5550ade787e6f3f0"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "dc304185f6a3287b71aa73ad0f45a0e43016d845",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-auto-only-diff.json"
+      ],
+      "complete_remote_bytes": 282,
+      "sha256": "8d0070fa193299b7550de1ef70a28955cbf8908f3cbb07fa0694499154ab4094",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-backup-auto-only-diff.json",
+        "sha": "dc304185f6a3287b71aa73ad0f45a0e43016d845",
+        "node_id": "B_kwDOUu_azdoAKGRjMzA0MTg1ZjZhMzI4N2I3MWFhNzNhZDBmNDVhMGU0MzAxNmQ4NDU",
+        "size": 282,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/dc304185f6a3287b71aa73ad0f45a0e43016d845"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/dc304185f6a3287b71aa73ad0f45a0e43016d845"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a666b1732edc8d9825875bb51771c737dfab49ee",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-auto-only-diff.stdout"
+      ],
+      "complete_remote_bytes": 17,
+      "sha256": "c4de3d218084f925bbc9f359a93508a2a0a96f0b668878d36f7cda9b8a610a50",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-backup-auto-only-diff.stdout",
+        "sha": "a666b1732edc8d9825875bb51771c737dfab49ee",
+        "node_id": "B_kwDOUu_azdoAKGE2NjZiMTczMmVkYzhkOTgyNTg3NWJiNTE3NzFjNzM3ZGZhYjQ5ZWU",
+        "size": 17,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a666b1732edc8d9825875bb51771c737dfab49ee"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a666b1732edc8d9825875bb51771c737dfab49ee"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "7bb9f237ef646a8fcfdb7f9bffe3763d3ca14b18",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-current-HEAD.json",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-final-HEAD.json"
+      ],
+      "complete_remote_bytes": 184,
+      "sha256": "7b6f581b4b2a75e8ce3f9e63bda01ceb037020d79c0ef208fa48ab74475c5564",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-backup-current-HEAD.json",
+        "sha": "7bb9f237ef646a8fcfdb7f9bffe3763d3ca14b18",
+        "node_id": "B_kwDOUu_azdoAKDdiYjlmMjM3ZWY2NDZhOGZjZmRiN2Y5YmZmZTM3NjNkM2NhMTRiMTg",
+        "size": 184,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/7bb9f237ef646a8fcfdb7f9bffe3763d3ca14b18"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/7bb9f237ef646a8fcfdb7f9bffe3763d3ca14b18"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "8cee06ddf14ca6aca9618c8bfdbf67744713fab6",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-current-HEAD.stdout"
+      ],
+      "complete_remote_bytes": 41,
+      "sha256": "0e13c1bcb7cc7e9f91faeb92214bdfedda99a40b6f1a7bda0fa28d5ccb8cf2f1",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-backup-current-HEAD.stdout",
+        "sha": "8cee06ddf14ca6aca9618c8bfdbf67744713fab6",
+        "node_id": "B_kwDOUu_azdoAKDhjZWUwNmRkZjE0Y2E2YWNhOTYxOGM4YmZkYmY2Nzc0NDcxM2ZhYjY",
+        "size": 41,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/8cee06ddf14ca6aca9618c8bfdbf67744713fab6"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/8cee06ddf14ca6aca9618c8bfdbf67744713fab6"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "afe6f42da96e74a911b9213c385e36cb643de1d9",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-final-preview.json",
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-preview.json",
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-clean.json"
+      ],
+      "complete_remote_bytes": 191,
+      "sha256": "193357fe535345a70d7fa49de0e719a781c04f3549473e9e25a57efc9b9d7eee",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-backup-final-preview.json",
+        "sha": "afe6f42da96e74a911b9213c385e36cb643de1d9",
+        "node_id": "B_kwDOUu_azdoAKGFmZTZmNDJkYTk2ZTc0YTkxMWI5MjEzYzM4NWUzNmNiNjQzZGUxZDk",
+        "size": 191,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/afe6f42da96e74a911b9213c385e36cb643de1d9"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/afe6f42da96e74a911b9213c385e36cb643de1d9"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "66b0aed38172922f60fad41bb25ff9bc0521eea8",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-final-preview.stdout",
+        "provenance/retired/nano-pdf/results/live-notice-native-backup-preview.stdout"
+      ],
+      "complete_remote_bytes": 27,
+      "sha256": "73685c0692b4daea7f207514cec625be3456a9bf8ffd000301d53430e34449c8",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-backup-final-preview.stdout",
+        "sha": "66b0aed38172922f60fad41bb25ff9bc0521eea8",
+        "node_id": "B_kwDOUu_azdoAKDY2YjBhZWQzODE3MjkyMmY2MGZhZDQxYmIyNWZmOWJjMDUyMWVlYTg",
+        "size": 27,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/66b0aed38172922f60fad41bb25ff9bc0521eea8"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/66b0aed38172922f60fad41bb25ff9bc0521eea8"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "d49efdc521f962f6241150d3196a331a994f4af1",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-full-show.json"
+      ],
+      "complete_remote_bytes": 298,
+      "sha256": "0f72d39d3b708d90e175eef20084b87b72856c4e265e7604670b26bd44b35c65",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-full-show.json",
+        "sha": "d49efdc521f962f6241150d3196a331a994f4af1",
+        "node_id": "B_kwDOUu_azdoAKGQ0OWVmZGM1MjFmOTYyZjYyNDExNTBkMzE5NmEzMzFhOTk0ZjRhZjE",
+        "size": 298,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/d49efdc521f962f6241150d3196a331a994f4af1"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/d49efdc521f962f6241150d3196a331a994f4af1"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "06f8f477d48a897e70bb913d6bc5b5c6c65bc589",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-native-full-show.stdout"
+      ],
+      "complete_remote_bytes": 2219,
+      "sha256": "d4c3836e3a1292bf06bcd0a3df9e48467ef5aed8a3f9236e67f4859d834bbb5a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-native-full-show.stdout",
+        "sha": "06f8f477d48a897e70bb913d6bc5b5c6c65bc589",
+        "node_id": "B_kwDOUu_azdoAKDA2ZjhmNDc3ZDQ4YTg5N2U3MGJiOTEzZDZiYzViNWM2YzY1YmM1ODk",
+        "size": 2219,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/06f8f477d48a897e70bb913d6bc5b5c6c65bc589"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/06f8f477d48a897e70bb913d6bc5b5c6c65bc589"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "1f44c33ee12291e15e3a40731e537a2855ccd7a3",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-only-preview.json"
+      ],
+      "complete_remote_bytes": 1141,
+      "sha256": "29fd7788821a1ebfd0bdf9e26ff0359898742a42c27bff8d66ed27ee90806672",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-only-preview.json",
+        "sha": "1f44c33ee12291e15e3a40731e537a2855ccd7a3",
+        "node_id": "B_kwDOUu_azdoAKDFmNDRjMzNlZTEyMjkxZTE1ZTNhNDA3MzFlNTM3YTI4NTVjY2Q3YTM",
+        "size": 1141,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/1f44c33ee12291e15e3a40731e537a2855ccd7a3"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/1f44c33ee12291e15e3a40731e537a2855ccd7a3"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "97b9071bc258985d64cce03a255941e46750fa28",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-identity.json"
+      ],
+      "complete_remote_bytes": 233,
+      "sha256": "4d971bd860c2a94a2207388f076aaabb20909ddea9e4eca0ffb0acc5b1c0fb8a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-original-native-backup-identity.json",
+        "sha": "97b9071bc258985d64cce03a255941e46750fa28",
+        "node_id": "B_kwDOUu_azdoAKDk3YjkwNzFiYzI1ODk4NWQ2NGNjZTAzYTI1NTk0MWU0Njc1MGZhMjg",
+        "size": 233,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/97b9071bc258985d64cce03a255941e46750fa28"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/97b9071bc258985d64cce03a255941e46750fa28"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "aa6b8550d342c5b0ec995b3bd5aab92fa78c8057",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-identity.stdout"
+      ],
+      "complete_remote_bytes": 157,
+      "sha256": "95628f294b36c55ec9b97506abe4b81d51581c125252cbddea25e9c8df832123",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-original-native-backup-identity.stdout",
+        "sha": "aa6b8550d342c5b0ec995b3bd5aab92fa78c8057",
+        "node_id": "B_kwDOUu_azdoAKGFhNmI4NTUwZDM0MmM1YjBlYzk5NWIzYmQ1YWFiOTJmYTc4YzgwNTc",
+        "size": 157,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/aa6b8550d342c5b0ec995b3bd5aab92fa78c8057"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/aa6b8550d342c5b0ec995b3bd5aab92fa78c8057"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "04e9e91658cdf0974c01596c2f637748952f71b1",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-map-commit.json"
+      ],
+      "complete_remote_bytes": 382,
+      "sha256": "c223a0a5b8ae17ec05ae6a98a1c1d070ebef90a339124cc60d5700d66a8ede2e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-original-native-backup-map-commit.json",
+        "sha": "04e9e91658cdf0974c01596c2f637748952f71b1",
+        "node_id": "B_kwDOUu_azdoAKDA0ZTllOTE2NThjZGYwOTc0YzAxNTk2YzJmNjM3NzQ4OTUyZjcxYjE",
+        "size": 382,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/04e9e91658cdf0974c01596c2f637748952f71b1"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/04e9e91658cdf0974c01596c2f637748952f71b1"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "3555b5d47dd49729bd8687ec41c6928cfa254ddc",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-map-commit.stdout"
+      ],
+      "complete_remote_bytes": 49,
+      "sha256": "afd2213764ce53659712ea5c23770d78bb46c6053791dbaf7fe4ea6fb7a38a11",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-original-native-backup-map-commit.stdout",
+        "sha": "3555b5d47dd49729bd8687ec41c6928cfa254ddc",
+        "node_id": "B_kwDOUu_azdoAKDM1NTViNWQ0N2RkNDk3MjliZDg2ODdlYzQxYzY5MjhjZmEyNTRkZGM",
+        "size": 49,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/3555b5d47dd49729bd8687ec41c6928cfa254ddc"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/3555b5d47dd49729bd8687ec41c6928cfa254ddc"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "28fee9010e96fded43d4d6c7502ebaa95b525520",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-total-diff.json"
+      ],
+      "complete_remote_bytes": 282,
+      "sha256": "69baafcfc5f44e9c9e337c625941e338d5e027cfda65584d12624e1e12db8974",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-original-native-backup-total-diff.json",
+        "sha": "28fee9010e96fded43d4d6c7502ebaa95b525520",
+        "node_id": "B_kwDOUu_azdoAKDI4ZmVlOTAxMGU5NmZkZWQ0M2Q0ZDZjNzUwMmViYWE5NWI1MjU1MjA",
+        "size": 282,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/28fee9010e96fded43d4d6c7502ebaa95b525520"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/28fee9010e96fded43d4d6c7502ebaa95b525520"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "96bf566eabde83f7fb478e51e6f9fa94f4af0299",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-notice-original-native-backup-total-diff.stdout"
+      ],
+      "complete_remote_bytes": 41,
+      "sha256": "56cf33ddf0d9dacdc1dceefd8adac15cbc047454581d14c081c09188ac57acae",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-notice-original-native-backup-total-diff.stdout",
+        "sha": "96bf566eabde83f7fb478e51e6f9fa94f4af0299",
+        "node_id": "B_kwDOUu_azdoAKDk2YmY1NjZlYWJkZTgzZjdmYjQ3OGU1MWU2ZjlmYTk0ZjRhZjAyOTk",
+        "size": 41,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/96bf566eabde83f7fb478e51e6f9fa94f4af0299"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/96bf566eabde83f7fb478e51e6f9fa94f4af0299"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "4d777bb38e1870faf12026f8d698774e3fdff9f9",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-recovery-map.preimage.json"
+      ],
+      "complete_remote_bytes": 519141,
+      "sha256": "37f561c010c750c890c78422585164b2030f46e207791f47d62f9a99dc85ce5e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-recovery-map.preimage.json",
+        "sha": "4d777bb38e1870faf12026f8d698774e3fdff9f9",
+        "node_id": "B_kwDOUu_azdoAKDRkNzc3YmIzOGUxODcwZmFmMTIwMjZmOGQ2OTg3NzRlM2ZkZmY5Zjk",
+        "size": 519141,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/4d777bb38e1870faf12026f8d698774e3fdff9f9"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/4d777bb38e1870faf12026f8d698774e3fdff9f9"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a65960af4ef8aa8456d4229a079bed59661e613d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/live-recovery-map.preview.json"
+      ],
+      "complete_remote_bytes": 402,
+      "sha256": "9c2217b5c2e9c3ada316322f1e118b5bb3cfa067555e7306b20141f16c708716",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/live-recovery-map.preview.json",
+        "sha": "a65960af4ef8aa8456d4229a079bed59661e613d",
+        "node_id": "B_kwDOUu_azdoAKGE2NTk2MGFmNGVmOGFhODQ1NmQ0MjI5YTA3OWJlZDU5NjYxZTYxM2Q",
+        "size": 402,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a65960af4ef8aa8456d4229a079bed59661e613d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a65960af4ef8aa8456d4229a079bed59661e613d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "f5d15c64414eee978d293f21fa239472f8107b2c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/manager-official-v1410-tree.json"
+      ],
+      "complete_remote_bytes": 88543,
+      "sha256": "1453d567441f2331c13837cf2e70197cab0e7b6f467017f514c874b81cdcc9aa",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/manager-official-v1410-tree.json",
+        "sha": "f5d15c64414eee978d293f21fa239472f8107b2c",
+        "node_id": "B_kwDOUu_azdoAKGY1ZDE1YzY0NDE0ZWVlOTc4ZDI5M2YyMWZhMjM5NDcyZjgxMDdiMmM",
+        "size": 88543,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/f5d15c64414eee978d293f21fa239472f8107b2c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/f5d15c64414eee978d293f21fa239472f8107b2c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "93cdc883de60762d2f069cab84b84c89630643b9",
+      "paths": [
+        "provenance/retired/nano-pdf/results/preflight.json"
+      ],
+      "complete_remote_bytes": 886847,
+      "sha256": "f52c4e94d7208aa8b7695314cd0102d7c69d7f3b8fb5c18518407e181c6db957",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/preflight.json",
+        "sha": "93cdc883de60762d2f069cab84b84c89630643b9",
+        "node_id": "B_kwDOUu_azdoAKDkzY2RjODgzZGU2MDc2MmQyZjA2OWNhYjg0Yjg0Yzg5NjMwNjQzYjk",
+        "size": 886847,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/93cdc883de60762d2f069cab84b84c89630643b9"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/93cdc883de60762d2f069cab84b84c89630643b9"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "1ef63708af586789152dc950fd7c735a7b1b81ee",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-diff-check.json"
+      ],
+      "complete_remote_bytes": 157,
+      "sha256": "1fc08aceac881e1374a4a735c945b1ea881c4cd6fd2c293cbc83434ef5f8a2f9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-diff-check.json",
+        "sha": "1ef63708af586789152dc950fd7c735a7b1b81ee",
+        "node_id": "B_kwDOUu_azdoAKDFlZjYzNzA4YWY1ODY3ODkxNTJkYzk1MGZkN2M3MzVhN2IxYjgxZWU",
+        "size": 157,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/1ef63708af586789152dc950fd7c735a7b1b81ee"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/1ef63708af586789152dc950fd7c735a7b1b81ee"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ea68000d5816a1634b3d1b89faf6547045cb7604",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-forge-identity.json"
+      ],
+      "complete_remote_bytes": 214,
+      "sha256": "869c398b96eafdaa5307e6a08db5249cbed6f5427e36424001a2afa879b733d9",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-forge-identity.json",
+        "sha": "ea68000d5816a1634b3d1b89faf6547045cb7604",
+        "node_id": "B_kwDOUu_azdoAKGVhNjgwMDBkNTgxNmExNjM0YjNkMWI4OWZhZjY1NDcwNDVjYjc2MDQ",
+        "size": 214,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ea68000d5816a1634b3d1b89faf6547045cb7604"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ea68000d5816a1634b3d1b89faf6547045cb7604"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "a8cb8a68e473cbc7d03acd63058265a87440625e",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-forge-identity.stdout"
+      ],
+      "complete_remote_bytes": 37,
+      "sha256": "b3a15e6146c208bfd3e65a62fa91d932161e4fb8415cfb76db0b86411ff83a2a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-forge-identity.stdout",
+        "sha": "a8cb8a68e473cbc7d03acd63058265a87440625e",
+        "node_id": "B_kwDOUu_azdoAKGE4Y2I4YTY4ZTQ3M2NiYzdkMDNhY2Q2MzA1ODI2NWE4NzQ0MDYyNWU",
+        "size": 37,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/a8cb8a68e473cbc7d03acd63058265a87440625e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/a8cb8a68e473cbc7d03acd63058265a87440625e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "81e1ad694c86f4ef4a079d5ee7f5fd44019c006d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-format.json"
+      ],
+      "complete_remote_bytes": 172,
+      "sha256": "fa763d5e1f2af52e30c4ea8498f3afcce4cc31b2a34b60b2a8d5496cb3619b78",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-format.json",
+        "sha": "81e1ad694c86f4ef4a079d5ee7f5fd44019c006d",
+        "node_id": "B_kwDOUu_azdoAKDgxZTFhZDY5NGM4NmY0ZWY0YTA3OWQ1ZWU3ZjVmZDQ0MDE5YzAwNmQ",
+        "size": 172,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/81e1ad694c86f4ef4a079d5ee7f5fd44019c006d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/81e1ad694c86f4ef4a079d5ee7f5fd44019c006d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "002a95b7813bae88ccb4fb5ea41c1c8556d56c48",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-format.stderr"
+      ],
+      "complete_remote_bytes": 217,
+      "sha256": "76e7ccb384ec4a6cded4f45e16b7e971d400e45f8ef2809d3eb48acae30ca660",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-format.stderr",
+        "sha": "002a95b7813bae88ccb4fb5ea41c1c8556d56c48",
+        "node_id": "B_kwDOUu_azdoAKDAwMmE5NWI3ODEzYmFlODhjY2I0ZmI1ZWE0MWMxYzg1NTZkNTZjNDg",
+        "size": 217,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/002a95b7813bae88ccb4fb5ea41c1c8556d56c48"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/002a95b7813bae88ccb4fb5ea41c1c8556d56c48"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "6d1e6a496e82f4fe16a96b035a4408c03e9ab99a",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-format.stdout"
+      ],
+      "complete_remote_bytes": 190,
+      "sha256": "324e2649f4d17dc57ab992c3df6039478571c31a5f3fd7a3e0d2ed610667bd3a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-format.stdout",
+        "sha": "6d1e6a496e82f4fe16a96b035a4408c03e9ab99a",
+        "node_id": "B_kwDOUu_azdoAKDZkMWU2YTQ5NmU4MmY0ZmUxNmE5NmIwMzVhNDQwOGMwM2U5YWI5OWE",
+        "size": 190,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/6d1e6a496e82f4fe16a96b035a4408c03e9ab99a"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/6d1e6a496e82f4fe16a96b035a4408c03e9ab99a"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "905ca565dbb994e2f5856fa9656757fa1d088d84",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-quality-check.json"
+      ],
+      "complete_remote_bytes": 174,
+      "sha256": "86fc68415ff816b766b39a5b956d97821d243a1e53e9a3d19ee28d3adbe01101",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-quality-check.json",
+        "sha": "905ca565dbb994e2f5856fa9656757fa1d088d84",
+        "node_id": "B_kwDOUu_azdoAKDkwNWNhNTY1ZGJiOTk0ZTJmNTg1NmZhOTY1Njc1N2ZhMWQwODhkODQ",
+        "size": 174,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/905ca565dbb994e2f5856fa9656757fa1d088d84"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/905ca565dbb994e2f5856fa9656757fa1d088d84"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "559ea95581e8d5d57b9e56f43eda2c39be2fde60",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-quality-check.stderr"
+      ],
+      "complete_remote_bytes": 219,
+      "sha256": "38f827d955222045b1c474e8ceaa91950f0780fec25b5f63703fc9e4215c300a",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-quality-check.stderr",
+        "sha": "559ea95581e8d5d57b9e56f43eda2c39be2fde60",
+        "node_id": "B_kwDOUu_azdoAKDU1OWVhOTU1ODFlOGQ1ZDU3YjllNTZmNDNlZGEyYzM5YmUyZmRlNjA",
+        "size": 219,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/559ea95581e8d5d57b9e56f43eda2c39be2fde60"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/559ea95581e8d5d57b9e56f43eda2c39be2fde60"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "4aa0d16e7a0ff5c16269bf45771cebe89cc2e81d",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-quality-check.stdout"
+      ],
+      "complete_remote_bytes": 66,
+      "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-quality-check.stdout",
+        "sha": "4aa0d16e7a0ff5c16269bf45771cebe89cc2e81d",
+        "node_id": "B_kwDOUu_azdoAKDRhYTBkMTZlN2EwZmY1YzE2MjY5YmY0NTc3MWNlYmU4OWNjMmU4MWQ",
+        "size": 66,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/4aa0d16e7a0ff5c16269bf45771cebe89cc2e81d"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/4aa0d16e7a0ff5c16269bf45771cebe89cc2e81d"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ea81bb4a44398902c46ca50c5d14ed7bd7480337",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-recovery-bundle-verify.json"
+      ],
+      "complete_remote_bytes": 401,
+      "sha256": "e8fd5c807d90818d76788694559e872ffb229cfb68a75e921c89fa8200dbd155",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-recovery-bundle-verify.json",
+        "sha": "ea81bb4a44398902c46ca50c5d14ed7bd7480337",
+        "node_id": "B_kwDOUu_azdoAKGVhODFiYjRhNDQzOTg5MDJjNDZjYTUwYzVkMTRlZDdiZDc0ODAzMzc",
+        "size": 401,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ea81bb4a44398902c46ca50c5d14ed7bd7480337"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ea81bb4a44398902c46ca50c5d14ed7bd7480337"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "5d5cc094eb74d7c8e5042a252a0dbe67901698f8",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-recovery-bundle-verify.stderr"
+      ],
+      "complete_remote_bytes": 110,
+      "sha256": "ec14482582df9b34464f6c2ef0bec15bfb9da40cdcd173b5d660110d9c48246e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-recovery-bundle-verify.stderr",
+        "sha": "5d5cc094eb74d7c8e5042a252a0dbe67901698f8",
+        "node_id": "B_kwDOUu_azdoAKDVkNWNjMDk0ZWI3NGQ3YzhlNTA0MmEyNTJhMGRiZTY3OTAxNjk4Zjg",
+        "size": 110,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/5d5cc094eb74d7c8e5042a252a0dbe67901698f8"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/5d5cc094eb74d7c8e5042a252a0dbe67901698f8"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "ce54a06914416f18e58fdbff732826809b80155c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-spacing-test-output-original.json"
+      ],
+      "complete_remote_bytes": 2196,
+      "sha256": "d90a1e87bc2d030d09ebefdedfadc649777ff165ef8b22ccdc4d0404ce19d9e0",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-spacing-test-output-original.json",
+        "sha": "ce54a06914416f18e58fdbff732826809b80155c",
+        "node_id": "B_kwDOUu_azdoAKGNlNTRhMDY5MTQ0MTZmMThlNThmZGJmZjczMjgyNjgwOWI4MDE1NWM",
+        "size": 2196,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/ce54a06914416f18e58fdbff732826809b80155c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/ce54a06914416f18e58fdbff732826809b80155c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "48c26e7035cf530bf0a528a3710a8949e36b8377",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-spacing-test.json"
+      ],
+      "complete_remote_bytes": 174,
+      "sha256": "bf07f0de85741f698860d2f6a168e48142a2db4f203ea8f3fe97a26489223878",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-spacing-test.json",
+        "sha": "48c26e7035cf530bf0a528a3710a8949e36b8377",
+        "node_id": "B_kwDOUu_azdoAKDQ4YzI2ZTcwMzVjZjUzMGJmMGE1MjhhMzcxMGE4OTQ5ZTM2YjgzNzc",
+        "size": 174,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/48c26e7035cf530bf0a528a3710a8949e36b8377"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/48c26e7035cf530bf0a528a3710a8949e36b8377"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "29ef2ca87c04bdc0bfcff887072e09705aa8d42e",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-spacing-test.stderr"
+      ],
+      "complete_remote_bytes": 125,
+      "sha256": "e9a9f61213823832ba1111016e47ff5e6cb687ef66ef07db5ac869828cf44701",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-spacing-test.stderr",
+        "sha": "29ef2ca87c04bdc0bfcff887072e09705aa8d42e",
+        "node_id": "B_kwDOUu_azdoAKDI5ZWYyY2E4N2MwNGJkYzBiZmNmZjg4NzA3MmUwOTcwNWFhOGQ0MmU",
+        "size": 125,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/29ef2ca87c04bdc0bfcff887072e09705aa8d42e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/29ef2ca87c04bdc0bfcff887072e09705aa8d42e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "93d933a966c9f81b75c775d32afc0b32e8944718",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-stage-owned-files.json"
+      ],
+      "complete_remote_bytes": 227,
+      "sha256": "2ffbe1e7306dff9314099d04e4555ec19e06424681d8c016d6cea064839fe50e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-stage-owned-files.json",
+        "sha": "93d933a966c9f81b75c775d32afc0b32e8944718",
+        "node_id": "B_kwDOUu_azdoAKDkzZDkzM2E5NjZjOWY4MWI3NWM3NzVkMzJhZmMwYjMyZTg5NDQ3MTg",
+        "size": 227,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/93d933a966c9f81b75c775d32afc0b32e8944718"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/93d933a966c9f81b75c775d32afc0b32e8944718"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "17d1e95aae0e6eab5758f30cf543317d30a9575c",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-staged-diff-check-initial.json"
+      ],
+      "complete_remote_bytes": 214,
+      "sha256": "ef4398dae2c4aa1bdbd2269c438e24bdc9cd472af4ad102313ddda4240ace709",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-staged-diff-check-initial.json",
+        "sha": "17d1e95aae0e6eab5758f30cf543317d30a9575c",
+        "node_id": "B_kwDOUu_azdoAKDE3ZDFlOTVhYWUwZTZlYWI1NzU4ZjMwY2Y1NDMzMTdkMzBhOTU3NWM",
+        "size": 214,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/17d1e95aae0e6eab5758f30cf543317d30a9575c"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/17d1e95aae0e6eab5758f30cf543317d30a9575c"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "d1716b3fd43edb0e8ea9c8de42813509b627167e",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-staged-diff-check-initial.stdout"
+      ],
+      "complete_remote_bytes": 89,
+      "sha256": "f6fa3e64c7d39cac2295be020b5a4d2104db82e56f984a1645a0e2e1b2fbd1c1",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-staged-diff-check-initial.stdout",
+        "sha": "d1716b3fd43edb0e8ea9c8de42813509b627167e",
+        "node_id": "B_kwDOUu_azdoAKGQxNzE2YjNmZDQzZWRiMGU4ZWE5YzhkZTQyODEzNTA5YjYyNzE2N2U",
+        "size": 89,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/d1716b3fd43edb0e8ea9c8de42813509b627167e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/d1716b3fd43edb0e8ea9c8de42813509b627167e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "c942b469284b63f95ec63f2de64db3b732f225a7",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-staged-scan-classification.json"
+      ],
+      "complete_remote_bytes": 2730,
+      "sha256": "305eae931e74f4064e061a28f4d1f7c7c7b6111581a3a25ce278c55066ace54e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-staged-scan-classification.json",
+        "sha": "c942b469284b63f95ec63f2de64db3b732f225a7",
+        "node_id": "B_kwDOUu_azdoAKGM5NDJiNDY5Mjg0YjYzZjk1ZWM2M2YyZGU2NGRiM2I3MzJmMjI1YTc",
+        "size": 2730,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/c942b469284b63f95ec63f2de64db3b732f225a7"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/c942b469284b63f95ec63f2de64db3b732f225a7"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "33fd0b0109e1cc690e330b2115488c054c247b5f",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-staged-scan-report.json"
+      ],
+      "complete_remote_bytes": 5272,
+      "sha256": "413fd9ceb9dda53f27034c6bbb9bdc75e6ee402cd8b647af28e57775a9d9289d",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-staged-scan-report.json",
+        "sha": "33fd0b0109e1cc690e330b2115488c054c247b5f",
+        "node_id": "B_kwDOUu_azdoAKDMzZmQwYjAxMDllMWNjNjkwZTMzMGIyMTE1NDg4YzA1NGMyNDdiNWY",
+        "size": 5272,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/33fd0b0109e1cc690e330b2115488c054c247b5f"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/33fd0b0109e1cc690e330b2115488c054c247b5f"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "2ad429bd2b791b2110e5098deac9b793eca1e29b",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-staged-scan.json"
+      ],
+      "complete_remote_bytes": 457,
+      "sha256": "7ff7b70a11793837e3d0b10696e3b61326fb9cf53e39ad04e59a7fbfbff92aa0",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-staged-scan.json",
+        "sha": "2ad429bd2b791b2110e5098deac9b793eca1e29b",
+        "node_id": "B_kwDOUu_azdoAKDJhZDQyOWJkMmI3OTFiMjExMGU1MDk4ZGVhYzliNzkzZWNhMWUyOWI",
+        "size": 457,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/2ad429bd2b791b2110e5098deac9b793eca1e29b"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/2ad429bd2b791b2110e5098deac9b793eca1e29b"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "b8b7a2ac4b50e9d409d456ae841954a94a29015e",
+      "paths": [
+        "provenance/retired/nano-pdf/results/source-native-staged-scan.stderr"
+      ],
+      "complete_remote_bytes": 109,
+      "sha256": "56938cb820482c3c28ef10b5cb2e3c6af886419a3da4c7749e03e7c684d2889e",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/results/source-native-staged-scan.stderr",
+        "sha": "b8b7a2ac4b50e9d409d456ae841954a94a29015e",
+        "node_id": "B_kwDOUu_azdoAKGI4YjdhMmFjNGI1MGU5ZDQwOWQ0NTZhZTg0MTk1NGE5NGEyOTAxNWU",
+        "size": 109,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/b8b7a2ac4b50e9d409d456ae841954a94a29015e"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/b8b7a2ac4b50e9d409d456ae841954a94a29015e"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    },
+    {
+      "blob": "789a6b6d8a4c4be1dedc46a93ea10f76115cc782",
+      "paths": [
+        "provenance/retired/nano-pdf/retained-evidence-manifest.json"
+      ],
+      "complete_remote_bytes": 54809,
+      "sha256": "fb02037193332c9ccec32bde76c90c48db27d227f95d7b2df00042d4a49c4767",
+      "every_changed_path_body_equal": true,
+      "remote_stdout_reconstructible": {
+        "format": "Original gh git/blobs JSON base64 body",
+        "body_ref": "provenance/retired/nano-pdf/retained-evidence-manifest.json",
+        "sha": "789a6b6d8a4c4be1dedc46a93ea10f76115cc782",
+        "node_id": "B_kwDOUu_azdoAKDc4OWE2YjZkOGE0YzRiZTFkZWRjNDZhOTNlYTEwZjc2MTE1Y2M3ODI",
+        "size": 54809,
+        "encoding": "base64",
+        "url": "https://api.github.com/repos/HengYangDS/personal-agent-skills/git/blobs/789a6b6d8a4c4be1dedc46a93ea10f76115cc782"
+      },
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/blobs/789a6b6d8a4c4be1dedc46a93ea10f76115cc782"
+      ],
+      "exit_code": 0,
+      "no_private_values": true
+    }
+  ],
+  "all_complete_changed_bodies_equal": true,
+  "clean_source": true,
+  "elapsed_seconds": 29.77,
+  "signed_source_verified_by_original_Git": true,
+  "configured_origin_preserved": "git@github.com:HengYangDS/personal-agent-skills.git",
+  "whole_goal_complete": false
+}

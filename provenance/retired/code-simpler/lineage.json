@@ -1,0 +1,50 @@
+{
+  "schema_version": "personal-agent-skill-historical-capture-v1",
+  "package": "code-simpler",
+  "admission_status": "historical evidence only; not source-approved or installed from this repository",
+  "source_class": "successful local Add of this package version observed",
+  "publisher_original_proven": false,
+  "independent_intellectual_originality_proven": false,
+  "first_observed_add": {
+    "archive": "/Users/yheng/.config/superpowers/conversation-archive/2026/07/03/rollout-2026-07-03T20-12-56-019f27e5-7251-7cd1-85ca-5c7d190ffa80.jsonl",
+    "archive_sha256": "48f3a2eafa711ffb88282984d6217029d68e8b0cbab7da5af9f3095b16f3c4fb",
+    "record_line": 3246,
+    "timestamp": "2026-07-03T17:26:42.326Z",
+    "call_id": "call_2miMpKr8ALlZ4qyKdGfVSIuS",
+    "files_sha256": {
+      "SKILL.md": "52dfa90303921ca10f90faf88e21e52ad6a83e0a6c76c8cdf801eff66185f913"
+    },
+    "preserved_capture": "provenance/retired/code-simpler/first-observed"
+  },
+  "active_at_capture": {
+    "path": "/Users/yheng/.codex/skills/code-simpler/SKILL.md",
+    "sha256": "4dfb3fee6d4e93de9b6b9c5ae8668b21ae1c96badef76b910543820e7fa06a02",
+    "short_entrypoint": true,
+    "preserved_capture": "provenance/retired/code-simpler/active-at-2026-09-26-SKILL.md"
+  },
+  "limits": [
+    "The Add event proves these bytes were written locally; it does not prove first-ever authorship or absence of an upstream source.",
+    "Later successful revisions or pre-optimizer backups may supersede this first capture as a repair candidate.",
+    "No task comparison, source admission, runtime promotion, or consumer acceptance is asserted by this provenance entry."
+  ],
+  "github_code_name_search_2026_09_27": {
+    "status": "same-name upstream lead inspected at a pinned entrypoint; no ancestry or host-safe replacement proven",
+    "repository": "aimskr/aims-claude-toolkit",
+    "commit": "499965dce3ae2d98bd8d0f4c01111b1a44500894",
+    "path": "skills/code-simpler/SKILL.md",
+    "entrypoint_sha256": "a7625aef48ff6cc7e8561b452470b346976b1ad2caaa9ed918642a20f84d70e7",
+    "entrypoint_lines": 143,
+    "decision": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/short-name-github-code-sweep-2026-09-27/decision.md",
+    "host_fit": "not a drop-in Codex package: Claude-specific tools/model declaration, Korean-only sections, automatic auto-documenter call, and fixed complexity thresholds",
+    "limits": "Complete package tree, license, chronology, and byte ancestry were not verified; no task comparison, source selection, or installation."
+  },
+  "retirement_2026_09_27": {
+    "status": "reversibly retired from the Codex user Skill root; no publisher-original or task-universality claim",
+    "active_preimage_sha256": "4dfb3fee6d4e93de9b6b9c5ae8668b21ae1c96badef76b910543820e7fa06a02",
+    "rollback_path": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/code-simpler-native-overlap-2026-09-27/retired-active/code-simpler",
+    "comparison": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/code-simpler-native-overlap-2026-09-27/decision.md",
+    "acceptance": "/Users/yheng/.codex/visualizations/2026/09/27/skills-convergence/code-simpler-native-overlap-2026-09-27/acceptance.json",
+    "result": "The same read-only AIGW code-simplification task reached the same smallest safe recommendation with the card enabled, per-run disabled, and after removal; the disabled arm naturally read the installed refactor-lens.",
+    "limits": "One real task does not prove universal equivalence. The post-removal arm did not read any Skill; existing Desktop sessions and manual name callers may retain stale context."
+  }
+}

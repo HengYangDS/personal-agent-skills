@@ -1,0 +1,61 @@
+{
+  "package": "omh-executor-runtime-readiness",
+  "observed_at_utc": "2026-12-14T13:33:14Z",
+  "source_class": "Complete unmodified official OMH package carried with one unchanged official root notice; maintained distribution for notice custody, not local authorship.",
+  "publisher": {
+    "repo": "https://github.com/rlaope/oh-my-hermes",
+    "release": "v5.0.1",
+    "commit": "61fcc33ba054331bfde535033313f09b31d5fb4e",
+    "subpath": "skills/omh-executor-runtime-readiness"
+  },
+  "distribution_reason": "The official standalone subdirectory has no package-local notice and the original Skills Manager copies only the selected directory, so the notice would not travel with a direct install.",
+  "complete_record": {
+    "commit": "e41b266973ac257d7b9e907bf99d9e3360e23224",
+    "path": "provenance/retired/oh-my-hermes/lineage.json",
+    "json_pointers": [
+      "/publisher_content",
+      "/notice"
+    ],
+    "scope": "Publisher file set, blobs and hashes for all ten OMH packages, plus the shared root notice."
+  },
+  "local_additions": [
+    "LICENSE"
+  ],
+  "this_package_files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1082,
+      "sha256": "51a61c8602b3b1ae26985cc16b90adfe3f98c9791b7d22e296f385aa6c85971a"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9409,
+      "sha256": "f253fa8b1f1344ab1fee5951aeb66919d01ff9a2664b721653e1f62fd48a50d3"
+    },
+    {
+      "path": "references/full-contract.md",
+      "bytes": 1637,
+      "sha256": "41ce87c5801cfe951fb0e36593e2797f66131326a27b13eb26fce667d14e6bf2"
+    }
+  ],
+  "retirement_condition": "Retire this distribution once the official source ships a per-package notice and a qualified native direct-source lifecycle exists.",
+  "unproved": [
+    "Byte parity of this package against the recorded publisher tree after any upstream release change; the complete record is the owner of that comparison."
+  ],
+  "state": "Upstream",
+  "scope": "bound",
+  "scope_evidence": "bound: SKILL.md L30 `- Shared product, routing, compatibility, and evidence rules: `skill_view(name='omh-routing', file_path='re...`; skill_view is a Hermes Agent tool only (the omh plugin tools also exist only in Hermes Agent)",
+  "scope_harness": "hermes",
+  "license_spdx": "MIT",
+  "publisher_url": "https://github.com/rlaope/oh-my-hermes",
+  "publisher_subpath": "skills/omh-executor-runtime-readiness",
+  "publisher_pin": "61fcc33ba054331bfde535033313f09b31d5fb4e",
+  "retired_20261221": {
+    "observed_at_utc": "2026-12-21T11:29:09+00:00",
+    "owner_words": "2026-12-21 「移出非活源」",
+    "reason": "not in the library and not the live source",
+    "library": "not in the library",
+    "package": "skills/omh-executor-runtime-readiness removed in this commit; its last content is c2acd47997e7e8853dc01801465c0c0237d090c0:skills/omh-executor-runtime-readiness",
+    "restore": "git show c2acd47997e7e8853dc01801465c0c0237d090c0:skills/omh-executor-runtime-readiness into a directory, then skills install --local <dir>"
+  }
+}

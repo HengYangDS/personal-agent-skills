@@ -1,0 +1,80 @@
+{
+  "observed_at_utc": "2026-10-13T17:52:05.610232+00:00",
+  "exact_targets_without_open_holders": [
+    "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014",
+    "/Users/yheng/.skills-manager/external/skills-ec52dbb2a7"
+  ],
+  "retained_original_native_bundle_verified": true,
+  "source_and_remote_main": "b50f2313088de1287cb27fd509590aca7d9ebfc4",
+  "records": [
+    {
+      "label": "cleanup-stage-holders",
+      "argv": [
+        "/usr/sbin/lsof",
+        "-nP",
+        "+D",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014"
+      ],
+      "exit_code": 1,
+      "deadline_seconds": 30
+    },
+    {
+      "label": "cleanup-native-namespace-holders",
+      "argv": [
+        "/usr/sbin/lsof",
+        "-nP",
+        "+D",
+        "/Users/yheng/.skills-manager/external/skills-ec52dbb2a7"
+      ],
+      "exit_code": 1,
+      "deadline_seconds": 30
+    },
+    {
+      "label": "cleanup-retained-native-bundle-verify",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+        "bundle",
+        "verify",
+        "/Users/yheng/projects/personal-agent-skills/provenance/retired/nano-pdf/results/fixture-native-history.bundle"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 30
+    },
+    {
+      "label": "cleanup-retained-native-bundle-heads",
+      "argv": [
+        "git",
+        "-C",
+        "/Users/yheng/projects/personal-agent-skills/build/runtime/work/native-nano-pdf-source-notice-20261014/fixture/skills",
+        "bundle",
+        "list-heads",
+        "/Users/yheng/projects/personal-agent-skills/provenance/retired/nano-pdf/results/fixture-native-history.bundle"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 30
+    },
+    {
+      "label": "cleanup-current-source-HEAD",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 30
+    },
+    {
+      "label": "cleanup-current-remote-main",
+      "argv": [
+        "/opt/homebrew/bin/gh",
+        "api",
+        "repos/HengYangDS/personal-agent-skills/git/ref/heads/main"
+      ],
+      "exit_code": 0,
+      "deadline_seconds": 30
+    }
+  ],
+  "removal_effect": "Not yet performed; requires final exact manifest/mtime/inode/owner checks"
+}

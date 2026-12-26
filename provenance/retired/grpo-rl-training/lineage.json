@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "package_name": "grpo-rl-training",
+  "recorded_at_utc": "2026-10-12T21:36:15.923229+00:00",
+  "source_qualification": "Complete unchanged primary publisher stable source; retained Hermes-adapted human import is the predecessor, not local originality or proof of historical damage cause.",
+  "distribution": {
+    "repository": "Orchestra-Research/AI-Research-SKILLs",
+    "stable_tag": "v1.7.2",
+    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+    "tree": "eb544e88f08d76170d17050b10c18a317afd0314",
+    "subpath": "06-post-training/grpo-rl-training",
+    "complete_tracked_files": {
+      "README.md": {
+        "mode": "100644",
+        "git_blob_oid": "99b60d66438e4aaf8c33046292b0ba4979cf582a",
+        "bytes": 3514,
+        "sha256": "e6c726197d8f97daf8af38489bc0e33f0cf7d224d7279276339e351908abdc8b"
+      },
+      "SKILL.md": {
+        "mode": "100644",
+        "git_blob_oid": "11873ce71ed933ecb62754122fac29ea12f1a789",
+        "bytes": 17200,
+        "sha256": "c9b771c280840f12d0e98749250c35df4a83a21f95465c41e8ae13f0229ecb40"
+      },
+      "examples/reward_functions_library.py": {
+        "mode": "100644",
+        "git_blob_oid": "17bba20147626f3d62b76d71bd554e05832fcdb4",
+        "bytes": 11568,
+        "sha256": "aa2104ebb7bb38df0bd06752998cd9822e47126cf8515f57c1c19545da6364cc"
+      },
+      "templates/basic_grpo_training.py": {
+        "mode": "100644",
+        "git_blob_oid": "228a93e7c0a0f395c4a47724a4434339c96c5792",
+        "bytes": 6122,
+        "sha256": "95abe6a3f69bea79d52c1a36301c7600a1439eb805f442b1cda304812ebced02"
+      }
+    }
+  },
+  "import_predecessor": {
+    "manager_id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
+    "physical_basename": "grpo-rl-training",
+    "display_name": "grpo-rl-training",
+    "source_ref": "/Users/yheng/.hermes/skills/mlops/training/grpo-rl-training",
+    "preserved_complete_path": "provenance/retired/grpo-rl-training/manual-import-predecessor",
+    "complete_manifest": [
+      {
+        "path": "README.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 3514,
+        "sha256": "e6c726197d8f97daf8af38489bc0e33f0cf7d224d7279276339e351908abdc8b",
+        "git_blob_oid": "99b60d66438e4aaf8c33046292b0ba4979cf582a"
+      },
+      {
+        "path": "SKILL.md",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 17225,
+        "sha256": "e819621bfda383c2fa110cdeb680a6da869328d3f4b1edf44c26cda5e27427d0",
+        "git_blob_oid": "1d7629ab633222ac93702d0b7433000f589b2952"
+      },
+      {
+        "path": "templates/basic_grpo_training.py",
+        "mode": "0o644",
+        "uid": 501,
+        "gid": 20,
+        "kind": "file",
+        "bytes": 6122,
+        "sha256": "95abe6a3f69bea79d52c1a36301c7600a1439eb805f442b1cda304812ebced02",
+        "git_blob_oid": "228a93e7c0a0f395c4a47724a4434339c96c5792"
+      }
+    ],
+    "explicit_deployments": [],
+    "preset_ids": [],
+    "ownership": "Human confirmed manual Manager import; import/local is maintenance state and does not establish first authorship."
+  },
+  "notices": {
+    "Orchestra": {
+      "filename": "LICENSE.Orchestra",
+      "publisher_repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "bytes": 1095,
+      "git_blob_oid": "943d5753a5f02f9ef352ff8a1706f167004d6e6d",
+      "sha256": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+    }
+  },
+  "maintenance": {
+    "owner": "Existing personal-agent-skills and original Skills Manager",
+    "canonical_source_path": "skills/grpo-rl-training",
+    "change": "Complete unchanged original publisher package and original applicable MIT notice; untouched human-import predecessor retained. No formatting, shortening, padding or example execution.",
+    "candidate_added_original_files": [
+      "examples/reward_functions_library.py"
+    ],
+    "original_entry_changes": {
+      "SKILL.md": "--- manual-import/SKILL.md\n+++ primary-original/SKILL.md\n@@ -4,11 +4,8 @@\n version: 1.0.0\n author: Orchestra Research\n license: MIT\n+tags: [Post-Training, Reinforcement Learning, GRPO, TRL, RLHF, Reward Modeling, Reasoning, DPO, PPO, Structured Output]\n dependencies: [transformers>=4.47.0, trl>=0.14.0, datasets>=3.2.0, peft>=0.14.0, torch]\n-metadata:\n-  hermes:\n-    tags: [Post-Training, Reinforcement Learning, GRPO, TRL, RLHF, Reward Modeling, Reasoning, DPO, PPO, Structured Output]\n-\n ---\n \n # GRPO/RL Training with TRL\n"
+    },
+    "forge_visibility": "Existing private authenticated native distribution; not anonymous public availability.",
+    "native_update": "Content-identical baseline local bind without sync, then same-ID original update; no-force same-ID remote Git binding after signed publication remains required.",
+    "accepted_native_source_binding": {
+      "skill_id": "32fadf02-ce5a-4099-97b9-0c6e0332ed3c",
+      "name": "grpo-rl-training",
+      "previous_source_type": "local",
+      "previous_source_ref": "/Users/yheng/projects/personal-agent-skills/skills/grpo-rl-training",
+      "clone_url": "https://github.com/HengYangDS/personal-agent-skills.git",
+      "subpath": "skills/grpo-rl-training",
+      "branch": null,
+      "revision": "f5d816a496be77e30e2ed30a7622c32705cd5cad",
+      "content_changed": false,
+      "dry_run": false
+    }
+  },
+  "runtime_acceptance": {
+    "representative_original_native_source_update_rollback_fixture": true,
+    "live_complete_native_markdown_read": true,
+    "live_native_update": true,
+    "all_selected_zero_deployments_preserved": true,
+    "running_GUI": false,
+    "natural_model_triggering": false,
+    "useful_model_task": false,
+    "remote_Git_maintenance": true,
+    "not_runtime_admission": "Original examples use exec for code rewards and refer to two undefined reward helpers; do not import or execute these files as part of source repair. Runtime exposure and production readiness remain unqualified; no vendor patch is admitted.",
+    "post_Git_exact_original_import_rollback_representative": true
+  },
+  "recovery": {
+    "owner": "Original Manager native snapshots and complete retained original import",
+    "original_source_ref": "/Users/yheng/.hermes/skills/mlops/training/grpo-rl-training",
+    "native_recipe": "Use owned unexposed scope; restore exact original native snapshot, content-identically rebind original ref without sync, restore original import-type snapshot and native reindex. For complete local source restoration content-identically rebind full current source after snapshot because portable snapshots omit absolute refs. Never restore whole live library, reimport changed sources, bypass removal guards or force."
+  },
+  "official_source_binding_20261017": {
+    "at_utc": "2026-10-16T18:25:00Z",
+    "current_source": {
+      "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+      "subpath": "06-post-training/grpo-rl-training",
+      "branch": "v1.7.2"
+    },
+    "method": "Same-ID skills set-source after dry-run; package bytes equal the official subtree at that ref; ID, tags and deployments unchanged.",
+    "supersedes": "This repository's skills/ mirror, removed in the same change. Earlier publisher and notice facts remain history."
+  }
+}
